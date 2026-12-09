@@ -1,0 +1,168 @@
+{
+  "scope": "Selected full source files; partial title/section index; no nationwide recall estimate",
+  "tests": [
+    "named override and unique target file",
+    "quantity association not binding",
+    "exact source span",
+    "subject-to dependency and suffix section filename",
+    "reference outside qualifier not linked",
+    "generic override deferred",
+    "unknown title deferred",
+    "explicit number mismatch",
+    "missing target deferred",
+    "same Act not cross-Act",
+    "unconfirmed boundary deferred",
+    "nonleading cue outside scanner",
+    "duplicate target files deferred",
+    "no semantic promotion"
+  ],
+  "totals": {
+    "source_files": 6,
+    "qualifier_rows": 8,
+    "candidates": 1,
+    "deferred": 7
+  },
+  "rows": [
+    {
+      "source_path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "source_blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 9,
+      "cue": "subject to",
+      "cue_span": {
+        "start": 4,
+        "end": 14
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "source_blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 21,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 4,
+        "end": 19
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "qualifier_span": {
+        "start": 4,
+        "end": 130
+      },
+      "reference_span": {
+        "start": 76,
+        "end": 130
+      },
+      "target_title": "Industrial Relations Act 1967",
+      "target_section": "20",
+      "target_suffix": "(1A)",
+      "quantity_cues": [
+        {
+          "kind": "deadline",
+          "operator": "upper_bound_surface",
+          "amount": 30,
+          "unit": "day",
+          "anchor_cue": "after",
+          "span": {
+            "start": 338,
+            "end": 362
+          },
+          "attachment": "unresolved_same_line_association"
+        }
+      ],
+      "scope": "leading_qualifier_only_context_unreviewed",
+      "target_act": "177",
+      "target_path": "acts/1967/177-industrial-relations/s-020.md",
+      "status": "candidate",
+      "classification": "explicit_override_review",
+      "subsection_resolution": "unverified"
+    },
+    {
+      "source_path": "acts/2012/753-minimum-retirement-age/s-004.md",
+      "source_blob": "3da3731743fca7ea0fa558ba8ff438bd4b3c4bfd",
+      "line": 3,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 7,
+        "end": 22
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/1967/177-industrial-relations/s-020.md",
+      "source_blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1",
+      "line": 25,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 6,
+        "end": 21
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/1967/177-industrial-relations/s-020.md",
+      "source_blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1",
+      "line": 35,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 6,
+        "end": 21
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "source_blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "line": 2,
+      "cue": "subject to",
+      "cue_span": {
+        "start": 8,
+        "end": 18
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "source_blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "line": 6,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 4,
+        "end": 19
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    },
+    {
+      "source_path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "source_blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 13,
+      "cue": "notwithstanding",
+      "cue_span": {
+        "start": 4,
+        "end": 19
+      },
+      "review_required": true,
+      "ir_eligible": false,
+      "status": "deferred",
+      "reason": "no_supported_named_act_reference"
+    }
+  ]
+}

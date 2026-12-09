@@ -1,0 +1,84 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "scope": "Convenience sample with one manually annotated supported named override and local/generic negative controls",
+  "parser_blob": "07777343d6d5a1567da46faca802100e10eb09eb",
+  "index": [
+    {
+      "folder": "acts/2012/753-minimum-retirement-age",
+      "heading": "# Minimum Retirement Age Act 2012 [Act 753]",
+      "readme_blob": "ae1ee7d1cee562f8e45b691eea4546ed1f5b7435",
+      "files": [
+        "s-008.md",
+        "s-004.md"
+      ]
+    },
+    {
+      "folder": "acts/1967/177-industrial-relations",
+      "heading": "# Industrial Relations Act 1967 [Act 177]",
+      "readme_blob": "0f8b8f8fb206b4579e0c724685244f899d9aeaca",
+      "files": [
+        "s-020.md"
+      ]
+    },
+    {
+      "folder": "acts/2010/709-personal-data-protection",
+      "heading": "# Personal Data Protection Act 2010 [Act 709]",
+      "readme_blob": "7f6cea828d0b26763658d7cc96f3b3c616a0ea94",
+      "files": [
+        "sec-031.md"
+      ]
+    },
+    {
+      "folder": "acts/2016/777-companies",
+      "heading": "# Companies Act 2016 [Act 777]",
+      "readme_blob": "271477d31eea17247b3fd0876d9c2324e05af67f",
+      "files": [
+        "s-068.md"
+      ]
+    },
+    {
+      "folder": "acts/2012/743-limited-liability-partnerships",
+      "heading": "# Limited Liability Partnerships Act 2012 [Act 743]",
+      "readme_blob": "2177447687981480d28100264949ec6bf66caaf0",
+      "files": [
+        "s-068.md"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8"
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-004.md",
+      "blob": "3da3731743fca7ea0fa558ba8ff438bd4b3c4bfd"
+    },
+    {
+      "path": "acts/1967/177-industrial-relations/s-020.md",
+      "blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a"
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e"
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6"
+    }
+  ],
+  "expected_candidates": [
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 21,
+      "target_act": "177",
+      "target_section": "20",
+      "target_suffix": "(1A)",
+      "classification": "explicit_override_review"
+    }
+  ]
+}

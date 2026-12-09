@@ -1,0 +1,160 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "proposition_blob": "4aca9d342bd1c7265307edeb79efad43cb66d084",
+  "evaluation": "Recorded regression outputs from V8 live-source runs; not fresh accuracy estimates",
+  "samples": [
+    {
+      "name": "initial",
+      "manifest_blob": "92a9ae2f5d033f2ca05db27eb2e8ed8e84c1570a",
+      "totals": {
+        "lines": 91,
+        "positive": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "exact": 91,
+        "old_exact": 91,
+        "old_tp": 40,
+        "old_fp": 0,
+        "old_fn": 0,
+        "propositions": 97,
+        "multi_segment_lines": 4
+      },
+      "effect_counts": {
+        "obligation": 9,
+        "sanction": 3,
+        "permission": 8,
+        "condition": 1,
+        "right": 1,
+        "unclassified": 47,
+        "deeming": 2,
+        "exemption": 9,
+        "modifier": 1,
+        "legal_status": 3,
+        "illustration": 10,
+        "constitutive_other": 2,
+        "definition": 1
+      },
+      "errors": [],
+      "changes": [],
+      "issues": []
+    },
+    {
+      "name": "v10-challenge",
+      "manifest_blob": "26ddadfb805f89574a88ab6256ef8b0199593276",
+      "totals": {
+        "lines": 37,
+        "positive": 17,
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "exact": 37,
+        "old_exact": 37,
+        "old_tp": 17,
+        "old_fp": 0,
+        "old_fn": 0,
+        "propositions": 44,
+        "multi_segment_lines": 4
+      },
+      "effect_counts": {
+        "legal_status": 2,
+        "deeming": 1,
+        "illustration": 9,
+        "obligation": 5,
+        "unclassified": 17,
+        "prohibition": 2,
+        "compound_unresolved": 1,
+        "exemption": 1,
+        "permission": 4,
+        "modifier": 1,
+        "sanction": 1
+      },
+      "errors": [],
+      "changes": [],
+      "issues": []
+    },
+    {
+      "name": "v11-challenge",
+      "manifest_blob": "f59f1aaaa64855756e6e0cf04551b71df1527f32",
+      "totals": {
+        "lines": 42,
+        "positive": 13,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "exact": 42,
+        "old_exact": 35,
+        "old_tp": 11,
+        "old_fp": 0,
+        "old_fn": 2,
+        "propositions": 50,
+        "multi_segment_lines": 6
+      },
+      "effect_counts": {
+        "obligation": 6,
+        "definition": 1,
+        "illustration": 33,
+        "permission": 1,
+        "exemption": 1,
+        "modifier": 1,
+        "unclassified": 3,
+        "sanction": 1,
+        "commencement": 2,
+        "applicability": 1
+      },
+      "errors": [],
+      "changes": [
+        {
+          "path": "acts/1950/56-evidence/s-101.md",
+          "line": 5,
+          "old": "none",
+          "predicted": "definition",
+          "expected": "definition"
+        },
+        {
+          "path": "acts/1950/56-evidence/s-114.md",
+          "line": 27,
+          "old": "illustration",
+          "predicted": "duty",
+          "expected": "duty"
+        },
+        {
+          "path": "acts/1950/136-contracts/s-065.md",
+          "line": 3,
+          "old": "legal_effect",
+          "predicted": "mixed",
+          "expected": "mixed"
+        },
+        {
+          "path": "acts/2016/777-companies/s-213.md",
+          "line": 7,
+          "old": "permission",
+          "predicted": "embedded",
+          "expected": "embedded"
+        },
+        {
+          "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+          "line": 3,
+          "old": "duty",
+          "predicted": "legal_effect",
+          "expected": "legal_effect"
+        },
+        {
+          "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+          "line": 5,
+          "old": "duty",
+          "predicted": "legal_effect",
+          "expected": "legal_effect"
+        },
+        {
+          "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+          "line": 7,
+          "old": "duty",
+          "predicted": "legal_effect",
+          "expected": "legal_effect"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

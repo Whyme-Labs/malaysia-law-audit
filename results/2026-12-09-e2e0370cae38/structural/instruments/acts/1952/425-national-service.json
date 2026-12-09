@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1952/425-national-service",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 49,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 15,
+    "external_or_uncertain": 11,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1952/425-national-service/s-011-k.md",
+      "line": 3,
+      "source_sha256": "17384b9888658300c59b16878741a152ca4bd4dcdab7324f63d67590d1964882",
+      "target": "54",
+      "target_paths": []
+    }
+  ]
+}

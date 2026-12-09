@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1967/177-industrial-relations",
+  "snapshot_date": "2021-11-01",
+  "coverage": "provision_files",
+  "provision_files": 83,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 40,
+    "external_or_uncertain": 9
+  },
+  "candidates": []
+}

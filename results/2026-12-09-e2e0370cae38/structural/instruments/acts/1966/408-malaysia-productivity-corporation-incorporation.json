@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1966/408-malaysia-productivity-corporation-incorporation",
+  "snapshot_date": "2008-02-21",
+  "coverage": "provision_files",
+  "provision_files": 30,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6
+  },
+  "candidates": []
+}

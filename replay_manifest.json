@@ -1,0 +1,165 @@
+{
+  "cases": [
+    {
+      "amending_section": 4,
+      "target": "5",
+      "effective": "2025-04-01",
+      "amendment": {
+        "name": "a04.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-004.md",
+        "sha": "1f869d81cf419a38b8cf157de27eae7b160205f6"
+      },
+      "old": {
+        "name": "old005.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-005.md",
+        "sha": "b93aa98dfb9f03c2abe07fa99e4256be02da6a4d"
+      },
+      "expected": {
+        "name": "new005.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-005.md",
+        "sha": "f21428ec42e91847f1e2c687552c53f6bd21c8d1"
+      }
+    },
+    {
+      "amending_section": 5,
+      "target": "9",
+      "effective": "2025-04-01",
+      "amendment": {
+        "name": "a05.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-005.md",
+        "sha": "da3f2a69b639e74ef92d0431ef1dbe43b67bba31"
+      },
+      "old": {
+        "name": "old009.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-009.md",
+        "sha": "3404e228ea8e16f5e4788e44c40e231a99aa6e99"
+      },
+      "expected": {
+        "name": "new009.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-009.md",
+        "sha": "7c53f13e2d6285e5433ff9afe6b062b17ff0b0f5"
+      }
+    },
+    {
+      "amending_section": 8,
+      "target": "21",
+      "effective": "2025-04-01",
+      "amendment": {
+        "name": "a08.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-008.md",
+        "sha": "bba8222ba12cda5c814b6c472ca19fee21083b89"
+      },
+      "old": {
+        "name": "old021.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-021.md",
+        "sha": "b62885b6b19a206feef1f2200eb2ad4565fc2259"
+      },
+      "expected": {
+        "name": "new021.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-021.md",
+        "sha": "1e4e573dfc4f394b4f056958f5bf657855137662"
+      }
+    },
+    {
+      "amending_section": 10,
+      "target": "48",
+      "effective": "2025-04-01",
+      "amendment": {
+        "name": "a10.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-010.md",
+        "sha": "ab1f36d50e784f0b9b292824acc8f7cd20511ed9"
+      },
+      "old": {
+        "name": "old048.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-048.md",
+        "sha": "3cd07bc51879d492981fac4c775f550e2ec8f2c7"
+      },
+      "expected": {
+        "name": "new048.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-048.md",
+        "sha": "3dc46bcd5c8b80cccddec445b16990587f22987b"
+      }
+    },
+    {
+      "amending_section": 11,
+      "target": "67",
+      "effective": "2025-01-01",
+      "amendment": {
+        "name": "a11.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-011.md",
+        "sha": "8f47a575adbc995011bed25b20a9b3ffdc5ae97d"
+      },
+      "old": {
+        "name": "old067.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-067.md",
+        "sha": "a6909a591ae4850e2a8ebdab101a97932fc78e7c"
+      },
+      "expected": {
+        "name": "new067.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-067.md",
+        "sha": "4efb8eb29ac007d302f77ba9db960bbd54b88ac2"
+      }
+    },
+    {
+      "amending_section": 12,
+      "target": "129",
+      "effective": "2025-04-01",
+      "amendment": {
+        "name": "a12.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-012.md",
+        "sha": "b68804e948367d3b32a31fb4c145896f9a0d08a8"
+      },
+      "old": {
+        "name": "old129.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-129.md",
+        "sha": "9cbced453cb0a08452105735b8cac5fc607934b8"
+      },
+      "expected": {
+        "name": "new129.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-129.md",
+        "sha": "15824e8d788333bef1d1a8c3db1342d7f7b10f22"
+      }
+    },
+    {
+      "amending_section": 13,
+      "target": "136",
+      "effective": "2025-01-01",
+      "amendment": {
+        "name": "a13.md",
+        "ref": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-013.md",
+        "sha": "aa289caa100821b76f225ea2a3f7a0c287e89541"
+      },
+      "old": {
+        "name": "old136.md",
+        "ref": "839630f31d115aa5301710725bbfef2789e509d6",
+        "path": "personal-data-protection-act/sec-136.md",
+        "sha": "c895e57459cd48c1e4d7da7ffa46a01b92dbe86d"
+      },
+      "expected": {
+        "name": "new136.md",
+        "ref": "763e481f6259f125df279cb726e1fbeea82456ef",
+        "path": "acts/2010/709-personal-data-protection/sec-136.md",
+        "sha": "89cc5429d91392964ec224ca230a2349e6838869"
+      }
+    }
+  ]
+}

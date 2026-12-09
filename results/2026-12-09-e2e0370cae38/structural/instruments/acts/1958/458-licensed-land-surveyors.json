@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1958/458-licensed-land-surveyors",
+  "snapshot_date": "2010-01-01",
+  "coverage": "provision_files",
+  "provision_files": 22,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13
+  },
+  "candidates": []
+}

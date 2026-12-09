@@ -1,0 +1,42 @@
+{
+  "instrument": "acts/1967/235-customs",
+  "snapshot_date": "2023-12-30",
+  "coverage": "provision_files",
+  "provision_files": 299,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 160,
+    "missing_from_snapshot": 3,
+    "external_or_uncertain": 20
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1967/235-customs/s-002.md",
+      "line": 11,
+      "source_sha256": "ba834a24e62df6fc86872153314ec6eec2a1a75cd8f0180608a90e3d2a1ae8b3",
+      "target": "99B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1967/235-customs/s-002.md",
+      "line": 87,
+      "source_sha256": "ba834a24e62df6fc86872153314ec6eec2a1a75cd8f0180608a90e3d2a1ae8b3",
+      "target": "99C",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1967/235-customs/s-142.md",
+      "line": 103,
+      "source_sha256": "5909f8c861cf7d5d2123809bcb014716fdde51087bc4873d1c1f29f39f1e5fbe",
+      "target": "99E",
+      "target_paths": []
+    }
+  ]
+}

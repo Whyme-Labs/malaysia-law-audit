@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2011/733-kampong-bharu-development-corporation",
+  "snapshot_date": "2012-04-01",
+  "coverage": "provision_files",
+  "provision_files": 55,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12
+  },
+  "candidates": []
+}

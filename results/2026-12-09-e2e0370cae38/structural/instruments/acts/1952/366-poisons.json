@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1952/366-poisons",
+  "snapshot_date": "2024-05-11",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 18,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

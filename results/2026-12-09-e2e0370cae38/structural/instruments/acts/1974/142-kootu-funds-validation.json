@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1974/142-kootu-funds-validation",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 4,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1
+  },
+  "candidates": []
+}

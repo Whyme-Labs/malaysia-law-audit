@@ -1,0 +1,83 @@
+[
+  {
+    "as_of": "2024-12-31",
+    "counts": {
+      "not_yet_effective": 7
+    },
+    "statuses": {
+      "5": "not_yet_effective",
+      "9": "not_yet_effective",
+      "21": "not_yet_effective",
+      "48": "not_yet_effective",
+      "67": "not_yet_effective",
+      "129": "not_yet_effective",
+      "136": "not_yet_effective"
+    }
+  },
+  {
+    "as_of": "2025-01-01",
+    "counts": {
+      "not_yet_effective": 5,
+      "blocked": 1,
+      "applied": 1
+    },
+    "statuses": {
+      "5": "not_yet_effective",
+      "9": "not_yet_effective",
+      "21": "not_yet_effective",
+      "48": "not_yet_effective",
+      "67": "blocked",
+      "129": "not_yet_effective",
+      "136": "applied"
+    }
+  },
+  {
+    "as_of": "2025-03-31",
+    "counts": {
+      "not_yet_effective": 5,
+      "blocked": 1,
+      "applied": 1
+    },
+    "statuses": {
+      "5": "not_yet_effective",
+      "9": "not_yet_effective",
+      "21": "not_yet_effective",
+      "48": "not_yet_effective",
+      "67": "blocked",
+      "129": "not_yet_effective",
+      "136": "applied"
+    }
+  },
+  {
+    "as_of": "2025-04-01",
+    "counts": {
+      "applied": 6,
+      "blocked": 1
+    },
+    "statuses": {
+      "5": "applied",
+      "9": "applied",
+      "21": "applied",
+      "48": "applied",
+      "67": "blocked",
+      "129": "applied",
+      "136": "applied"
+    }
+  },
+  {
+    "as_of": "2025-06-01",
+    "counts": {
+      "applied": 6,
+      "blocked": 1
+    },
+    "statuses": {
+      "5": "applied",
+      "9": "applied",
+      "21": "applied",
+      "48": "applied",
+      "67": "blocked",
+      "129": "applied",
+      "136": "applied"
+    }
+  }
+]

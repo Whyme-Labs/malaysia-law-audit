@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1950/137-specific-relief",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 55,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 4
+  },
+  "candidates": []
+}

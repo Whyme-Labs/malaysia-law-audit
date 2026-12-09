@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1969/3-civil-aviation",
+  "snapshot_date": "2016-10-31",
+  "coverage": "provision_files",
+  "provision_files": 72,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 20
+  },
+  "candidates": []
+}

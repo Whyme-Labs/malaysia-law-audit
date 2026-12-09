@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1971/30-universities-and-university-colleges",
+  "snapshot_date": "2012-08-01",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 26
+  },
+  "candidates": []
+}

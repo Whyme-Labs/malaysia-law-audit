@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1992/490-malaysia-external-trade-development-corporation",
+  "snapshot_date": "1995-02-17",
+  "coverage": "provision_files",
+  "provision_files": 38,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 21
+  },
+  "candidates": []
+}

@@ -1,0 +1,65 @@
+{
+  "instrument": "acts/1927/593-criminal-procedure-code",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 411,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 114,
+    "resolved": 160,
+    "missing_from_snapshot": 3,
+    "inactive_or_empty_target": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-129.md",
+      "line": 9,
+      "source_sha256": "a211d5d5107435026fab6a7e32a61610b535a6e0a0b49cd28d3deda7f7225f1d",
+      "target": "463",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-131.md",
+      "line": 3,
+      "source_sha256": "4e72a53c5b36e97a5410832056e3bbfc5745481475354e62f0704216d3c9997a",
+      "target": "493",
+      "target_paths": []
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-159.md",
+      "line": 3,
+      "source_sha256": "2bb4a7c0f627d8ce86cda80523784d6bbc9f4dc2913055f5e970d4bc7efc0628",
+      "target": "157",
+      "target_paths": [
+        "acts/1927/593-criminal-procedure-code/s-157.md"
+      ]
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-165.md",
+      "line": 37,
+      "source_sha256": "2714a4494b877d9dd09bffc1e41f89774f90dd872034e8a7c9dda0bb1f5d13dc",
+      "target": "471",
+      "target_paths": []
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-420.md",
+      "line": 3,
+      "source_sha256": "8b703f56ee44e35edebac59bad88f2437d45d008831316dcbbd82f454b8869d7",
+      "target": "115",
+      "target_paths": [
+        "acts/1927/593-criminal-procedure-code/s-115.md"
+      ]
+    }
+  ]
+}

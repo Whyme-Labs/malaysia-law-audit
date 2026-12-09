@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1971/50-medical",
+  "snapshot_date": "2022-08-23",
+  "coverage": "provision_files",
+  "provision_files": 71,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 45,
+    "external_or_uncertain": 7,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/50-medical/s-034-a.md",
+      "line": 17,
+      "source_sha256": "13cc81e09be5aaaa082f0228f30959924df9abdd877b39c937bb6a448d807f13",
+      "target": "155",
+      "target_paths": []
+    }
+  ]
+}

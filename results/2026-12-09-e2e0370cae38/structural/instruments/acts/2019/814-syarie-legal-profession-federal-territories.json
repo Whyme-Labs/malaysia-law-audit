@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2019/814-syarie-legal-profession-federal-territories",
+  "snapshot_date": "2024-10-05",
+  "coverage": "provision_files",
+  "provision_files": 93,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 49,
+    "external_or_uncertain": 4
+  },
+  "candidates": []
+}

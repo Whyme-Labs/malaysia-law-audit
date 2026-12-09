@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2018/811-suruhanjaya-pengangkutan-awam-darat-dissolution",
+  "snapshot_date": "2019-01-01",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

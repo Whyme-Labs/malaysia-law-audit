@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2005/643-langkawi-international-yachting-companies",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 127,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 23,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

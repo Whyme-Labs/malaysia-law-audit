@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1980/239-statutory-and-local-authorities-pensions",
+  "snapshot_date": "2012-01-01",
+  "coverage": "provision_files",
+  "provision_files": 40,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 47,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

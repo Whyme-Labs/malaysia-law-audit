@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1949/34-maintenance-orders-facilities-for-enforcement",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 12,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "missing_from_snapshot": 1,
+    "resolved": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1949/34-maintenance-orders-facilities-for-enforcement/s-008.md",
+      "line": 9,
+      "source_sha256": "2e63119b3469327681bf680c134a281036ff6ffe472cd273a71226ea93122b0f",
+      "target": "335",
+      "target_paths": []
+    }
+  ]
+}

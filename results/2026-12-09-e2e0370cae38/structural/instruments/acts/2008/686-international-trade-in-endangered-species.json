@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2008/686-international-trade-in-endangered-species",
+  "snapshot_date": "2021-10-06",
+  "coverage": "provision_files",
+  "provision_files": 55,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 10
+  },
+  "candidates": []
+}

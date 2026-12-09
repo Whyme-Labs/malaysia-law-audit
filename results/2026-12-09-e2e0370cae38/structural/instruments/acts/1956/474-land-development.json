@@ -1,0 +1,23 @@
+{
+  "instrument": "acts/1956/474-land-development",
+  "snapshot_date": "2018-11-01",
+  "coverage": "provision_files",
+  "provision_files": 70,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 32,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1956/474-land-development/s-058.md",
+      "line": 7,
+      "source_sha256": "2835800877de6657054d87fa70e67297161416697140ace4170c411d9026a5d9",
+      "target": "69",
+      "target_paths": []
+    }
+  ]
+}

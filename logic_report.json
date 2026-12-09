@@ -1,0 +1,98 @@
+{
+  "scope": "Hand-encoded bounded models; logical witnesses are conditional on abstractions, not legal judgments.",
+  "portability": {
+    "id": "MY-SEM-0001",
+    "type": "candidate_definition_scope_drift",
+    "status": "text_verified_interpretation_unresolved",
+    "world_count": 64,
+    "different_count": 5,
+    "witnesses": [
+      {
+        "actor": "minor_guardian",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": true,
+        "different": true
+      },
+      {
+        "actor": "incapacity_representative",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": true,
+        "different": true
+      },
+      {
+        "actor": "access_only_agent",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": true,
+        "different": true
+      },
+      {
+        "actor": "correction_only_agent",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": true,
+        "different": true
+      },
+      {
+        "actor": "access_and_portability_agent",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": true,
+        "different": true
+      }
+    ],
+    "portability_only_no_express_route": [
+      {
+        "actor": "portability_only_agent",
+        "electronic_written_notice": true,
+        "technically_feasible": true,
+        "compatible_format": true,
+        "section_43a_express_actor_test": false,
+        "section_4_definition_role_test": false,
+        "different": false
+      }
+    ],
+    "assumptions": [
+      "No exemptions; other request requirements are assumed satisfied.",
+      "The role test based on s4 is a comparator, not an independently granted statutory permission.",
+      "A false express-actor test is not a prohibition. Actual agency law, authority and applicable regulations or guidance are not modeled."
+    ],
+    "sources": [
+      "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=15",
+      "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=48",
+      "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=34",
+      "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=38"
+    ]
+  },
+  "breach": {
+    "id": "PDPA-12B",
+    "modeled_worlds": 4,
+    "actual_conflicts": [],
+    "synthetic_conflicts": [
+      {
+        "rules": [
+          "12B(2)",
+          "SYNTHETIC"
+        ],
+        "world": {
+          "reason_to_believe_breach": true,
+          "significant_harm": true
+        }
+      }
+    ],
+    "note": "s12B(3) explicitly penalizes breach of (1), but no claim about other enforcement mechanisms or timing. The conflict engine covers only these manually specified obligations; it does not validate all legal exceptions.",
+    "source": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "instrument": "acts/1981/246-private-employment-agencies",
+  "snapshot_date": "2018-10-01",
+  "coverage": "provision_files",
+  "provision_files": 44,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 26,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1981/246-private-employment-agencies/s-032.md",
+      "line": 21,
+      "source_sha256": "b81f227a966c69d770f20f69c19934265b8d5d663b2d8e156703863f90ee0c51",
+      "target": "13D",
+      "target_paths": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1954/461-offenders-compulsory-attendance",
+  "snapshot_date": "2022-09-30",
+  "coverage": "provision_files",
+  "provision_files": 12,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

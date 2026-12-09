@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1949/204-bills-of-exchange",
+  "snapshot_date": "2008-02-01",
+  "coverage": "provision_files",
+  "provision_files": 107,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1960/206-arms",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 61,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 36,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

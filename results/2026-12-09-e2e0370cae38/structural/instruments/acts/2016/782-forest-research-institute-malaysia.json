@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2016/782-forest-research-institute-malaysia",
+  "snapshot_date": "2016-10-01",
+  "coverage": "provision_files",
+  "provision_files": 56,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 20,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

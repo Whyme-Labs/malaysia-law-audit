@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2013/759-islamic-financial-services",
+  "snapshot_date": "2025-01-02",
+  "coverage": "provision_files",
+  "provision_files": 291,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 281,
+    "external_or_uncertain": 51
+  },
+  "candidates": []
+}

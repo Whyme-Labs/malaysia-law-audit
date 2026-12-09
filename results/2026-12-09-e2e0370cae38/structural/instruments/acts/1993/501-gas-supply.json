@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1993/501-gas-supply",
+  "snapshot_date": "2002-01-02",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 4,
+    "resolved": 42
+  },
+  "candidates": []
+}

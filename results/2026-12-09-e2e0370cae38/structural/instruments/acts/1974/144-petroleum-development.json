@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1974/144-petroleum-development",
+  "snapshot_date": "2013-06-01",
+  "coverage": "provision_files",
+  "provision_files": 15,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 1,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1974/144-petroleum-development/s-008.md",
+      "line": 3,
+      "source_sha256": "40898772c83b90496e7c1536ea7b7a732be3a00cbbb046a94b983f9e9c78df60",
+      "target": "14",
+      "target_paths": []
+    }
+  ]
+}

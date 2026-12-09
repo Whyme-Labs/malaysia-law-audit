@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/1985/316-dangerous-drugs-special-preventive-measures",
+  "snapshot_date": "2016-07-15",
+  "coverage": "provision_files",
+  "provision_files": 32,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 8,
+    "resolved": 23,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1985/316-dangerous-drugs-special-preventive-measures/s-003.md",
+      "line": 23,
+      "source_sha256": "cfc63aa091296fdb1765ea3e291647d7a3c404b9367db6c0785ad29de6144bf1",
+      "target": "4A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1985/316-dangerous-drugs-special-preventive-measures/s-006.md",
+      "line": 47,
+      "source_sha256": "02d5898af5e8035f68cbfb0199eacc42d357d7a76e910d9a2ad8d9892b447078",
+      "target": "4A",
+      "target_paths": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2019/815-trademarks",
+  "snapshot_date": "2022-03-18",
+  "coverage": "provision_files",
+  "provision_files": 183,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 17,
+    "resolved": 125
+  },
+  "candidates": []
+}

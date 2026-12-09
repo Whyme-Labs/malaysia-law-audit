@@ -1,0 +1,262 @@
+{
+  "source": "https://github.com/lexifina/malaysia-law",
+  "snapshot_date": "2023-07-04",
+  "base_tree": "b7ff84bda3a73f9f3a1265cf55ad34e7230b15e3",
+  "inventories": [
+    {
+      "instrument": "Federal Constitution",
+      "files": 279,
+      "provision_files": 232,
+      "page_files": 0
+    },
+    {
+      "instrument": "Contracts Act",
+      "files": 192,
+      "provision_files": 191,
+      "page_files": 0
+    },
+    {
+      "instrument": "Evidence Act",
+      "files": 182,
+      "provision_files": 181,
+      "page_files": 0
+    },
+    {
+      "instrument": "PDPA",
+      "files": 166,
+      "provision_files": 149,
+      "page_files": 0
+    },
+    {
+      "instrument": "Companies Act",
+      "files": 652,
+      "provision_files": 638,
+      "page_files": 0
+    },
+    {
+      "instrument": "Interpretation Acts",
+      "files": 137,
+      "provision_files": 134,
+      "page_files": 0
+    },
+    {
+      "instrument": "Penal Code",
+      "files": 575,
+      "provision_files": 574,
+      "page_files": 0
+    },
+    {
+      "instrument": "Employment Act",
+      "files": 101,
+      "provision_files": 0,
+      "page_files": 100
+    }
+  ],
+  "numbering_gaps": [
+    14,
+    15,
+    16,
+    18,
+    41,
+    42,
+    53,
+    54,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    73,
+    74,
+    244,
+    245,
+    303,
+    310,
+    311,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    497
+  ],
+  "gap_evidence": [
+    {
+      "path": "acts/1936/574-penal-code/s-013.md",
+      "status_lines": "14–16. (There are no ss. 14–16).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-017.md",
+      "status_lines": "18. (There is no s. 18).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-040.md",
+      "status_lines": "41–42. (There are no ss. 41–42).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-052-b.md",
+      "status_lines": "53. (Deleted).\n54—55. (Deleted).\n56. (There is no s. 56).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-057.md",
+      "status_lines": "58. (There is no s. 58). 59−60. (Deleted). 61–62. (There are no ss. 61–62). 63−64. (Deleted).\n65. (There is no s. 65). 66−70. (Deleted).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-072.md",
+      "status_lines": "73—74. (Deleted).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-243.md",
+      "status_lines": "244–245. (There are no ss. 244–245).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-302.md",
+      "status_lines": "303. (There is no s. 303).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-309-b.md",
+      "status_lines": "310–311. (There are no ss. 310–311).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-477-a.md",
+      "status_lines": "478–489. (There are no ss.478–489).",
+      "notes": "shortened status markers; original file is evidence"
+    },
+    {
+      "path": "acts/1936/574-penal-code/s-496.md",
+      "status_lines": "497. (There is no s.497).",
+      "notes": "shortened status markers; original file is evidence"
+    }
+  ],
+  "target_index": {
+    "507A": [
+      {
+        "status": "present",
+        "path": "acts/1936/574-penal-code/s-507-a.md",
+        "verification": "filename exists in tree only"
+      }
+    ],
+    "305": [
+      {
+        "status": "present",
+        "path": "acts/1936/574-penal-code/s-305.md",
+        "git_blob_sha1": "b6797409ebf4aff2255f584e9b5a37769dbf51f0",
+        "verification": "old body retrieved and compared against amendment"
+      }
+    ],
+    "306": [
+      {
+        "status": "present",
+        "path": "acts/1936/574-penal-code/s-306.md",
+        "git_blob_sha1": "ccbb8db5e3c92b0054a8216946dcf3b0b61c0eff",
+        "verification": "old body retrieved and compared against amendment"
+      }
+    ],
+    "309": [
+      {
+        "status": "present",
+        "path": "acts/1936/574-penal-code/s-309.md",
+        "git_blob_sha1": "1f114835735cdde0e4e9a619de710fa311e9a383",
+        "verification": "old body retrieved and compared against amendment"
+      }
+    ]
+  },
+  "amendments": [
+    {
+      "id": "A1681",
+      "effective": "2023-05-31",
+      "basis": {
+        "register": "https://lom.agc.gov.my/principal-act.php?type=amendment",
+        "notice": "P.U. (B) 172/2023"
+      },
+      "headings": [
+        {
+          "path": "acts/2023/a1681-penal-code-amendment/s-002.md",
+          "heading": "# Section 2. New section 507a",
+          "sha": "0289002e50b678d24ef44d4f1654b8cc60e8c7eb"
+        }
+      ]
+    },
+    {
+      "id": "A1721",
+      "effective": "2024-10-30",
+      "basis": {
+        "register": "https://lom.agc.gov.my/principal-act.php?type=amendment",
+        "notice": "P.U. (B) 433/2024"
+      },
+      "headings": [
+        {
+          "path": "acts/2024/a1721-penal-code-amendment/s-002.md",
+          "heading": "# Section 2. New sections 424a, 424b, 424c and 424d",
+          "sha": "d2051c65652fa48792b4185aa2cac4485d1bca15"
+        }
+      ]
+    },
+    {
+      "id": "A1750",
+      "effective": "2025-07-11",
+      "basis": {
+        "register": "https://lom.agc.gov.my/principal-act.php?type=amendment",
+        "notice": "AGC register date"
+      },
+      "headings": [
+        {
+          "path": "acts/2025/a1750-penal-code-amendment/s-002.md",
+          "heading": "# Section 2. New sections 507b, 507c, 507d, 507e, 507f and 507g",
+          "sha": "1f519ad32931421c7e576db910939c8f3b1998d1"
+        }
+      ]
+    },
+    {
+      "id": "A1691",
+      "effective": "2025-09-10",
+      "basis": {
+        "register": "https://lom.agc.gov.my/principal-act.php?type=amendment",
+        "notice": "P.U. (B) 328/2025"
+      },
+      "headings": [
+        {
+          "path": "acts/2023/a1691-penal-code-amendment-no-2/s-002.md",
+          "heading": "# Section 2. Substitution of section 305",
+          "sha": "7b473af707444c675b78110cfc76262ada6932dd"
+        },
+        {
+          "path": "acts/2023/a1691-penal-code-amendment-no-2/s-003.md",
+          "heading": "# Section 3. Substitution of section 306",
+          "sha": "9f61a4c1d9ed420db2ee363986b336fde1d4703e"
+        },
+        {
+          "path": "acts/2023/a1691-penal-code-amendment-no-2/s-004.md",
+          "heading": "# Section 4. Deletion of section 309",
+          "sha": "1622759011345dba0684f15dac25377c630c1024"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1983/281-food",
+  "snapshot_date": "2006-06-30",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

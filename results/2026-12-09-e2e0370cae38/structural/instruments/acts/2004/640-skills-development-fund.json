@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2004/640-skills-development-fund",
+  "snapshot_date": "2006-06-01",
+  "coverage": "provision_files",
+  "provision_files": 98,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 48,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

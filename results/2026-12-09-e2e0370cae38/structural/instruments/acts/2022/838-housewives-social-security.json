@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2022/838-housewives-social-security",
+  "snapshot_date": "2024-06-01",
+  "coverage": "provision_files",
+  "provision_files": 97,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 25,
+    "external_or_uncertain": 5
+  },
+  "candidates": []
+}

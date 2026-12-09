@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2015/766-netting-of-financial-agreements",
+  "snapshot_date": "2015-03-30",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 5
+  },
+  "candidates": []
+}

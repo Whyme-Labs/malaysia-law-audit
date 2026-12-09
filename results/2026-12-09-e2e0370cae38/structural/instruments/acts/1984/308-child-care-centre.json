@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1984/308-child-care-centre",
+  "snapshot_date": "2008-08-01",
+  "coverage": "provision_files",
+  "provision_files": 28,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8
+  },
+  "candidates": []
+}

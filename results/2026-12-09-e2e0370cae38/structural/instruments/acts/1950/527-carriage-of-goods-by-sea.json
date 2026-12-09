@@ -1,0 +1,22 @@
+{
+  "instrument": "acts/1950/527-carriage-of-goods-by-sea",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 8,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/527-carriage-of-goods-by-sea/s-007.md",
+      "line": 3,
+      "source_sha256": "10dec1057c9146282ad3112582cd22c79e912c54df73bd740230e2c6ee500e64",
+      "target": "289",
+      "target_paths": []
+    }
+  ]
+}

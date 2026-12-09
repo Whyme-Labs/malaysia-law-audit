@@ -1,0 +1,42 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "as_of": "2026-12-09",
+  "structural": {
+    "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+    "scope": "Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions",
+    "instrument_count": 671,
+    "coverage": {
+      "provision_files": 670,
+      "page_only_unparsed": 1
+    },
+    "provision_files": 31696,
+    "page_files": 100,
+    "decode_failures": 0,
+    "reference_counts": {
+      "resolved": 14414,
+      "inactive_or_empty_target": 19,
+      "external_or_uncertain": 2519,
+      "missing_from_snapshot": 704,
+      "declared_inactive_slot": 2
+    },
+    "candidate_counts": {
+      "inactive_or_empty_target": 19,
+      "missing_from_snapshot": 704
+    },
+    "explicit_internal_candidate_count": 5
+  },
+  "amendment_statuses": {
+    "pre_snapshot_not_a_pending_delta": 744,
+    "candidate_substitution_review": 44,
+    "candidate_missing_insertion": 130,
+    "insertion_present_review_text": 5,
+    "deletion_not_present_review_history": 1,
+    "candidate_unapplied_deletion": 24
+  },
+  "amendments_skipped": 21,
+  "replay_counts": {
+    "applied": 6,
+    "blocked": 1
+  },
+  "limitations": "Screening leads only; raw law stays local. Review official sources and commencement notices before asserting defects."
+}

@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/1983/291-patents",
+  "snapshot_date": "2022-03-18",
+  "coverage": "provision_files",
+  "provision_files": 143,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 111,
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 41,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "5",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 43,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "6",
+      "target_paths": []
+    }
+  ]
+}

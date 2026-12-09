@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2010/717-perbadanan-stadium-malaysia",
+  "snapshot_date": "2016-12-01",
+  "coverage": "provision_files",
+  "provision_files": 49,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 10
+  },
+  "candidates": []
+}

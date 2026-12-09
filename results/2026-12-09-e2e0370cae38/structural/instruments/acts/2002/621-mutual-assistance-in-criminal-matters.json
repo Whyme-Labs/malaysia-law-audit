@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2002/621-mutual-assistance-in-criminal-matters",
+  "snapshot_date": "2024-09-01",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 49,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

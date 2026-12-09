@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2006/651-malaysian-health-promotion-board",
+  "snapshot_date": "2006-07-01",
+  "coverage": "provision_files",
+  "provision_files": 29,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5
+  },
+  "candidates": []
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2011/727-food-analysts",
+  "snapshot_date": "2015-06-01",
+  "coverage": "provision_files",
+  "provision_files": 48,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 10
+  },
+  "candidates": []
+}

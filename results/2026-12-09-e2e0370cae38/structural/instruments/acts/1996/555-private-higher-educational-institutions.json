@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1996/555-private-higher-educational-institutions",
+  "snapshot_date": "2019-03-15",
+  "coverage": "provision_files",
+  "provision_files": 105,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 31
+  },
+  "candidates": []
+}

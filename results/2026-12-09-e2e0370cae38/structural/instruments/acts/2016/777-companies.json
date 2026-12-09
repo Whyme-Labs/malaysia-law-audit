@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2016/777-companies",
+  "snapshot_date": "2025-01-31",
+  "coverage": "provision_files",
+  "provision_files": 638,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 399,
+    "external_or_uncertain": 18
+  },
+  "candidates": []
+}

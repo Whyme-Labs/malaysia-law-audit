@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1967/780-bernama",
+  "snapshot_date": "2025-06-14",
+  "coverage": "provision_files",
+  "provision_files": 26,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2
+  },
+  "candidates": []
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1995/539-small-and-medium-enterprises-corporation-malaysia",
+  "snapshot_date": "2009-10-02",
+  "coverage": "provision_files",
+  "provision_files": 39,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13
+  },
+  "candidates": []
+}

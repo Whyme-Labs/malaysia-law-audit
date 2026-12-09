@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1990/447-electricity-supply",
+  "snapshot_date": "2016-01-01",
+  "coverage": "provision_files",
+  "provision_files": 99,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 45,
+    "external_or_uncertain": 21
+  },
+  "candidates": []
+}

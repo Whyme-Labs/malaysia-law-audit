@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1966/352-population-and-family-development",
+  "snapshot_date": "2007-02-08",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6
+  },
+  "candidates": []
+}

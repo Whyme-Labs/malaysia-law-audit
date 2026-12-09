@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1995/535-tabung-haji",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 59,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 25,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

@@ -1,0 +1,32 @@
+{
+  "instrument": "acts/1975/160-malaysian-currency-ringgit",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 3,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 2,
+    "external_or_uncertain": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1975/160-malaysian-currency-ringgit/s-002.md",
+      "line": 5,
+      "source_sha256": "58060671b829d9a7218691534bb2917e1d962b970eedadc63e0781e288e0b67f",
+      "target": "18",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1975/160-malaysian-currency-ringgit/s-002.md",
+      "line": 5,
+      "source_sha256": "58060671b829d9a7218691534bb2917e1d962b970eedadc63e0781e288e0b67f",
+      "target": "18",
+      "target_paths": []
+    }
+  ]
+}

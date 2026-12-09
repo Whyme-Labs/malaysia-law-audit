@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1951/255-distress",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 26,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 16,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1951/255-distress/s-023.md",
+      "line": 19,
+      "source_sha256": "7ec2cc42e28c2fa3ee8ad0ee6b2a485fbb1e6e469ab5fc13045223b4f9b1dcd4",
+      "target": "72",
+      "target_paths": []
+    }
+  ]
+}

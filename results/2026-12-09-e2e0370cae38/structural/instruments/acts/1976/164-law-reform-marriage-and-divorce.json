@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1976/164-law-reform-marriage-and-divorce",
+  "snapshot_date": "2018-12-15",
+  "coverage": "provision_files",
+  "provision_files": 112,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "resolved": 64
+  },
+  "candidates": []
+}

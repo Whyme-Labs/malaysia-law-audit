@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2006/653-akademi-seni-budaya-dan-warisan-kebangsaan",
+  "snapshot_date": "2006-08-31",
+  "coverage": "provision_files",
+  "provision_files": 52,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

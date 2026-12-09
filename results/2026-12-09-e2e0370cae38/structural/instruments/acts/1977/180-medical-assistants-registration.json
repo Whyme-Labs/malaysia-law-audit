@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1977/180-medical-assistants-registration",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 22,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8
+  },
+  "candidates": []
+}

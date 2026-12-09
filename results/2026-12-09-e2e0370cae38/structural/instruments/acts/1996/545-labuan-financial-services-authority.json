@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1996/545-labuan-financial-services-authority",
+  "snapshot_date": "2010-02-11",
+  "coverage": "provision_files",
+  "provision_files": 77,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16,
+    "external_or_uncertain": 5
+  },
+  "candidates": []
+}

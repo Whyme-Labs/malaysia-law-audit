@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2022/834-malaysian-space-board",
+  "snapshot_date": "2022-08-04",
+  "coverage": "provision_files",
+  "provision_files": 73,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 30
+  },
+  "candidates": []
+}

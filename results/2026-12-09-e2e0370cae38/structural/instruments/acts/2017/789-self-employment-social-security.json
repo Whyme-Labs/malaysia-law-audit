@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2017/789-self-employment-social-security",
+  "snapshot_date": "2021-10-01",
+  "coverage": "provision_files",
+  "provision_files": 89,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 17,
+    "external_or_uncertain": 4
+  },
+  "candidates": []
+}

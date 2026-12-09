@@ -1,0 +1,150 @@
+{
+  "instrument": "acts/2011/720-malaysia-deposit-insurance-corporation",
+  "snapshot_date": "2022-02-22",
+  "coverage": "provision_files",
+  "provision_files": 234,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 151,
+    "external_or_uncertain": 24,
+    "missing_from_snapshot": 15
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-129.md",
+      "line": 3,
+      "source_sha256": "c33434cc9b9baf1bc9d87d7caf90d4b2440605f30f0a851fba2e0f6f35bb8315",
+      "target": "464",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-129.md",
+      "line": 3,
+      "source_sha256": "c33434cc9b9baf1bc9d87d7caf90d4b2440605f30f0a851fba2e0f6f35bb8315",
+      "target": "465",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-129.md",
+      "line": 3,
+      "source_sha256": "c33434cc9b9baf1bc9d87d7caf90d4b2440605f30f0a851fba2e0f6f35bb8315",
+      "target": "466",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-137.md",
+      "line": 5,
+      "source_sha256": "94c684c2d7633ca087e971a966463bac115817804e3922764efd3cb684e6e139",
+      "target": "492",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-137.md",
+      "line": 5,
+      "source_sha256": "94c684c2d7633ca087e971a966463bac115817804e3922764efd3cb684e6e139",
+      "target": "493",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-137.md",
+      "line": 5,
+      "source_sha256": "94c684c2d7633ca087e971a966463bac115817804e3922764efd3cb684e6e139",
+      "target": "494",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-137.md",
+      "line": 5,
+      "source_sha256": "94c684c2d7633ca087e971a966463bac115817804e3922764efd3cb684e6e139",
+      "target": "502",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-137.md",
+      "line": 5,
+      "source_sha256": "94c684c2d7633ca087e971a966463bac115817804e3922764efd3cb684e6e139",
+      "target": "510",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "366",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "367",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "368",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "370",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "487",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "499",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2011/720-malaysia-deposit-insurance-corporation/s-144.md",
+      "line": 5,
+      "source_sha256": "45df1563ed2ec453bebf6b40e0f04c6b182fec44d9a2502f62bc124dceb51d75",
+      "target": "512",
+      "target_paths": []
+    }
+  ]
+}

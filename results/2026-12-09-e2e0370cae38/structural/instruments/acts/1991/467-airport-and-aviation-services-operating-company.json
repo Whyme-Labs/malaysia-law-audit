@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1991/467-airport-and-aviation-services-operating-company",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 8,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3
+  },
+  "candidates": []
+}

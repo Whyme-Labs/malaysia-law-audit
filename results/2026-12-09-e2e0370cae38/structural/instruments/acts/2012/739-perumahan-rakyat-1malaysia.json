@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2012/739-perumahan-rakyat-1malaysia",
+  "snapshot_date": "2020-01-01",
+  "coverage": "provision_files",
+  "provision_files": 81,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 31,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

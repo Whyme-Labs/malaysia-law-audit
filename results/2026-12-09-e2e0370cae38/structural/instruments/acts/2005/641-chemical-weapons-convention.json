@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2005/641-chemical-weapons-convention",
+  "snapshot_date": "2021-03-17",
+  "coverage": "provision_files",
+  "provision_files": 62,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 18
+  },
+  "candidates": []
+}

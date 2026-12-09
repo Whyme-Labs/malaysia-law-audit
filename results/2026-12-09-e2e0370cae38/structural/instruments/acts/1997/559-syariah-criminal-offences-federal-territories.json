@@ -1,0 +1,42 @@
+{
+  "instrument": "acts/1997/559-syariah-criminal-offences-federal-territories",
+  "snapshot_date": "2013-01-01",
+  "coverage": "provision_files",
+  "provision_files": 58,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 6,
+    "missing_from_snapshot": 3
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1997/559-syariah-criminal-offences-federal-territories/s-033.md",
+      "line": 3,
+      "source_sha256": "534aef8f101820125d901cbb850857eeb9c5c543fd58eb164303943f49733f77",
+      "target": "60OF",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1997/559-syariah-criminal-offences-federal-territories/s-057.md",
+      "line": 3,
+      "source_sha256": "34b9bf987a9c95e17fab90a56547ad25987377fe61386ef3c30ab5bdc0a48d2a",
+      "target": "164",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1997/559-syariah-criminal-offences-federal-territories/s-057.md",
+      "line": 3,
+      "source_sha256": "34b9bf987a9c95e17fab90a56547ad25987377fe61386ef3c30ab5bdc0a48d2a",
+      "target": "165",
+      "target_paths": []
+    }
+  ]
+}

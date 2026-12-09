@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2005/646-arbitration",
+  "snapshot_date": "2018-05-08",
+  "coverage": "provision_files",
+  "provision_files": 62,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 15
+  },
+  "candidates": []
+}

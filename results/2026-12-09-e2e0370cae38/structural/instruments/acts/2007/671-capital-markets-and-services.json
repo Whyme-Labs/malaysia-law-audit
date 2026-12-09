@@ -1,0 +1,36 @@
+{
+  "instrument": "acts/2007/671-capital-markets-and-services",
+  "snapshot_date": "2024-02-05",
+  "coverage": "provision_files",
+  "provision_files": 518,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 490,
+    "external_or_uncertain": 65,
+    "inactive_or_empty_target": 1,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/2007/671-capital-markets-and-services/s-384.md",
+      "line": 59,
+      "source_sha256": "4e6cad48db3312d9b289754692e7266132f5ddc9c729f85ca6a60db8d6d42560",
+      "target": "68",
+      "target_paths": [
+        "acts/2007/671-capital-markets-and-services/s-068.md"
+      ]
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2007/671-capital-markets-and-services/s-386.md",
+      "line": 3,
+      "source_sha256": "5b2885085de26adbcebd8e07e1f6b8ccc2eb03917412a1fe2ab8c986b6b24de7",
+      "target": "2B",
+      "target_paths": []
+    }
+  ]
+}

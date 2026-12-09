@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2019/822-national-anti-financial-crime-centre",
+  "snapshot_date": "2020-01-02",
+  "coverage": "provision_files",
+  "provision_files": 25,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1
+  },
+  "candidates": []
+}

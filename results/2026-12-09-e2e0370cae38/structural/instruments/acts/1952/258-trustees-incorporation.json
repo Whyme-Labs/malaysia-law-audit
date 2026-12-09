@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1952/258-trustees-incorporation",
+  "snapshot_date": "2013-03-01",
+  "coverage": "provision_files",
+  "provision_files": 23,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 2
+  },
+  "candidates": []
+}

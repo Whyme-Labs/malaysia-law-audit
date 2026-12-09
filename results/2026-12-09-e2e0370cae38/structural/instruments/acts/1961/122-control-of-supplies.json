@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1961/122-control-of-supplies",
+  "snapshot_date": "2022-05-31",
+  "coverage": "provision_files",
+  "provision_files": 37,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 18
+  },
+  "candidates": []
+}

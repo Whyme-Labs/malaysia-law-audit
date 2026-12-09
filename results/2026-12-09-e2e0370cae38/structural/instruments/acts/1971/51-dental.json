@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1971/51-dental",
+  "snapshot_date": "2021-07-07",
+  "coverage": "provision_files",
+  "provision_files": 50,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 23,
+    "external_or_uncertain": 1,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/51-dental/s-044.md",
+      "line": 17,
+      "source_sha256": "8dae185fa021094ac5a63365aeb75974c35f9888cc2b7c6a599a4ebbc001e8f1",
+      "target": "5B",
+      "target_paths": []
+    }
+  ]
+}

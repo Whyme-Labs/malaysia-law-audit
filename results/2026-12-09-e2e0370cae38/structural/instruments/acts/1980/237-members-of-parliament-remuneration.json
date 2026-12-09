@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1980/237-members-of-parliament-remuneration",
+  "snapshot_date": "2015-01-01",
+  "coverage": "provision_files",
+  "provision_files": 14,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12
+  },
+  "candidates": []
+}

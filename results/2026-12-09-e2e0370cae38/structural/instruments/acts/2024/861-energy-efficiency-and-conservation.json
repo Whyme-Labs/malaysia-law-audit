@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2024/861-energy-efficiency-and-conservation",
+  "snapshot_date": "2024-12-24",
+  "coverage": "provision_files",
+  "provision_files": 71,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 29
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2017/787-offences-relating-to-awards",
+  "snapshot_date": "2017-10-25",
+  "coverage": "provision_files",
+  "provision_files": 19,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 2
+  },
+  "candidates": []
+}

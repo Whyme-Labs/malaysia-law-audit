@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1968/1-revision-of-laws",
+  "snapshot_date": "2019-08-01",
+  "coverage": "provision_files",
+  "provision_files": 21,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 86,
+    "missing_from_snapshot": 1,
+    "external_or_uncertain": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1968/1-revision-of-laws/s-005.md",
+      "line": 23,
+      "source_sha256": "f7ce1d6bb66ccc50d8d5833eafde506cf5e3d49ec1b2458f539bde828c800b1c",
+      "target": "46",
+      "target_paths": []
+    }
+  ]
+}

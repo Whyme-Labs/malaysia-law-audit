@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2012/738-medical-device-authority",
+  "snapshot_date": "2020-07-01",
+  "coverage": "provision_files",
+  "provision_files": 41,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 7
+  },
+  "candidates": []
+}

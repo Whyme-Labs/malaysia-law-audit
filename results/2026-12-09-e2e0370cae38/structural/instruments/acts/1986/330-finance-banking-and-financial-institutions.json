@@ -1,0 +1,68 @@
+{
+  "instrument": "acts/1986/330-finance-banking-and-financial-institutions",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 11,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 6
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-004.md",
+      "line": 5,
+      "source_sha256": "7e2d97ab453791a789a9cdbbf73e545da987a8d220e0194aec7fec97f328a7c5",
+      "target": "49",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-007.md",
+      "line": 3,
+      "source_sha256": "2797250bdb505821416f680fc3e096010b4f1f850d86ec17405dd70f908a0813",
+      "target": "21",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-007.md",
+      "line": 3,
+      "source_sha256": "2797250bdb505821416f680fc3e096010b4f1f850d86ec17405dd70f908a0813",
+      "target": "21",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-008.md",
+      "line": 3,
+      "source_sha256": "d5dd3991e3f2eadde5ca5978b8e3719ff580977ff794dc930c5d363cc659f443",
+      "target": "21A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-008.md",
+      "line": 3,
+      "source_sha256": "d5dd3991e3f2eadde5ca5978b8e3719ff580977ff794dc930c5d363cc659f443",
+      "target": "21B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/330-finance-banking-and-financial-institutions/s-008.md",
+      "line": 3,
+      "source_sha256": "d5dd3991e3f2eadde5ca5978b8e3719ff580977ff794dc930c5d363cc659f443",
+      "target": "21",
+      "target_paths": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1966/436-midwives",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 29,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1
+  },
+  "candidates": []
+}

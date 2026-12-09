@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2003/632-demutualisation-kuala-lumpur-stock-exchange",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 9
+  },
+  "candidates": []
+}

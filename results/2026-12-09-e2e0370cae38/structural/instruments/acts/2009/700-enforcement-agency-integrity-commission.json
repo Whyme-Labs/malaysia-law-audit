@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2009/700-enforcement-agency-integrity-commission",
+  "snapshot_date": "2023-09-08",
+  "coverage": "provision_files",
+  "provision_files": 55,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16
+  },
+  "candidates": []
+}

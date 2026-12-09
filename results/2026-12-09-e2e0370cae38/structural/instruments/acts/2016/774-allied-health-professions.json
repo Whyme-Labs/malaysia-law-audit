@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2016/774-allied-health-professions",
+  "snapshot_date": "2022-03-24",
+  "coverage": "provision_files",
+  "provision_files": 46,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 19
+  },
+  "candidates": []
+}

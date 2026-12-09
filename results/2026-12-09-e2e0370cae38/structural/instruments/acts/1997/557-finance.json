@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/1997/557-finance",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 61,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 39,
+    "external_or_uncertain": 17,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1997/557-finance/s-014.md",
+      "line": 3,
+      "source_sha256": "706783150803f74f9ec853e40042b8e63816084c6284a048e50ac48af6cf845e",
+      "target": "60G",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1997/557-finance/s-046.md",
+      "line": 3,
+      "source_sha256": "d605dd7d34b9f23c0f2b136a62b3e2ce01c29cb5b7b6c05142dc332c0f65ef2f",
+      "target": "2A",
+      "target_paths": []
+    }
+  ]
+}

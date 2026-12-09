@@ -1,0 +1,275 @@
+#!/usr/bin/env python3
+"""Conservative scoped amendment replay for English legislative Markdown.
+No fuzzy repair. Unsupported language, grammar or scope blocks automatic replay.
+The live pilot uses pinned Git blobs from Act 709 and Act A1727.
+"""
+from __future__ import annotations
+import argparse, hashlib, json, re, subprocess, unicodedata, urllib.request, unittest
+from collections import Counter
+from dataclasses import dataclass, replace
+from datetime import date
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+Q = r'“([^”]+)”'
+WORD = r'words?'
+LABEL = r'\(([a-zA-Z0-9]+)\)'
+
+@dataclass(frozen=True)
+class Operation:
+    kind: str
+    scope: tuple = ()  # e.g. ('subsection:2', 'paragraph:a')
+    old: str = ''
+    new: str = ''
+    marker: str = ''
+    language: str = 'any'
+
+class Blocked(ValueError): pass
+
+def norm(s):
+    return ' '.join(unicodedata.normalize('NFC', s).split())
+
+def comparison(s):
+    # Normalize formatting only; statutory numbered labels use small capitals.
+    s=re.sub(r'(?m)^(\d+)([a-z])\.',lambda m:m[1]+m[2].upper()+'.',s)
+    s=re.sub(r'\((\d+)([a-z])\)',lambda m:'('+m[1]+m[2].upper()+')',s)
+    return norm(s)
+
+def editorial_comparison(s):
+    return re.sub(r'(\(Deleted by Act [A-Z0-9]+\))[.;]', r'\1.', comparison(s))
+
+def section_body(s): return s.split('\n',1)[1].strip() if s.startswith('#') else s.strip()
+
+def general_rename(s,section):
+    # A1727 s2 excludes all of s9 and the definition of register in s4.
+    if str(section)=='9': return s
+    pattern=re.compile(r'\bdata users?\b',re.I)
+    def replace(m):
+        old=m[0]; replacement='data controllers' if old.lower().endswith('users') else 'data controller'
+        if old.isupper(): return replacement.upper()
+        if old.istitle(): return replacement.title()
+        if old[0].isupper(): return replacement.capitalize()
+        return replacement
+    if str(section)=='4':
+        return '\n'.join(line if line.startswith('"register"') else pattern.sub(replace,line) for line in s.split('\n'))
+    return pattern.sub(replace,s)
+
+def extract(amendment):
+    """Parse a restricted set of Malaysian amendment instructions.
+    The source uses paragraphs with hierarchical enumerators. Every directive must
+    match a supported grammar, or the entire amendment unit is blocked.
+    Returns principal section ID, operations, and unparsed directives.
+    """
+    body=section_body(amendment)
+    chunks=re.split(r'\n\s*\n',body)
+    target=None; inherited=(); contexts={}; operations=[]; rejected=[]; pending=None
+    for i,part in enumerate(chunks):
+        part=norm(part)
+        if not part: continue
+        if pending is not None:
+            m=re.fullmatch(r'“(.+?)”[.;]?(?:\s+and)?[.;]?',part)
+            if not m:
+                rejected.append('missing quoted numbered payload'); pending=None
+            else:
+                payload=m[1]; marker=re.match(LABEL,payload)
+                if not marker: rejected.append('payload lacks numbered label')
+                else: operations.append(Operation('insert_unit',pending[0],new=payload,marker=marker[1].upper(),language=pending[1]))
+                pending=None; continue
+        if i==0:
+            part=re.sub(r'^\d+[a-z]*\.\s*','',part,flags=re.I)
+            direct=re.match(r'Paragraph (\d+[a-z]*)'+LABEL+r' of the principal Act is deleted\.$',part,re.I)
+            if direct:
+                return direct[1].upper(),[Operation('delete_unit',('paragraph:'+direct[2].lower(),))],[]
+            intro=re.search(r'\b(?:Section|Subsection)\s+(\d+[a-z]*)(?:\(([a-z0-9]+)\))?\s+of the principal Act is amended(?:\s*[-—–]|\s+)',part,re.I)
+            if not intro:
+                return None,[],['unsupported section introduction']
+            target=intro[1].upper(); inherited=('subsection:'+intro[2].upper(),) if intro[2] else ()
+            part=part[intro.end():].strip()
+            if not part: continue
+            level=0
+        else:
+            marker=re.match(r'^\(([a-zA-Z]+)\)\s*',part)
+            if not marker:
+                rejected.append('unrecognized enumerated directive: '+part[:110]); continue
+            tag=marker[1]; part=part[marker.end():]
+            if tag.isupper():level=3
+            elif tag in ('i','ii','iii','iv','v','vi','vii','viii','ix','x') and 1 in contexts:level=2
+            else:level=1
+            for k in list(contexts):
+                if k>=level: del contexts[k]
+        scope, language = contexts[max(contexts)] if contexts else (inherited,'any')
+        # Parse explicit scope prefixes, including nesting and language restrictions.
+        while True:
+            m=re.match(r'^in (subsection|paragraph) '+LABEL+r'\s*[,—–-]?\s*',part,re.I)
+            if m:
+                kind=m[1].lower(); label=m[2].upper() if kind=='subsection' else m[2].lower()
+                scope=tuple(x for x in scope if not x.startswith(kind+':') and not (kind=='subsection' and x.startswith('paragraph:')))+(kind+':'+label,)
+                part=part[m.end():]; continue
+            m=re.match(r'^in the (English|national) language text\s*[,—–-]?\s*',part,re.I)
+            if m:language='en' if m[1].lower()=='english' else 'ms';part=part[m.end():];continue
+            break
+        contexts[level]=(scope,language)
+        if not part: continue
+        # The exact instruction must be completely consumed, except list punctuation.
+        part=re.sub(r'[.;]\s*(?:and)?\s*$','',part).strip()
+        patterns=[('replace',rf'by substituting for the {WORD} {Q} the {WORD} {Q}'),('delete',rf'by deleting the {WORD} {Q}'),('insert_after',rf'by inserting after the {WORD} {Q} the {WORD} {Q}'),('append',rf'by inserting the {WORD} {Q} at the end of the paragraph'),('replace',rf'by substituting for the {WORD} {Q} at the end of the paragraph a full stop')]
+        matched=False
+        for kind,pat in patterns:
+            m=re.fullmatch(pat,part,re.I)
+            if not m:continue
+            g=m.groups(); matched=True
+            if kind=='append':operations.append(Operation(kind,scope,new=g[0],language=language))
+            else:operations.append(Operation(kind,scope,old=g[0],new=g[1] if len(g)==2 else '.' if kind=='replace' else '',language=language))
+            break
+        if matched:continue
+        m=re.fullmatch(r'by deleting (subsection|paragraph) '+LABEL,part,re.I)
+        if m:
+            kind=m[1].lower(); operations.append(Operation('delete_unit',scope+(kind+':'+(m[2].upper() if kind=='subsection' else m[2].lower()),),language=language));continue
+        m=re.fullmatch(r'by inserting after (subsection|paragraph) '+LABEL+r' the following (subsection|paragraph):',part,re.I)
+        if m and m[1].lower()==m[3].lower():
+            kind=m[1].lower();pending=(scope+(kind+':'+(m[2].upper() if kind=='subsection' else m[2].lower()),),language);continue
+        rejected.append(part[:180])
+    if pending:rejected.append('missing insertion payload')
+    return target,operations,rejected
+
+def scope_bounds(text, scope):
+    lo,hi=0,len(text)
+    for level,descriptor in enumerate(scope):
+        kind,label=descriptor.split(':',1); segment=text[lo:hi]
+        if kind=='subsection': pattern=r'(?m)^(?:\d+[a-z]*\.\s*)?\((\d+[a-z]*)\)\s*'
+        elif kind=='paragraph': pattern=r'(?m)^\(([a-z]+)\)\s*'
+        else:raise Blocked('unsupported_scope:'+kind)
+        matches=list(re.finditer(pattern,segment,re.I)); hits=[(i,m) for i,m in enumerate(matches) if m[1].lower()==label.lower()]
+        if len(hits)!=1:raise Blocked('nonunique_scope:'+descriptor+':'+str(len(hits)))
+        idx,m=hits[0]; start=lo+m.start(); end=lo+(matches[idx+1].start() if idx+1<len(matches) else len(segment))
+        # Roman-numbered subparagraphs are part of their alphabetic parent. Skip
+        # subsequent roman labels when resolving a paragraph, unless this is an
+        # actual alphabetic successor (e.g. h -> i).
+        if kind=='paragraph':
+            successor=chr(ord(label)+1) if len(label)==1 and label!='z' else None
+            for nxt in matches[idx+1:]:
+                tag=nxt[1].lower()
+                if tag in {'i','ii','iii','iv','v','vi','vii','viii','ix','x'} and tag!=successor:continue
+                end=lo+nxt.start();break
+            else:end=hi
+        lo,hi=start,end
+    return lo,hi
+
+def apply_operation(text,op,act='A1727'):
+    if op.language not in ('en','any'):return text,'skipped_other_language'
+    lo,hi=scope_bounds(text,op.scope); scoped=text[lo:hi]
+    if op.kind=='insert_unit':
+        kind=op.scope[-1].split(':')[0]; parent=op.scope[:-1]; marker=op.marker.lower() if kind=='paragraph' else op.marker.upper()
+        # Confirm absent in the same parent before inserting.
+        plo,phi=scope_bounds(text,parent); parent_text=text[plo:phi]
+        if re.search(r'(?mi)^(?:\d+[a-z]*\.\s*)?\('+re.escape(marker)+r'\)\s',parent_text):raise Blocked('insert_target_exists')
+        payload=re.sub(r'^\([a-zA-Z0-9]+\)',f'({marker})',op.new)
+        new=scoped.rstrip()+'\n'+payload+ ('\n' if hi<len(text) else '')
+    elif op.kind=='delete_unit':
+        if re.search(r'\(Deleted by Act ',scoped):raise Blocked('already_deleted')
+        prefix=re.match(r'^(?:\d+[a-z]*\.\s*)?\([a-z0-9]+\)\s*',scoped,re.I)
+        if not prefix:raise Blocked('missing_unit_prefix')
+        new=prefix[0].rstrip()+f' (Deleted by Act {act}).'+ ('\n' if hi<len(text) else '')
+    elif op.kind=='append':new=scoped.rstrip()+' '+op.new+ ('\n' if hi<len(text) else '')
+    else:
+        # Words must match exactly and cannot match inside another word.
+        pat=(r'(?<!\w)' if op.old[0].isalnum() else '')+re.escape(op.old)+(r'(?!\w)' if op.old[-1].isalnum() else '')
+        hits=list(re.finditer(pat,scoped)); n=len(hits)
+        if n!=1:raise Blocked(('missing_anchor' if n==0 else 'ambiguous_anchor')+':'+str(n))
+        m=hits[0]; replacement=op.new if op.kind=='replace' else '' if op.kind=='delete' else op.old+('' if op.new.startswith((',', '.', ';', ':')) else ' ')+op.new
+        new=scoped[:m.start()]+replacement+scoped[m.end():]
+    return text[:lo]+new+text[hi:],'applied'
+
+def replay(original, operations, rejected=()):
+    if rejected:return original,{'status':'unsupported','unparsed':list(rejected),'trace':[]}
+    text=original;trace=[]
+    for op in operations:
+        try:text,status=apply_operation(text,op);trace.append({'kind':op.kind,'scope':list(op.scope),'status':status})
+        except Blocked as e:
+            trace.append({'kind':op.kind,'scope':list(op.scope),'status':str(e),'anchor_sha256':hashlib.sha256(op.old.encode()).hexdigest()});return original,{'status':'blocked','trace':trace}
+    return text,{'status':'applied','trace':trace}
+
+def classify(amendment):
+    body=section_body(amendment)
+    target,ops,rejected=extract(amendment)
+    if target and not rejected:return 'scoped_replay'
+    if 'wherever appearing' in body:return 'global_rename_with_exceptions'
+    if 'following division' in body:return 'new_division'
+    if 'following section:' in body:return 'new_section'
+    if 'definition of' in body:return 'definition_patch_requires_parser'
+    if 'national language text' in body:return 'other_language'
+    if amendment.startswith('# Section 14. Saving'):return 'transitional_rule'
+    return 'unsupported'
+
+def blob_hash(text):
+    b=text.encode('utf-8');return hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()
+
+def read_source(item,repo=None,cache=None):
+    if cache: raw=(cache/item['name']).read_bytes()
+    elif repo: raw=subprocess.check_output(['git','-C',str(repo),'show',item['ref']+':'+item['path']])
+    else:
+        url=f'https://raw.githubusercontent.com/lexifina/malaysia-law/{item["ref"]}/{item["path"]}'
+        with urllib.request.urlopen(url,timeout=30) as r:raw=r.read()
+    text=raw.decode('utf-8'); actual=blob_hash(text)
+    if actual!=item['sha']:raise ValueError(f'blob hash mismatch: {item["name"]}: {actual} != {item["sha"]}')
+    return text
+
+def mutation_experiment(base, ops):
+    """Probe missing and duplicated anchors in the actual scoped pre-operation text."""
+    outcomes=[]; text=base
+    for op in ops:
+        try:out,status=apply_operation(text,op)
+        except Blocked:break
+        if status=='applied' and op.kind in {'replace','delete','insert_after'}:
+            altered=replace(op,old='ZZZ_NONEXISTENT_AMENDMENT_ANCHOR_ZZZ')
+            restored,r=replay(text,[altered]);outcomes.append({'type':'missing_anchor','detected':r['status']=='blocked' and restored==text})
+            lo,hi=scope_bounds(text,op.scope);scope=text[lo:hi];idx=scope.find(op.old)
+            duplicated=text[:lo]+scope[:idx]+op.old+' '+scope[idx:]+text[hi:]
+            restored,r=replay(duplicated,[op]);outcomes.append({'type':'duplicate_anchor','detected':r['status']=='blocked' and restored==duplicated})
+        text=out
+    return outcomes
+
+def run(manifest,repo=None,cache=None,as_of='2026-12-09'):
+    day=date.fromisoformat(as_of);results=[];classifications=[];mutations=[]
+    for case in manifest['cases']:
+        a=read_source(case['amendment'],repo,cache); classifications.append({'amending_section':case['amending_section'],'category':classify(a)})
+        old=read_source(case['old'],repo,cache); expected=read_source(case['expected'],repo,cache)
+        target,ops,rejected=extract(a)
+        if target!=case['target']:raise ValueError('wrong target')
+        base=general_rename(old,target) if day>=date(2025,4,1) else old
+        if day<date.fromisoformat(case['effective']):
+            r={'status':'not_yet_effective','trace':[]};out=base
+        else:out,r=replay(base,ops,rejected)
+        compare=day>=date(2025,6,1) and r['status']=='applied'
+        if compare: mutations.extend(mutation_experiment(base,ops))
+        outcome='not_compared' if not compare else 'match' if comparison(out)==comparison(expected) else 'editorial_tombstone_only' if editorial_comparison(out)==editorial_comparison(expected) else 'mismatch'
+        r.update({'amending_section':case['amending_section'],'target':target,'effective':case['effective'],'operations_extracted':len(ops),'comparison':outcome,'source_blobs':{k:case[k]['sha'] for k in ('amendment','old','expected')},'source_paths':{k:case[k]['path'] for k in ('amendment','old','expected')}})
+        results.append(r)
+    return {'as_of':as_of,'cases':results,'counts':dict(Counter(c['status'] for c in results)),'comparison_counts':dict(Counter(c['comparison'] for c in results)), 'extracted_operations':sum(c['operations_extracted'] for c in results),'executed_operations':sum(sum(t['status']=='applied' for t in c['trace']) for c in results),'mutations':{k:{'total':sum(m['type']==k for m in mutations),'detected':sum(m['type']==k and m['detected'] for m in mutations)} for k in ('missing_anchor','duplicate_anchor')},'scope':'selected PDPA English text patches, not authoritative law; dates from P.U.(B) 522/2024'}
+
+class Tests(unittest.TestCase):
+    def test_scope(self):
+        s='9. (1) red word.\n(2) red word.\n(a) red word.\n(b) red word.'
+        op=Operation('replace',('subsection:2','paragraph:a'),'red','blue');out,_=apply_operation(s,op);self.assertEqual(out.count('blue'),1);self.assertIn('(a) blue',out)
+    def test_atomic(self):
+        s='red';out,r=replay(s,[Operation('replace',old='red',new='blue'),Operation('delete',old='absent')]);self.assertEqual(out,s);self.assertEqual(r['status'],'blocked')
+    def test_nonunique(self):self.assertEqual(replay('red red',[Operation('delete',old='red')])[1]['status'],'blocked')
+    def test_boundary(self):self.assertEqual(replay('provides',[Operation('delete',old='provide')])[1]['status'],'blocked')
+    def test_unsupported(self):self.assertEqual(replay('a',[Operation('delete',old='a')],['unsupported'])[1]['status'],'unsupported')
+    def test_global_rename(self):self.assertEqual(general_rename('Data User Forums; data users; data user.',21),'Data Controller Forums; data controllers; data controller.');self.assertEqual(general_rename('data user',9),'data user')
+    def test_insert_unit(self):
+        s='5. (1) red.\n(a) orange.\n(2) yellow.';o=Operation('insert_unit',('subsection:1',),new='(1a) green.',marker='1A');self.assertIn('(1A) green.\n(2)',apply_operation(s,o)[0])
+    def test_nested_extract(self):
+        a='# Section 1\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1)—\n\n(i) in paragraph (a), by substituting for the word “old” the word “new”; and\n\n(b) in subsection (2), by deleting the words “old words”.';target,ops,errors=extract(a);self.assertEqual((target,errors),('9',[]));self.assertEqual(ops[0].scope,('subsection:1','paragraph:a'));self.assertEqual(ops[1].scope,('subsection:2',))
+    def test_direct_delete(self):self.assertEqual(extract('# H\n\n10. Paragraph 48(e) of the principal Act is deleted.')[1],[Operation('delete_unit',('paragraph:e',))])
+    def test_language(self):self.assertEqual(apply_operation('old',Operation('replace',old='old',new='new',language='ms')),('old','skipped_other_language'))
+    def test_scope_nonunique(self):self.assertEqual(replay('(a) red\n(a) red',[Operation('delete',('paragraph:a',),old='red')])[1]['status'],'blocked')
+    def test_editorial(self):self.assertEqual(editorial_comparison('(e) (Deleted by Act A1727);'),editorial_comparison('(e) (Deleted by Act A1727).'))
+    def test_mutations(self):
+        r=mutation_experiment('9. (1) blue words.',[Operation('replace',('subsection:1',),'blue','red')]);self.assertEqual(len(r),2);self.assertTrue(all(x['detected'] for x in r))
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--self-test',action='store_true');p.add_argument('--manifest',type=Path,default=HERE/'replay_manifest.json');p.add_argument('--repo',type=Path);p.add_argument('--cache',type=Path);p.add_argument('--as-of',default='2026-12-09');p.add_argument('--output',type=Path);a=p.parse_args()
+    if a.self_test:unittest.main(argv=['scoped_replay.py'],verbosity=2)
+    else:
+        r=run(json.loads(a.manifest.read_text()),a.repo,a.cache,a.as_of);s=json.dumps(r,ensure_ascii=False,indent=2)+'\n';a.output.write_text(s) if a.output else print(s)

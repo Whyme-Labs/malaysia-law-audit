@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2024/852-control-of-smoking-products-for-public-health",
+  "snapshot_date": "2024-10-01",
+  "coverage": "provision_files",
+  "provision_files": 54,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 15,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

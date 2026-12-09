@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1984/313-national-forestry",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 121,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 49
+  },
+  "candidates": []
+}

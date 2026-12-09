@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1961/682-university-of-malaya",
+  "snapshot_date": "2017-11-01",
+  "coverage": "provision_files",
+  "provision_files": 12,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2
+  },
+  "candidates": []
+}

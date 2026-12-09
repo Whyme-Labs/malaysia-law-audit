@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2002/618-development-financial-institutions",
+  "snapshot_date": "2023-10-06",
+  "coverage": "provision_files",
+  "provision_files": 177,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 9,
+    "resolved": 67
+  },
+  "candidates": []
+}

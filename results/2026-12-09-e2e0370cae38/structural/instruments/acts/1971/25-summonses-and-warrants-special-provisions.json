@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1971/25-summonses-and-warrants-special-provisions",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 10,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 1
+  },
+  "candidates": []
+}

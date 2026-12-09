@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1987/332-copyright",
+  "snapshot_date": "2022-03-18",
+  "coverage": "provision_files",
+  "provision_files": 112,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 64,
+    "external_or_uncertain": 2
+  },
+  "candidates": []
+}

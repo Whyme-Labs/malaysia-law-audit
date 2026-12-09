@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2004/633-malaysian-maritime-enforcement-agency",
+  "snapshot_date": "2018-01-11",
+  "coverage": "provision_files",
+  "provision_files": 24,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3,
+    "external_or_uncertain": 2
+  },
+  "candidates": []
+}

@@ -1,0 +1,26 @@
+{
+  "instrument": "acts/1993/502-co-operative-societies",
+  "snapshot_date": "2008-01-01",
+  "coverage": "provision_files",
+  "provision_files": 119,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 52,
+    "external_or_uncertain": 1,
+    "inactive_or_empty_target": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1993/502-co-operative-societies/s-095.md",
+      "line": 11,
+      "source_sha256": "4a787d0e84095a0cea8b2199e74b7f0792c5f97585a2882e9a4b10058106c316",
+      "target": "3",
+      "target_paths": [
+        "acts/1993/502-co-operative-societies/s-003.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1952/347-houses-of-parliament-privileges-and-powers",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1952/234-dangerous-drugs",
+  "snapshot_date": "2025-11-26",
+  "coverage": "provision_files",
+  "provision_files": 68,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 29,
+    "external_or_uncertain": 7,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1952/234-dangerous-drugs/s-039-b.md",
+      "line": 25,
+      "source_sha256": "1e92396211414c661764c447466e370c873a8a0e7dbdf37788d5e076b2dafd9f",
+      "target": "54",
+      "target_paths": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2025/872-gig-workers",
+  "snapshot_date": "2026-03-31",
+  "coverage": "provision_files",
+  "provision_files": 112,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 10,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

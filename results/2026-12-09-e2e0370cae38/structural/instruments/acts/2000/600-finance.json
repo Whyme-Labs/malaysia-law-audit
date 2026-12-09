@@ -1,0 +1,78 @@
+{
+  "instrument": "acts/2000/600-finance",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 21,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16,
+    "external_or_uncertain": 3,
+    "missing_from_snapshot": 7
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-006.md",
+      "line": 7,
+      "source_sha256": "64583c3c935e69b760059a1d4a3df008c161a40a20a0c61575a02f8217a598cd",
+      "target": "50",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-006.md",
+      "line": 15,
+      "source_sha256": "64583c3c935e69b760059a1d4a3df008c161a40a20a0c61575a02f8217a598cd",
+      "target": "50",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-007.md",
+      "line": 3,
+      "source_sha256": "43ff2acba142c1d3378693b73e8a7833f18938df115ca6f8b2a6f41f84205db6",
+      "target": "50",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-007.md",
+      "line": 5,
+      "source_sha256": "43ff2acba142c1d3378693b73e8a7833f18938df115ca6f8b2a6f41f84205db6",
+      "target": "49",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-007.md",
+      "line": 13,
+      "source_sha256": "43ff2acba142c1d3378693b73e8a7833f18938df115ca6f8b2a6f41f84205db6",
+      "target": "49",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-008.md",
+      "line": 3,
+      "source_sha256": "e32253e8716360d64c70cfbc643c7a6ab10e9eec2663a501b3eab2b12923f98e",
+      "target": "60D",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2000/600-finance/s-017.md",
+      "line": 3,
+      "source_sha256": "703aee6ba3c18d660cf1de496b034c15785cbb37965a97b90b58c5f8290c0ce2",
+      "target": "13A",
+      "target_paths": []
+    }
+  ]
+}

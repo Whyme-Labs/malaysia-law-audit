@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1957/427-pineapple-industry",
+  "snapshot_date": "2013-02-01",
+  "coverage": "provision_files",
+  "provision_files": 31,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 22
+  },
+  "candidates": []
+}

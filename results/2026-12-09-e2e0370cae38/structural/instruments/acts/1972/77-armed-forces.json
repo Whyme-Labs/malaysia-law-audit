@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1972/77-armed-forces",
+  "snapshot_date": "2016-01-18",
+  "coverage": "provision_files",
+  "provision_files": 238,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 122,
+    "external_or_uncertain": 6
+  },
+  "candidates": []
+}

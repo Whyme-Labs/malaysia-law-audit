@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1991/452-employees-provident-fund",
+  "snapshot_date": "2025-10-01",
+  "coverage": "provision_files",
+  "provision_files": 124,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 75,
+    "external_or_uncertain": 16
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1999/597-human-rights-commission-of-malaysia",
+  "snapshot_date": "2010-02-17",
+  "coverage": "provision_files",
+  "provision_files": 24,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 7,
+    "external_or_uncertain": 2
+  },
+  "candidates": []
+}

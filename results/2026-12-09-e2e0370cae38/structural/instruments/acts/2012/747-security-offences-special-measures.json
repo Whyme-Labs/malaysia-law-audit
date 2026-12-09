@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2012/747-security-offences-special-measures",
+  "snapshot_date": "2015-06-15",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 6,
+    "resolved": 11
+  },
+  "candidates": []
+}

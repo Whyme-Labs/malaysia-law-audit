@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1980/226-national-parks",
+  "snapshot_date": "1983-12-16",
+  "coverage": "provision_files",
+  "provision_files": 11,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6
+  },
+  "candidates": []
+}

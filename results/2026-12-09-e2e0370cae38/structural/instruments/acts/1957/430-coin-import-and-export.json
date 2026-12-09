@@ -1,0 +1,10 @@
+{
+  "instrument": "acts/1957/430-coin-import-and-export",
+  "snapshot_date": "2013-03-01",
+  "coverage": "provision_files",
+  "provision_files": 10,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {},
+  "candidates": []
+}

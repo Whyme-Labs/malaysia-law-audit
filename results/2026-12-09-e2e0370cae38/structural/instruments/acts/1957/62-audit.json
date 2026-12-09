@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1957/62-audit",
+  "snapshot_date": "2024-12-01",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

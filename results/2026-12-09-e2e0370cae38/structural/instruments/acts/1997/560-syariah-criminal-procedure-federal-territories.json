@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1997/560-syariah-criminal-procedure-federal-territories",
+  "snapshot_date": "2005-09-02",
+  "coverage": "provision_files",
+  "provision_files": 231,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 6,
+    "resolved": 78
+  },
+  "candidates": []
+}

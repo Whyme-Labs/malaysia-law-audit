@@ -1,0 +1,340 @@
+{
+  "scope": "Curated public evidence; not a whole-corpus audit or legal opinion.",
+  "commencement": [
+    {
+      "act": "A1727",
+      "sections": 13,
+      "phases": 3,
+      "discrepancies": [
+        {
+          "section": "7",
+          "actual": "2025-01-01",
+          "recorded": "2024-12-24",
+          "days_early": 8
+        },
+        {
+          "section": "11",
+          "actual": "2025-01-01",
+          "recorded": "2024-12-24",
+          "days_early": 8
+        },
+        {
+          "section": "13",
+          "actual": "2025-01-01",
+          "recorded": "2024-12-24",
+          "days_early": 8
+        },
+        {
+          "section": "14",
+          "actual": "2025-01-01",
+          "recorded": "2024-12-24",
+          "days_early": 8
+        },
+        {
+          "section": "2",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "3",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "4",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "5",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "8",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "10",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "12",
+          "actual": "2025-04-01",
+          "recorded": "2024-12-24",
+          "days_early": 98
+        },
+        {
+          "section": "6",
+          "actual": "2025-06-01",
+          "recorded": "2024-12-24",
+          "days_early": 159
+        },
+        {
+          "section": "9",
+          "actual": "2025-06-01",
+          "recorded": "2024-12-24",
+          "days_early": 159
+        }
+      ],
+      "evidence": [
+        "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf",
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1727-personal-data-protection-amendment/README.md"
+      ]
+    },
+    {
+      "act": "A1701 (selected sections 2–28)",
+      "sections": 27,
+      "phases": 3,
+      "discrepancies": [],
+      "evidence": [
+        "https://www.ssm.com.my/Pages/Legal_Framework/Document/PUB118_2024_Act%20A1701.pdf",
+        "https://www.ssm.com.my/Lists/Announcement/AnnouncementDetails.aspx?ID=380",
+        "https://www.ssm.com.my/Lists/Announcement/AnnouncementDetails.aspx?ID=386"
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "id": "MY-DRAFT-0001-EN",
+      "strict_status": "blocked",
+      "operations": [
+        {
+          "status": "missing_anchor",
+          "anchor": ", after consulting the Minister,",
+          "count": 0
+        }
+      ],
+      "review_only_status": "applied",
+      "review_matches_expected_excerpt": true,
+      "expected_excerpt_basis": "independently inspected English 2026 reprint",
+      "sources": [
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1726091_BI/ACT%20709-REPRINT%202023.pdf#page=57",
+        "https://pdp.gov.my/wp-content/uploads/2024/10/Act-A1727.pdf#page=8",
+        "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=59",
+        "https://github.com/lexifina/malaysia-law/blob/839630f31d115aa5301710725bbfef2789e509d6/personal-data-protection-act/sec-067.md",
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1727-personal-data-protection-amendment/s-011.md"
+      ]
+    },
+    {
+      "id": "MY-DRAFT-0001-BM-control",
+      "strict_status": "applied",
+      "operations": [
+        {
+          "status": "applied",
+          "anchor": ", selepas berunding dengan Menteri",
+          "count": 1
+        }
+      ],
+      "review_only_status": "applied",
+      "review_matches_expected_excerpt": true,
+      "expected_excerpt_basis": "derived expected output; no independent 2026 Malay reprint check",
+      "sources": [
+        "https://nibm.my/v6/wp-content/uploads/2024/03/Akta-Perlindungan-Data-Peribadi-Akta-709-Dicetak-Semula-1.07.2023.pdf#page=61",
+        "https://pdp.gov.my/wp-content/uploads/2024/11/Akta-A1727-bm.pdf#page=9"
+      ]
+    }
+  ],
+  "penalties": [
+    {
+      "id": "424A",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1721-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368175_BI/Act%20A1722.pdf#page=5"
+      ]
+    },
+    {
+      "id": "424B",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1721-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368175_BI/Act%20A1722.pdf#page=6"
+      ]
+    },
+    {
+      "id": "424C(1)",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1721-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368175_BI/Act%20A1722.pdf#page=6"
+      ]
+    },
+    {
+      "id": "424C(2)",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1721-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368175_BI/Act%20A1722.pdf#page=6"
+      ]
+    },
+    {
+      "id": "507B",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507C",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507D(1)",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507D(2):ordinary",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507D(2):aggravated",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507E",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=4"
+      ]
+    },
+    {
+      "id": "507F(1)",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=5"
+      ]
+    },
+    {
+      "id": "507F(2)",
+      "status": "match",
+      "differences": {},
+      "invalid": [],
+      "sources": [
+        "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1750-penal-code-amendment/s-002.md",
+        "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf#page=5"
+      ]
+    }
+  ],
+  "penalty_counts": {
+    "match": 12
+  },
+  "penalty_mutations": {
+    "mutations": 24,
+    "detected": 24
+  },
+  "corpus_quality": [
+    {
+      "id": "CPC-001",
+      "kind": "stale_base_insertion",
+      "target": "Act 593 s116D",
+      "effective": "2024-10-30",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1722-criminal-procedure-code-amendment/s-002.md",
+      "base": "https://github.com/lexifina/malaysia-law/blob/main/acts/1927/593-criminal-procedure-code/README.md",
+      "note": "2023-07-04 base directory has 116,116A-C, not 116D."
+    },
+    {
+      "id": "CPC-002",
+      "kind": "lost_schedule_payload",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2024/a1722-criminal-procedure-code-amendment/s-003.md",
+      "official_pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368175_BI/Act%20A1722.pdf",
+      "rows": 4,
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "CPC-003",
+      "kind": "lost_schedule_payload",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2025/a1751-criminal-procedure-code-amendment/s-002.md",
+      "official_pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2731057_BI/Criminal%20Procedure%20Code%20%28Amendment%29%20Act%202025%20A1751.pdf",
+      "rows": 8,
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "CPC-004",
+      "kind": "partial_schedule_payload_candidate",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2023/a1692-criminal-procedure-code-amendment/s-002.md",
+      "note": "Replacement row for 305 reduced to trailing fragment; other operations retained. Not independently inspected official PDF this round."
+    }
+  ],
+  "company_sample": [
+    {
+      "section": "68",
+      "finding": "BO fields (ia), (ib) present",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2016/777-companies/s-068.md",
+      "sha": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e"
+    },
+    {
+      "section": "576",
+      "finding": "BO fields (ha), (hb) present",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2016/777-companies/s-576.md",
+      "sha": "11767e065cdc4e090e2bd76090eb9c222e69bc38"
+    },
+    {
+      "section": "395",
+      "finding": "current exclusion list retrieved; full amendment comparison pending",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2016/777-companies/s-395.md",
+      "sha": "d9a926813beff1e4ea92893d5e57d12e9249f45e"
+    },
+    {
+      "section": "612A",
+      "finding": "website publication provision present",
+      "source": "https://github.com/lexifina/malaysia-law/blob/main/acts/2016/777-companies/s-612-a.md",
+      "sha": "2f914d040961903778d9672f787ba04bba542031"
+    }
+  ]
+}

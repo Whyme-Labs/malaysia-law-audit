@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2018/803-anti-fake-news",
+  "snapshot_date": "2018-04-11",
+  "coverage": "provision_files",
+  "provision_files": 14,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5
+  },
+  "candidates": []
+}

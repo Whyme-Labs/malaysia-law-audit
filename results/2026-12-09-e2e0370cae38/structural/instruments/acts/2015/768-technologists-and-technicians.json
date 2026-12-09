@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2015/768-technologists-and-technicians",
+  "snapshot_date": "2020-09-01",
+  "coverage": "provision_files",
+  "provision_files": 50,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13
+  },
+  "candidates": []
+}

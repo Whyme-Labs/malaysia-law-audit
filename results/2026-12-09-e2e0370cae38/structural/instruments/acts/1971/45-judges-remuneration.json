@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1971/45-judges-remuneration",
+  "snapshot_date": "2026-01-01",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 27,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

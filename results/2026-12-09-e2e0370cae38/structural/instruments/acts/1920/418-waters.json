@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1920/418-waters",
+  "snapshot_date": "2018-02-01",
+  "coverage": "provision_files",
+  "provision_files": 18,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12
+  },
+  "candidates": []
+}

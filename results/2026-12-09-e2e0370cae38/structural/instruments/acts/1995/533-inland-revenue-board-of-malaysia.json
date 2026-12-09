@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1995/533-inland-revenue-board-of-malaysia",
+  "snapshot_date": "2024-01-15",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2012/743-limited-liability-partnerships",
+  "snapshot_date": "2022-08-01",
+  "coverage": "provision_files",
+  "provision_files": 76,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 37,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

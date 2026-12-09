@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2011/729-national-sports-institute",
+  "snapshot_date": "2016-05-15",
+  "coverage": "provision_files",
+  "provision_files": 48,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1953/259-indecent-advertisements",
+  "snapshot_date": "1975-08-28",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 4
+  },
+  "candidates": []
+}

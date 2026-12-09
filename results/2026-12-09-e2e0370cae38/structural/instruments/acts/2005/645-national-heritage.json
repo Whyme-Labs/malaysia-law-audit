@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2005/645-national-heritage",
+  "snapshot_date": "2006-06-01",
+  "coverage": "provision_files",
+  "provision_files": 126,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 32
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1950/136-contracts",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 191,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 11,
+    "external_or_uncertain": 2
+  },
+  "candidates": []
+}

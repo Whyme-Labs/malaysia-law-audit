@@ -1,0 +1,32 @@
+{
+  "instrument": "acts/1950/268-bills-of-sale",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 23,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 4,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/268-bills-of-sale/s-019.md",
+      "line": 5,
+      "source_sha256": "7fe0e4510a1ff3f15065c1a5ee35dbe21042a7b4f8b60d705afe4f32d6437fe4",
+      "target": "199",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/268-bills-of-sale/s-020.md",
+      "line": 5,
+      "source_sha256": "d21bfa0a4ddaa1988cc874e70ab4aeea3655a5346c61db56957bdc4687810d9d",
+      "target": "77",
+      "target_paths": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2011/731-money-services-business",
+  "snapshot_date": "2015-10-01",
+  "coverage": "provision_files",
+  "provision_files": 96,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 31,
+    "resolved": 65
+  },
+  "candidates": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1993/504-countervailing-and-anti-dumping-duties",
+  "snapshot_date": "1999-12-01",
+  "coverage": "provision_files",
+  "provision_files": 65,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 22,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

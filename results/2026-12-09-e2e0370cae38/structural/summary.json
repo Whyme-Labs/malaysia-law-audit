@@ -1,0 +1,73 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "scope": "Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions",
+  "instrument_count": 671,
+  "coverage": {
+    "provision_files": 670,
+    "page_only_unparsed": 1
+  },
+  "provision_files": 31696,
+  "page_files": 100,
+  "decode_failures": 0,
+  "reference_counts": {
+    "resolved": 14414,
+    "inactive_or_empty_target": 19,
+    "external_or_uncertain": 2519,
+    "missing_from_snapshot": 704,
+    "declared_inactive_slot": 2
+  },
+  "candidate_counts": {
+    "inactive_or_empty_target": 19,
+    "missing_from_snapshot": 704
+  },
+  "explicit_internal_candidate_count": 5,
+  "first_100_explicit_internal_candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "explicit_internal",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 57,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "24",
+      "target_paths": [
+        "acts/1976/176-excise/s-024.md"
+      ]
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 41,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "5",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 43,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "6",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/2004/639-finance/s-024.md",
+      "line": 15,
+      "source_sha256": "f6b624771c90173375bd93ce6745d3f13f0a2ae43fcda100d6bdfcf0d3526d48",
+      "target": "111",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "explicit_internal",
+      "source": "acts/2023/851-finance-no-2/s-085.md",
+      "line": 13,
+      "source_sha256": "b1cb6fbb3845f2b56bd711038742312ae3d18880990f9c40d3987fc276004854",
+      "target": "17A",
+      "target_paths": []
+    }
+  ]
+}

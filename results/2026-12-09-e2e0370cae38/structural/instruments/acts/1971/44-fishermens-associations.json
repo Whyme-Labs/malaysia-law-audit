@@ -1,0 +1,23 @@
+{
+  "instrument": "acts/1971/44-fishermens-associations",
+  "snapshot_date": "2008-01-01",
+  "coverage": "provision_files",
+  "provision_files": 43,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 15,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/44-fishermens-associations/s-002.md",
+      "line": 21,
+      "source_sha256": "f3f624533d53c41d7f51802bcfb366650132ab0544ee42a6c2b1edee84e02c6f",
+      "target": "95",
+      "target_paths": []
+    }
+  ]
+}

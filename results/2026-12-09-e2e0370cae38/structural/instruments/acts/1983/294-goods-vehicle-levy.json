@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1983/294-goods-vehicle-levy",
+  "snapshot_date": "2023-12-30",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 4
+  },
+  "candidates": []
+}

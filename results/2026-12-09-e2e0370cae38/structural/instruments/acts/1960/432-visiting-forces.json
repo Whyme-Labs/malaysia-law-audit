@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/1960/432-visiting-forces",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 19,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1960/432-visiting-forces/s-015.md",
+      "line": 5,
+      "source_sha256": "43fb0178fb70ca93252d922be5dc2c2d3be5d91b08724dc1d4cf1fe0f41efce7",
+      "target": "64",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1960/432-visiting-forces/s-015.md",
+      "line": 5,
+      "source_sha256": "43fb0178fb70ca93252d922be5dc2c2d3be5d91b08724dc1d4cf1fe0f41efce7",
+      "target": "93",
+      "target_paths": []
+    }
+  ]
+}

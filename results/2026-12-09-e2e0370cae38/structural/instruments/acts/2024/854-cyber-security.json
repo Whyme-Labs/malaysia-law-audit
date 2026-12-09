@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/2024/854-cyber-security",
+  "snapshot_date": "2024-08-26",
+  "coverage": "provision_files",
+  "provision_files": 64,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 19
+  },
+  "candidates": []
+}

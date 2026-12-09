@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1994/521-domestic-violence",
+  "snapshot_date": "2018-01-01",
+  "coverage": "provision_files",
+  "provision_files": 31,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 18,
+    "external_or_uncertain": 1
+  },
+  "candidates": []
+}

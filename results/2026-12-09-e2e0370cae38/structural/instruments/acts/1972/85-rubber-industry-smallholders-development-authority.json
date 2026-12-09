@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1972/85-rubber-industry-smallholders-development-authority",
+  "snapshot_date": "2016-03-15",
+  "coverage": "provision_files",
+  "provision_files": 80,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 29,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

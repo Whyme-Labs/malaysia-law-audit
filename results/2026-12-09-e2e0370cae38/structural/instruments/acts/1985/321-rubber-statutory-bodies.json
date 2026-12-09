@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/1985/321-rubber-statutory-bodies",
+  "snapshot_date": "2012-12-01",
+  "coverage": "provision_files",
+  "provision_files": 5,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 4,
+    "missing_from_snapshot": 1,
+    "external_or_uncertain": 4
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1985/321-rubber-statutory-bodies/s-003.md",
+      "line": 3,
+      "source_sha256": "6dabe4810f2515ffde8dd373d5ace8050bcc111658e9e1ba8bb13dd68ac14e0d",
+      "target": "7",
+      "target_paths": []
+    }
+  ]
+}

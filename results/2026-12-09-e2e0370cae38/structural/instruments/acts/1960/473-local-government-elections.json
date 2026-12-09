@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1960/473-local-government-elections",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 28,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 14,
+    "external_or_uncertain": 3
+  },
+  "candidates": []
+}

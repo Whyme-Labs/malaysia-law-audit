@@ -1,0 +1,12 @@
+{
+  "instrument": "acts/1969/7-registration-of-criminals-and-undesirable-persons",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 16,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13
+  },
+  "candidates": []
+}

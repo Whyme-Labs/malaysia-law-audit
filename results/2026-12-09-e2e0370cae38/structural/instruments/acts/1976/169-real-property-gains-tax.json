@@ -1,0 +1,51 @@
+{
+  "instrument": "acts/1976/169-real-property-gains-tax",
+  "snapshot_date": "2026-01-01",
+  "coverage": "provision_files",
+  "provision_files": 74,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 68,
+    "external_or_uncertain": 9,
+    "missing_from_snapshot": 4
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/169-real-property-gains-tax/s-018.md",
+      "line": 3,
+      "source_sha256": "eb8c5425849b72fdf63c74a6d68ca27dced5c2a2765e5a317c787b23cf07e7e4",
+      "target": "99",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/169-real-property-gains-tax/s-018.md",
+      "line": 3,
+      "source_sha256": "eb8c5425849b72fdf63c74a6d68ca27dced5c2a2765e5a317c787b23cf07e7e4",
+      "target": "100",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/169-real-property-gains-tax/s-018.md",
+      "line": 3,
+      "source_sha256": "eb8c5425849b72fdf63c74a6d68ca27dced5c2a2765e5a317c787b23cf07e7e4",
+      "target": "101",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/169-real-property-gains-tax/s-018.md",
+      "line": 3,
+      "source_sha256": "eb8c5425849b72fdf63c74a6d68ca27dced5c2a2765e5a317c787b23cf07e7e4",
+      "target": "101",
+      "target_paths": []
+    }
+  ]
+}

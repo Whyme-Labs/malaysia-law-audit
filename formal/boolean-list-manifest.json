@@ -1,0 +1,379 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "2b76aee935c3e6e7a088f52d0a4e6169d8792c1c",
+  "hierarchy_blob": "1b94015aad95306094c9023f481f7166c7e4d53e",
+  "scope": "Manually transcribed grouping reference and explicit qualifier assumptions, on source excerpts already seen during development. Not an independent legal gold standard. Line atoms are uninterpreted Boolean inputs.",
+  "cases": [
+    {
+      "id": "pdpa40-1",
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "sha": "f180e36a0a66b7d9e8ab0c94659d39ea0bb3ae6b",
+      "anchor": 2,
+      "qualifiers": {
+        "4": "and",
+        "6": "and",
+        "10": "and"
+      },
+      "expected": {
+        "op": "or",
+        "args": [
+          {
+            "op": "atom",
+            "id": "L3"
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "id": "L4"
+              },
+              {
+                "op": "or",
+                "args": [
+                  {
+                    "op": "atom",
+                    "id": "L5"
+                  },
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "atom",
+                        "id": "L6"
+                      },
+                      {
+                        "op": "or",
+                        "args": [
+                          {
+                            "op": "atom",
+                            "id": "L7"
+                          },
+                          {
+                            "op": "atom",
+                            "id": "L8"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L9"
+                  },
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "atom",
+                        "id": "L10"
+                      },
+                      {
+                        "op": "or",
+                        "args": [
+                          {
+                            "op": "atom",
+                            "id": "L11"
+                          },
+                          {
+                            "op": "atom",
+                            "id": "L12"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L13"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L14"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L15"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L16"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L17"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L18"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "id": "L19"
+          }
+        ]
+      },
+      "expected_groups": [
+        {
+          "line": 2,
+          "operator": "or"
+        },
+        {
+          "line": 4,
+          "operator": "or"
+        },
+        {
+          "line": 6,
+          "operator": "or"
+        },
+        {
+          "line": 10,
+          "operator": "or"
+        }
+      ],
+      "assumptions": [
+        "List of candidate exceptions only; subsection (2), section 5 and applicability not represented.",
+        "Nested lead-ins at lines 4, 6 and 10 are opaque conjunctive qualifiers; their legal meaning and the internal disjunctions of leaf text are not translated."
+      ]
+    },
+    {
+      "id": "pdpa129-2",
+      "path": "acts/2010/709-personal-data-protection/sec-129.md",
+      "sha": "15824e8d788333bef1d1a8c3db1342d7f7b10f22",
+      "anchor": 3,
+      "qualifiers": {},
+      "expected": {
+        "op": "or",
+        "args": [
+          {
+            "op": "atom",
+            "id": "L4"
+          },
+          {
+            "op": "atom",
+            "id": "L5"
+          }
+        ]
+      },
+      "expected_groups": [
+        {
+          "line": 3,
+          "operator": "or"
+        }
+      ],
+      "assumptions": [
+        "List of conditions only; no inference of compliance or permission."
+      ]
+    },
+    {
+      "id": "pdpa129-3",
+      "path": "acts/2010/709-personal-data-protection/sec-129.md",
+      "sha": "15824e8d788333bef1d1a8c3db1342d7f7b10f22",
+      "anchor": 6,
+      "qualifiers": {
+        "9": "and",
+        "13": "and"
+      },
+      "expected": {
+        "op": "or",
+        "args": [
+          {
+            "op": "atom",
+            "id": "L7"
+          },
+          {
+            "op": "atom",
+            "id": "L8"
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "id": "L9"
+              },
+              {
+                "op": "or",
+                "args": [
+                  {
+                    "op": "atom",
+                    "id": "L10"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L11"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "id": "L12"
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "id": "L13"
+              },
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "atom",
+                    "id": "L14"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L15"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "id": "L17"
+          },
+          {
+            "op": "atom",
+            "id": "L18"
+          }
+        ]
+      },
+      "expected_groups": [
+        {
+          "line": 6,
+          "operator": "or"
+        },
+        {
+          "line": 9,
+          "operator": "or"
+        },
+        {
+          "line": 13,
+          "operator": "and"
+        }
+      ],
+      "expected_omitted": [
+        19
+      ],
+      "assumptions": [
+        "Notwithstanding relation to subsection (2) not formalised.",
+        "Nested lead-ins at lines 9 and 13 treated as opaque conjunctive qualifiers; the deleted paragraph (h) is not an active condition."
+      ]
+    },
+    {
+      "id": "constitution49a-1",
+      "path": "constitution/art-049a.md",
+      "sha": "4b2056a18d6e42ac2540dd3bb4c14f589754d4a1",
+      "anchor": 2,
+      "qualifiers": {
+        "3": "and"
+      },
+      "expected": {
+        "op": "or",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "id": "L3"
+              },
+              {
+                "op": "or",
+                "args": [
+                  {
+                    "op": "atom",
+                    "id": "L4"
+                  },
+                  {
+                    "op": "atom",
+                    "id": "L5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "id": "L6"
+          }
+        ]
+      },
+      "expected_groups": [
+        {
+          "line": 2,
+          "operator": "or"
+        },
+        {
+          "line": 3,
+          "operator": "or"
+        }
+      ],
+      "assumptions": [
+        "Only the list of triggering circumstances is modeled. Speaker determination, Article 49A(2) exclusions, timing and operative effect are not included."
+      ]
+    },
+    {
+      "id": "constitution49a-2",
+      "path": "constitution/art-049a.md",
+      "sha": "4b2056a18d6e42ac2540dd3bb4c14f589754d4a1",
+      "anchor": 7,
+      "qualifiers": {},
+      "expected": {
+        "op": "or",
+        "args": [
+          {
+            "op": "atom",
+            "id": "L8"
+          },
+          {
+            "op": "atom",
+            "id": "L9"
+          },
+          {
+            "op": "atom",
+            "id": "L10"
+          }
+        ]
+      },
+      "expected_groups": [
+        {
+          "line": 7,
+          "operator": "or"
+        }
+      ],
+      "assumptions": [
+        "List of circumstances only; the phrase only by reason of and interaction with clause (1) remain unresolved."
+      ]
+    },
+    {
+      "id": "companies9-structure",
+      "path": "acts/2016/777-companies/s-009.md",
+      "sha": "4a9f9c641ec7ba9899160ca988fe1bf81d2edff3",
+      "anchor": 3,
+      "expected_groups": [
+        {
+          "line": 3,
+          "operator": "and"
+        }
+      ],
+      "structural_only": true,
+      "assumptions": [
+        "The paragraph (c) company-type condition requires a conditional rule rather than an unqualified conjunction. No Boolean formula is approved for evaluation."
+      ]
+    }
+  ]
+}

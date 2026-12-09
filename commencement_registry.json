@@ -2,20 +2,161 @@
   "A1667": {
     "mode": "territorial",
     "commencement_blob_sha1": "02711cc829dce60a0a30c7dcabac4282d1711aa3",
-    "sources": ["https://www.forestry.gov.my/muat-turun/25/fail#page=3"],
+    "sources": [
+      "https://www.forestry.gov.my/muat-turun/25/fail#page=3"
+    ],
     "rules": [
-      {"jurisdictions": ["perlis"], "sections": ["*"], "effective": "2023-04-01", "adoption": "full", "instrument": "Perlis Enactment A66 of 2023, ss1(2), 2", "sources": ["https://www.perlis.gov.my/phocadownload/DUN/EnakmenPindaan/1%20Jun%202023.pdf#page=18"]},
-      {"jurisdictions": ["kuala-lumpur", "labuan", "putrajaya"], "sections": ["*"], "effective": "2025-02-01", "adoption": "full", "instrument": "P.U.(B) 57/2025 (AGC register)", "sources": ["https://lom.agc.gov.my/principal-act.php?type=amendment", "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2849977_BI/Act%20313%20%28Online%202025%29.pdf#page=108"]}
+      {
+        "jurisdictions": [
+          "perlis"
+        ],
+        "sections": [
+          "*"
+        ],
+        "effective": "2023-04-01",
+        "adoption": "full",
+        "instrument": "Perlis Enactment A66 of 2023, ss1(2), 2",
+        "sources": [
+          "https://www.perlis.gov.my/phocadownload/DUN/EnakmenPindaan/1%20Jun%202023.pdf#page=18"
+        ]
+      },
+      {
+        "jurisdictions": [
+          "kuala-lumpur",
+          "labuan",
+          "putrajaya"
+        ],
+        "sections": [
+          "*"
+        ],
+        "effective": "2025-02-01",
+        "adoption": "full",
+        "instrument": "P.U.(B) 57/2025 (AGC register)",
+        "sources": [
+          "https://lom.agc.gov.my/principal-act.php?type=amendment",
+          "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2849977_BI/Act%20313%20%28Online%202025%29.pdf#page=108"
+        ]
+      }
     ]
   },
   "A1727": {
     "mode": "phased",
     "commencement_blob_sha1": "399ddf9b87bf1f09dea54c3b3fce0564e82827f3",
-    "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"],
+    "sources": [
+      "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"
+    ],
     "rules": [
-      {"jurisdictions": ["*"], "sections": ["7", "11", "13", "14"], "effective": "2025-01-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(a)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]},
-      {"jurisdictions": ["*"], "sections": ["2", "3", "4", "5", "8", "10", "12"], "effective": "2025-04-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(b)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]},
-      {"jurisdictions": ["*"], "sections": ["6", "9"], "effective": "2025-06-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(c)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]}
+      {
+        "jurisdictions": [
+          "*"
+        ],
+        "sections": [
+          "7",
+          "11",
+          "13",
+          "14"
+        ],
+        "effective": "2025-01-01",
+        "adoption": "full",
+        "instrument": "P.U.(B) 522/2024(a)",
+        "sources": [
+          "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"
+        ]
+      },
+      {
+        "jurisdictions": [
+          "*"
+        ],
+        "sections": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "8",
+          "10",
+          "12"
+        ],
+        "effective": "2025-04-01",
+        "adoption": "full",
+        "instrument": "P.U.(B) 522/2024(b)",
+        "sources": [
+          "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"
+        ]
+      },
+      {
+        "jurisdictions": [
+          "*"
+        ],
+        "sections": [
+          "6",
+          "9"
+        ],
+        "effective": "2025-06-01",
+        "adoption": "full",
+        "instrument": "P.U.(B) 522/2024(c)",
+        "sources": [
+          "https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"
+        ]
+      }
+    ]
+  },
+  "A1534": {
+    "mode": "phased",
+    "commencement_blob_sha1": "be30718081dae907f337fdd5c66adedaf645c77b",
+    "sources": [
+      "https://themalaysianlawyer.com/wp-content/uploads/2016/11/pub_20171005_P.U.20B20466.pdf#page=2"
+    ],
+    "rules": [
+      {
+        "jurisdictions": [
+          "*"
+        ],
+        "sections": [
+          "8",
+          "16",
+          "18",
+          "25",
+          "27",
+          "31",
+          "37",
+          "48"
+        ],
+        "effective": "2017-10-06",
+        "adoption": "full",
+        "instrument": "P.U.(B) 466/2017",
+        "sources": [
+          "https://themalaysianlawyer.com/wp-content/uploads/2016/11/pub_20171005_P.U.20B20466.pdf#page=2",
+          "https://lom.agc.gov.my/principal-act.php?type=amendment"
+        ]
+      }
+    ]
+  },
+  "A1604": {
+    "mode": "phased",
+    "commencement_blob_sha1": "bb394e17476b9faed19099bf68e125a964cd5d65",
+    "sources": [
+      "https://jtksm.mohr.gov.my/sites/default/files/2022-11/warta%20akta%20standard%20minimum%20perumahan%20dan%20kemudahan%20pekerja%20pindaan%202019.pdf#page=2"
+    ],
+    "rules": [
+      {
+        "jurisdictions": [
+          "*"
+        ],
+        "sections": [
+          "13",
+          "15",
+          "16",
+          "17",
+          "18"
+        ],
+        "effective": "2020-06-01",
+        "adoption": "full",
+        "instrument": "P.U.(B) 248/2020",
+        "sources": [
+          "https://jtksm.mohr.gov.my/sites/default/files/2022-11/warta%20akta%20standard%20minimum%20perumahan%20dan%20kemudahan%20pekerja%20pindaan%202019.pdf#page=2",
+          "https://lom.agc.gov.my/principal-act.php?type=amendment"
+        ]
+      }
     ]
   }
 }

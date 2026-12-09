@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "task": "Primary explicit rule-bearing function of a nonblank provision-body line, not full provision semantics. Continuation fragments are none unless they introduce an independently significant cue. Illustration lines are non-operative for this task. Embedded modifiers are marked embedded and remain reviewable. Labels are single-reviewer judgments, not legal ground truth.",
+  "default_label": "none",
+  "split_note": "Development and evaluation are predefined, but evaluation sources were visible to the author; not a blind or representative benchmark.",
+  "cases": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "sha": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "split": "development",
+      "labels": {
+        "2": "duty",
+        "3": "duty",
+        "4": "sanction"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "sha": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "split": "development",
+      "labels": {
+        "2": "permission",
+        "3": "condition",
+        "4": "duty"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-030.md",
+      "sha": "e52ff1e688d6aceb0acbbb6582d58eea28758d3b",
+      "split": "development",
+      "labels": {
+        "2": "right",
+        "3": "permission",
+        "6": "legal_effect",
+        "7": "duty",
+        "8": "legal_effect"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-045.md",
+      "sha": "340c76cf1ad687955577046c265fde7fbb7f6061",
+      "split": "development",
+      "labels": {
+        "2": "exemption",
+        "8": "exemption",
+        "9": "exemption",
+        "10": "exemption",
+        "11": "exemption",
+        "12": "exemption",
+        "13": "exemption"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "sha": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "split": "evaluation",
+      "labels": {
+        "3": "duty",
+        "5": "exemption",
+        "7": "duty",
+        "31": "embedded",
+        "33": "permission",
+        "35": "duty",
+        "37": "permission",
+        "39": "exemption",
+        "45": "permission",
+        "47": "sanction"
+      }
+    },
+    {
+      "path": "acts/1950/136-contracts/s-019.md",
+      "sha": "0e09946ae68f64e09e07d27d18bfb4033187bb16",
+      "split": "evaluation",
+      "labels": {
+        "3": "legal_effect",
+        "5": "permission",
+        "7": "legal_effect",
+        "9": "legal_effect",
+        "13": "illustration",
+        "15": "illustration",
+        "17": "illustration",
+        "19": "illustration"
+      }
+    },
+    {
+      "path": "constitution/art-049a.md",
+      "sha": "4b2056a18d6e42ac2540dd3bb4c14f589754d4a1",
+      "split": "evaluation",
+      "labels": {
+        "2": "legal_effect",
+        "7": "legal_effect",
+        "11": "duty",
+        "12": "duty"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-129.md",
+      "sha": "15824e8d788333bef1d1a8c3db1342d7f7b10f22",
+      "split": "evaluation",
+      "labels": {
+        "3": "permission",
+        "6": "permission",
+        "21": "sanction",
+        "22": "definition"
+      }
+    }
+  ]
+}

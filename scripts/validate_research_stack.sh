@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.14 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.15 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -65,6 +65,7 @@ run_gate propositions "$NODE" scripts/validate_propositions.mjs "$CORPUS"
 run_gate case_hierarchy "$NODE" scripts/validate_case_hierarchy.mjs "$CORPUS"
 run_gate boolean_lists "$NODE" scripts/validate_boolean_lists.mjs "$CORPUS"
 run_gate relational_ir "$NODE" scripts/validate_relational_ir.mjs "$CORPUS"
+run_gate binding_candidates "$NODE" scripts/validate_bindings.mjs "$CORPUS"
 # This gate verifies the existing v0.9 generated finite Boolean claims, not v0.14 relational semantics.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"

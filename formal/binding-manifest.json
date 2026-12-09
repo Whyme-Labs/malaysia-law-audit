@@ -1,0 +1,862 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+  "scope": "Narrow grammar development and duplicate-source transfer, with manually selected operative anchors and expected candidate signatures. Duplicate amendment passages are not independent cases. Negative controls are outside the declared grammar. Reference signatures are developer-authored, not independently reviewed legal translations.",
+  "cases": [
+    {
+      "id": "b:2",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      }
+    },
+    {
+      "id": "b:3",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "p:2",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "p:3",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "p:4",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "line": 4,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "o:35",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "line": 35,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "plant_operation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "operate_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "permit_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "installed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "exists",
+          "var": {
+            "id": "q",
+            "sort": "certificate"
+          },
+          "body": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "certificate_for",
+                "args": [
+                  "q",
+                  "p"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "eligible_issuer",
+                "args": [
+                  "q"
+                ]
+              }
+            ]
+          }
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "o:25",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "line": 25,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "plant_installation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "install_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_installation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "prescribed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "ensures_plant_requirements",
+              "args": [
+                "o",
+                "p"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "obtains_written_approval",
+              "args": [
+                "o",
+                "p"
+              ]
+            }
+          ]
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "ab:21",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+      "blob": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+      "line": 21,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      }
+    },
+    {
+      "id": "ab:23",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+      "blob": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+      "line": 23,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "ap:7",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+      "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "ap:9",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+      "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+      "line": 9,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "ap:11",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+      "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "amendment_quote_end",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      }
+    },
+    {
+      "id": "b:4",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "line": 4,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "o:37",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "line": 37,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "o:41",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "line": 41,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "o:53",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "line": 53,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "n:2",
+      "path": "acts/2010/709-personal-data-protection/sec-007.md",
+      "blob": "79e271feb5d0613d5e1c65168602ca45a83f5bc9",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "r:2",
+      "path": "acts/2010/709-personal-data-protection/sec-037.md",
+      "blob": "c42e33e3a9da244c9b1b18fc1899174f84f51731",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "c:3",
+      "path": "acts/2016/777-companies/s-068.md",
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "ab:15",
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+      "blob": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+      "line": 15,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    }
+  ]
+}

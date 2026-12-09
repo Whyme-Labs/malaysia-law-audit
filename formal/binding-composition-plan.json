@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "extractor_blob": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+  "reference_model_blob": "9358f2ed787ce01c993f2c51a231201736604cc9",
+  "scope": "Developer-supplied research composition plan. Dates, external applicability facts, semantic dependency choices and supplemental predicates require independent legal review. Never authorizes production or automated IR promotion.",
+  "dependencies": [
+    {
+      "candidate": "b:3",
+      "reference": "under subsection (1)",
+      "target": "b:2",
+      "interpretation": "Same breach and trigger from subsection (1), not completion of prior notification."
+    },
+    {
+      "candidate": "p:2",
+      "reference": "Subject to subsection (2)",
+      "target": "p:3",
+      "interpretation": "Attach both technical feasibility and compatibility to the same request."
+    },
+    {
+      "candidate": "p:3",
+      "reference": "subsection (1)",
+      "target": "p:2",
+      "interpretation": "The condition statement concerns the same request described in subsection (1)."
+    },
+    {
+      "candidate": "p:4",
+      "reference": "under subsection (1)",
+      "target": "p:2",
+      "interpretation": "Use same request, subject, source and destination controller; add receipt as a separate fact."
+    },
+    {
+      "candidate": "o:35",
+      "reference": "section 27c",
+      "target": "o:25",
+      "interpretation": "Installation under section 27C is an externally assessed predicate, not inferred from the installation rule."
+    }
+  ],
+  "rules": [
+    {
+      "id": "breach_commissioner",
+      "primary": "b:2",
+      "event": "notify_commissioner",
+      "vars": [
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "b",
+          "sort": "breach"
+        }
+      ],
+      "bindings": {
+        "b:2": {
+          "c": "c",
+          "b": "b"
+        }
+      },
+      "condition": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "pdpa_breach_applies",
+            "args": [
+              "c",
+              "b"
+            ]
+          },
+          {
+            "op": "candidate_condition",
+            "id": "b:2",
+            "spread": false
+          }
+        ]
+      },
+      "external_predicates": [
+        "pdpa_breach_applies"
+      ],
+      "exception": {
+        "kind": "candidate_exception"
+      }
+    },
+    {
+      "id": "breach_subject",
+      "primary": "b:3",
+      "event": "notify_subject",
+      "vars": [
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "b",
+          "sort": "breach"
+        },
+        {
+          "id": "s",
+          "sort": "subject"
+        }
+      ],
+      "bindings": {
+        "b:2": {
+          "c": "c",
+          "b": "b"
+        },
+        "b:3": {
+          "c": "c",
+          "b": "b",
+          "s": "s"
+        }
+      },
+      "condition": {
+        "op": "and",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "pdpa_breach_applies",
+                "args": [
+                  "c",
+                  "b"
+                ]
+              },
+              {
+                "op": "candidate_condition",
+                "id": "b:2",
+                "spread": false
+              }
+            ]
+          },
+          {
+            "op": "candidate_condition",
+            "id": "b:3",
+            "spread": false
+          }
+        ]
+      },
+      "external_predicates": [
+        "pdpa_breach_applies"
+      ],
+      "exception": {
+        "kind": "candidate_exception"
+      }
+    },
+    {
+      "id": "portability_request",
+      "primary": "p:2",
+      "event": "request_portability",
+      "vars": [
+        {
+          "id": "s",
+          "sort": "subject"
+        },
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "d",
+          "sort": "controller"
+        },
+        {
+          "id": "r",
+          "sort": "request"
+        }
+      ],
+      "bindings": {
+        "p:2": {
+          "s": "s",
+          "c": "c",
+          "d": "d",
+          "r": "r"
+        },
+        "p:3": {
+          "r": "r"
+        }
+      },
+      "condition": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "pdpa_request_applies",
+            "args": [
+              "c",
+              "r"
+            ]
+          },
+          {
+            "op": "candidate_condition",
+            "id": "p:2",
+            "spread": true
+          },
+          {
+            "op": "candidate_condition",
+            "id": "p:3",
+            "spread": true
+          }
+        ]
+      },
+      "external_predicates": [
+        "pdpa_request_applies"
+      ],
+      "exception": {
+        "kind": "candidate_exception"
+      }
+    },
+    {
+      "id": "portability_transmit",
+      "primary": "p:4",
+      "event": "transmit_portability",
+      "vars": [
+        {
+          "id": "s",
+          "sort": "subject"
+        },
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "d",
+          "sort": "controller"
+        },
+        {
+          "id": "r",
+          "sort": "request"
+        }
+      ],
+      "bindings": {
+        "p:2": {
+          "s": "s",
+          "c": "c",
+          "d": "d",
+          "r": "r"
+        },
+        "p:3": {
+          "r": "r"
+        },
+        "p:4": {
+          "s": "s",
+          "c": "c",
+          "d": "d",
+          "r": "r"
+        }
+      },
+      "condition": {
+        "op": "and",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "pdpa_request_applies",
+                "args": [
+                  "c",
+                  "r"
+                ]
+              },
+              {
+                "op": "candidate_condition",
+                "id": "p:2",
+                "spread": true
+              },
+              {
+                "op": "candidate_condition",
+                "id": "p:3",
+                "spread": true
+              }
+            ]
+          },
+          {
+            "op": "candidate_condition",
+            "id": "p:4",
+            "spread": false
+          }
+        ]
+      },
+      "external_predicates": [
+        "pdpa_request_applies"
+      ],
+      "exception": {
+        "kind": "candidate_exception"
+      }
+    },
+    {
+      "id": "plant_no_uncertified_operation",
+      "primary": "o:35",
+      "event": "operate_plant",
+      "vars": [
+        {
+          "id": "o",
+          "sort": "person"
+        },
+        {
+          "id": "p",
+          "sort": "plant"
+        }
+      ],
+      "bindings": {
+        "o:35": {
+          "o": "o",
+          "p": "p"
+        }
+      },
+      "condition": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "osha_applies",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "op": "candidate_condition",
+            "id": "o:35",
+            "spread": false
+          }
+        ]
+      },
+      "external_predicates": [
+        "osha_applies",
+        "certificate_valid"
+      ],
+      "aliases": [
+        {
+          "candidate": "o:35",
+          "from": "installed_under_section",
+          "to": "installed_27c",
+          "reference": "section 27c"
+        }
+      ],
+      "exception": {
+        "kind": "supplement_same_existential",
+        "variable": "q",
+        "predicate": "certificate_valid"
+      },
+      "omitted_events": [
+        "cause_plant_operation",
+        "permit_plant_operation"
+      ]
+    }
+  ],
+  "metadata_policy": "Copy only reviewed scope, citation and explanatory assumption metadata from v0.14 reference rules. Candidate conditions, selected event argument bindings, and exceptions must be assembled from extraction artifacts plus explicitly declared review assumptions. Synthetic control copied separately."
+}

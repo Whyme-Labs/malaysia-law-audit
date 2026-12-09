@@ -1,0 +1,311 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "07777343d6d5a1567da46faca802100e10eb09eb",
+  "freeze_commit": "16fa7ef06b2f256a85b77f4a494ad84054f050b4",
+  "scope": "Post-freeze convenience challenge, annotations by developer. Explicit surface quantities only; one apparent corpus spelling error annotated by intended cue; no legal applicability or independent validation claim.",
+  "cases": [
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 60,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "note": "apparent within misspelling in pinned corpus; annotate intended quantity, not legal source correctness"
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 5,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 19,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "line": 21,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-004.md",
+      "blob": "3da3731743fca7ea0fa558ba8ff438bd4b3c4bfd",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "note": "age threshold is outside v0.20 grammar"
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "blob": "e43b21a68901ccbefce2bcf745561c47acf4631a",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": null,
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "note": "explicit extension retained as unresolved"
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "blob": "e43b21a68901ccbefce2bcf745561c47acf4631a",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "blob": "e43b21a68901ccbefce2bcf745561c47acf4631a",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 9,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 90,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 18,
+            "unit": "month",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 13,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 15,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "line": 19,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "line": 5,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "line": 6,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-037.md",
+      "blob": "c42e33e3a9da244c9b1b18fc1899174f84f51731",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      },
+      "note": "parallel wording to development PDPA section 33; not independent grammar generalisation"
+    }
+  ]
+}

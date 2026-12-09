@@ -1,0 +1,263 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "scope": "Visible development set; reviewed operative anchor is developer-selected context, not independent legal approval",
+  "cases": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-012a.md",
+      "blob": "d938343dc129f03c2a15bf40b625ade5aca0f137",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-012a.md",
+      "blob": "d938343dc129f03c2a15bf40b625ade5aca0f137",
+      "line": 4,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-033.md",
+      "blob": "d00d9e0627fa9678f87838517f01529619acea8b",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-038.md",
+      "blob": "51d5b69c3951abee5d457f00ff3b34d7777ddec3",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-038.md",
+      "blob": "51d5b69c3951abee5d457f00ff3b34d7777ddec3",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "employee_threshold",
+            "operator": "gte",
+            "amount": 5,
+            "unit": "employee",
+            "cue": "or more",
+            "anchor_cue": null,
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-058.md",
+      "blob": "51319dc67422f548dbc750afbcfb563b05503c47",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-058.md",
+      "blob": "51319dc67422f548dbc750afbcfb563b05503c47",
+      "line": 23,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-046.md",
+      "blob": "400deb9972fd2b9c2a9fdb0b076d3d4e35f6a0c0",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "of",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-046.md",
+      "blob": "400deb9972fd2b9c2a9fdb0b076d3d4e35f6a0c0",
+      "line": 9,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-051.md",
+      "blob": "ef493c36f781f082c622d398bdefb000dcd1ca7c",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-051.md",
+      "blob": "ef493c36f781f082c622d398bdefb000dcd1ca7c",
+      "line": 13,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-259.md",
+      "blob": "9f564c45af4dac409c92ddbe44d251c34ba282c1",
+      "line": 5,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-259.md",
+      "blob": "9f564c45af4dac409c92ddbe44d251c34ba282c1",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-259.md",
+      "blob": "9f564c45af4dac409c92ddbe44d251c34ba282c1",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    },
+    {
+      "path": "acts/2016/777-companies/s-259.md",
+      "blob": "9f564c45af4dac409c92ddbe44d251c34ba282c1",
+      "line": 13,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      }
+    }
+  ]
+}

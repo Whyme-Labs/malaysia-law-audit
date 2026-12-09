@@ -1,0 +1,105 @@
+{
+  "scope": "Finite synthetic symbolic fixtures; manually bound review-only semantics; not legal or unbounded-domain proof",
+  "counts": {
+    "scenarios": 4,
+    "worlds": 100,
+    "claim_formulas": 27,
+    "claim_comparisons": 408,
+    "evaluator_disagreements": 0,
+    "reference_disagreements": 0,
+    "mutation_formulas": 5,
+    "mutation_comparisons": 128,
+    "mutation_disagreements": 20,
+    "mutation_witnesses": 5
+  },
+  "scenarios": [
+    {
+      "scenario": "breach",
+      "worlds": 16,
+      "claims": 4,
+      "comparisons": 64,
+      "mutation_disagreements": 4
+    },
+    {
+      "scenario": "portability",
+      "worlds": 16,
+      "claims": 16,
+      "comparisons": 256,
+      "mutation_disagreements": 4
+    },
+    {
+      "scenario": "certificate",
+      "worlds": 64,
+      "claims": 1,
+      "comparisons": 64,
+      "mutation_disagreements": 12
+    },
+    {
+      "scenario": "two_plants",
+      "worlds": 4,
+      "claims": 6,
+      "comparisons": 24,
+      "mutation_disagreements": 0
+    }
+  ],
+  "witnesses": [
+    {
+      "name": "wrong_breach_0",
+      "bits": {
+        "b0": true,
+        "b1": false,
+        "b2": false,
+        "b3": true
+      },
+      "expected": false,
+      "mutant": true
+    },
+    {
+      "name": "wrong_breach_1",
+      "bits": {
+        "b0": false,
+        "b1": true,
+        "b2": true,
+        "b3": false
+      },
+      "expected": false,
+      "mutant": true
+    },
+    {
+      "name": "wrong_request_0",
+      "bits": {
+        "b0": true,
+        "b1": false,
+        "b2": false,
+        "b3": true
+      },
+      "expected": false,
+      "mutant": true
+    },
+    {
+      "name": "wrong_request_1",
+      "bits": {
+        "b0": false,
+        "b1": true,
+        "b2": true,
+        "b3": false
+      },
+      "expected": false,
+      "mutant": true
+    },
+    {
+      "name": "split_certificate",
+      "bits": {
+        "b0": false,
+        "b1": true,
+        "b2": true,
+        "b3": true,
+        "b4": false,
+        "b5": false
+      },
+      "expected": true,
+      "mutant": false
+    }
+  ],
+  "kernel_status": "not_executed_by_generator"
+}

@@ -1,0 +1,801 @@
+{
+  "version": 1,
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_through": "2026-12-09",
+  "regions": [
+    "MY"
+  ],
+  "sorts": [
+    "controller",
+    "breach",
+    "subject",
+    "request",
+    "person",
+    "plant",
+    "certificate"
+  ],
+  "scope": "Finite relational model of selected statutory abstractions. Source IDs and date scopes are inherited from the earlier manually reviewed model; MY is an abstract region, not proof of universal applicability. No automatic translation or legal advice.",
+  "sources": [
+    {
+      "id": "breach1",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "lines": [
+        2,
+        2
+      ],
+      "citation": "Act 709 s12B(1)"
+    },
+    {
+      "id": "breach2",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "lines": [
+        3,
+        3
+      ],
+      "citation": "Act 709 s12B(2)"
+    },
+    {
+      "id": "portability1",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        2,
+        2
+      ],
+      "citation": "Act 709 s43A(1)"
+    },
+    {
+      "id": "portability2",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        3,
+        3
+      ],
+      "citation": "Act 709 s43A(2)"
+    },
+    {
+      "id": "portability3",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        4,
+        4
+      ],
+      "citation": "Act 709 s43A(3)"
+    },
+    {
+      "id": "plant1",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "lines": [
+        35,
+        35
+      ],
+      "citation": "Act 514 s27D(1), inserted by A1648 s25"
+    }
+  ],
+  "predicates": [
+    {
+      "id": "pdpa_breach_applies",
+      "sorts": [
+        "controller",
+        "breach"
+      ],
+      "sources": [
+        "breach1"
+      ],
+      "assumption": "External applicability fact; exemptions and jurisdictional scope of the principal Act are not inferred."
+    },
+    {
+      "id": "reason_believe",
+      "sorts": [
+        "controller",
+        "breach"
+      ],
+      "sources": [
+        "breach1"
+      ],
+      "assumption": "Reason to believe refers to the particular controller and breach, not actual breach occurrence alone."
+    },
+    {
+      "id": "significant_harm",
+      "sorts": [
+        "breach",
+        "subject"
+      ],
+      "sources": [
+        "breach2"
+      ],
+      "assumption": "Actual or likely significant harm for the same breach and particular data subject; assessed externally."
+    },
+    {
+      "id": "pdpa_request_applies",
+      "sorts": [
+        "controller",
+        "request"
+      ],
+      "sources": [
+        "portability1"
+      ],
+      "assumption": "Applicability of the PDPA to this controller and request is external."
+    },
+    {
+      "id": "direct_request",
+      "sorts": [
+        "request",
+        "subject",
+        "controller",
+        "controller"
+      ],
+      "sources": [
+        "portability1"
+      ],
+      "assumption": "Represents a request by this data subject concerning their data, addressed to the first controller and naming the destination controller of their choice. Other representative routes not modeled."
+    },
+    {
+      "id": "written_electronic",
+      "sorts": [
+        "request"
+      ],
+      "sources": [
+        "portability1"
+      ],
+      "assumption": "Qualifying written notice by electronic means for this request."
+    },
+    {
+      "id": "feasible",
+      "sorts": [
+        "request"
+      ],
+      "sources": [
+        "portability2"
+      ],
+      "assumption": "Technical feasibility of the transfer described by this request."
+    },
+    {
+      "id": "compatible",
+      "sorts": [
+        "request"
+      ],
+      "sources": [
+        "portability2"
+      ],
+      "assumption": "Compatibility of the data format for this request."
+    },
+    {
+      "id": "received",
+      "sorts": [
+        "controller",
+        "request"
+      ],
+      "sources": [
+        "portability3"
+      ],
+      "assumption": "Receipt of this request by this controller, not another request."
+    },
+    {
+      "id": "osha_applies",
+      "sorts": [
+        "person",
+        "plant"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "External applicability to the actor and plant."
+    },
+    {
+      "id": "installed_27c",
+      "sorts": [
+        "plant"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Installation under s27C, assessed externally."
+    },
+    {
+      "id": "certificate_for",
+      "sorts": [
+        "certificate",
+        "plant"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Certificate concerns this plant."
+    },
+    {
+      "id": "certificate_valid",
+      "sorts": [
+        "certificate"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Certificate currently in force; termination, exemption and validity periods require external evidence."
+    },
+    {
+      "id": "eligible_issuer",
+      "sorts": [
+        "certificate"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Certificate issued by an officer or licensed person."
+    },
+    {
+      "id": "force_operation_control",
+      "sorts": [
+        "person",
+        "plant"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Synthetic positive control only; this is not a statutory duty."
+    }
+  ],
+  "events": [
+    {
+      "id": "notify_commissioner",
+      "sorts": [
+        "controller",
+        "breach"
+      ],
+      "sources": [
+        "breach1"
+      ],
+      "assumption": "The Commissioner is the fixed recipient encoded in the event name. The particular breach is retained; qualitative notice timing and form are not modeled."
+    },
+    {
+      "id": "notify_subject",
+      "sorts": [
+        "controller",
+        "breach",
+        "subject"
+      ],
+      "sources": [
+        "breach2"
+      ],
+      "assumption": "The same breach and particular recipient are part of event identity."
+    },
+    {
+      "id": "request_portability",
+      "sorts": [
+        "subject",
+        "controller",
+        "controller",
+        "request"
+      ],
+      "sources": [
+        "portability1",
+        "portability2"
+      ],
+      "assumption": "Arguments are subject, source controller, destination controller, request. Permission is the direct statutory route only."
+    },
+    {
+      "id": "transmit_portability",
+      "sorts": [
+        "controller",
+        "controller",
+        "subject",
+        "request"
+      ],
+      "sources": [
+        "portability1",
+        "portability2",
+        "portability3"
+      ],
+      "assumption": "Arguments are source controller, destination controller, subject, request. Prescribed time not encoded."
+    },
+    {
+      "id": "operate_plant",
+      "sorts": [
+        "person",
+        "plant"
+      ],
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Direct operation only; causing or permitting operation is not encoded."
+    }
+  ],
+  "rules": [
+    {
+      "id": "breach_commissioner",
+      "mode": "must",
+      "vars": [
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "b",
+          "sort": "breach"
+        }
+      ],
+      "event": {
+        "id": "notify_commissioner",
+        "args": [
+          "c",
+          "b"
+        ]
+      },
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "pdpa_breach_applies",
+            "args": [
+              "c",
+              "b"
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "reason_believe",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ]
+      },
+      "unless": {
+        "op": "literal",
+        "value": false
+      },
+      "sources": [
+        "breach1"
+      ],
+      "assumption": "Direct controller obligation, one instance per modeled controller and breach. No timing/form quantification.",
+      "synthetic": false,
+      "binding": "manual_review_only"
+    },
+    {
+      "id": "breach_subject",
+      "mode": "must",
+      "vars": [
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "b",
+          "sort": "breach"
+        },
+        {
+          "id": "s",
+          "sort": "subject"
+        }
+      ],
+      "event": {
+        "id": "notify_subject",
+        "args": [
+          "c",
+          "b",
+          "s"
+        ]
+      },
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "and",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "pdpa_breach_applies",
+                "args": [
+                  "c",
+                  "b"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "reason_believe",
+                "args": [
+                  "c",
+                  "b"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "significant_harm",
+            "args": [
+              "b",
+              "s"
+            ]
+          }
+        ]
+      },
+      "unless": {
+        "op": "literal",
+        "value": false
+      },
+      "sources": [
+        "breach1",
+        "breach2"
+      ],
+      "assumption": "Under subsection (1) modeled as the same trigger, not prior completed notice. No automatic legal interpretation.",
+      "synthetic": false,
+      "binding": "manual_review_only"
+    },
+    {
+      "id": "portability_request",
+      "mode": "may",
+      "vars": [
+        {
+          "id": "s",
+          "sort": "subject"
+        },
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "d",
+          "sort": "controller"
+        },
+        {
+          "id": "r",
+          "sort": "request"
+        }
+      ],
+      "event": {
+        "id": "request_portability",
+        "args": [
+          "s",
+          "c",
+          "d",
+          "r"
+        ]
+      },
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "pdpa_request_applies",
+            "args": [
+              "c",
+              "r"
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "direct_request",
+            "args": [
+              "r",
+              "s",
+              "c",
+              "d"
+            ]
+          },
+          {
+            "op": "not",
+            "arg": {
+              "op": "eq",
+              "args": [
+                "c",
+                "d"
+              ]
+            }
+          },
+          {
+            "op": "atom",
+            "pred": "written_electronic",
+            "args": [
+              "r"
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "feasible",
+            "args": [
+              "r"
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "compatible",
+            "args": [
+              "r"
+            ]
+          }
+        ]
+      },
+      "unless": {
+        "op": "literal",
+        "value": false
+      },
+      "sources": [
+        "portability1",
+        "portability2"
+      ],
+      "assumption": "Direct request route; another controller modeled as distinct c and d. Request identity represents the data and destination.",
+      "synthetic": false,
+      "binding": "manual_review_only"
+    },
+    {
+      "id": "portability_transmit",
+      "mode": "must",
+      "vars": [
+        {
+          "id": "s",
+          "sort": "subject"
+        },
+        {
+          "id": "c",
+          "sort": "controller"
+        },
+        {
+          "id": "d",
+          "sort": "controller"
+        },
+        {
+          "id": "r",
+          "sort": "request"
+        }
+      ],
+      "event": {
+        "id": "transmit_portability",
+        "args": [
+          "c",
+          "d",
+          "s",
+          "r"
+        ]
+      },
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "and",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "pdpa_request_applies",
+                "args": [
+                  "c",
+                  "r"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "direct_request",
+                "args": [
+                  "r",
+                  "s",
+                  "c",
+                  "d"
+                ]
+              },
+              {
+                "op": "not",
+                "arg": {
+                  "op": "eq",
+                  "args": [
+                    "c",
+                    "d"
+                  ]
+                }
+              },
+              {
+                "op": "atom",
+                "pred": "written_electronic",
+                "args": [
+                  "r"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "feasible",
+                "args": [
+                  "r"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "compatible",
+                "args": [
+                  "r"
+                ]
+              }
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "received",
+            "args": [
+              "c",
+              "r"
+            ]
+          }
+        ]
+      },
+      "unless": {
+        "op": "literal",
+        "value": false
+      },
+      "sources": [
+        "portability1",
+        "portability2",
+        "portability3"
+      ],
+      "assumption": "Receipt of valid same request; no time limit encoded.",
+      "synthetic": false,
+      "binding": "manual_review_only"
+    },
+    {
+      "id": "plant_no_uncertified_operation",
+      "mode": "must_not",
+      "vars": [
+        {
+          "id": "o",
+          "sort": "person"
+        },
+        {
+          "id": "p",
+          "sort": "plant"
+        }
+      ],
+      "event": {
+        "id": "operate_plant",
+        "args": [
+          "o",
+          "p"
+        ]
+      },
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "and",
+        "args": [
+          {
+            "op": "atom",
+            "pred": "osha_applies",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "op": "atom",
+            "pred": "installed_27c",
+            "args": [
+              "p"
+            ]
+          }
+        ]
+      },
+      "unless": {
+        "op": "exists",
+        "var": {
+          "id": "q",
+          "sort": "certificate"
+        },
+        "body": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "certificate_for",
+              "args": [
+                "q",
+                "p"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "certificate_valid",
+              "args": [
+                "q"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "eligible_issuer",
+              "args": [
+                "q"
+              ]
+            }
+          ]
+        }
+      },
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "Exception requires one certificate satisfying all three relations for the same plant. Validity is externally supplied. Direct operation only.",
+      "synthetic": false,
+      "binding": "manual_review_only"
+    },
+    {
+      "id": "synthetic_force_operation",
+      "mode": "must",
+      "vars": [
+        {
+          "id": "o",
+          "sort": "person"
+        },
+        {
+          "id": "p",
+          "sort": "plant"
+        }
+      ],
+      "event": {
+        "id": "operate_plant",
+        "args": [
+          "o",
+          "p"
+        ]
+      },
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "regions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "op": "atom",
+        "pred": "force_operation_control",
+        "args": [
+          "o",
+          "p"
+        ]
+      },
+      "unless": {
+        "op": "literal",
+        "value": false
+      },
+      "sources": [
+        "plant1"
+      ],
+      "assumption": "SYNTHETIC control, not statutory text or obligation.",
+      "synthetic": true,
+      "binding": "manual_review_only"
+    }
+  ]
+}

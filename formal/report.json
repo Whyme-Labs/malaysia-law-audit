@@ -1,0 +1,533 @@
+{
+  "scope": "Conditional finite model; not legal conclusions",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_through": "2026-12-09",
+  "sources_verified": null,
+  "rule_count": 10,
+  "rule_metadata": [
+    {
+      "id": "breach_commissioner",
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          2,
+          2
+        ],
+        "citation": "Act 709 s12B(1)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Applicable controller and same breach; timing and form left qualitative.",
+      "synthetic": false
+    },
+    {
+      "id": "breach_subject",
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          3,
+          3
+        ],
+        "citation": "Act 709 s12B(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Significant harm includes actual or likely harm; under subsection (1) is modeled as its trigger, not as prior completed notice.",
+      "synthetic": false
+    },
+    {
+      "id": "portability_request",
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+        "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+        "lines": [
+          2,
+          3
+        ],
+        "citation": "Act 709 s43A(1)-(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=48",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Direct data-subject route only; no conclusion about representatives or other legal routes.",
+      "synthetic": false
+    },
+    {
+      "id": "portability_transmit",
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+        "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+        "lines": [
+          2,
+          4
+        ],
+        "citation": "Act 709 s43A(1)-(3)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=48",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Received valid request under subsections (1)-(2); prescribed period is not modeled.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_no_uncertified_operation",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          35,
+          35
+        ],
+        "citation": "Act 514 s27D(1), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=37",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Direct operation of one plant installed under s27C; other actors and actions are omitted.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_regular_inspection",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          65,
+          75
+        ],
+        "citation": "Act 514 ss27E(1), 27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Interpretation: the approved special scheme replaces the ordinary regime for this same prescribed plant; no timing or fees modeled.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_special_inspection",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          71,
+          75
+        ],
+        "citation": "Act 514 s27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Conditional on an approval covering this prescribed plant; process-level actor, not attribution of personal liability.",
+      "synthetic": false
+    },
+    {
+      "id": "mutant_breach_prohibition",
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          3,
+          3
+        ],
+        "citation": "Act 709 s12B(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Synthetic opposite duty; not legislation.",
+      "synthetic": true
+    },
+    {
+      "id": "mutant_operation_duty",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          35,
+          35
+        ],
+        "citation": "Act 514 s27D(1), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=37",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Synthetic unconditional operation duty; not legislation.",
+      "synthetic": true
+    },
+    {
+      "id": "mutant_regular_without_exception",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          65,
+          75
+        ],
+        "citation": "Act 514 ss27E(1), 27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Synthetic deletion of special-scheme exception; not legislation.",
+      "synthetic": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "breach_subject_implies_commissioner",
+      "kind": "implies",
+      "rules": [
+        "breach_subject",
+        "breach_commissioner"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 8192,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": null
+    },
+    {
+      "id": "portability_transmit_implies_request_route",
+      "kind": "implies",
+      "rules": [
+        "portability_transmit",
+        "portability_request"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 8192,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": null
+    },
+    {
+      "id": "inspection_regimes_exclusive",
+      "kind": "exclusive",
+      "rules": [
+        "plant_regular_inspection",
+        "plant_special_inspection"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 8192,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": null
+    },
+    {
+      "id": "breach_not_effective_before_commencement",
+      "kind": "exclusive",
+      "rules": [
+        "breach_commissioner",
+        "breach_commissioner"
+      ],
+      "expect": "always",
+      "date": "2025-05-31",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 8192,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": null
+    },
+    {
+      "id": "inspection_not_effective_before_commencement",
+      "kind": "exclusive",
+      "rules": [
+        "plant_regular_inspection",
+        "plant_regular_inspection"
+      ],
+      "expect": "always",
+      "date": "2024-05-31",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 8192,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": null
+    },
+    {
+      "id": "synthetic_breach_contradiction",
+      "kind": "hard_conflict",
+      "rules": [
+        "breach_subject",
+        "mutant_breach_prohibition"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 1024,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": true,
+        "breach_believed": true,
+        "significant_harm": true,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      }
+    },
+    {
+      "id": "synthetic_plant_contradiction",
+      "kind": "hard_conflict",
+      "rules": [
+        "plant_no_uncertified_operation",
+        "mutant_operation_duty"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 1024,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": true,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": true,
+        "valid_certificate": false
+      },
+      "counterexample": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      }
+    },
+    {
+      "id": "synthetic_inspection_overlap",
+      "kind": "coactive",
+      "rules": [
+        "plant_special_inspection",
+        "mutant_regular_without_exception"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY",
+      "worlds": 8192,
+      "true": 1024,
+      "passed": true,
+      "witness": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": true,
+        "prescribed_plant": true,
+        "special_approved": true,
+        "installed_27c": false,
+        "valid_certificate": false
+      },
+      "counterexample": {
+        "pdpa_applicable": false,
+        "breach_believed": false,
+        "significant_harm": false,
+        "request_by_subject": false,
+        "electronic_written_notice": false,
+        "feasible": false,
+        "compatible": false,
+        "request_received": false,
+        "osha_applicable": false,
+        "prescribed_plant": false,
+        "special_approved": false,
+        "installed_27c": false,
+        "valid_certificate": false
+      }
+    }
+  ],
+  "baseline": {
+    "status": "ok",
+    "worlds": 8192,
+    "rules": {
+      "breach_commissioner": "possible",
+      "breach_subject": "possible",
+      "portability_request": "possible",
+      "portability_transmit": "possible",
+      "plant_no_uncertified_operation": "possible",
+      "plant_regular_inspection": "possible",
+      "plant_special_inspection": "possible"
+    },
+    "overlaps": []
+  },
+  "synthetic_control": {
+    "status": "ok",
+    "worlds": 8192,
+    "rules": {
+      "breach_commissioner": "possible",
+      "breach_subject": "possible",
+      "portability_request": "possible",
+      "portability_transmit": "possible",
+      "plant_no_uncertified_operation": "possible",
+      "plant_regular_inspection": "possible",
+      "plant_special_inspection": "possible",
+      "mutant_breach_prohibition": "possible",
+      "mutant_operation_duty": "possible",
+      "mutant_regular_without_exception": "possible"
+    },
+    "overlaps": [
+      {
+        "rules": [
+          "breach_subject",
+          "mutant_breach_prohibition"
+        ],
+        "kind": "hard_conflict",
+        "status": "possible",
+        "count": 1024,
+        "witness": {
+          "pdpa_applicable": true,
+          "breach_believed": true,
+          "significant_harm": true,
+          "request_by_subject": false,
+          "electronic_written_notice": false,
+          "feasible": false,
+          "compatible": false,
+          "request_received": false,
+          "osha_applicable": false,
+          "prescribed_plant": false,
+          "special_approved": false,
+          "installed_27c": false,
+          "valid_certificate": false
+        }
+      },
+      {
+        "rules": [
+          "plant_no_uncertified_operation",
+          "mutant_operation_duty"
+        ],
+        "kind": "hard_conflict",
+        "status": "possible",
+        "count": 1024,
+        "witness": {
+          "pdpa_applicable": false,
+          "breach_believed": false,
+          "significant_harm": false,
+          "request_by_subject": false,
+          "electronic_written_notice": false,
+          "feasible": false,
+          "compatible": false,
+          "request_received": false,
+          "osha_applicable": true,
+          "prescribed_plant": false,
+          "special_approved": false,
+          "installed_27c": true,
+          "valid_certificate": false
+        }
+      }
+    ]
+  }
+}

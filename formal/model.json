@@ -1,0 +1,485 @@
+{
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "jurisdictions": [
+    "MY"
+  ],
+  "atoms": [
+    "pdpa_applicable",
+    "breach_believed",
+    "significant_harm",
+    "request_by_subject",
+    "electronic_written_notice",
+    "feasible",
+    "compatible",
+    "request_received",
+    "osha_applicable",
+    "prescribed_plant",
+    "special_approved",
+    "installed_27c",
+    "valid_certificate"
+  ],
+  "constraints": [],
+  "rules": [
+    {
+      "id": "breach_commissioner",
+      "mode": "must",
+      "event": [
+        "controller",
+        "notify",
+        "commissioner"
+      ],
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "pdpa_applicable",
+          "breach_believed"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          2,
+          2
+        ],
+        "citation": "Act 709 s12B(1)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Applicable controller and same breach; timing and form left qualitative.",
+      "synthetic": false
+    },
+    {
+      "id": "breach_subject",
+      "mode": "must",
+      "event": [
+        "controller",
+        "notify",
+        "subject"
+      ],
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "pdpa_applicable",
+          "breach_believed",
+          "significant_harm"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          3,
+          3
+        ],
+        "citation": "Act 709 s12B(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Significant harm includes actual or likely harm; under subsection (1) is modeled as its trigger, not as prior completed notice.",
+      "synthetic": false
+    },
+    {
+      "id": "portability_request",
+      "mode": "may",
+      "event": [
+        "subject",
+        "request_portability",
+        "controller"
+      ],
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "pdpa_applicable",
+          "request_by_subject",
+          "electronic_written_notice",
+          "feasible",
+          "compatible"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+        "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+        "lines": [
+          2,
+          3
+        ],
+        "citation": "Act 709 s43A(1)-(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=48",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Direct data-subject route only; no conclusion about representatives or other legal routes.",
+      "synthetic": false
+    },
+    {
+      "id": "portability_transmit",
+      "mode": "must",
+      "event": [
+        "controller",
+        "transmit_portability",
+        "chosen_controller"
+      ],
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "pdpa_applicable",
+          "request_by_subject",
+          "electronic_written_notice",
+          "feasible",
+          "compatible",
+          "request_received"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+        "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+        "lines": [
+          2,
+          4
+        ],
+        "citation": "Act 709 s43A(1)-(3)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=48",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Received valid request under subsections (1)-(2); prescribed period is not modeled.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_no_uncertified_operation",
+      "mode": "must_not",
+      "event": [
+        "operator",
+        "operate",
+        "plant"
+      ],
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "osha_applicable",
+          "installed_27c"
+        ]
+      },
+      "unless": "valid_certificate",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          35,
+          35
+        ],
+        "citation": "Act 514 s27D(1), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=37",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Direct operation of one plant installed under s27C; other actors and actions are omitted.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_regular_inspection",
+      "mode": "must",
+      "event": [
+        "inspection_process",
+        "inspect_regular",
+        "plant"
+      ],
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "osha_applicable",
+          "prescribed_plant"
+        ]
+      },
+      "unless": "special_approved",
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          65,
+          75
+        ],
+        "citation": "Act 514 ss27E(1), 27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Interpretation: the approved special scheme replaces the ordinary regime for this same prescribed plant; no timing or fees modeled.",
+      "synthetic": false
+    },
+    {
+      "id": "plant_special_inspection",
+      "mode": "must",
+      "event": [
+        "inspection_process",
+        "inspect_special",
+        "plant"
+      ],
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "osha_applicable",
+          "prescribed_plant",
+          "special_approved"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          71,
+          75
+        ],
+        "citation": "Act 514 s27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Conditional on an approval covering this prescribed plant; process-level actor, not attribution of personal liability.",
+      "synthetic": false
+    },
+    {
+      "id": "mutant_breach_prohibition",
+      "mode": "must_not",
+      "event": [
+        "controller",
+        "notify",
+        "subject"
+      ],
+      "scope": {
+        "from": "2025-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "pdpa_applicable",
+          "breach_believed",
+          "significant_harm"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+        "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+        "lines": [
+          3,
+          3
+        ],
+        "citation": "Act 709 s12B(2)",
+        "url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=23",
+        "commencement_url": "https://pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf#page=102"
+      },
+      "assumption": "Synthetic opposite duty; not legislation.",
+      "synthetic": true
+    },
+    {
+      "id": "mutant_operation_duty",
+      "mode": "must",
+      "event": [
+        "operator",
+        "operate",
+        "plant"
+      ],
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "osha_applicable",
+          "installed_27c"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          35,
+          35
+        ],
+        "citation": "Act 514 s27D(1), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=37",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Synthetic unconditional operation duty; not legislation.",
+      "synthetic": true
+    },
+    {
+      "id": "mutant_regular_without_exception",
+      "mode": "must",
+      "event": [
+        "inspection_process",
+        "inspect_regular",
+        "plant"
+      ],
+      "scope": {
+        "from": "2024-06-01",
+        "until": null,
+        "jurisdictions": [
+          "MY"
+        ]
+      },
+      "when": {
+        "all": [
+          "osha_applicable",
+          "prescribed_plant"
+        ]
+      },
+      "unless": false,
+      "source": {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "lines": [
+          65,
+          75
+        ],
+        "citation": "Act 514 ss27E(1), 27F(1)-(3), inserted by A1648 s25",
+        "url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=39",
+        "commencement_url": "https://dosh.gov.my/wp-content/uploads/2025/03/Act-514-Reprint-Version-1.6.2024_English.pdf#page=2"
+      },
+      "assumption": "Synthetic deletion of special-scheme exception; not legislation.",
+      "synthetic": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "breach_subject_implies_commissioner",
+      "kind": "implies",
+      "rules": [
+        "breach_subject",
+        "breach_commissioner"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "portability_transmit_implies_request_route",
+      "kind": "implies",
+      "rules": [
+        "portability_transmit",
+        "portability_request"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "inspection_regimes_exclusive",
+      "kind": "exclusive",
+      "rules": [
+        "plant_regular_inspection",
+        "plant_special_inspection"
+      ],
+      "expect": "always",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "breach_not_effective_before_commencement",
+      "kind": "exclusive",
+      "rules": [
+        "breach_commissioner",
+        "breach_commissioner"
+      ],
+      "expect": "always",
+      "date": "2025-05-31",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "inspection_not_effective_before_commencement",
+      "kind": "exclusive",
+      "rules": [
+        "plant_regular_inspection",
+        "plant_regular_inspection"
+      ],
+      "expect": "always",
+      "date": "2024-05-31",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "synthetic_breach_contradiction",
+      "kind": "hard_conflict",
+      "rules": [
+        "breach_subject",
+        "mutant_breach_prohibition"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "synthetic_plant_contradiction",
+      "kind": "hard_conflict",
+      "rules": [
+        "plant_no_uncertified_operation",
+        "mutant_operation_duty"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    },
+    {
+      "id": "synthetic_inspection_overlap",
+      "kind": "coactive",
+      "rules": [
+        "plant_special_inspection",
+        "mutant_regular_without_exception"
+      ],
+      "expect": "witness",
+      "date": "2026-12-09",
+      "jurisdiction": "MY"
+    }
+  ],
+  "reviewed_through": "2026-12-09"
+}

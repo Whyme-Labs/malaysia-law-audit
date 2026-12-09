@@ -1,0 +1,208 @@
+{
+  "scope": "Finite closed synthetic partial-fact and override experiments; no legal or Lean-kernel validation",
+  "tests": [
+    "all ternary two-certificate fact states",
+    "legacy partial-fact classification agreement",
+    "certificate minimum 2 to force prohibition, 3 to exclude",
+    "all ternary four-rule override states",
+    "four negative-control mutation families exposed by reference oracle",
+    "effective blocker chain: suppressed B cannot suppress C",
+    "permission overlap not hard conflict",
+    "pre-commencement override inactive",
+    "exclusive end date",
+    "territorial override isolated",
+    "override never crosses event identity",
+    "synthetic rules excluded by default",
+    "unknown cap defers rather than assumes false",
+    "absent fact equivalent to explicit unknown",
+    "possible rules need not be jointly possible",
+    "cycle rejected",
+    "legal approval assertion rejected",
+    "duplicate override rejected",
+    "unpinned override rejected",
+    "same-mode override rejected",
+    "ambiguous hidden event binding rejected",
+    "out-of-range cap rejected",
+    "all 3-variable Boolean functions independently minimize both values"
+  ],
+  "totals": {
+    "certificate_partial_states": 729,
+    "certificate_completion_checks": 4096,
+    "legacy_status_checks": 729,
+    "minimum_cardinality_checks": 2618,
+    "cube_completions_checked": 5567,
+    "override_partial_states": 81,
+    "override_completion_checks": 256,
+    "override_rule_checks": 972,
+    "override_conflict_checks": 648,
+    "all_boolean_functions": 256,
+    "boolean_minimum_checks": 512,
+    "mutation_disagreements": {
+      "missing_override": 64,
+      "raw_blocker": 32,
+      "unknown_false": 315,
+      "permission_as_obligation": 80
+    }
+  },
+  "examples": {
+    "all_certificate_facts_unknown": {
+      "status": "possible",
+      "worlds": 64,
+      "true_count": 49,
+      "force_true": {
+        "facts": [
+          {
+            "key": "[\"certificate_for\",\"Q1\",\"P1\"]",
+            "value": false
+          },
+          {
+            "key": "[\"certificate_for\",\"Q2\",\"P1\"]",
+            "value": false
+          }
+        ],
+        "cardinality": 2,
+        "completions": 16,
+        "minimum": "global_within_fixed_unknown_set"
+      },
+      "force_false": {
+        "facts": [
+          {
+            "key": "[\"certificate_for\",\"Q1\",\"P1\"]",
+            "value": true
+          },
+          {
+            "key": "[\"certificate_valid\",\"Q1\"]",
+            "value": true
+          },
+          {
+            "key": "[\"eligible_issuer\",\"Q1\"]",
+            "value": true
+          }
+        ],
+        "cardinality": 3,
+        "completions": 8,
+        "minimum": "global_within_fixed_unknown_set"
+      }
+    },
+    "unknown_override_chain": [
+      {
+        "rules": [
+          "a_stop",
+          "b_order"
+        ],
+        "kind": "hard_conflict",
+        "effective": {
+          "status": "none",
+          "worlds": 16,
+          "true_count": 0,
+          "force_true": null,
+          "force_false": {
+            "facts": [],
+            "cardinality": 0,
+            "completions": 16,
+            "minimum": "global_within_fixed_unknown_set"
+          }
+        }
+      },
+      {
+        "rules": [
+          "a_stop",
+          "d_permission"
+        ],
+        "kind": "permission_overlap",
+        "effective": {
+          "status": "possible",
+          "worlds": 16,
+          "true_count": 4,
+          "force_true": {
+            "facts": [
+              {
+                "key": "[\"test_a_stop\",\"O1\",\"P1\"]",
+                "value": true
+              },
+              {
+                "key": "[\"test_d_permission\",\"O1\",\"P1\"]",
+                "value": true
+              }
+            ],
+            "cardinality": 2,
+            "completions": 4,
+            "minimum": "global_within_fixed_unknown_set"
+          },
+          "force_false": {
+            "facts": [
+              {
+                "key": "[\"test_a_stop\",\"O1\",\"P1\"]",
+                "value": false
+              }
+            ],
+            "cardinality": 1,
+            "completions": 8,
+            "minimum": "global_within_fixed_unknown_set"
+          }
+        }
+      },
+      {
+        "rules": [
+          "b_order",
+          "c_ban"
+        ],
+        "kind": "hard_conflict",
+        "effective": {
+          "status": "none",
+          "worlds": 16,
+          "true_count": 0,
+          "force_true": null,
+          "force_false": {
+            "facts": [],
+            "cardinality": 0,
+            "completions": 16,
+            "minimum": "global_within_fixed_unknown_set"
+          }
+        }
+      },
+      {
+        "rules": [
+          "c_ban",
+          "d_permission"
+        ],
+        "kind": "permission_overlap",
+        "effective": {
+          "status": "possible",
+          "worlds": 16,
+          "true_count": 3,
+          "force_true": {
+            "facts": [
+              {
+                "key": "[\"test_a_stop\",\"O1\",\"P1\"]",
+                "value": true
+              },
+              {
+                "key": "[\"test_c_ban\",\"O1\",\"P1\"]",
+                "value": true
+              },
+              {
+                "key": "[\"test_d_permission\",\"O1\",\"P1\"]",
+                "value": true
+              }
+            ],
+            "cardinality": 3,
+            "completions": 2,
+            "minimum": "global_within_fixed_unknown_set"
+          },
+          "force_false": {
+            "facts": [
+              {
+                "key": "[\"test_c_ban\",\"O1\",\"P1\"]",
+                "value": false
+              }
+            ],
+            "cardinality": 1,
+            "completions": 8,
+            "minimum": "global_within_fixed_unknown_set"
+          }
+        }
+      }
+    ]
+  }
+}

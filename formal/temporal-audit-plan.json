@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "status": "developer_authored_review_only",
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "simulation_date": "2026-12-09",
+  "day_policy": "integer_elapsed_days_inclusive_upper_bound_not_legal_calendar",
+  "sources": [
+    {
+      "id": "ira_right",
+      "path": "acts/1967/177-industrial-relations/s-020.md",
+      "line": 3,
+      "blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1",
+      "citation": "Act 177 s20(1)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "ira_limit",
+      "path": "acts/1967/177-industrial-relations/s-020.md",
+      "line": 5,
+      "blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1",
+      "citation": "Act 177 s20(1A)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "ira_notice",
+      "path": "acts/1967/177-industrial-relations/s-020.md",
+      "line": 7,
+      "blob": "f727f56e289f7bfc229dac1e03c03ab90c815bf1",
+      "citation": "Act 177 s20(1A) proviso",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "mra_pending",
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 5,
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "citation": "Act 753 s8(2)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "mra_special",
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 21,
+      "blob": "aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+      "citation": "Act 753 s8(6)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "pdpa_base",
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 2,
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "citation": "Act 709 s31(1)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "pdpa_trigger",
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 3,
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "citation": "Act 709 s31(2)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "pdpa_notice",
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 4,
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "citation": "Act 709 s31(2)(a)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "pdpa_partial",
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 5,
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "citation": "Act 709 s31(2)(b)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "pdpa_extend",
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 6,
+      "blob": "c935918770d701ca4e88ac6f0abbaae4a5cf572a",
+      "citation": "Act 709 s31(3)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "osha_count",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "line": 7,
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "citation": "Act A1648 s29 inserting Act 514 s29A(1)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "osha_deeming",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "line": 11,
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "citation": "Act A1648 s29 inserting Act 514 s29A(3)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "company_return",
+      "path": "acts/2016/777-companies/s-068.md",
+      "line": 3,
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "citation": "Act 777 s68(1)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "company_exception",
+      "path": "acts/2016/777-companies/s-068.md",
+      "line": 5,
+      "blob": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e",
+      "citation": "Act 777 s68(2)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "llp_annual",
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 9,
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "citation": "Act 743 s68(2)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "llp_first",
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 11,
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "citation": "Act 743 s68(3)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    },
+    {
+      "id": "llp_extension",
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 13,
+      "blob": "f0e32faa3e4fae41f002c08a5a25c1f148eedcd6",
+      "citation": "Act 743 s68(4)",
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain"
+    }
+  ],
+  "quantities": [
+    {
+      "id": "ira_limit",
+      "amount": 60,
+      "unit": "day",
+      "anchor_cue": "of",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 125,
+        "end": 145
+      },
+      "spans": {
+        "cue": {
+          "start": 125,
+          "end": 131
+        },
+        "number": {
+          "start": 132,
+          "end": 137
+        },
+        "unit": {
+          "start": 138,
+          "end": 142
+        },
+        "anchor": {
+          "start": 143,
+          "end": 145
+        }
+      }
+    },
+    {
+      "id": "ira_notice",
+      "amount": 60,
+      "unit": "day",
+      "anchor_cue": "from",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 133,
+        "end": 163
+      },
+      "spans": {
+        "cue": {
+          "start": 133,
+          "end": 147
+        },
+        "number": {
+          "start": 148,
+          "end": 153
+        },
+        "unit": {
+          "start": 154,
+          "end": 158
+        },
+        "anchor": {
+          "start": 159,
+          "end": 163
+        }
+      }
+    },
+    {
+      "id": "mra_special",
+      "amount": 30,
+      "unit": "day",
+      "anchor_cue": "after",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 338,
+        "end": 362
+      },
+      "spans": {
+        "cue": {
+          "start": 338,
+          "end": 344
+        },
+        "number": {
+          "start": 345,
+          "end": 351
+        },
+        "unit": {
+          "start": 352,
+          "end": 356
+        },
+        "anchor": {
+          "start": 357,
+          "end": 362
+        }
+      }
+    },
+    {
+      "id": "pdpa_base",
+      "amount": 21,
+      "unit": "day",
+      "anchor_cue": "from",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 125,
+        "end": 160
+      },
+      "spans": {
+        "cue": {
+          "start": 125,
+          "end": 139
+        },
+        "number": {
+          "start": 140,
+          "end": 150
+        },
+        "unit": {
+          "start": 151,
+          "end": 155
+        },
+        "anchor": {
+          "start": 156,
+          "end": 160
+        }
+      }
+    },
+    {
+      "id": "pdpa_extend",
+      "amount": 14,
+      "unit": "day",
+      "anchor_cue": "after",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 107,
+        "end": 141
+      },
+      "spans": {
+        "cue": {
+          "start": 107,
+          "end": 121
+        },
+        "number": {
+          "start": 122,
+          "end": 130
+        },
+        "unit": {
+          "start": 131,
+          "end": 135
+        },
+        "anchor": {
+          "start": 136,
+          "end": 141
+        }
+      }
+    },
+    {
+      "id": "osha_count",
+      "amount": 5,
+      "unit": "employee",
+      "anchor_cue": null,
+      "operator": "gte",
+      "span": {
+        "start": 258,
+        "end": 280
+      },
+      "spans": {
+        "number": {
+          "start": 258,
+          "end": 262
+        },
+        "cue": {
+          "start": 263,
+          "end": 270
+        },
+        "unit": {
+          "start": 271,
+          "end": 280
+        }
+      }
+    },
+    {
+      "id": "company_return",
+      "amount": 30,
+      "unit": "day",
+      "anchor_cue": "from",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 89,
+        "end": 120
+      },
+      "spans": {
+        "cue": {
+          "start": 89,
+          "end": 103
+        },
+        "number": {
+          "start": 104,
+          "end": 110
+        },
+        "unit": {
+          "start": 111,
+          "end": 115
+        },
+        "anchor": {
+          "start": 116,
+          "end": 120
+        }
+      }
+    },
+    {
+      "id": "llp_annual",
+      "amount": 90,
+      "unit": "day",
+      "anchor_cue": "from",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 75,
+        "end": 98
+      },
+      "spans": {
+        "cue": {
+          "start": 75,
+          "end": 81
+        },
+        "number": {
+          "start": 82,
+          "end": 88
+        },
+        "unit": {
+          "start": 89,
+          "end": 93
+        },
+        "anchor": {
+          "start": 94,
+          "end": 98
+        }
+      }
+    },
+    {
+      "id": "llp_first",
+      "amount": 18,
+      "unit": "month",
+      "anchor_cue": "from",
+      "operator": "upper_bound_surface",
+      "span": {
+        "start": 68,
+        "end": 103
+      },
+      "spans": {
+        "cue": {
+          "start": 68,
+          "end": 82
+        },
+        "number": {
+          "start": 83,
+          "end": 91
+        },
+        "unit": {
+          "start": 92,
+          "end": 98
+        },
+        "anchor": {
+          "start": 99,
+          "end": 103
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "special_override",
+      "source": "mra_special",
+      "target": "ira_limit",
+      "reference": "subsection 20(1A) of the Industrial Relations Act 1967",
+      "span": {
+        "start": 76,
+        "end": 130
+      },
+      "rationale": "Express limitation override hypothesis for timely special route only."
+    },
+    {
+      "id": "pending_restriction",
+      "source": "mra_pending",
+      "target": "ira_right",
+      "reference": "section 20 of the Industrial Relations Act 1967",
+      "span": {
+        "start": 141,
+        "end": 188
+      },
+      "rationale": "Same claimant/representation, filing restriction distinct from entertainment."
+    },
+    {
+      "id": "access_extension",
+      "source": "pdpa_extend",
+      "target": "pdpa_base",
+      "reference": "subsection (1)",
+      "span": {
+        "start": 185,
+        "end": 199
+      },
+      "rationale": "Further period measured from expiration of ordinary period."
+    },
+    {
+      "id": "deemed_compliance",
+      "source": "osha_deeming",
+      "target": "osha_count",
+      "reference": "subsection (1)",
+      "span": {
+        "start": 20,
+        "end": 34
+      },
+      "rationale": "Deeming is satisfaction alternative."
+    }
+  ],
+  "module_blobs": {
+    "quantitative_cues.mjs": "07777343d6d5a1567da46faca802100e10eb09eb",
+    "relational_ir.mjs": "d3ad8272bb76f6dce773a514c901fc85f10e2944",
+    "partial_precedence.mjs": "ff307b521d1e7a1b600d12a2b98541d54c5c3943"
+  },
+  "assumptions": [
+    "Selected provisions only; supplied applicability and common claimant/representation identities are hypotheses, not commencement or legal review.",
+    "Day zero is dismissal or notice expiry for Act 177. Relative integer day arithmetic and inclusive upper bounds are experiment assumptions, not legal calendar counting.",
+    "Distinct filing and entertainment actions are linked only by an explicit review bridge. Special timely filing removes the modeled ordinary bar under the notwithstanding hypothesis, but does not establish full admissibility.",
+    "PDPA extension route requires assumed inability, timely notice and partial compliance; reached flags indicate a due threshold, not noncompliance.",
+    "OSHA deemed compliance satisfies a duty rather than repealing it. Company/LLP filings are different actions; first-declaration month arithmetic and discretionary extensions are deferred."
+  ]
+}

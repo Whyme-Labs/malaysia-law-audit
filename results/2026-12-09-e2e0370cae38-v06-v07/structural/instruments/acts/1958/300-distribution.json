@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1958/300-distribution",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 10,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 8
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1977/185-statutory-and-local-authorities-superannuation-fund",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 25,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

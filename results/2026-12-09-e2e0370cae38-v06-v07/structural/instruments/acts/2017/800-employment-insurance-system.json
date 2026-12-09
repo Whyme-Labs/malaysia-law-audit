@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2017/800-employment-insurance-system",
+  "snapshot_date": "2022-09-01",
+  "coverage": "provision_files",
+  "provision_files": 90,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 35,
+    "external_or_uncertain": 6
+  },
+  "candidates": [],
+  "deferred_context": []
+}

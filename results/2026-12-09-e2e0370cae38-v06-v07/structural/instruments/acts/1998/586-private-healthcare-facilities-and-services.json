@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1998/586-private-healthcare-facilities-and-services",
+  "snapshot_date": "2015-12-01",
+  "coverage": "provision_files",
+  "provision_files": 122,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 75,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

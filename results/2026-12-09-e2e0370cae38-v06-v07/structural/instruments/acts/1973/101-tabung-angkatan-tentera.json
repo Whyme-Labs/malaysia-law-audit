@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1973/101-tabung-angkatan-tentera",
+  "snapshot_date": "2022-11-01",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 29,
+    "external_or_uncertain": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

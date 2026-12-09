@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1953/495-betting",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 26,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 3,
+    "resolved": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

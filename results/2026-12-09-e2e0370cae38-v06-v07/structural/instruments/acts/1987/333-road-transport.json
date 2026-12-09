@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1987/333-road-transport",
+  "snapshot_date": "2023-10-15",
+  "coverage": "provision_files",
+  "provision_files": 177,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 151,
+    "external_or_uncertain": 12
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1967/388-interpretation-acts-1948-and-1967",
+  "snapshot_date": "2010-03-15",
+  "coverage": "provision_files",
+  "provision_files": 134,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 19,
+    "external_or_uncertain": 8
+  },
+  "candidates": [],
+  "deferred_context": []
+}

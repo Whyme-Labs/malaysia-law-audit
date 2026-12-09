@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1967/344-police",
+  "snapshot_date": "2016-01-18",
+  "coverage": "provision_files",
+  "provision_files": 104,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 28
+  },
+  "candidates": [],
+  "deferred_context": []
+}

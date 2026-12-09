@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1981/243-bintulu-port-authority",
+  "snapshot_date": "1995-11-10",
+  "coverage": "provision_files",
+  "provision_files": 110,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 24,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

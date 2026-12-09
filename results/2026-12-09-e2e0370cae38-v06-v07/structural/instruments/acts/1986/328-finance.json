@@ -1,0 +1,63 @@
+{
+  "instrument": "acts/1986/328-finance",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 34,
+    "external_or_uncertain": 27,
+    "missing_from_snapshot": 3,
+    "embedded_context_unresolved": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/328-finance/s-013.md",
+      "line": 11,
+      "source_sha256": "edbacc316c89f9a588c068790e0f3722bec030043a5803d62e08b78b4d55ddd5",
+      "target": "107",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/328-finance/s-028.md",
+      "line": 3,
+      "source_sha256": "b71094149ec022805840c83d16b0ee5f91f75031679b127f3b5d25bd3f67ba74",
+      "target": "4A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1986/328-finance/s-028.md",
+      "line": 3,
+      "source_sha256": "b71094149ec022805840c83d16b0ee5f91f75031679b127f3b5d25bd3f67ba74",
+      "target": "4A",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": [
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1986/328-finance/s-025.md",
+      "line": 7,
+      "source_sha256": "8a4985d2ed0088d749cac191f83338e25fcc129c7bdbce2c85204ca46a8a7c86",
+      "target": "4"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1986/328-finance/s-045.md",
+      "line": 13,
+      "source_sha256": "05de0fe8849580e4e0cef1e1fd325bc47078d3aa24b40ec2a170e3fa168efd90",
+      "target": "13"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "instrument": "acts/1988/364-finance",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 26,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 7,
+    "missing_from_snapshot": 2,
+    "embedded_context_unresolved": 2,
+    "resolved": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1988/364-finance/s-005.md",
+      "line": 3,
+      "source_sha256": "72b584b2d1870ae69c0dd7023c25b29bb58a281e2516f8cd6793834f9b1b0f6d",
+      "target": "38",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1988/364-finance/s-005.md",
+      "line": 3,
+      "source_sha256": "72b584b2d1870ae69c0dd7023c25b29bb58a281e2516f8cd6793834f9b1b0f6d",
+      "target": "38A",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": [
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1988/364-finance/s-012.md",
+      "line": 7,
+      "source_sha256": "b004ecd62cf1227a1abbe44dc037d01219c31accfece0d93f1080e1052584bcc",
+      "target": "43"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1988/364-finance/s-012.md",
+      "line": 7,
+      "source_sha256": "b004ecd62cf1227a1abbe44dc037d01219c31accfece0d93f1080e1052584bcc",
+      "target": "44"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2026/876-anti-bully",
+  "snapshot_date": "2026-06-16",
+  "coverage": "provision_files",
+  "provision_files": 54,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 7,
+    "external_or_uncertain": 6
+  },
+  "candidates": [],
+  "deferred_context": []
+}

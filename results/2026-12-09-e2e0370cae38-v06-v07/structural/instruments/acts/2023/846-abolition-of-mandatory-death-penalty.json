@@ -1,0 +1,70 @@
+{
+  "instrument": "acts/2023/846-abolition-of-mandatory-death-penalty",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 65,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 6,
+    "external_or_uncertain": 69,
+    "resolved": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-003.md",
+      "line": 3,
+      "source_sha256": "6fd002954914ecba6d415191f254df7634589ad209ba6459f9031f74c8098166",
+      "target": "115",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-039.md",
+      "line": 3,
+      "source_sha256": "3b999d7b18b16616e6d3cbd868ee9888ed62a69e9884560dd39b49192ee1154e",
+      "target": "121",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-039.md",
+      "line": 3,
+      "source_sha256": "3b999d7b18b16616e6d3cbd868ee9888ed62a69e9884560dd39b49192ee1154e",
+      "target": "121A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-039.md",
+      "line": 3,
+      "source_sha256": "3b999d7b18b16616e6d3cbd868ee9888ed62a69e9884560dd39b49192ee1154e",
+      "target": "302",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-039.md",
+      "line": 3,
+      "source_sha256": "3b999d7b18b16616e6d3cbd868ee9888ed62a69e9884560dd39b49192ee1154e",
+      "target": "364",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2023/846-abolition-of-mandatory-death-penalty/s-054.md",
+      "line": 3,
+      "source_sha256": "2bb4b5d22bf72882a229c7a431babce104aee8f19f90727b8fc5ee8587d0cc85",
+      "target": "39B",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

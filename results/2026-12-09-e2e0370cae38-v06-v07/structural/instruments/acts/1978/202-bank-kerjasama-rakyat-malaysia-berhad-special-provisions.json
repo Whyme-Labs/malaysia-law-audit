@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1978/202-bank-kerjasama-rakyat-malaysia-berhad-special-provisions",
+  "snapshot_date": "2014-05-02",
+  "coverage": "provision_files",
+  "provision_files": 31,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

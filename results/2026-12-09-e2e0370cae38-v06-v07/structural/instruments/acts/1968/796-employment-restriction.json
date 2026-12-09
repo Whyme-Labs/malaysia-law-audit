@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1968/796-employment-restriction",
+  "snapshot_date": "2017-11-15",
+  "coverage": "provision_files",
+  "provision_files": 20,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

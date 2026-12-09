@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/149-pesticides",
+  "snapshot_date": "2023-03-15",
+  "coverage": "provision_files",
+  "provision_files": 73,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 28,
+    "external_or_uncertain": 7
+  },
+  "candidates": [],
+  "deferred_context": []
+}

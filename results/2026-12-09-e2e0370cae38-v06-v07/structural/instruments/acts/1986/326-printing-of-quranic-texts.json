@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1986/326-printing-of-quranic-texts",
+  "snapshot_date": "2023-09-01",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

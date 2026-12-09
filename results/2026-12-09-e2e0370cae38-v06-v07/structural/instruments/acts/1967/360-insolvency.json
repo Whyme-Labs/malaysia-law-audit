@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1967/360-insolvency",
+  "snapshot_date": "2023-10-06",
+  "coverage": "provision_files",
+  "provision_files": 162,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 33,
+    "external_or_uncertain": 22
+  },
+  "candidates": [],
+  "deferred_context": []
+}

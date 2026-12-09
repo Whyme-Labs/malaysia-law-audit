@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1992/483-international-fund-for-agricultural-development",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 9,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

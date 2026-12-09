@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1969/2-ministerial-functions",
+  "snapshot_date": "1969-02-27",
+  "coverage": "provision_files",
+  "provision_files": 5,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/147-veterinary-surgeons",
+  "snapshot_date": "2018-04-01",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 14,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

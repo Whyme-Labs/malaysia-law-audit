@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2022/835-factories-and-machinery-repeal",
+  "snapshot_date": "2024-06-01",
+  "coverage": "provision_files",
+  "provision_files": 6,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

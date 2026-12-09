@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2009/692-national-kenaf-and-tobacco-board",
+  "snapshot_date": "2018-10-01",
+  "coverage": "provision_files",
+  "provision_files": 106,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 32
+  },
+  "candidates": [],
+  "deferred_context": []
+}

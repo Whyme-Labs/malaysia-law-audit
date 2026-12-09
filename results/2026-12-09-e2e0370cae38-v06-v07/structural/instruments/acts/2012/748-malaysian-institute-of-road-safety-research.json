@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2012/748-malaysian-institute-of-road-safety-research",
+  "snapshot_date": "2012-07-15",
+  "coverage": "provision_files",
+  "provision_files": 60,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 13
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2011/732-national-wages-consultative-council",
+  "snapshot_date": "2015-08-01",
+  "coverage": "provision_files",
+  "provision_files": 61,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 8,
+    "resolved": 17
+  },
+  "candidates": [],
+  "deferred_context": []
+}

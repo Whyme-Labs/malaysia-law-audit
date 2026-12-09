@@ -1,0 +1,43 @@
+{
+  "instrument": "acts/1961/365-kidnapping",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 16,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 3,
+    "resolved": 8,
+    "external_or_uncertain": 5
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1961/365-kidnapping/s-002.md",
+      "line": 11,
+      "source_sha256": "88353ae0ac6616dc320264b55182021a1d9125a1547741687c44df33c0f00eca",
+      "target": "339",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1961/365-kidnapping/s-002.md",
+      "line": 11,
+      "source_sha256": "88353ae0ac6616dc320264b55182021a1d9125a1547741687c44df33c0f00eca",
+      "target": "340",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1961/365-kidnapping/s-002.md",
+      "line": 11,
+      "source_sha256": "88353ae0ac6616dc320264b55182021a1d9125a1547741687c44df33c0f00eca",
+      "target": "362",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

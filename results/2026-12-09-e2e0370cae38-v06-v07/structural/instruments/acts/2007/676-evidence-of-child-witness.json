@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2007/676-evidence-of-child-witness",
+  "snapshot_date": "2025-03-03",
+  "coverage": "provision_files",
+  "provision_files": 23,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

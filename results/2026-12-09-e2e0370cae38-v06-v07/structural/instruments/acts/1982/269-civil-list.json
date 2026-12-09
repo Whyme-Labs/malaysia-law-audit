@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1982/269-civil-list",
+  "snapshot_date": "2001-11-01",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

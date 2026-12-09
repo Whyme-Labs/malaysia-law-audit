@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/708-strategic-trade",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 60,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

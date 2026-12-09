@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1967/139-factories-and-machinery",
+  "snapshot_date": "2007-01-01",
+  "coverage": "provision_files",
+  "provision_files": 70,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 25,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

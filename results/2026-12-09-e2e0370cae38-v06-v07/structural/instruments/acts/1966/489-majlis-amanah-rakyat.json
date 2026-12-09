@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1966/489-majlis-amanah-rakyat",
+  "snapshot_date": "2021-02-15",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 19,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

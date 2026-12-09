@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1998/587-pengurusan-danaharta-nasional-berhad",
+  "snapshot_date": "1998-09-01",
+  "coverage": "provision_files",
+  "provision_files": 80,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 74,
+    "external_or_uncertain": 9
+  },
+  "candidates": [],
+  "deferred_context": []
+}

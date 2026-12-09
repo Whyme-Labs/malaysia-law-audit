@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1952/257-adoption",
+  "snapshot_date": "2001-05-02",
+  "coverage": "provision_files",
+  "provision_files": 32,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

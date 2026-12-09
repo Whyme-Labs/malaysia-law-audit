@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/1975/154-destruction-of-disease-bearing-insects",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 30,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3,
+    "external_or_uncertain": 1,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1975/154-destruction-of-disease-bearing-insects/s-010-a.md",
+      "line": 9,
+      "source_sha256": "21cdbe64b65f4818dc230275ead2d025c1fe395408f053641a57c5585daf406d",
+      "target": "112",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

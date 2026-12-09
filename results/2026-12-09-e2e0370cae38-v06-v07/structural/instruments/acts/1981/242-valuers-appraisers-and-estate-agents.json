@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1981/242-valuers-appraisers-and-estate-agents",
+  "snapshot_date": "2018-01-02",
+  "coverage": "provision_files",
+  "provision_files": 53,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 43,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

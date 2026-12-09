@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/1985/318-strata-titles",
+  "snapshot_date": "2021-04-01",
+  "coverage": "provision_files",
+  "provision_files": 90,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 42,
+    "external_or_uncertain": 20,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1985/318-strata-titles/s-016.md",
+      "line": 23,
+      "source_sha256": "64b0207af9d5bf1722a197951764c7462cdb69e694a5bb5a36c5fcad4d4427bf",
+      "target": "89",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

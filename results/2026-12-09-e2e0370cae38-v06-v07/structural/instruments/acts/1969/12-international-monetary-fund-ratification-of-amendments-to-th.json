@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1969/12-international-monetary-fund-ratification-of-amendments-to-th",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 6,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

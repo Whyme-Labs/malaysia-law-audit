@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/1980/239-statutory-and-local-authorities-pensions",
+  "snapshot_date": "2012-01-01",
+  "coverage": "provision_files",
+  "provision_files": 40,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 46,
+    "external_or_uncertain": 1,
+    "embedded_context_unresolved": 1
+  },
+  "candidates": [],
+  "deferred_context": [
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1980/239-statutory-and-local-authorities-pensions/s-031.md",
+      "line": 33,
+      "source_sha256": "2c892cce4b7665faf63bb204f52a2bdbd8283b9a9e56ac0db2d7b4c6d931185f",
+      "target": "7"
+    }
+  ]
+}

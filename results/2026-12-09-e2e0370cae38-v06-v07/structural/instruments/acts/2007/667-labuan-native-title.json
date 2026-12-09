@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2007/667-labuan-native-title",
+  "snapshot_date": "2012-11-01",
+  "coverage": "provision_files",
+  "provision_files": 27,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "resolved": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

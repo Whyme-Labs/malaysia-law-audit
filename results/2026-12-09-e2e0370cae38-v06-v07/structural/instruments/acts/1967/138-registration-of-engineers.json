@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1967/138-registration-of-engineers",
+  "snapshot_date": "2015-07-31",
+  "coverage": "provision_files",
+  "provision_files": 43,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 39
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2007/670-anti-trafficking-in-persons-and-anti-smuggling-of-migrants",
+  "snapshot_date": "2025-09-30",
+  "coverage": "provision_files",
+  "provision_files": 89,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 19,
+    "external_or_uncertain": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

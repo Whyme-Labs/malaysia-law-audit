@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2022/837-malaysian-border-security-agency-dissolution",
+  "snapshot_date": "2022-11-16",
+  "coverage": "provision_files",
+  "provision_files": 4,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

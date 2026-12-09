@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2012/754-international-transfer-of-prisoners",
+  "snapshot_date": "2013-02-21",
+  "coverage": "provision_files",
+  "provision_files": 21,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

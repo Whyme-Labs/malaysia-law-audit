@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2007/680-electronic-government-activities",
+  "snapshot_date": "2017-11-01",
+  "coverage": "provision_files",
+  "provision_files": 36,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,61 @@
+{
+  "instrument": "acts/1984/303-islamic-family-law-federal-territory",
+  "snapshot_date": "2010-11-01",
+  "coverage": "provision_files",
+  "provision_files": 139,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "resolved": 45,
+    "missing_from_snapshot": 5
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1984/303-islamic-family-law-federal-territory/s-135.md",
+      "line": 3,
+      "source_sha256": "2d8e871cd9197e06d36bac40b2a54e791747bcf2ebede2e6833f641b9ba2ba26",
+      "target": "155",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1984/303-islamic-family-law-federal-territory/s-135.md",
+      "line": 3,
+      "source_sha256": "2d8e871cd9197e06d36bac40b2a54e791747bcf2ebede2e6833f641b9ba2ba26",
+      "target": "156",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1984/303-islamic-family-law-federal-territory/s-135.md",
+      "line": 3,
+      "source_sha256": "2d8e871cd9197e06d36bac40b2a54e791747bcf2ebede2e6833f641b9ba2ba26",
+      "target": "158",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1984/303-islamic-family-law-federal-territory/s-135.md",
+      "line": 3,
+      "source_sha256": "2d8e871cd9197e06d36bac40b2a54e791747bcf2ebede2e6833f641b9ba2ba26",
+      "target": "159",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1984/303-islamic-family-law-federal-territory/s-135.md",
+      "line": 3,
+      "source_sha256": "2d8e871cd9197e06d36bac40b2a54e791747bcf2ebede2e6833f641b9ba2ba26",
+      "target": "160",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

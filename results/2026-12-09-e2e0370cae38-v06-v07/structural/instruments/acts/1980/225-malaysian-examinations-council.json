@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1980/225-malaysian-examinations-council",
+  "snapshot_date": "2010-09-30",
+  "coverage": "provision_files",
+  "provision_files": 38,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12,
+    "external_or_uncertain": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

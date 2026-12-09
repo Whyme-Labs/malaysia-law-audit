@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1993/498-securities-commission",
+  "snapshot_date": "2015-09-15",
+  "coverage": "provision_files",
+  "provision_files": 136,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 65,
+    "external_or_uncertain": 19
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,92 @@
+{
+  "instrument": "constitution",
+  "snapshot_date": "2025-11-30",
+  "coverage": "provision_files",
+  "provision_files": 232,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 223,
+    "inactive_or_empty_target": 7
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 2,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 6,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 8,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-028.md",
+      "line": 3,
+      "source_sha256": "ed3c4051aa55fce9db0ae3d4f6d4f4ff39cd9e66c4664a1ad653b7ea28fcbf12",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-028a.md",
+      "line": 8,
+      "source_sha256": "a3e6160a2673fc2bcbfd5f56aa0d0cba336ea30f17cad6a24d7143264fbe298b",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-043.md",
+      "line": 11,
+      "source_sha256": "8b41643dbd9e4dcd7db536016fa392427861390238afacf921a1c325b2a47bab",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-162.md",
+      "line": 2,
+      "source_sha256": "b426021fa9deefd6b20442dc0e40372419a2c7821e0df0206c51ea9e24be2e2b",
+      "target": "163",
+      "target_paths": [
+        "constitution/art-163.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

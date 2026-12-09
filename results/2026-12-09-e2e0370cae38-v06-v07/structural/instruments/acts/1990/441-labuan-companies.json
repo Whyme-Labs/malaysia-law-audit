@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1990/441-labuan-companies",
+  "snapshot_date": "2022-06-10",
+  "coverage": "provision_files",
+  "provision_files": 216,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 53,
+    "external_or_uncertain": 15
+  },
+  "candidates": [],
+  "deferred_context": []
+}

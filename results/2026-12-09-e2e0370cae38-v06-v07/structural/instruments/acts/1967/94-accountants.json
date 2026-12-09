@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1967/94-accountants",
+  "snapshot_date": "2024-06-21",
+  "coverage": "provision_files",
+  "provision_files": 35,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 22
+  },
+  "candidates": [],
+  "deferred_context": []
+}

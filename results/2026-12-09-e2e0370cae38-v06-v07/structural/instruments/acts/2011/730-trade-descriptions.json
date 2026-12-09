@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2011/730-trade-descriptions",
+  "snapshot_date": "2022-01-11",
+  "coverage": "provision_files",
+  "provision_files": 74,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 26,
+    "external_or_uncertain": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

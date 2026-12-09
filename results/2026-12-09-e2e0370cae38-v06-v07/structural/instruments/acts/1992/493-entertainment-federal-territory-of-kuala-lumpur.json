@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1992/493-entertainment-federal-territory-of-kuala-lumpur",
+  "snapshot_date": "2004-04-01",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 8
+  },
+  "candidates": [],
+  "deferred_context": []
+}

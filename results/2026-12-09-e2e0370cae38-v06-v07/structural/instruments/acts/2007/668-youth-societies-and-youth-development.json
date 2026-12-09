@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2007/668-youth-societies-and-youth-development",
+  "snapshot_date": "2014-11-01",
+  "coverage": "provision_files",
+  "provision_files": 125,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 62
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,43 @@
+{
+  "instrument": "acts/1950/56-evidence",
+  "snapshot_date": "2017-03-01",
+  "coverage": "provision_files",
+  "provision_files": 181,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 51,
+    "external_or_uncertain": 9,
+    "missing_from_snapshot": 3
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/56-evidence/s-105.md",
+      "line": 15,
+      "source_sha256": "5a0d0c805644f8b47c87e49fb8d3c7af0bf51800f4adf64e921db3512be39421",
+      "target": "335",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/56-evidence/s-105.md",
+      "line": 17,
+      "source_sha256": "5a0d0c805644f8b47c87e49fb8d3c7af0bf51800f4adf64e921db3512be39421",
+      "target": "325",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1950/56-evidence/s-105.md",
+      "line": 19,
+      "source_sha256": "5a0d0c805644f8b47c87e49fb8d3c7af0bf51800f4adf64e921db3512be39421",
+      "target": "335",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

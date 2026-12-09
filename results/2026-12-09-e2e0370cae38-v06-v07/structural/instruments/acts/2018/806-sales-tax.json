@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2018/806-sales-tax",
+  "snapshot_date": "2025-01-01",
+  "coverage": "provision_files",
+  "provision_files": 130,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 20,
+    "resolved": 109
+  },
+  "candidates": [],
+  "deferred_context": []
+}

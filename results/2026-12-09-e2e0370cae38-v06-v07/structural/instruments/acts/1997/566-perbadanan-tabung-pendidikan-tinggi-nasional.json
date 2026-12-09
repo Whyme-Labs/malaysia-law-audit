@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1997/566-perbadanan-tabung-pendidikan-tinggi-nasional",
+  "snapshot_date": "2007-07-20",
+  "coverage": "provision_files",
+  "provision_files": 64,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 20,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

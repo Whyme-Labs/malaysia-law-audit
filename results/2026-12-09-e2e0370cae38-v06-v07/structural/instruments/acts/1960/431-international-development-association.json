@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1960/431-international-development-association",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 3,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

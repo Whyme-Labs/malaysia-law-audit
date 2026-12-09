@@ -1,0 +1,379 @@
+{
+  "as_of": "2026-12-09",
+  "cases": [
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "insert_unit",
+          "scope": [
+            "subsection:1"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "insert_after",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 4,
+      "target": "5",
+      "effective": "2025-04-01",
+      "operations_extracted": 3,
+      "comparison": "match",
+      "source_blobs": {
+        "amendment": "1f869d81cf419a38b8cf157de27eae7b160205f6",
+        "old": "b93aa98dfb9f03c2abe07fa99e4256be02da6a4d",
+        "expected": "f21428ec42e91847f1e2c687552c53f6bd21c8d1"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-004.md",
+        "old": "personal-data-protection-act/sec-005.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-005.md"
+      }
+    },
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:1"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "delete",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2",
+            "paragraph:a"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2",
+            "paragraph:b"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 5,
+      "target": "9",
+      "effective": "2025-04-01",
+      "operations_extracted": 5,
+      "comparison": "match",
+      "source_blobs": {
+        "amendment": "da3f2a69b639e74ef92d0431ef1dbe43b67bba31",
+        "old": "3404e228ea8e16f5e4788e44c40e231a99aa6e99",
+        "expected": "7c53f13e2d6285e5433ff9afe6b062b17ff0b0f5"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-005.md",
+        "old": "personal-data-protection-act/sec-009.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-009.md"
+      }
+    },
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "insert_after",
+          "scope": [
+            "subsection:1"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:1"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:1",
+            "paragraph:a"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:1",
+            "paragraph:b"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:1",
+            "paragraph:c"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:3"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:3"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:4"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 8,
+      "target": "21",
+      "effective": "2025-04-01",
+      "operations_extracted": 9,
+      "comparison": "match",
+      "source_blobs": {
+        "amendment": "bba8222ba12cda5c814b6c472ca19fee21083b89",
+        "old": "b62885b6b19a206feef1f2200eb2ad4565fc2259",
+        "expected": "1e4e573dfc4f394b4f056958f5bf657855137662"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-008.md",
+        "old": "personal-data-protection-act/sec-021.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-021.md"
+      }
+    },
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "delete_unit",
+          "scope": [
+            "paragraph:e"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 10,
+      "target": "48",
+      "effective": "2025-04-01",
+      "operations_extracted": 1,
+      "comparison": "editorial_tombstone_only",
+      "source_blobs": {
+        "amendment": "ab1f36d50e784f0b9b292824acc8f7cd20511ed9",
+        "old": "3cd07bc51879d492981fac4c775f550e2ec8f2c7",
+        "expected": "3dc46bcd5c8b80cccddec445b16990587f22987b"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-010.md",
+        "old": "personal-data-protection-act/sec-048.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-048.md"
+      }
+    },
+    {
+      "status": "blocked",
+      "trace": [
+        {
+          "kind": "delete",
+          "scope": [],
+          "status": "missing_anchor:0",
+          "anchor_sha256": "429fc10ff6be1945c02aac608ee1af00e640dbe0e3d67fc6b95b127492ffa991"
+        }
+      ],
+      "amending_section": 11,
+      "target": "67",
+      "effective": "2025-01-01",
+      "operations_extracted": 2,
+      "comparison": "not_compared",
+      "source_blobs": {
+        "amendment": "8f47a575adbc995011bed25b20a9b3ffdc5ae97d",
+        "old": "a6909a591ae4850e2a8ebdab101a97932fc78e7c",
+        "expected": "4efb8eb29ac007d302f77ba9db960bbd54b88ac2"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-011.md",
+        "old": "personal-data-protection-act/sec-067.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-067.md"
+      }
+    },
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "delete_unit",
+          "scope": [
+            "subsection:1"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:2"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "delete",
+          "scope": [
+            "subsection:2",
+            "paragraph:a"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:3"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "append",
+          "scope": [
+            "subsection:3",
+            "paragraph:f"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:3",
+            "paragraph:g"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "delete_unit",
+          "scope": [
+            "subsection:3",
+            "paragraph:h"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "delete_unit",
+          "scope": [
+            "subsection:4"
+          ],
+          "status": "applied"
+        },
+        {
+          "kind": "replace",
+          "scope": [
+            "subsection:5"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 12,
+      "target": "129",
+      "effective": "2025-04-01",
+      "operations_extracted": 9,
+      "comparison": "match",
+      "source_blobs": {
+        "amendment": "b68804e948367d3b32a31fb4c145896f9a0d08a8",
+        "old": "9cbced453cb0a08452105735b8cac5fc607934b8",
+        "expected": "15824e8d788333bef1d1a8c3db1342d7f7b10f22"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-012.md",
+        "old": "personal-data-protection-act/sec-129.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-129.md"
+      }
+    },
+    {
+      "status": "applied",
+      "trace": [
+        {
+          "kind": "insert_unit",
+          "scope": [
+            "subsection:1",
+            "paragraph:a"
+          ],
+          "status": "applied"
+        }
+      ],
+      "amending_section": 13,
+      "target": "136",
+      "effective": "2025-01-01",
+      "operations_extracted": 1,
+      "comparison": "match",
+      "source_blobs": {
+        "amendment": "aa289caa100821b76f225ea2a3f7a0c287e89541",
+        "old": "c895e57459cd48c1e4d7da7ffa46a01b92dbe86d",
+        "expected": "89cc5429d91392964ec224ca230a2349e6838869"
+      },
+      "source_paths": {
+        "amendment": "acts/2024/a1727-personal-data-protection-amendment/s-013.md",
+        "old": "personal-data-protection-act/sec-136.md",
+        "expected": "acts/2010/709-personal-data-protection/sec-136.md"
+      }
+    }
+  ],
+  "counts": {
+    "applied": 6,
+    "blocked": 1
+  },
+  "comparison_counts": {
+    "match": 5,
+    "editorial_tombstone_only": 1,
+    "not_compared": 1
+  },
+  "extracted_operations": 30,
+  "executed_operations": 28,
+  "mutations": {
+    "missing_anchor": {
+      "total": 21,
+      "detected": 21
+    },
+    "duplicate_anchor": {
+      "total": 21,
+      "detected": 21
+    }
+  },
+  "scope": "selected PDPA English text patches, not authoritative law; dates from P.U.(B) 522/2024"
+}

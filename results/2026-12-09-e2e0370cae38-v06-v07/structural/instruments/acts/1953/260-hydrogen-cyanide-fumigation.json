@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1953/260-hydrogen-cyanide-fumigation",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 7,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

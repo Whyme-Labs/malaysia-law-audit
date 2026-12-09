@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1979/222-perbadanan-kemajuan-kraftangan-malaysia",
+  "snapshot_date": "1992-02-21",
+  "coverage": "provision_files",
+  "provision_files": 37,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

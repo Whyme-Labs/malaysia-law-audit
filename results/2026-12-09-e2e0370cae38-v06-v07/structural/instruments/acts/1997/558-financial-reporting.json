@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1997/558-financial-reporting",
+  "snapshot_date": "2012-01-01",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

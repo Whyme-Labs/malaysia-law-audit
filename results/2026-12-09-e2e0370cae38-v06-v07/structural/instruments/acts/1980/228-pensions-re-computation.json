@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1980/228-pensions-re-computation",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 12,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

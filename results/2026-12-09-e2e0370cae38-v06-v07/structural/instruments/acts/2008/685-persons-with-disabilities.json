@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2008/685-persons-with-disabilities",
+  "snapshot_date": "2018-10-01",
+  "coverage": "provision_files",
+  "provision_files": 46,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8
+  },
+  "candidates": [],
+  "deferred_context": []
+}

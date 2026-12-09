@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2007/662-retirement-fund",
+  "snapshot_date": "2015-10-21",
+  "coverage": "provision_files",
+  "provision_files": 31,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 10,
+    "external_or_uncertain": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

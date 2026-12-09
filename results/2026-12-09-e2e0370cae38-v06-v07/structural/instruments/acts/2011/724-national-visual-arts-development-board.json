@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2011/724-national-visual-arts-development-board",
+  "snapshot_date": "2015-06-15",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6
+  },
+  "candidates": [],
+  "deferred_context": []
+}

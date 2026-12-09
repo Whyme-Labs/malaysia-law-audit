@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1949/208-trustee",
+  "snapshot_date": "2016-03-01",
+  "coverage": "provision_files",
+  "provision_files": 69,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1954/5-election-offences",
+  "snapshot_date": "2016-12-01",
+  "coverage": "provision_files",
+  "provision_files": 62,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 13,
+    "external_or_uncertain": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -48,6 +48,7 @@ mkdir -p "$OUT"
 for module in amendment_audit research_audit scoped_replay bounded_logic corpus_scan; do
   "$PYTHON" "$module.py" --self-test
  done
+"$PYTHON" -m unittest -v test_reference_context
 "$PYTHON" scoped_replay.py --repo "$CORPUS" --as-of "$AS_OF" --output "$OUT/replay.json"
 "$PYTHON" amendment_audit.py "$CORPUS" --as-of "$AS_OF" --output "$OUT/amendments.json"
 "$PYTHON" corpus_scan.py "$CORPUS" --output "$OUT/structural" > "$OUT/structural-console.json"

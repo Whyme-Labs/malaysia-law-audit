@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1953/647-animals",
+  "snapshot_date": "2013-08-01",
+  "coverage": "provision_files",
+  "provision_files": 102,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 32,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

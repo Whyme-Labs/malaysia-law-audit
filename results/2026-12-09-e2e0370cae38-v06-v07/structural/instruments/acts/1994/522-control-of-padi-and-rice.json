@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1994/522-control-of-padi-and-rice",
+  "snapshot_date": "2023-03-30",
+  "coverage": "provision_files",
+  "provision_files": 34,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

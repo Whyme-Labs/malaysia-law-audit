@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1952/253-registration-of-adoptions",
+  "snapshot_date": "1981-09-17",
+  "coverage": "provision_files",
+  "provision_files": 16,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 4,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

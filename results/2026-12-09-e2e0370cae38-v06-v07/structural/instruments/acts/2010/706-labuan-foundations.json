@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/706-labuan-foundations",
+  "snapshot_date": "2025-04-23",
+  "coverage": "provision_files",
+  "provision_files": 90,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 25,
+    "external_or_uncertain": 7
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1986/331-deposit-of-library-material",
+  "snapshot_date": "2021-10-08",
+  "coverage": "provision_files",
+  "provision_files": 11,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

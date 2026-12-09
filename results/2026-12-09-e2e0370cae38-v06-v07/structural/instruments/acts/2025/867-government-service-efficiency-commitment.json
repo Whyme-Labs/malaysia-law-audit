@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2025/867-government-service-efficiency-commitment",
+  "snapshot_date": "2025-12-01",
+  "coverage": "provision_files",
+  "provision_files": 14,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

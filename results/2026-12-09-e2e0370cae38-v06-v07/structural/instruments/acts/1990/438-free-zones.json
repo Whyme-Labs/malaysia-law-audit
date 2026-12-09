@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1990/438-free-zones",
+  "snapshot_date": "2025-12-15",
+  "coverage": "provision_files",
+  "provision_files": 67,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 9,
+    "resolved": 22
+  },
+  "candidates": [],
+  "deferred_context": []
+}

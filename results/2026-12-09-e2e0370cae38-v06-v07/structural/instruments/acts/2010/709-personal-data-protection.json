@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/709-personal-data-protection",
+  "snapshot_date": "2025-06-01",
+  "coverage": "provision_files",
+  "provision_files": 149,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 67,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

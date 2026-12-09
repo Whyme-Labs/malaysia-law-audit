@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2003/626-hotels-federal-territory-of-kuala-lumpur",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 37,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 17
+  },
+  "candidates": [],
+  "deferred_context": []
+}

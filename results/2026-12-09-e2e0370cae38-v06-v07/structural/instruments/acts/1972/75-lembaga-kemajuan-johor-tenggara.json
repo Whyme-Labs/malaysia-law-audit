@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1972/75-lembaga-kemajuan-johor-tenggara",
+  "snapshot_date": "2017-11-15",
+  "coverage": "provision_files",
+  "provision_files": 37,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 23,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

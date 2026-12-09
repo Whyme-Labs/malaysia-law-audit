@@ -10,6 +10,7 @@ import argparse, hashlib, json, re, subprocess, unittest
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from amendment_context import nested_ops, load_registry, resolve_commencement, gate_status
 
 PROVISION = re.compile(r'^(art|sec|s)-(\d+)(?:-?([a-z]+(?:-[a-z]+)*))?\.md$', re.I)
 DATE = re.compile(r'(?:\bIn force:|\blatest in force:)\s*(\d{4}-\d{2}-\d{2})', re.I)
@@ -81,8 +82,9 @@ def check_ops(base_date, amendment_date, as_of, ops, index, amendment, basis):
         out.append({'amendment':amendment,'target':key,'operation':op,'effective':amendment_date,'snapshot_date':base_date,'status':status,'target_evidence':entries,'amendment_evidence':evidence,'commencement_evidence':basis})
     return out
 
-def audit(root,as_of):
-    principal={}; inventories=[]; amendments=[]; skipped=[]
+def audit(root,as_of,jurisdiction=None):
+    principal={}; inventories=[]; amendments=[]; skipped=[]; unparsed_nested=[]
+    registry=load_registry()
     for folder in [root/'constitution',*sorted((root/'acts').glob('*/*'))]:
         if not folder.is_dir(): continue
         name=folder.name; rd=folder/'README.md'
@@ -94,12 +96,19 @@ def audit(root,as_of):
     for folder in amendments:
         rd=folder/'README.md'; date_ = extract_date(read(rd)) if rd.exists() else None
         targets=set(); ops=[]
+        commencement_file=folder/'s-001.md'
+        commencement_raw=commencement_file.read_bytes() if commencement_file.exists() else None
+        act_id=folder.name.split('-')[0].upper()
         for p in sorted(folder.glob('*.md')):
             if not parse_file(p.name): continue
             t=read(p); lines=t.splitlines()
             if not lines: continue
             targets.update(TARGET.findall(t))
-            for op,key in extract_ops(lines[0]): ops.append((op,key,{'path':str(p.relative_to(root)), 'sha256':digest(p)}))
+            evidence={'path':str(p.relative_to(root)), 'sha256':digest(p), 'amending_section':parse_file(p.name)}
+            for op,key in extract_ops(lines[0]): ops.append((op,key,{**evidence,'extraction':'heading'}))
+            nested,reason=nested_ops(t)
+            if reason: unparsed_nested.append({**evidence,'reason':reason})
+            for key,line in nested: ops.append(('insert',key,{**evidence,'extraction':'nested_container','line':line}))
         if not ops: continue
         # Only proceed for unambiguous single principal Act, with section files.
         if len(targets)!=1 or len(principal.get(next(iter(targets),''),[]))!=1:
@@ -107,10 +116,16 @@ def audit(root,as_of):
         _,inv,base_date=principal[next(iter(targets))][0]
         if not inv['index']:
             skipped.append({'amendment':folder.name,'reason':'principal has no provision-file index','operation_count':len(ops)});continue
-        results.extend(check_ops(base_date,date_,as_of,ops,inv['index'],folder.name,{'readme':str(rd.relative_to(root)),'basis':'repository README; verify AGC before asserting legal status'}))
+        for op,key,evidence in ops:
+            commencement=resolve_commencement(act_id,evidence['amending_section'],date_,as_of,jurisdiction,commencement_raw,registry)
+            basis={'readme':str(rd.relative_to(root)),'basis':'commencement screening; verify authoritative sources and regional text',**commencement}
+            gate=gate_status(commencement)
+            row=check_ops(base_date,commencement['effective'],as_of,[(op,key,evidence)],inv['index'],folder.name,basis)[0]
+            if gate: row['status']=gate
+            results.append(row)
     try: revision=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True,stderr=subprocess.DEVNULL).strip()
     except (OSError,subprocess.CalledProcessError): revision=None
-    return {'scope':'local checkout, simple whole-section amendments only; no automatic consolidation','revision':revision,'as_of':as_of,'inventories':inventories,'skipped':skipped,'operations':results,'counts':dict(Counter(r['status'] for r in results))}
+    return {'scope':'local checkout, whole-section and conservative nested-container insertions; no automatic consolidation','revision':revision,'as_of':as_of,'jurisdiction':jurisdiction,'inventories':inventories,'skipped':skipped,'unparsed_nested':unparsed_nested,'operations':results,'counts':dict(Counter(r['status'] for r in results))}
 
 def sample(path,as_of):
     data=json.loads(path.read_text()); rows=[]
@@ -155,10 +170,14 @@ class Tests(unittest.TestCase):
         r=sample(Path(__file__).with_name('penal_code_sample.json'),'2026-12-09');self.assertEqual(r['counts'],{'pre_snapshot_not_a_pending_delta':1,'candidate_missing_insertion':10,'candidate_substitution_review':2,'candidate_unapplied_deletion':1});self.assertEqual(r['unresolved_gaps'],[])
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',nargs='?',type=Path);p.add_argument('--sample',type=Path);p.add_argument('--as-of',default='2026-12-09',type=lambda s:date.fromisoformat(s).isoformat());p.add_argument('--output',type=Path);p.add_argument('--self-test',action='store_true');a=p.parse_args()
-    if a.self_test: unittest.main(argv=['amendment_audit.py'],verbosity=2);return
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('root',nargs='?',type=Path);p.add_argument('--sample',type=Path);p.add_argument('--as-of',default='2026-12-09',type=lambda s:date.fromisoformat(s).isoformat());p.add_argument('--output',type=Path);p.add_argument('--jurisdiction',help='Exact registry jurisdiction slug, e.g. perlis; not a global applicability filter');p.add_argument('--self-test',action='store_true');a=p.parse_args()
+    if a.self_test:
+        suite=unittest.defaultTestLoader.loadTestsFromTestCase(Tests)
+        suite.addTests(unittest.defaultTestLoader.loadTestsFromName('test_amendment_context'))
+        raise SystemExit(not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful())
     if bool(a.root)==bool(a.sample): p.error('supply a repository root or --sample, not both')
-    result=sample(a.sample,a.as_of) if a.sample else audit(a.root.resolve(),a.as_of)
+    if a.sample and a.jurisdiction: p.error('--jurisdiction is not supported with --sample')
+    result=sample(a.sample,a.as_of) if a.sample else audit(a.root.resolve(),a.as_of,a.jurisdiction)
     output=json.dumps(result,indent=2,ensure_ascii=False)+'\n'
     if a.output:a.output.write_text(output,encoding='utf-8')
     else: print(output)

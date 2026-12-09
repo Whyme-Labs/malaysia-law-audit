@@ -1,0 +1,818 @@
+{
+  "audit_revision": "5e77325c390be90f47162b73a09cf8436a2abadd",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "as_of": "2026-12-09",
+  "python": "3.11.4 (main, Jul  5 2023, 08:40:20) [Clang 14.0.6 ]",
+  "git": "git version 2.48.1",
+  "tests_passed": 59,
+  "checks": {
+    "reference_occurrences_conserved": true,
+    "provision_count_unchanged": true,
+    "instrument_count_unchanged": true,
+    "no_decode_failures": true,
+    "nested_source_checks": true,
+    "commencement_checks": true,
+    "unit_test_count_at_least_59": true
+  },
+  "all_checks_passed": true,
+  "structural": {
+    "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+    "scope": "Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions",
+    "instrument_count": 671,
+    "coverage": {
+      "provision_files": 670,
+      "page_only_unparsed": 1
+    },
+    "provision_files": 31696,
+    "page_files": 100,
+    "decode_failures": 0,
+    "reference_counts": {
+      "resolved": 14307,
+      "inactive_or_empty_target": 19,
+      "external_or_uncertain": 2519,
+      "missing_from_snapshot": 440,
+      "embedded_context_unresolved": 371,
+      "declared_inactive_slot": 2
+    },
+    "candidate_counts": {
+      "inactive_or_empty_target": 19,
+      "missing_from_snapshot": 440
+    },
+    "explicit_internal_candidate_count": 1,
+    "first_100_explicit_internal_candidates": [
+      {
+        "kind": "inactive_or_empty_target",
+        "scope": "explicit_internal",
+        "source": "acts/1976/176-excise/s-002.md",
+        "line": 57,
+        "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+        "target": "24",
+        "target_paths": [
+          "acts/1976/176-excise/s-024.md"
+        ]
+      }
+    ],
+    "deferred_context_reference_count": 371,
+    "deferred_explicit_internal_count": 32,
+    "first_100_deferred_explicit_internal": [
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1980/239-statutory-and-local-authorities-pensions/s-031.md",
+        "line": 33,
+        "source_sha256": "2c892cce4b7665faf63bb204f52a2bdbd8283b9a9e56ac0db2d7b4c6d931185f",
+        "target": "7"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 41,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "5"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 41,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "25"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 43,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "6"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 45,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "8"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 45,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "49"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 47,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "13"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 53,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "17"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 55,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "25"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 57,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "25"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 59,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "26"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 61,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "27"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 61,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "25"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 63,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "29"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 65,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "30"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 67,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "45"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 67,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "47"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 67,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "45"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 67,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "47"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 69,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "57"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 71,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "60"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 73,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "68"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 81,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "33"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "appended_amendment_note",
+        "source": "acts/1983/291-patents/s-090.md",
+        "line": 85,
+        "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+        "target": "64"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2003/631-finance/s-022.md",
+        "line": 7,
+        "source_sha256": "8487b459c540877f9f648c3d535f2ee3232254b0a71e88a3a1455c6ee79716ce",
+        "target": "23"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2004/639-finance/s-024.md",
+        "line": 15,
+        "source_sha256": "f6b624771c90173375bd93ce6745d3f13f0a2ae43fcda100d6bdfcf0d3526d48",
+        "target": "111"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-030.md",
+        "line": 2155,
+        "source_sha256": "7dcb320422d3e73be677bf1bded4a92112a4c21af51fe7c1c59344c113237b78",
+        "target": "99"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-030.md",
+        "line": 2155,
+        "source_sha256": "7dcb320422d3e73be677bf1bded4a92112a4c21af51fe7c1c59344c113237b78",
+        "target": "100"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-030.md",
+        "line": 2155,
+        "source_sha256": "7dcb320422d3e73be677bf1bded4a92112a4c21af51fe7c1c59344c113237b78",
+        "target": "101"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-030.md",
+        "line": 2155,
+        "source_sha256": "7dcb320422d3e73be677bf1bded4a92112a4c21af51fe7c1c59344c113237b78",
+        "target": "102"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-030.md",
+        "line": 2383,
+        "source_sha256": "7dcb320422d3e73be677bf1bded4a92112a4c21af51fe7c1c59344c113237b78",
+        "target": "131"
+      },
+      {
+        "kind": "embedded_context_unresolved",
+        "scope": "explicit_internal",
+        "context": "quoted_amendment_insertion",
+        "source": "acts/2023/851-finance-no-2/s-085.md",
+        "line": 13,
+        "source_sha256": "b1cb6fbb3845f2b56bd711038742312ae3d18880990f9c40d3987fc276004854",
+        "target": "17A"
+      }
+    ]
+  },
+  "amendment_statuses": {
+    "pre_snapshot_not_a_pending_delta": 710,
+    "section_schedule_unverified": 255,
+    "candidate_substitution_review": 29,
+    "candidate_missing_insertion": 109,
+    "insertion_present_review_text": 5,
+    "deletion_not_present_review_history": 1,
+    "candidate_unapplied_deletion": 19,
+    "jurisdiction_required": 22
+  },
+  "amendments_skipped": 21,
+  "nested_unparsed": 13,
+  "nested_operations_in_report": 202,
+  "replay_counts": {
+    "applied": 6,
+    "blocked": 1
+  },
+  "pinned_validation": {
+    "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+    "nested_cases": [
+      {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+        "blob_sha1": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+        "sections": [
+          {
+            "id": "27A",
+            "line": 13
+          },
+          {
+            "id": "27B",
+            "line": 21
+          },
+          {
+            "id": "27C",
+            "line": 25
+          },
+          {
+            "id": "27D",
+            "line": 35
+          },
+          {
+            "id": "27E",
+            "line": 65
+          },
+          {
+            "id": "27F",
+            "line": 71
+          },
+          {
+            "id": "27G",
+            "line": 79
+          }
+        ]
+      },
+      {
+        "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-032.md",
+        "blob_sha1": "25ca47c2943e031e4a16e30b8bd63294bfd83a3d",
+        "sections": [
+          {
+            "id": "31B",
+            "line": 11
+          },
+          {
+            "id": "31C",
+            "line": 21
+          },
+          {
+            "id": "31D",
+            "line": 29
+          },
+          {
+            "id": "31E",
+            "line": 33
+          },
+          {
+            "id": "31F",
+            "line": 53
+          }
+        ]
+      },
+      {
+        "path": "acts/2023/a1682-criminal-procedure-code-amendment/s-002.md",
+        "blob_sha1": "cb552546b6450bee373174bffd4e42dd14372dfd",
+        "sections": [
+          {
+            "id": "98A",
+            "line": 9
+          }
+        ]
+      },
+      {
+        "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+        "blob_sha1": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+        "sections": [
+          {
+            "id": "12A",
+            "line": 11
+          },
+          {
+            "id": "12B",
+            "line": 21
+          }
+        ]
+      }
+    ],
+    "nested_sections": 15,
+    "commencement_checks": [
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2023-03-31",
+        "jurisdiction": "perlis",
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2023-04-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2023-04-01",
+        "jurisdiction": "perlis",
+        "status": "effective",
+        "gate": "regional_snapshot_required",
+        "effective": "2023-04-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-01-31",
+        "jurisdiction": "kuala-lumpur",
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-02-01",
+        "jurisdiction": "kuala-lumpur",
+        "status": "effective",
+        "gate": "regional_snapshot_required",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-01-31",
+        "jurisdiction": "labuan",
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-02-01",
+        "jurisdiction": "labuan",
+        "status": "effective",
+        "gate": "regional_snapshot_required",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-01-31",
+        "jurisdiction": "putrajaya",
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2025-02-01",
+        "jurisdiction": "putrajaya",
+        "status": "effective",
+        "gate": "regional_snapshot_required",
+        "effective": "2025-02-01"
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2026-12-09",
+        "jurisdiction": null,
+        "status": "jurisdiction_required",
+        "gate": "jurisdiction_required",
+        "effective": null
+      },
+      {
+        "act": "A1667",
+        "section": "3",
+        "as_of": "2026-12-09",
+        "jurisdiction": "selangor",
+        "status": "jurisdiction_unverified",
+        "gate": "jurisdiction_unverified",
+        "effective": null
+      },
+      {
+        "act": "A1727",
+        "section": "7",
+        "as_of": "2024-12-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "7",
+        "as_of": "2025-01-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "11",
+        "as_of": "2024-12-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "11",
+        "as_of": "2025-01-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "13",
+        "as_of": "2024-12-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "13",
+        "as_of": "2025-01-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "14",
+        "as_of": "2024-12-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "14",
+        "as_of": "2025-01-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-01-01"
+      },
+      {
+        "act": "A1727",
+        "section": "2",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "2",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "3",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "3",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "4",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "4",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "5",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "5",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "8",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "8",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "10",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "10",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "12",
+        "as_of": "2025-03-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "12",
+        "as_of": "2025-04-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-04-01"
+      },
+      {
+        "act": "A1727",
+        "section": "6",
+        "as_of": "2025-05-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-06-01"
+      },
+      {
+        "act": "A1727",
+        "section": "6",
+        "as_of": "2025-06-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-06-01"
+      },
+      {
+        "act": "A1727",
+        "section": "9",
+        "as_of": "2025-05-31",
+        "jurisdiction": null,
+        "status": "not_yet_effective",
+        "gate": "not_yet_effective",
+        "effective": "2025-06-01"
+      },
+      {
+        "act": "A1727",
+        "section": "9",
+        "as_of": "2025-06-01",
+        "jurisdiction": null,
+        "status": "effective",
+        "gate": null,
+        "effective": "2025-06-01"
+      }
+    ],
+    "commencement_check_count": 36,
+    "scope": "Pinned source extraction and commencement evidence only; not legal validity or regional consolidation."
+  },
+  "baseline": {
+    "structural": {
+      "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+      "scope": "Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions",
+      "instrument_count": 671,
+      "coverage": {
+        "provision_files": 670,
+        "page_only_unparsed": 1
+      },
+      "provision_files": 31696,
+      "page_files": 100,
+      "decode_failures": 0,
+      "reference_counts": {
+        "resolved": 14414,
+        "inactive_or_empty_target": 19,
+        "external_or_uncertain": 2519,
+        "missing_from_snapshot": 704,
+        "declared_inactive_slot": 2
+      },
+      "candidate_counts": {
+        "inactive_or_empty_target": 19,
+        "missing_from_snapshot": 704
+      },
+      "explicit_internal_candidate_count": 5
+    },
+    "amendment_statuses": {
+      "pre_snapshot_not_a_pending_delta": 744,
+      "candidate_substitution_review": 44,
+      "candidate_missing_insertion": 130,
+      "insertion_present_review_text": 5,
+      "deletion_not_present_review_history": 1,
+      "candidate_unapplied_deletion": 24
+    }
+  },
+  "limitations": "Corpus screening, not legal validity or authoritative consolidation."
+}

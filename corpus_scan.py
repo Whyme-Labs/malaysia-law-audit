@@ -7,6 +7,7 @@ import argparse, hashlib, json, re, subprocess, tempfile, unittest
 from collections import Counter, defaultdict
 from pathlib import Path
 from amendment_audit import parse_file, explicit_gaps, OWN_TOMBSTONE, extract_date
+from reference_context import embedded_context
 
 REF = re.compile(r'\b(?P<kind>articles?|sections?)\s+(?P<ids>\d+[a-z]*(?:\s*(?:,\s*|,?\s+(?:and|or)\s+)\d+[a-z]*)*)\b', re.I)
 EXTERNAL = re.compile(r'^\s*(?:\([^)]*\)\s*)*of\s+(?!this\s+(?:Act|Constitution)\b)', re.I)
@@ -37,13 +38,16 @@ def screen_folder(folder,root):
         index[key].append(r);declared.update(explicit_gaps('\n'.join(r['lines'])))
     rd=folder/'README.md'
     date=extract_date(rd.read_text(encoding='utf-8-sig',errors='replace')) if rd.exists() else None
-    stats=Counter(); candidates=[]
+    stats=Counter(); candidates=[]; deferred=[]
     for ident,records in index.items():
         if len(records)>1:
             candidates.append({'kind':'duplicate_identifier','target':ident,'paths':[r['path'] for r in records]})
         for r in records:
             if r['status']!='present':continue
-            for n,line in enumerate(r['lines'],r['start']+1):
+            contexts=embedded_context(r['lines'])
+            for offset,line in enumerate(r['lines']):
+                n=offset+r['start']+1
+                context=contexts.get(offset)
                 for m in REF.finditer(line):
                     if m['kind'].lower().startswith('article')!=article:continue
                     after=line[m.end():]
@@ -51,6 +55,9 @@ def screen_folder(folder,root):
                     for tok in ID.findall(m['ids']):
                         target=tok.upper(); entries=index.get(target,[])
                         if scope=='external_or_uncertain': status='external_or_uncertain'
+                        elif context:
+                            status='embedded_context_unresolved'
+                            deferred.append({'kind':status,'scope':scope,'context':context,'source':r['path'],'line':n,'source_sha256':r['sha256'],'target':target})
                         elif len(entries)>1: status='ambiguous_target'
                         elif len(entries)==1:status='resolved' if entries[0]['status']=='present' else 'inactive_or_empty_target'
                         elif target.isdigit() and int(target) in declared:status='declared_inactive_slot'
@@ -58,7 +65,7 @@ def screen_folder(folder,root):
                         stats[status]+=1
                         if status in {'missing_from_snapshot','ambiguous_target','inactive_or_empty_target'}:
                             candidates.append({'kind':status,'scope':scope,'source':r['path'],'line':n,'source_sha256':r['sha256'],'target':target,'target_paths':[x['path'] for x in entries]})
-    return {'instrument':folder.relative_to(root).as_posix(),'snapshot_date':date,'coverage':'provision_files' if index else 'page_only_unparsed' if pages else 'no_supported_files','provision_files':sum(map(len,index.values())),'page_files':pages,'decode_failures':decode_failures,'references':dict(stats),'candidates':candidates}
+    return {'instrument':folder.relative_to(root).as_posix(),'snapshot_date':date,'coverage':'provision_files' if index else 'page_only_unparsed' if pages else 'no_supported_files','provision_files':sum(map(len,index.values())),'page_files':pages,'decode_failures':decode_failures,'references':dict(stats),'candidates':candidates,'deferred_context':deferred}
 
 def run(root,out):
     root=root.resolve();out=out.resolve()
@@ -68,12 +75,13 @@ def run(root,out):
     revision=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip()
     if out.exists():raise FileExistsError(f'output directory already exists: {out}')
     out.mkdir(parents=True)
-    counts=Counter();coverage=Counter();kinds=Counter();review=[];provisions=0;page_files=0;errors=0
+    counts=Counter();coverage=Counter();kinds=Counter();review=[];deferred_review=[];provisions=0;page_files=0;errors=0
     for f in folders:
         r=screen_folder(f,root);coverage[r['coverage']]+=1;counts.update(r['references']);provisions+=r['provision_files'];page_files+=r['page_files'];errors+=len(r['decode_failures'])
         kinds.update(c['kind'] for c in r['candidates']);review.extend(c for c in r['candidates'] if c.get('scope')=='explicit_internal')
+        deferred_review.extend(c for c in r['deferred_context'] if c['scope']=='explicit_internal')
         p=out/'instruments'/Path(r['instrument']).with_suffix('.json');p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(r,indent=2,ensure_ascii=False)+'\n')
-    summary={'revision':revision,'scope':'Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions','instrument_count':len(folders),'coverage':dict(coverage),'provision_files':provisions,'page_files':page_files,'decode_failures':errors,'reference_counts':dict(counts),'candidate_counts':dict(kinds),'explicit_internal_candidate_count':len(review),'first_100_explicit_internal_candidates':review[:100]}
+    summary={'revision':revision,'scope':'Federal Constitution and principal Acts; snapshot only; no subsidiary legislation, paragraph-level resolution, or legal validity conclusions','instrument_count':len(folders),'coverage':dict(coverage),'provision_files':provisions,'page_files':page_files,'decode_failures':errors,'reference_counts':dict(counts),'candidate_counts':dict(kinds),'explicit_internal_candidate_count':len(review),'first_100_explicit_internal_candidates':review[:100],'deferred_context_reference_count':counts['embedded_context_unresolved'],'deferred_explicit_internal_count':len(deferred_review),'first_100_deferred_explicit_internal':deferred_review[:100]}
     (out/'summary.json').write_text(json.dumps(summary,indent=2,ensure_ascii=False)+'\n');return summary
 
 class Tests(unittest.TestCase):

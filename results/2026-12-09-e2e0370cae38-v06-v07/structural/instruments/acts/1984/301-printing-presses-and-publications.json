@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1984/301-printing-presses-and-publications",
+  "snapshot_date": "2012-07-15",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 11
+  },
+  "candidates": [],
+  "deferred_context": []
+}

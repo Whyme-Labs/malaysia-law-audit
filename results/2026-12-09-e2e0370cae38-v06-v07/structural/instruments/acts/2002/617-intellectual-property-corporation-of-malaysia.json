@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2002/617-intellectual-property-corporation-of-malaysia",
+  "snapshot_date": "2018-01-11",
+  "coverage": "provision_files",
+  "provision_files": 42,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 12
+  },
+  "candidates": [],
+  "deferred_context": []
+}

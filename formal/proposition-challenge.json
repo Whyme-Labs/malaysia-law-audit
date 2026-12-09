@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "frozen_proposition_blob": "4aca9d342bd1c7265307edeb79efad43cb66d084",
+  "task": "Primary rule-bearing function of nonblank body lines. Mixed means independent legal effects, duties or prohibitions on one line; conditions include eligibility requirements; permission covers a delegated power even when its permissible exercise contains substantive conditions. Single-reviewer classifications are hypotheses, not authoritative legal ground truth. No labels for continuation fragments unless independently significant.",
+  "split_note": "Six convenience-selected files after v0.12 parser freeze. Not a random or blinded sample. No classifier change allowed for this evaluation.",
+  "default_label": "none",
+  "cases": [
+    {
+      "path": "acts/1950/56-evidence/s-004.md",
+      "sha": "21fa1b33b77b1a902b47df35e76821ab5bf11dcd",
+      "labels": {
+        "3": "permission",
+        "5": "duty",
+        "7": "mixed"
+      },
+      "split": "challenge_v12"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-056.md",
+      "sha": "2a2a6ffffb46da2ab55b8d84dc0bf4f37a0fee69",
+      "labels": {
+        "3": "legal_effect",
+        "7": "mixed",
+        "11": "legal_effect"
+      },
+      "split": "challenge_v12"
+    },
+    {
+      "path": "acts/2016/777-companies/s-196.md",
+      "sha": "11f0f46a5f8016da45defd3158827d680d37bef6",
+      "labels": {
+        "3": "duty",
+        "9": "condition",
+        "11": "mixed",
+        "15": "condition",
+        "17": "legal_effect"
+      },
+      "split": "challenge_v12"
+    },
+    {
+      "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-017-a.md",
+      "sha": "aa0f72c6f6f9afc44dd595fa438c23b859ffcf31",
+      "labels": {
+        "3": "duty"
+      },
+      "split": "challenge_v12"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "sha": "f180e36a0a66b7d9e8ab0c94659d39ea0bb3ae6b",
+      "labels": {
+        "2": "prohibition",
+        "20": "permission",
+        "21": "sanction",
+        "23": "definition",
+        "24": "definition",
+        "25": "definition"
+      },
+      "split": "challenge_v12"
+    },
+    {
+      "path": "acts/1950/56-evidence/s-112.md",
+      "sha": "68aea1770c29452c7711cb51d6e3858b3c5b1810",
+      "labels": {
+        "3": "legal_effect"
+      },
+      "split": "challenge_v12"
+    }
+  ],
+  "hierarchy_checks": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 7,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:A"
+      ]
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 8,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:B"
+      ]
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 11,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:A"
+      ]
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 12,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:B"
+      ]
+    }
+  ]
+}

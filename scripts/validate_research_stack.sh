@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+# Run the v0.9-v0.14 formal research validation stack on the pinned local corpus.
+# This script never installs tools, fetches data, modifies the corpus, or merges PRs.
+set -euo pipefail
+if [[ $# -ne 2 ]]; then
+  echo "Usage: bash scripts/validate_research_stack.sh CORPUS NEW_OUTPUT_DIRECTORY" >&2
+  exit 2
+fi
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+CORPUS="$(cd "$1" && pwd -P)"
+OUT_ARG="$2"
+cd "$ROOT"
+NODE="${NODE:-node}"
+PYTHON="${PYTHON:-python3}"
+LEAN="${LEAN:-lean}"
+export NODE PYTHON LEAN
+command -v "$NODE" >/dev/null
+command -v "$PYTHON" >/dev/null
+command -v git >/dev/null
+"$NODE" -e 'if (+process.versions.node.split(".")[0] < 18) process.exit(1)'
+"$PYTHON" -c 'import sys; assert sys.version_info >= (3,10)'
+PIN=e2e0370cae38ddf8a944581bbabdbce4c56377a6
+[[ "$(git -C "$CORPUS" rev-parse HEAD)" == "$PIN" ]] || { echo "Unexpected corpus revision" >&2; exit 1; }
+[[ -z "$(git -C "$CORPUS" status --porcelain)" ]] || { echo "Corpus checkout must be clean" >&2; exit 1; }
+# Resolve existing parents before creating any output. Refuse an output inside corpus.
+OUT="$("$PYTHON" - "$OUT_ARG" "$CORPUS" <<'PY'
+from pathlib import Path
+import sys
+out, corpus = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
+if out == corpus or corpus in out.parents:
+    raise SystemExit("Output must be outside corpus")
+if out.exists():
+    raise SystemExit("Output directory must not exist")
+print(out)
+PY
+)"
+mkdir -p "$OUT"
+STATUS="$OUT/status.tsv"
+printf 'gate\tstatus\n' > "$STATUS"
+run_gate() {
+  local name="$1"; shift
+  echo "Running $name"
+  if "$@" > "$OUT/$name.log" 2>&1; then
+    printf '%s\tpassed\n' "$name" >> "$STATUS"
+  else
+    printf '%s\tfailed\n' "$name" >> "$STATUS"
+    cat "$OUT/$name.log" >&2
+    return 1
+  fi
+}
+git rev-parse HEAD > "$OUT/research-revision.txt"
+git -C "$CORPUS" rev-parse HEAD > "$OUT/corpus-revision.txt"
+"$NODE" --version > "$OUT/node-version.txt"
+"$PYTHON" --version > "$OUT/python-version.txt"
+run_gate ir_python_tests "$PYTHON" -m unittest -v test_legislative_ir
+run_gate ir_source_check "$PYTHON" legislative_ir.py --corpus "$CORPUS" --report "$OUT/ir-verified.json" --lean "$OUT/Generated.lean"
+run_gate lean_source_reproduction cmp formal/Generated.lean "$OUT/Generated.lean"
+run_gate cue_tests "$NODE" test_rule_cues.mjs
+run_gate cue_initial "$NODE" scripts/benchmark_rule_cues.mjs "$CORPUS" formal/rule-cue-initial.json "$OUT/cue-initial.json"
+run_gate cue_initial_match cmp formal/rule-cue-initial-report.json "$OUT/cue-initial.json"
+run_gate cue_challenge "$NODE" scripts/benchmark_rule_cues.mjs "$CORPUS" formal/rule-cue-challenge.json "$OUT/cue-challenge.json"
+run_gate cue_challenge_match cmp formal/rule-cue-challenge-report.json "$OUT/cue-challenge.json"
+run_gate clause_tree "$NODE" scripts/validate_clause_tree.mjs "$CORPUS"
+run_gate propositions "$NODE" scripts/validate_propositions.mjs "$CORPUS"
+run_gate case_hierarchy "$NODE" scripts/validate_case_hierarchy.mjs "$CORPUS"
+run_gate boolean_lists "$NODE" scripts/validate_boolean_lists.mjs "$CORPUS"
+run_gate relational_ir "$NODE" scripts/validate_relational_ir.mjs "$CORPUS"
+# This gate verifies the existing v0.9 generated finite Boolean claims, not v0.14 relational semantics.
+if ! command -v "$LEAN" >/dev/null; then
+  printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
+  echo "Non-Lean gates passed. Lean kernel gate remains pending: compiler not found." >&2
+  exit 3
+fi
+run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel"
+"$PYTHON" - "$OUT" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+p=Path(sys.argv[1])
+files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(p.rglob("*")) if f.is_file()}
+(p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
+PY
+echo "All gates passed. Results: $OUT"
+echo "Scope: pinned research benchmarks and v0.9 Lean compilation; not proof of legal correctness."

@@ -1,0 +1,160 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "2b76aee935c3e6e7a088f52d0a4e6169d8792c1c",
+  "scope": "Convenience-selected structural challenge after freezing the Boolean skeleton implementation. These are punctuation-grouping targets or conservative deferrals, not semantic formula labels. Some underlying documents may have been viewed in earlier research. None is authorized for automatic Boolean binding.",
+  "cases": [
+    {
+      "id": "sec-006.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-006.md",
+      "sha": "dc3248c8d4beaa9dff184306a7034b7aa7ace123",
+      "anchor": 2,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec-006.md:5",
+      "path": "acts/2010/709-personal-data-protection/sec-006.md",
+      "sha": "dc3248c8d4beaa9dff184306a7034b7aa7ace123",
+      "anchor": 5,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "or"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec-006.md:12",
+      "path": "acts/2010/709-personal-data-protection/sec-006.md",
+      "sha": "dc3248c8d4beaa9dff184306a7034b7aa7ace123",
+      "anchor": 12,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 12,
+            "operator": "and"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec-007.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-007.md",
+      "sha": "79e271feb5d0613d5e1c65168602ca45a83f5bc9",
+      "anchor": 2,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "and"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec-007.md:11",
+      "path": "acts/2010/709-personal-data-protection/sec-007.md",
+      "sha": "79e271feb5d0613d5e1c65168602ca45a83f5bc9",
+      "anchor": 11,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 11,
+            "operator": "or"
+          },
+          {
+            "line": 14,
+            "operator": "or"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sec-007.md:17",
+      "path": "acts/2010/709-personal-data-protection/sec-007.md",
+      "sha": "79e271feb5d0613d5e1c65168602ca45a83f5bc9",
+      "anchor": 17,
+      "expected": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      }
+    },
+    {
+      "id": "sec-008.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-008.md",
+      "sha": "f702796fd114b2f64e2f6251d4f368c323436f2d",
+      "anchor": 2,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          },
+          {
+            "line": 3,
+            "operator": "or"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-213.md:3",
+      "path": "acts/2016/777-companies/s-213.md",
+      "sha": "af2198a9115cdd6e192e789ee9921846919d31ce",
+      "anchor": 3,
+      "expected": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      }
+    },
+    {
+      "id": "s-213.md:5",
+      "path": "acts/2016/777-companies/s-213.md",
+      "sha": "af2198a9115cdd6e192e789ee9921846919d31ce",
+      "anchor": 5,
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "and"
+          }
+        ]
+      }
+    },
+    {
+      "id": "art-010.md:2",
+      "path": "constitution/art-010.md",
+      "sha": "cbefa15544f806000f1930c9454313d447817775",
+      "anchor": 2,
+      "expected": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      }
+    },
+    {
+      "id": "art-010.md:6",
+      "path": "constitution/art-010.md",
+      "sha": "cbefa15544f806000f1930c9454313d447817775",
+      "anchor": 6,
+      "expected": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      }
+    }
+  ]
+}

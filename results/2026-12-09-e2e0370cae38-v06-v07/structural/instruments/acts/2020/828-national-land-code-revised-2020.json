@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/2020/828-national-land-code-revised-2020",
+  "snapshot_date": "2020-10-15",
+  "coverage": "provision_files",
+  "provision_files": 518,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 759,
+    "external_or_uncertain": 71,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2020/828-national-land-code-revised-2020/s-167.md",
+      "line": 9,
+      "source_sha256": "b21b3eed99aecc292a28a6c379bc6d4a6d4d5d4ef4a9e2385f04995935d5b4f8",
+      "target": "166A",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

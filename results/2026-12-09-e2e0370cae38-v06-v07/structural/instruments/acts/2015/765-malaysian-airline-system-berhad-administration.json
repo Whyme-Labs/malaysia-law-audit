@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2015/765-malaysian-airline-system-berhad-administration",
+  "snapshot_date": "2015-02-20",
+  "coverage": "provision_files",
+  "provision_files": 36,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 17,
+    "external_or_uncertain": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

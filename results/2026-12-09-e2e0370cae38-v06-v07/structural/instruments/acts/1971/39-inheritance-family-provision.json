@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1971/39-inheritance-family-provision",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 6,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 1,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

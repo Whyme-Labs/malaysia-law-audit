@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2001/614-companies-commission-of-malaysia",
+  "snapshot_date": "2018-02-01",
+  "coverage": "provision_files",
+  "provision_files": 67,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 21,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

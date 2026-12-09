@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1973/105-malaysian-timber-industry-board-incorporation",
+  "snapshot_date": "2011-03-15",
+  "coverage": "provision_files",
+  "provision_files": 104,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 46,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

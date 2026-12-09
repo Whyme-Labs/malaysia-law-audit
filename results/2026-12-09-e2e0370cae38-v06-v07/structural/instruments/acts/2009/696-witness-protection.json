@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2009/696-witness-protection",
+  "snapshot_date": "2019-09-01",
+  "coverage": "provision_files",
+  "provision_files": 30,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

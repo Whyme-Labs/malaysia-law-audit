@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1957/61-financial-procedure",
+  "snapshot_date": "2003-03-14",
+  "coverage": "provision_files",
+  "provision_files": 24,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

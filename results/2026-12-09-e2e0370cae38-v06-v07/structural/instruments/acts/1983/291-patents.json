@@ -1,0 +1,295 @@
+{
+  "instrument": "acts/1983/291-patents",
+  "snapshot_date": "2022-03-18",
+  "coverage": "provision_files",
+  "provision_files": 143,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 82,
+    "external_or_uncertain": 5,
+    "embedded_context_unresolved": 31
+  },
+  "candidates": [],
+  "deferred_context": [
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 41,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "5"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 41,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "33D"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 41,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "25"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 43,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "6"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 45,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "8"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 45,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "49"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 45,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "19"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 47,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "13"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 53,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "17"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 55,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "25"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 57,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "25"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 59,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "26"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 61,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "34A"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 61,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "27"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 61,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "33D"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 61,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "25"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 63,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "29"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 65,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "30"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "55A"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "56A"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "45"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "47"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "45"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 67,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "47"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 69,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "57"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 71,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "60"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 73,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "88A"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 73,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "68"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 81,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "33"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 85,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "86A"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "explicit_internal",
+      "context": "appended_amendment_note",
+      "source": "acts/1983/291-patents/s-090.md",
+      "line": 85,
+      "source_sha256": "8628b324dedc4b31a21df2348f3601c7c5e4dc9a3189f75821e4f075f8f74e97",
+      "target": "64"
+    }
+  ]
+}

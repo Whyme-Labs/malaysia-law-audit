@@ -1,0 +1,418 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "nested_cases": [
+    {
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob_sha1": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "sections": [
+        {
+          "id": "27A",
+          "line": 13
+        },
+        {
+          "id": "27B",
+          "line": 21
+        },
+        {
+          "id": "27C",
+          "line": 25
+        },
+        {
+          "id": "27D",
+          "line": 35
+        },
+        {
+          "id": "27E",
+          "line": 65
+        },
+        {
+          "id": "27F",
+          "line": 71
+        },
+        {
+          "id": "27G",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-032.md",
+      "blob_sha1": "25ca47c2943e031e4a16e30b8bd63294bfd83a3d",
+      "sections": [
+        {
+          "id": "31B",
+          "line": 11
+        },
+        {
+          "id": "31C",
+          "line": 21
+        },
+        {
+          "id": "31D",
+          "line": 29
+        },
+        {
+          "id": "31E",
+          "line": 33
+        },
+        {
+          "id": "31F",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "path": "acts/2023/a1682-criminal-procedure-code-amendment/s-002.md",
+      "blob_sha1": "cb552546b6450bee373174bffd4e42dd14372dfd",
+      "sections": [
+        {
+          "id": "98A",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+      "blob_sha1": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+      "sections": [
+        {
+          "id": "12A",
+          "line": 11
+        },
+        {
+          "id": "12B",
+          "line": 21
+        }
+      ]
+    }
+  ],
+  "nested_sections": 15,
+  "commencement_checks": [
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2023-03-31",
+      "jurisdiction": "perlis",
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2023-04-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2023-04-01",
+      "jurisdiction": "perlis",
+      "status": "effective",
+      "gate": "regional_snapshot_required",
+      "effective": "2023-04-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-01-31",
+      "jurisdiction": "kuala-lumpur",
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-02-01",
+      "jurisdiction": "kuala-lumpur",
+      "status": "effective",
+      "gate": "regional_snapshot_required",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-01-31",
+      "jurisdiction": "labuan",
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-02-01",
+      "jurisdiction": "labuan",
+      "status": "effective",
+      "gate": "regional_snapshot_required",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-01-31",
+      "jurisdiction": "putrajaya",
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2025-02-01",
+      "jurisdiction": "putrajaya",
+      "status": "effective",
+      "gate": "regional_snapshot_required",
+      "effective": "2025-02-01"
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2026-12-09",
+      "jurisdiction": null,
+      "status": "jurisdiction_required",
+      "gate": "jurisdiction_required",
+      "effective": null
+    },
+    {
+      "act": "A1667",
+      "section": "3",
+      "as_of": "2026-12-09",
+      "jurisdiction": "selangor",
+      "status": "jurisdiction_unverified",
+      "gate": "jurisdiction_unverified",
+      "effective": null
+    },
+    {
+      "act": "A1727",
+      "section": "7",
+      "as_of": "2024-12-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "7",
+      "as_of": "2025-01-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "11",
+      "as_of": "2024-12-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "11",
+      "as_of": "2025-01-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "13",
+      "as_of": "2024-12-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "13",
+      "as_of": "2025-01-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "14",
+      "as_of": "2024-12-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "14",
+      "as_of": "2025-01-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-01-01"
+    },
+    {
+      "act": "A1727",
+      "section": "2",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "2",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "3",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "3",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "4",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "4",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "5",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "5",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "8",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "8",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "10",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "10",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "12",
+      "as_of": "2025-03-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "12",
+      "as_of": "2025-04-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-04-01"
+    },
+    {
+      "act": "A1727",
+      "section": "6",
+      "as_of": "2025-05-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-06-01"
+    },
+    {
+      "act": "A1727",
+      "section": "6",
+      "as_of": "2025-06-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-06-01"
+    },
+    {
+      "act": "A1727",
+      "section": "9",
+      "as_of": "2025-05-31",
+      "jurisdiction": null,
+      "status": "not_yet_effective",
+      "gate": "not_yet_effective",
+      "effective": "2025-06-01"
+    },
+    {
+      "act": "A1727",
+      "section": "9",
+      "as_of": "2025-06-01",
+      "jurisdiction": null,
+      "status": "effective",
+      "gate": null,
+      "effective": "2025-06-01"
+    }
+  ],
+  "commencement_check_count": 36,
+  "scope": "Pinned source extraction and commencement evidence only; not legal validity or regional consolidation."
+}

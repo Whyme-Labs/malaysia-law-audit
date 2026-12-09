@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1936/574-penal-code",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 574,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 166,
+    "external_or_uncertain": 31
+  },
+  "candidates": [],
+  "deferred_context": []
+}

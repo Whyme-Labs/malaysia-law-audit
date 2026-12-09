@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2007/678-biosafety",
+  "snapshot_date": "2019-05-01",
+  "coverage": "provision_files",
+  "provision_files": 72,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 34
+  },
+  "candidates": [],
+  "deferred_context": []
+}

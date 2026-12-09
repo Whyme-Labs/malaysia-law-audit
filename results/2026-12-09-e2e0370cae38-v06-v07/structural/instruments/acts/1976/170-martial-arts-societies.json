@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1976/170-martial-arts-societies",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 27,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

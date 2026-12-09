@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2014/763-yayasan-guru-tun-hussein-onn",
+  "snapshot_date": "2017-01-16",
+  "coverage": "provision_files",
+  "provision_files": 49,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

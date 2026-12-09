@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1988/341-fire-services",
+  "snapshot_date": "2018-09-01",
+  "coverage": "provision_files",
+  "provision_files": 76,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 23,
+    "external_or_uncertain": 11
+  },
+  "candidates": [],
+  "deferred_context": []
+}

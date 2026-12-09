@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1959/262-trade-unions",
+  "snapshot_date": "2008-02-28",
+  "coverage": "provision_files",
+  "provision_files": 91,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 40,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

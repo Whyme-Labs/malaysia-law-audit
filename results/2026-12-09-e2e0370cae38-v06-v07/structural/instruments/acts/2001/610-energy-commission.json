@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2001/610-energy-commission",
+  "snapshot_date": "2010-03-15",
+  "coverage": "provision_files",
+  "provision_files": 44,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1991/453-securities-industry-central-depositories",
+  "snapshot_date": "2004-01-05",
+  "coverage": "provision_files",
+  "provision_files": 78,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 39,
+    "external_or_uncertain": 17
+  },
+  "candidates": [],
+  "deferred_context": []
+}

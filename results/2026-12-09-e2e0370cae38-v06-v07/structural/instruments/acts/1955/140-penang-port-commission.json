@@ -1,0 +1,27 @@
+{
+  "instrument": "acts/1955/140-penang-port-commission",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 160,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 49,
+    "external_or_uncertain": 8,
+    "inactive_or_empty_target": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1955/140-penang-port-commission/s-081.md",
+      "line": 3,
+      "source_sha256": "5fbecf84fd939a6fd895dd7334243bb515854e255bf034f13732d1e7605c5ab4",
+      "target": "49",
+      "target_paths": [
+        "acts/1955/140-penang-port-commission/s-049.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

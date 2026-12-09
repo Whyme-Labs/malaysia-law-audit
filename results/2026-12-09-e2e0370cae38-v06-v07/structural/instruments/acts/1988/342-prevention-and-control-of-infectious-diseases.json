@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1988/342-prevention-and-control-of-infectious-diseases",
+  "snapshot_date": "2020-06-10",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 16
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,27 @@
+{
+  "instrument": "acts/1966/350-children-and-young-persons-employment",
+  "snapshot_date": "2019-02-01",
+  "coverage": "provision_files",
+  "provision_files": 21,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 5,
+    "external_or_uncertain": 3,
+    "inactive_or_empty_target": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1966/350-children-and-young-persons-employment/s-018.md",
+      "line": 13,
+      "source_sha256": "88aed0f95b8d2b2305ef31d41841d7c3e4847e0d1c54a3ef530a5fea31807968",
+      "target": "17",
+      "target_paths": [
+        "acts/1966/350-children-and-young-persons-employment/s-017.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

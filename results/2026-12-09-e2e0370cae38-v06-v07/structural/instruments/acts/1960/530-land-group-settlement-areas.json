@@ -1,0 +1,38 @@
+{
+  "instrument": "acts/1960/530-land-group-settlement-areas",
+  "snapshot_date": "2018-11-01",
+  "coverage": "provision_files",
+  "provision_files": 48,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 44,
+    "external_or_uncertain": 1,
+    "inactive_or_empty_target": 2
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1960/530-land-group-settlement-areas/s-046.md",
+      "line": 21,
+      "source_sha256": "2bfa9ab34875acdbaf0d649c6d8db4c3a0d427d0759a05e7f8f3ab622ebe6c53",
+      "target": "16",
+      "target_paths": [
+        "acts/1960/530-land-group-settlement-areas/s-016.md"
+      ]
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1960/530-land-group-settlement-areas/s-048.md",
+      "line": 169,
+      "source_sha256": "2fd66f63e7e064f4b6c93c95f75ee80ccd6f1b8b032f944d7506cf1e26ea6e1b",
+      "target": "16",
+      "target_paths": [
+        "acts/1960/530-land-group-settlement-areas/s-016.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

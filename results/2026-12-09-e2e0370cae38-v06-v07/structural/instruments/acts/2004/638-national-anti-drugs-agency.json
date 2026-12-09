@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/2004/638-national-anti-drugs-agency",
+  "snapshot_date": "2016-08-18",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2004/638-national-anti-drugs-agency/s-006.md",
+      "line": 5,
+      "source_sha256": "ee9c79e1f95851b623a0f6c15a2b47216f0386e71e68d555a5c8986315bf685d",
+      "target": "16",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2004/638-national-anti-drugs-agency/s-006.md",
+      "line": 5,
+      "source_sha256": "ee9c79e1f95851b623a0f6c15a2b47216f0386e71e68d555a5c8986315bf685d",
+      "target": "17",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

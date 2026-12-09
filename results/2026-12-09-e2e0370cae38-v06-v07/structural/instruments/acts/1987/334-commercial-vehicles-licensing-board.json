@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/1987/334-commercial-vehicles-licensing-board",
+  "snapshot_date": "2025-07-10",
+  "coverage": "provision_files",
+  "provision_files": 82,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 33,
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1987/334-commercial-vehicles-licensing-board/s-044.md",
+      "line": 3,
+      "source_sha256": "84157b259da7dff9c8e54499708cd9b0c562cc8c24cf0d7f95fcd81083884ea0",
+      "target": "112",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

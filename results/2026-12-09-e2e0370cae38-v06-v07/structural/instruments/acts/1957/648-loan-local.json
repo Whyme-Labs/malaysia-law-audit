@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1957/648-loan-local",
+  "snapshot_date": "2006-03-30",
+  "coverage": "provision_files",
+  "provision_files": 17,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

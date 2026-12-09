@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/713-competition-commission",
+  "snapshot_date": "2024-11-01",
+  "coverage": "provision_files",
+  "provision_files": 47,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 11,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2001/615-mental-health",
+  "snapshot_date": "2014-02-01",
+  "coverage": "provision_files",
+  "provision_files": 94,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 46,
+    "external_or_uncertain": 16
+  },
+  "candidates": [],
+  "deferred_context": []
+}

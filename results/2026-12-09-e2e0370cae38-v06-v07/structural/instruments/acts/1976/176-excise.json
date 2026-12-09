@@ -1,0 +1,55 @@
+{
+  "instrument": "acts/1976/176-excise",
+  "snapshot_date": "2023-12-30",
+  "coverage": "provision_files",
+  "provision_files": 200,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 15,
+    "resolved": 102,
+    "inactive_or_empty_target": 1,
+    "missing_from_snapshot": 3
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "explicit_internal",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 57,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "24",
+      "target_paths": [
+        "acts/1976/176-excise/s-024.md"
+      ]
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 63,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "65A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 65,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "65D",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 67,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "65E",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

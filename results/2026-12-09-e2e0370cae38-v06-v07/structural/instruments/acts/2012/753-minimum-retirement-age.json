@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2012/753-minimum-retirement-age",
+  "snapshot_date": "2016-10-01",
+  "coverage": "provision_files",
+  "provision_files": 19,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 10,
+    "resolved": 3
+  },
+  "candidates": [],
+  "deferred_context": []
+}

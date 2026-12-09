@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1990/446-workers-minimum-standards-of-housing-and-amenities",
+  "snapshot_date": "2020-06-01",
+  "coverage": "provision_files",
+  "provision_files": 52,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 17,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

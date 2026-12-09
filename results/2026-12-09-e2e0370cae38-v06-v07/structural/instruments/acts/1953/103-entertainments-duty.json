@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1953/103-entertainments-duty",
+  "snapshot_date": "2023-12-30",
+  "coverage": "provision_files",
+  "provision_files": 23,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 6,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

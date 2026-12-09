@@ -1,0 +1,24 @@
+{
+  "instrument": "acts/2003/625-national-land-code-validation",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 2,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 1,
+    "external_or_uncertain": 19
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2003/625-national-land-code-validation/s-002.md",
+      "line": 3,
+      "source_sha256": "12d35a4313ad400c40bf701b9b8209c0ab156b6ee6a246521507ef1a0d88ec53",
+      "target": "42",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

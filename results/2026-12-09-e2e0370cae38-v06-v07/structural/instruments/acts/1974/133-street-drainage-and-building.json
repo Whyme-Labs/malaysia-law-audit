@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/133-street-drainage-and-building",
+  "snapshot_date": "2019-12-27",
+  "coverage": "provision_files",
+  "provision_files": 137,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 42,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

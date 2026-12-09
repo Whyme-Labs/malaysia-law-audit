@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/716-wildlife-conservation",
+  "snapshot_date": "2014-04-18",
+  "coverage": "provision_files",
+  "provision_files": 136,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 27
+  },
+  "candidates": [],
+  "deferred_context": []
+}

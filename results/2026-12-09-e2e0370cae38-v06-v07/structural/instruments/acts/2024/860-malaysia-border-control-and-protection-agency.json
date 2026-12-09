@@ -1,0 +1,403 @@
+{
+  "instrument": "acts/2024/860-malaysia-border-control-and-protection-agency",
+  "snapshot_date": "2024-12-18",
+  "coverage": "provision_files",
+  "provision_files": 25,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 27,
+    "external_or_uncertain": 1,
+    "missing_from_snapshot": 43
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 500,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "8B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 508,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "40",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 512,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "11A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "48",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "55",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "58",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "59",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "60",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 515,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "62",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "29",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "30",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31C",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31D",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31E",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "31F",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "32",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "32A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "33",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "34",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "34B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 524,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "34C",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 529,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "27",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "25A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "29",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "45",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "60",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "61",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 534,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "2010",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 544,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "53",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 548,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "39",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "30",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "35",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "37",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "43",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "44",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 555,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "45",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 557,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "83",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 559,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "37",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 561,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "27",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md",
+      "line": 565,
+      "source_sha256": "2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97",
+      "target": "35",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

@@ -1,0 +1,34 @@
+{
+  "instrument": "acts/1952/273-workmens-compensation",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 45,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 47,
+    "external_or_uncertain": 6,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1952/273-workmens-compensation/s-021.md",
+      "line": 25,
+      "source_sha256": "758881994c32378ce5ae8185acebd871e7132958a290fa1c7dfc7f2a9650d5d6",
+      "target": "191",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1952/273-workmens-compensation/s-035.md",
+      "line": 3,
+      "source_sha256": "363837af5e057ce4494bee0ff354b7eda1575547de7049b76dafdd935b650b81",
+      "target": "129",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

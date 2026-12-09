@@ -1,0 +1,34 @@
+{
+  "instrument": "acts/2017/792-sexual-offences-against-children",
+  "snapshot_date": "2025-03-03",
+  "coverage": "provision_files",
+  "provision_files": 32,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 35,
+    "external_or_uncertain": 3,
+    "missing_from_snapshot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2017/792-sexual-offences-against-children/s-024.md",
+      "line": 3,
+      "source_sha256": "59fb53a1b6448e3e9af61743f3b4fffb16b15351e8c13833d694cb922b2365fd",
+      "target": "173A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/2017/792-sexual-offences-against-children/s-024.md",
+      "line": 3,
+      "source_sha256": "59fb53a1b6448e3e9af61743f3b4fffb16b15351e8c13833d694cb922b2365fd",
+      "target": "293",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

@@ -1,0 +1,81 @@
+{
+  "instrument": "acts/1990/420-finance",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 20,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 11,
+    "external_or_uncertain": 15,
+    "embedded_context_unresolved": 3,
+    "missing_from_snapshot": 4
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1990/420-finance/s-005.md",
+      "line": 3,
+      "source_sha256": "9a9060a782bdb003bca2507994d6dc8e123e73caa43488eca35ccf78eb732b40",
+      "target": "4A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1990/420-finance/s-009.md",
+      "line": 3,
+      "source_sha256": "d3f56f9945e0314510cde6dab602b040e94a41e300118804a32e3aeae9c64f1f",
+      "target": "60C",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1990/420-finance/s-011.md",
+      "line": 3,
+      "source_sha256": "6a47b0b8d47b6750495c5edca199b2b51705dda7e7d1c6ae745a53a7cd208d8a",
+      "target": "63",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1990/420-finance/s-020.md",
+      "line": 3,
+      "source_sha256": "d861008e1bdb28be5a268bffcbd27192a4a399e9cdb77a9079ba7a39b3821f73",
+      "target": "26",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": [
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1990/420-finance/s-004.md",
+      "line": 5,
+      "source_sha256": "b7c2832a6bb38ba4e4e8d6f130f2264cefc9a1151522c6a8da02606d6cd86d48",
+      "target": "60E"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1990/420-finance/s-012.md",
+      "line": 5,
+      "source_sha256": "1ae765c21a4b701e75bacfd5b7663c87e89a56eddfd19ebd0e4b904062aaf028",
+      "target": "132"
+    },
+    {
+      "kind": "embedded_context_unresolved",
+      "scope": "unqualified",
+      "context": "quoted_amendment_insertion",
+      "source": "acts/1990/420-finance/s-012.md",
+      "line": 5,
+      "source_sha256": "1ae765c21a4b701e75bacfd5b7663c87e89a56eddfd19ebd0e4b904062aaf028",
+      "target": "133"
+    }
+  ]
+}

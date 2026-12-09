@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2020/830-temporary-measures-for-government-financing-coronavirus-dise",
+  "snapshot_date": "2021-11-18",
+  "coverage": "provision_files",
+  "provision_files": 8,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

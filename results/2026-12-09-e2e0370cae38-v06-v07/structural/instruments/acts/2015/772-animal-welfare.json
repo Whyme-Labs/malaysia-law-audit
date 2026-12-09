@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2015/772-animal-welfare",
+  "snapshot_date": "2017-07-01",
+  "coverage": "provision_files",
+  "provision_files": 64,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 34,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

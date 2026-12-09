@@ -1,0 +1,34 @@
+{
+  "instrument": "acts/1996/549-standards-of-malaysia",
+  "snapshot_date": "2012-04-15",
+  "coverage": "provision_files",
+  "provision_files": 43,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 9,
+    "missing_from_snapshot": 2,
+    "external_or_uncertain": 4
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1996/549-standards-of-malaysia/s-021-j.md",
+      "line": 9,
+      "source_sha256": "1c4614d40b3bfdc769941c6df90ac3b7506b9c1a2cfb3b4d49468d422690c20b",
+      "target": "27",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1996/549-standards-of-malaysia/s-025.md",
+      "line": 3,
+      "source_sha256": "31208f585aed16a0b21e6579716d3cfbd6d7735377bf403a298fbae1f8752046",
+      "target": "28",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

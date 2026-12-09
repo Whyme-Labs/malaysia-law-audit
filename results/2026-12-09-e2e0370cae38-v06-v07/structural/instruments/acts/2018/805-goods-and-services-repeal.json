@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2018/805-goods-and-services-repeal",
+  "snapshot_date": "2018-09-01",
+  "coverage": "provision_files",
+  "provision_files": 10,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 11,
+    "resolved": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

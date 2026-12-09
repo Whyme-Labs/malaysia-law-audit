@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1996/548-perbadanan-pembangunan-bandar-successor-company",
+  "snapshot_date": "2025-11-15",
+  "coverage": "provision_files",
+  "provision_files": 8,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 2,
+    "resolved": 7
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1951/371-registration-of-pharmacists",
+  "snapshot_date": "2025-04-15",
+  "coverage": "provision_files",
+  "provision_files": 32,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 35
+  },
+  "candidates": [],
+  "deferred_context": []
+}

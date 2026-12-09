@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1996/554-labuan-offshores-trusts",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 62,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 3,
+    "resolved": 6
+  },
+  "candidates": [],
+  "deferred_context": []
+}

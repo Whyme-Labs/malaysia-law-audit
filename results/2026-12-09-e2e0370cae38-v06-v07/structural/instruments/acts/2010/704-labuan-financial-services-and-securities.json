@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2010/704-labuan-financial-services-and-securities",
+  "snapshot_date": "2019-01-01",
+  "coverage": "provision_files",
+  "provision_files": 202,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 16,
+    "resolved": 81
+  },
+  "candidates": [],
+  "deferred_context": []
+}

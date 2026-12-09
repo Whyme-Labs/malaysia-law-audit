@@ -1,0 +1,2714 @@
+{
+  "amendments.json": {
+    "sha256": "50dab23c01119d61745c5e24e707542300fcbab8a4c2c08d776ebff3363e94eb",
+    "bytes": 1527597
+  },
+  "pinned-validation.json": {
+    "sha256": "8010f184ac0ce26b4406e809f09daeaa4c4baafa742ed60dc9d96bcdabaaf6de",
+    "bytes": 9620
+  },
+  "replay.json": {
+    "sha256": "68f44aebf0617d553a7bb3ed814acbde9e8b017fe9864d080643cecde46cc913",
+    "bytes": 9750
+  },
+  "structural/instruments/acts/1914/367-malaysian-chamber-of-mines-incorporation.json": {
+    "sha256": "9a2cec796f1082453961e5984830a86c6b49bc49b0fe47a50ce67fe0a1b55dc2",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1915/681-widows-and-orphans-pension.json": {
+    "sha256": "459ec7b2c2a70bc2249bf4c8c14d0be7f8ceac7c0d4d5f5516aa6497d8ac334a",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1920/418-waters.json": {
+    "sha256": "cd7c977ca69ab95160f6050cbbb592ae956003e7020990d63db9a203c6b36a27",
+    "bytes": 266
+  },
+  "structural/instruments/acts/1927/593-criminal-procedure-code.json": {
+    "sha256": "fdf4364a9c4f2207330b5d094e889b923880bfcaafd037c0bcb3154385e6385d",
+    "bytes": 2043
+  },
+  "structural/instruments/acts/1936/574-penal-code.json": {
+    "sha256": "e4ee1f49af026d95b4123212db157b61ceca4f569806a973b80d21dc073cc3e0",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1946/121-price-control.json": {
+    "sha256": "58ee5bcd3c9312a96c80614cb95158b8f692d85dd2b3cc26ec87e447cb8a0ed4",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1946/188-treasury-bills-local.json": {
+    "sha256": "f9bcd1e61a48a5c2d5c0eb1f99db1ed3e10137b0123457096b8b47f4924edf98",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1946/189-second-hand-dealers.json": {
+    "sha256": "68b4c9b4ac80db2e50b20fbd28eba943a9970415df17c291879e1c5cac72601f",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1947/191-abduction-and-criminal-intimidation-of-witnesses.json": {
+    "sha256": "72e28a952401faddbe66c8a176f55c4d323fe3d181282637c61fab4a8c7f8938",
+    "bytes": 285
+  },
+  "structural/instruments/acts/1947/200-house-to-house-and-street-collections.json": {
+    "sha256": "3ab26350f19ddf1816d7bc73282fd5706757059599818b4d8502a7c4c2edb8a5",
+    "bytes": 308
+  },
+  "structural/instruments/acts/1947/649-government-loans-notice-of-trusts.json": {
+    "sha256": "ffe3c6fb9fa2d3af27e222a61bfb7b1559e1515f0cd20e750497bbafa24a2a45",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1947/90-juvenile-courts.json": {
+    "sha256": "960d68c8cdabd1696eed31c83cb047eeb7cc87070b414b4519bb85e57eae8df2",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1948/15-sedition.json": {
+    "sha256": "ce75cde7724d18bdb47a68af6b88ec01a131d2663c4970004c391d11c9b771e1",
+    "bytes": 266
+  },
+  "structural/instruments/acts/1948/198-public-authorities-protection.json": {
+    "sha256": "da354a2bb8b7be4745fe9fef813f3fb936f592c6555ff91e4dd5df12485dc729",
+    "bytes": 266
+  },
+  "structural/instruments/acts/1948/201-betting-and-sweepstake-duties.json": {
+    "sha256": "34b8aea36c359d07af18b30de6b83f0686923225439d3217d65d6bd3c6818a2c",
+    "bytes": 319
+  },
+  "structural/instruments/acts/1948/529-director-general-of-social-welfare-incorporation.json": {
+    "sha256": "f96a300781c01fd987ad4ffe0103be5787dca6e52e30fd7adc03064ad4727f4f",
+    "bytes": 285
+  },
+  "structural/instruments/acts/1949/100-trust-companies.json": {
+    "sha256": "12e3024b43f9189006e86286751dca814ecea6c859ba542c46f74b52ac57d670",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1949/120-government-contracts.json": {
+    "sha256": "91c58128dddd3ec5c7ea3de5b1f7be9a353476f7b19a9d0894bc5cbf1b3f7b74",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1949/193-national-emblems-control-of-display.json": {
+    "sha256": "a084a08c16a7f213827fdcb1d064f4d2832279af638bf3ddf0dcbbae7c44db25",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1949/194-oaths-and-affirmations.json": {
+    "sha256": "b94b61ec78fe083e060fa0e96b7ebebdf8e5cead785acf35b73a882b0b3d6c1f",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1949/196-trusts-state-legislatures-competency.json": {
+    "sha256": "91f277d6b44ac3922335afe3a6e9f5f67316b6c8d7c31894efe93ad0c8a486d4",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1949/204-bills-of-exchange.json": {
+    "sha256": "22380e2eca14f4278f4ebdedcd45eeb1d3786ca151babec80faad43412b5e434",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1949/208-trustee.json": {
+    "sha256": "b69b1353800c27bd90e05b49cef670238d7f3bf1eb2822d5bc6344e199ce89c4",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1949/33-bankers-books-evidence.json": {
+    "sha256": "43f1792ae7ab4e5ac83912ed2e021ad7f41aeb8a0391de2ceeb172e088277331",
+    "bytes": 258
+  },
+  "structural/instruments/acts/1949/34-maintenance-orders-facilities-for-enforcement.json": {
+    "sha256": "f7b60f215665576f78691312b538fc4c417fb52f1d7560b0343a2413225b2baf",
+    "bytes": 694
+  },
+  "structural/instruments/acts/1949/378-stamp.json": {
+    "sha256": "81e2fdcdebe861d5db3a8f8e385680ba95758d2321835be8caf503cf415ff1eb",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1949/399-titles-of-office.json": {
+    "sha256": "cd1e337446e8c28acaacf0a251e091b4bdde62897b6404788ee7610a25a9180c",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1949/424-powers-of-attorney.json": {
+    "sha256": "b11daf0868ca974b5a7a5aa28567f1a71d8ce1d23d410187a7d118b7a0f9db83",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1949/517-cheng-hoon-teng-temple-incorporation.json": {
+    "sha256": "99b545742eb08361a09488c6092616f88ad9990fc55800b12d4f53d19101d280",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1950/136-contracts.json": {
+    "sha256": "51b0e9b842fb0bb671b41daf3a2a112585d0dc1223f3490f5c6c1480077c936e",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1950/137-specific-relief.json": {
+    "sha256": "5cbd7171aab01a0dd6ffb056e7ce5fcb6a645bda040fb3439d22b84146ae8be7",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1950/14-nurses.json": {
+    "sha256": "257f4eb2a3bf57e6b5b56a827621546f697ade9c7095cab545a7a6e2965a38f7",
+    "bytes": 264
+  },
+  "structural/instruments/acts/1950/205-presumption-of-survivorship.json": {
+    "sha256": "b55a530ca848c5aa24609a989bc7dceba7b21eba3046b28d9f56413e74d77bea",
+    "bytes": 264
+  },
+  "structural/instruments/acts/1950/220-weekly-holidays.json": {
+    "sha256": "47bb584852892e9f3d5eca428bbd643174f343a9e5a4f99c0f9bfe2c23d1931b",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1950/233-land-and-mining-plans-and-documents-photographic-copies.json": {
+    "sha256": "623087fcf5398cf6e0edda8d9a049177636518cf5c27da5d9e08f2beb7ec8efd",
+    "bytes": 345
+  },
+  "structural/instruments/acts/1950/263-married-women-and-children-maintenance.json": {
+    "sha256": "0f193a50118edd9f8ac1e6ca8f6fdf57f7c0b11fb7fcff1884520a588b6e21db",
+    "bytes": 329
+  },
+  "structural/instruments/acts/1950/268-bills-of-sale.json": {
+    "sha256": "7d1bf129e22a090931c6ab16b4626f5c29d36d6862d70d9cc0cffc8380274586",
+    "bytes": 906
+  },
+  "structural/instruments/acts/1950/527-carriage-of-goods-by-sea.json": {
+    "sha256": "7cc159f89d9a8e0ad9a2a44649919b336710dc07cb6a1862263384a1d1c26d8e",
+    "bytes": 602
+  },
+  "structural/instruments/acts/1950/56-evidence.json": {
+    "sha256": "e67b13f54397b40d61d00d15a9b7568c6a17817c388be7bc9e33a29a89c98a10",
+    "bytes": 1201
+  },
+  "structural/instruments/acts/1951/209-fees.json": {
+    "sha256": "d10934e97d53350fc8dd00bac34bd5d1c26ce983ff18988e6e1473466f63d800",
+    "bytes": 263
+  },
+  "structural/instruments/acts/1951/221-malaysia-civil-defence.json": {
+    "sha256": "4232e36e6abd84650bb544206cba8731eec61d3e130d1105a22d17ba5400de52",
+    "bytes": 281
+  },
+  "structural/instruments/acts/1951/255-distress.json": {
+    "sha256": "56780031820e6f2c8f20725a55894480b6c56495bae74a22cc41ded88f067c83",
+    "bytes": 623
+  },
+  "structural/instruments/acts/1951/369-holidays.json": {
+    "sha256": "a0651c22defbfd4309bbbf63b2642417f55817a3fef5282f3551c0b6cc30d7fb",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1951/371-registration-of-pharmacists.json": {
+    "sha256": "773bc5d742f3cef8ecaa8d9685b8184ef3a1c24c24ff95d3d894288ea6e9ea70",
+    "bytes": 287
+  },
+  "structural/instruments/acts/1951/400-moneylenders.json": {
+    "sha256": "72254bbadc7e891f81b6b3c171b7e64d0108dc556af18751da93314c4595ed48",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1952/234-dangerous-drugs.json": {
+    "sha256": "0534374a967f26579e453ffb0d9103fb8b6f6f5b382d401b96afc857e8e1270e",
+    "bytes": 639
+  },
+  "structural/instruments/acts/1952/236-treasury-deposit-receipts.json": {
+    "sha256": "df9da890a2304f505569c3abaa83db46d725f8bf669f445d90c13d7600710a13",
+    "bytes": 284
+  },
+  "structural/instruments/acts/1952/248-innkeepers.json": {
+    "sha256": "9b9a69fc3485e8e9bb572c9c1519d1212f69bbd366f5b543e4460e4795b69da3",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1952/253-registration-of-adoptions.json": {
+    "sha256": "64b4a9c87d4b41eb6b07d5ac44e495184a69bf6fc8894defde835666bb3553f6",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1952/257-adoption.json": {
+    "sha256": "c69394dd81a5ef201cae51351d5a8d624a6edbe2d84b5584a0b4077f3f6354e1",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1952/258-trustees-incorporation.json": {
+    "sha256": "d1da7abb30f7426b39731b4161e25c78e91e6d1cb5b2580704996733c23b259a",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1952/273-workmens-compensation.json": {
+    "sha256": "2c9d3a6645cfc2df8eb87bfc4cfa5225f3d63d0aca70b78c85d1e4dac5b8843b",
+    "bytes": 952
+  },
+  "structural/instruments/acts/1952/288-lotteries.json": {
+    "sha256": "ea47fd3639ef80cfab45a0f1cc1a371899fd200cbd9b420daf7a53bd1f2274d7",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1952/347-houses-of-parliament-privileges-and-powers.json": {
+    "sha256": "9f5747863c4464ee511046c02163ba21a4ebfeb68096d3ff5ec98591ad44fc00",
+    "bytes": 333
+  },
+  "structural/instruments/acts/1952/366-poisons.json": {
+    "sha256": "8e48cf71eeec7121123002a73445315435cf8380f6abf1274529c90ffaf356fe",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1952/368-sale-of-drugs.json": {
+    "sha256": "9198085223ca4b156e89b0912c22f4b2a121e20f8a97039c988d2fb686f57e3a",
+    "bytes": 272
+  },
+  "structural/instruments/acts/1952/425-national-service.json": {
+    "sha256": "9e79c0f837ccee31b976d0594f200b9d84ac24fbe2353cd0691a72031471f022",
+    "bytes": 641
+  },
+  "structural/instruments/acts/1953/103-entertainments-duty.json": {
+    "sha256": "b1ddb2b67557a1eccbc8f6747e3de630315629d173151fc26549d2f07b251ff4",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1953/159-employment-information.json": {
+    "sha256": "0cb890c0253ea7b3e34da25df041bad6526c73978b1aaa5a2ef19a931c87d63b",
+    "bytes": 259
+  },
+  "structural/instruments/acts/1953/250-federation-light-dues.json": {
+    "sha256": "73e2d661876bbff35e5667bf9939538c7da087f24536c459d0d527978f084e81",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1953/254-limitation.json": {
+    "sha256": "5d9fa6ce17599fe756bfb5a5ac3240b0ef35210a18292a8500e6cf3b985373b4",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1953/259-indecent-advertisements.json": {
+    "sha256": "1e87b69ebf334a6d8123bfc0fe9c4d27775ed241f17c3f18f3b57a62802f28ec",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1953/260-hydrogen-cyanide-fumigation.json": {
+    "sha256": "1f50d196ce52ed8ace269df63d3ad4e928c2fb74036d4495c9573de850e8f692",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1953/289-common-gaming-houses.json": {
+    "sha256": "67161d95261c6772554e67b3f0a5fbab002ff007ffa7f49b4425dcf33fbf7913",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1953/345-criminal-justice.json": {
+    "sha256": "ba645c8412fdc07e88ec7faed86cde9390ab21d1c7973c7cb4d5b785eecbf019",
+    "bytes": 253
+  },
+  "structural/instruments/acts/1953/386-irrigation-areas.json": {
+    "sha256": "890642254d3ef4eae0c5303efae0633377bd0642d225cfcec975f16cd5b5958d",
+    "bytes": 308
+  },
+  "structural/instruments/acts/1953/455-tin-industry-research-and-development-fund.json": {
+    "sha256": "776d4e8f5a828bfbbfae2eb85fd9a0a208c1d04ab01fada573540f278de8124d",
+    "bytes": 301
+  },
+  "structural/instruments/acts/1953/456-girl-guides.json": {
+    "sha256": "cdc6cb0dcba82df80cfafb0b31a7fa15f8b37cc824805c5a12baa0b628a32d50",
+    "bytes": 249
+  },
+  "structural/instruments/acts/1953/495-betting.json": {
+    "sha256": "8aab8e32e35ab6754dd744e48070f03354f66b3c5a8e250112f4fa4001db868f",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1953/647-animals.json": {
+    "sha256": "8c7e72ee4580b93bee6f1efd1b362fd73b7d38fd1ffa5b9acb20a5522a44af35",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1954/134-aboriginal-peoples.json": {
+    "sha256": "cdfcebe9b88b08db68bc09031dd3cd666eb594412b2519988ad8761db39a22ba",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1954/354-drainage-works.json": {
+    "sha256": "6c3398db03187a90a013e7b699d114417abe94f78ff0a97520137119012f9e95",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1954/362-tin-control.json": {
+    "sha256": "5660ad021d2c74002d9629f45539d8856d95588d0b8896e2e49163238cb56752",
+    "bytes": 248
+  },
+  "structural/instruments/acts/1954/461-offenders-compulsory-attendance.json": {
+    "sha256": "1dff0f8d12fcccb416a52518f79eaf0dac9798cd8017a124fab7b3a048e666fc",
+    "bytes": 322
+  },
+  "structural/instruments/acts/1954/5-election-offences.json": {
+    "sha256": "a3cb531fc307c0b99c90f1151faa85eeea7428937a3c37beec3a58c6aee37fc7",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1955/140-penang-port-commission.json": {
+    "sha256": "fa9771fb9e5f224de18fc7265351b4f8db66c25cbbd32789d07fbff065888954",
+    "bytes": 720
+  },
+  "structural/instruments/acts/1955/265-employment.json": {
+    "sha256": "2e32c299cbaf9ccf18f80b4c4c5ebcc17900089f3e13409d5323bd571fbc5c52",
+    "bytes": 252
+  },
+  "structural/instruments/acts/1955/336-minor-offences.json": {
+    "sha256": "f3313c6ed18112a9db474fdf8916daf9a021e8f7a1981888b490643617c17acf",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1955/457-methodist-church-in-malaysia.json": {
+    "sha256": "cdfdb38d427b66ff4182f11d15b2cdf4802003f38add104f05b7fea3e9016b3b",
+    "bytes": 265
+  },
+  "structural/instruments/acts/1955/460-kelantan-land-settlement.json": {
+    "sha256": "7c6ff70984eb981b35f74cf73643075250508420210567fbf6af7a1d8127c6aa",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1955/55-subordinate-courts-rules.json": {
+    "sha256": "ef5648b0551b2584aea2316784230e2bf8eddf428cbaff8c0507bd1356cb6370",
+    "bytes": 281
+  },
+  "structural/instruments/acts/1955/98-small-estates-distribution.json": {
+    "sha256": "a0354be5cf1f6018ed02fb1c8d4954e47aaa6e589b6765fe34adc2096c90c79e",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1956/197-registration-of-businesses.json": {
+    "sha256": "c570d61606dc2275584e9e0dfb86c78acd24b94aed68fb5c416b312fb0b70c04",
+    "bytes": 730
+  },
+  "structural/instruments/acts/1956/290-medicines-advertisement-and-sale.json": {
+    "sha256": "3dc87d2de64671fed8b1329ef882796a9428f1480c1a6ac0289781af4b6a354e",
+    "bytes": 292
+  },
+  "structural/instruments/acts/1956/358-delegation-of-powers.json": {
+    "sha256": "c93568bb29ba4421d41f333f3fc102a7217319a3ac414ce393af9072ef4f328e",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1956/359-government-proceedings.json": {
+    "sha256": "26edaeebc2ceb20a0757d06326e8be001377733692529f4b676d786222fd6e6f",
+    "bytes": 282
+  },
+  "structural/instruments/acts/1956/474-land-development.json": {
+    "sha256": "68ddee1acb3b9903f640d95bb2bedc335c15b21cab66b9a08247ce9abbe2dceb",
+    "bytes": 606
+  },
+  "structural/instruments/acts/1956/67-civil-law.json": {
+    "sha256": "fbf9373db20eb20e211b3ea3ede50b5d3dfc6d030d2327e7a656b54f526baa9e",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1956/690-salvation-army-incorporated.json": {
+    "sha256": "65112cf3f4f45189556ba7461112a25003b8939cc9067f7386c66b448ea74062",
+    "bytes": 264
+  },
+  "structural/instruments/acts/1957/256-debtors.json": {
+    "sha256": "6d53fb92a225757282683e5ab3a0d81e07d41eeee26dc55f73910854371d96d9",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1957/286-defamation.json": {
+    "sha256": "185f293326091096bc9f917c8fe0b0532f95811d673698a84b51d9c7d16ba1d8",
+    "bytes": 269
+  },
+  "structural/instruments/acts/1957/299-births-and-deaths-registration.json": {
+    "sha256": "661037869121bb815e19163c63516f25868670ed7241157ce5704a2c95254f82",
+    "bytes": 322
+  },
+  "structural/instruments/acts/1957/31-election-commission.json": {
+    "sha256": "736307e0fe11f4d22aeb4fa76cf6013a8b354b1370fd741c13ed36bc4f378177",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1957/349-federal-lands-commissioner.json": {
+    "sha256": "cac00351adaa9dd81ceb1ba138fca5bde83112755f8fbecc9cee64f2c5750622",
+    "bytes": 297
+  },
+  "structural/instruments/acts/1957/373-yang-di-pertuan-agong-exercise-of-functions.json": {
+    "sha256": "3baa1a067552739f8e3977a06cad52aa8fd25f6f3994bd6119908d3ca736497c",
+    "bytes": 333
+  },
+  "structural/instruments/acts/1957/375-minister-of-finance-incorporation.json": {
+    "sha256": "a60df1f2bc89036bbce982a9381bed7e0f7cc924e9fa47bcf2b3fe182607a3ba",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1957/382-sale-of-goods.json": {
+    "sha256": "7cbecc30e79e79bbc752614130bb6d1c11e491dbbde63a6f2a5fbb081a2d24b3",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1957/393-service-commissions.json": {
+    "sha256": "bde39e26c586bf009d716a29faf26824caeebb1896f532929caf9ac9528f3a3a",
+    "bytes": 257
+  },
+  "structural/instruments/acts/1957/426-government-trustee-securities.json": {
+    "sha256": "2fdbf780044c7e337966e54af8fd38fc2c94fbd1c6bb60d9f15d614e63dd3910",
+    "bytes": 266
+  },
+  "structural/instruments/acts/1957/427-pineapple-industry.json": {
+    "sha256": "11819716498d8d225913f3b67d4b9ddb8262f62cc25aa83467c9a8e4552fc033",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1957/428-international-finance-corporation.json": {
+    "sha256": "142cb6164381f70562880125d06079ae0e2fbb6b08b4ad1e6c9129dc6508f130",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1957/429-counterfeit-coin.json": {
+    "sha256": "e4d47ccec00a2badc833472292c5744393d024f8dea01a2dcb4c00275bc227fb",
+    "bytes": 253
+  },
+  "structural/instruments/acts/1957/430-coin-import-and-export.json": {
+    "sha256": "ea6eacaf2c7ee4cf0b944e9fea8844586299cb955246da6f4d4f6c20e6a18573",
+    "bytes": 260
+  },
+  "structural/instruments/acts/1957/450-married-women.json": {
+    "sha256": "c4e04f2069a8cc6442ff33e929ca0f5554d6324bf2187cdb9a1e248d305f74fd",
+    "bytes": 285
+  },
+  "structural/instruments/acts/1957/472-bretton-woods-agreements.json": {
+    "sha256": "7a9ff85a2f424d66b504435c0784542e347a697843769f92e5df8f9e43c585fc",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1957/492-roman-catholic-bishops-incorporation.json": {
+    "sha256": "3144c2da76d4340e0dbfebe911693b9ef012bc6ae64dfc8ca752ad7aad329ba8",
+    "bytes": 327
+  },
+  "structural/instruments/acts/1957/61-financial-procedure.json": {
+    "sha256": "ce5dcae555b872e368c85ecb16be45b88a0f6fa09f4552e2920d047ca717104b",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1957/62-audit.json": {
+    "sha256": "f56077a9534c5205cb16e0f1782868dd48ad39260dfafbebff36773d597d8c10",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1957/648-loan-local.json": {
+    "sha256": "596fce8798fe5049ad3e7289bc5bede6ac5d30c98c1bd058193bdedb82d14658",
+    "bytes": 301
+  },
+  "structural/instruments/acts/1958/19-elections.json": {
+    "sha256": "ac32c3800c14633c49278f0b82c05ea8e055522e2afaac4335b2ef85a0deb476",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1958/300-distribution.json": {
+    "sha256": "aeb4fb12dbceaceb5449a1c403e227b469099cc65560af49a087083ba383ea98",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1958/357-corrosive-and-explosive-substances-and-offensive-weapons.json": {
+    "sha256": "e899c56ecf0275a136d38efaefcafdcf74ff71d764b3a6340c9eb4b27f9c0f34",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1958/374-timbalan-yang-di-pertuan-agong-remuneration.json": {
+    "sha256": "836600cbf0da622e8c78730e6620db7044cb190ea9c139b59b7de43de07e0284",
+    "bytes": 280
+  },
+  "structural/instruments/acts/1958/411-loans-international-bank.json": {
+    "sha256": "a17499b0be860ba8d6fbc057a3957910e6917981619833f24300732204edf48b",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1958/458-licensed-land-surveyors.json": {
+    "sha256": "b3a3f29d6b188c27b10a8290dda37690f54d93f3500c5a01af0a3401f8f89233",
+    "bytes": 283
+  },
+  "structural/instruments/acts/1958/510-national-association-of-womens-institutes-of-malaysia-incorp.json": {
+    "sha256": "6a992bb9cfbba887045c88685631363c784b014c6e021626d5c8a49a55261898",
+    "bytes": 319
+  },
+  "structural/instruments/acts/1958/99-reciprocal-enforcement-of-judgments.json": {
+    "sha256": "4ff34f86222333d2e3d85ee26c6a90e133d380bd81be041b7dec5bd76ccfce37",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1959/155-immigration-act-1959-63.json": {
+    "sha256": "2a18ce071b9a592a4f6c0b5f1cf62efd218fd85185704b242bc2ff1351bb8e2c",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1959/213-dewan-bahasa-dan-pustaka.json": {
+    "sha256": "1016cecba0947866f200c7aaeb21c70d29ab4d2e0f13d5410e1ccb1d6e59e0b2",
+    "bytes": 284
+  },
+  "structural/instruments/acts/1959/262-trade-unions.json": {
+    "sha256": "b7ca10f22d8b642d1aeb9429ebaf6ef77d6d0f727debd11a9b280f19489ab815",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1959/297-prevention-of-crime.json": {
+    "sha256": "8e90668508b96c4814c58baffdb441fae5cb849cb86c915fed01c3f68d0fc426",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1959/298-protected-areas-and-protected-places.json": {
+    "sha256": "e777d38edb78ff77ae55900e760b120435c9e67e124f95a23e239fbc869095a6",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1959/346-wills.json": {
+    "sha256": "c3f48852a892db9d22d3630deaeb7c2877f24f3532cc436eb6a6028f7e1e7085",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1959/348-diplomatic-and-consular-officers-oaths-and-fees.json": {
+    "sha256": "4f02109731476c5d23e54b73cbbbd5768e7a2e3b34a222f3dde965e4bca16ee5",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1959/376-federal-roads.json": {
+    "sha256": "f32cad11fcfe7b61b5994f90d8b03fc44f7a131264fb0611e29222c0af7872f9",
+    "bytes": 271
+  },
+  "structural/instruments/acts/1959/78-national-registration.json": {
+    "sha256": "be6ad6707abdefde04ee5e332677ddebab1635c8c3ecf5431b380f2f7c58094b",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1959/97-probate-and-administration.json": {
+    "sha256": "c12b1e398f23b6ee8b4bb67906130f3c3a29f9d3ea138a8e6180a8dcf7e0669a",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1960/16-census.json": {
+    "sha256": "8c3a6be1f90c1c8612854f9b5579056edaffd62d1e94087067262ca42a654e6d",
+    "bytes": 264
+  },
+  "structural/instruments/acts/1960/190-federal-capital.json": {
+    "sha256": "798ae9dcc183c0592401096971b173975d74f8fbd422c5c0e310e3a1d7c4ce7e",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1960/206-arms.json": {
+    "sha256": "05483040421c019952ec19259def7d39d52c45f1a073237826c4133fb34cf61a",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1960/385-land-conservation.json": {
+    "sha256": "ca3fd360424761e83588e8eccbad59cf2e1aef607481a8b5fe77aa3a3894d974",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1960/387-attestation-of-registrable-instruments-mining.json": {
+    "sha256": "19dd8a5f4d4c5772b535e89ca8fecac77bc1ce6d2e43b32f5440127d64492b19",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1960/431-international-development-association.json": {
+    "sha256": "8b729f2e65c8d512ed07a7bcc73df5032853881481981ebe1e3327f460c416fc",
+    "bytes": 327
+  },
+  "structural/instruments/acts/1960/432-visiting-forces.json": {
+    "sha256": "a149b1e66424e64ba4cbf1750fdc3812f6730df9765c37983b75654e95f26c60",
+    "bytes": 930
+  },
+  "structural/instruments/acts/1960/459-loans-central-bank-of-malaysia.json": {
+    "sha256": "b4f4fe79ffa6033ef16cdb1602ea3b5325ff0e3fe67ac2bfa1ab56bcde89246f",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1960/473-local-government-elections.json": {
+    "sha256": "b5f3a8477160a7a386ee791561af3ccc46c1c5ec3959b7df911e59f1ebb08ef2",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1960/486-land-acquisition.json": {
+    "sha256": "5f77b1ee47e51ecd38370fdf60ae5e6100e29811fa42b993bad47c3412693f20",
+    "bytes": 308
+  },
+  "structural/instruments/acts/1960/530-land-group-settlement-areas.json": {
+    "sha256": "4be58769d16c39d1878eda9f1102a0a072e3218f26cafe6d512470a3a73d62aa",
+    "bytes": 1115
+  },
+  "structural/instruments/acts/1960/783-statutory-declarations.json": {
+    "sha256": "2cfc738466bd941a828bc6d8a81d01d5e19c350cd14dc6e7de86ba4b1eb57ac2",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1961/122-control-of-supplies.json": {
+    "sha256": "afd50ce07aa11f8c1e1ebd5880ca4ee6db8bb32b3c8c68c4fa1ad838238d45e2",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1961/135-partnership.json": {
+    "sha256": "43190c64a19542b4bb32386f6796f8f99b6492dfa64ccab95e0db8d3dac897ef",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1961/351-guardianship-of-infants.json": {
+    "sha256": "bf0495c7a14cbdcb91956240653a2a25db90d18ec58f62c17d0fea01c05d7c4d",
+    "bytes": 282
+  },
+  "structural/instruments/acts/1961/365-kidnapping.json": {
+    "sha256": "a16a09a260b8b53b88d04744f0c92ea632bf5396ab0b0fe0ff4697e5235c074c",
+    "bytes": 1211
+  },
+  "structural/instruments/acts/1961/383-public-authorities-control-of-borrowing-powers.json": {
+    "sha256": "74276f004cfd1e7b64232794d83f57eb2c1f123d79b6159130f1aaa06e6477a5",
+    "bytes": 336
+  },
+  "structural/instruments/acts/1961/494-racing-totalizator-board.json": {
+    "sha256": "06ff84c16d5aec7b923219c1483475694d25ce5ca720f334e270649cdbd83d77",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1961/60-legitimacy.json": {
+    "sha256": "bd0029132e93a9d76fca856ab6234b38f01e2a3179ad8090edd6620a8aa8d1ff",
+    "bytes": 883
+  },
+  "structural/instruments/acts/1961/682-university-of-malaya.json": {
+    "sha256": "c0b7c27401e093704d24eaa6c325d7d7ec47afb192a5f9cbac3cc1587f22d06a",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1962/114-judicial-proceedings-regulation-of-reports.json": {
+    "sha256": "6c901a500d0829d3f818dade975c162e3bd88ad8e923b83aaf48b1ba04e3f481",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1962/379-degrees-and-diplomas.json": {
+    "sha256": "f802f1c7521e4f8defea393206e61635b3a204e190d098972e314f1a1a4df7ae",
+    "bytes": 257
+  },
+  "structural/instruments/acts/1962/380-incorporation-state-legislatures-competency.json": {
+    "sha256": "d0bd9fcf2c22e2d31461335584a93a1dd22147dd2e044cf952e19b8eadc7e27d",
+    "bytes": 301
+  },
+  "structural/instruments/acts/1962/395-assignment-of-revenue-export-duty-on-iron-ore.json": {
+    "sha256": "8d3e5a86f086ed3b2aebed0644738077661a1cc4a945fb57fa18f011176bcca4",
+    "bytes": 282
+  },
+  "structural/instruments/acts/1962/402-malaysian-rubber-exchange-incorporation.json": {
+    "sha256": "d9c3477931005bdc6180ee0d30094698a881e761708f45acdfba36aa7b0b11a4",
+    "bytes": 330
+  },
+  "structural/instruments/acts/1962/512-geneva-conventions.json": {
+    "sha256": "7add88358d0d6cef6b08fc6cebcd338fa3e9f3c294edaff18834908a71473c3f",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1962/781-redemptorist-fathers-incorporation.json": {
+    "sha256": "c19d58adc8b48e41586fb05184be790295a3206755508766cec36eadca47b648",
+    "bytes": 271
+  },
+  "structural/instruments/acts/1963/32-national-language-acts-1963-67.json": {
+    "sha256": "a756b284e6d5cdfcf9045ad19045e6887d5ae6893c985d82ef76900c1b7c10ed",
+    "bytes": 288
+  },
+  "structural/instruments/acts/1963/403-external-loans.json": {
+    "sha256": "ea87f54ffaaf8e298ef32d137eacd0c3dc843693d6a9fe224c181fd4ac30b050",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1963/412-loan-guarantee.json": {
+    "sha256": "e99f2b527fa429db65d286ae28dc8e9fe8be815c77b5a48df3842b5d9c2a7fa0",
+    "bytes": 1187
+  },
+  "structural/instruments/acts/1963/413-service-lands.json": {
+    "sha256": "b330008789ddb3df820bf60c5b3ba1ae8d5311fb90b046a821d26ce32de038d7",
+    "bytes": 250
+  },
+  "structural/instruments/acts/1963/414-emblems-and-names-prevention-of-improper-use.json": {
+    "sha256": "38a10f618d102fc1e47e1c22bfe1876bb2d41cf6cbe5bccf4bd98bf2dc81c1ab",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1963/488-port-authorities.json": {
+    "sha256": "297f4511ff7d261a863276e3518e8e3b343e026a8e82517dca9c4db5a3374845",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1964/396-assignment-of-export-duty-mineral-ores.json": {
+    "sha256": "669e315b1e4e64d00dc9e1ef7aae95e814e81b1181978d432bb5afb140b50a60",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1964/798-local-authorities-conditions-of-service.json": {
+    "sha256": "5787982a9d71365a022b8f0ca60b2fba7b7101b948926c6f10c0a0dea6cda62a",
+    "bytes": 329
+  },
+  "structural/instruments/acts/1964/91-courts-of-judicature.json": {
+    "sha256": "b15190d5d4ca0d83ea23105216f4df378a46a85d4b9813b34ceb64bbf4b23a5b",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1965/141-federal-agricultural-marketing-authority.json": {
+    "sha256": "0f2129d2bda13a6b983ddb66d14e571bb55bdc2c1a5d59895cd9c0e5cc424bdc",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1965/355-syariah-courts-criminal-jurisdiction.json": {
+    "sha256": "ed2d11508fb58260305d31ea094a5cbaea0424babb4cea15c0fcf143f241090f",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1965/370-unclaimed-moneys.json": {
+    "sha256": "bc0e6e421ce103eb60d0f94050351cff16b1c8f39b49a3299d6e3a36d8df95c7",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1965/381-registration-of-guests.json": {
+    "sha256": "a6e68ae54b69b3a7ebd1e05cdad4f4230f75ab038b0a00f99723c55b17bc5da4",
+    "bytes": 259
+  },
+  "structural/instruments/acts/1965/391-federal-housing.json": {
+    "sha256": "788ffdc02a54c79d8c507cf3e011c8b66e6ed6b7fcafc2e4b6d65bbde22e6da9",
+    "bytes": 252
+  },
+  "structural/instruments/acts/1965/397-malaysian-industrial-development-authority-incorporation.json": {
+    "sha256": "2143f4335e860d41fd72dd31304ec026b68f88fa6d8270cf5deffeb255753869",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1965/404-racing-club-public-sweepstakes.json": {
+    "sha256": "1fe987dca555da6fce8d28777061470e8238d97176a0eaeba9ea4f41d4123b4a",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1965/415-statistics.json": {
+    "sha256": "f707db0323143a02073cb52f0164545aeaa439424edf27e9ea31936d3ced58a0",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1965/416-tolls-roads-and-bridges.json": {
+    "sha256": "c23dad1097e29f1900a2e20e7c8020f288ccf730f22a72feebb72d77b7a2a734",
+    "bytes": 281
+  },
+  "structural/instruments/acts/1965/435-estate-hospital-assistants-registration.json": {
+    "sha256": "3018bfd4558b5aa1aeeebf51f9f51733be02205343807bd875f72794e8c6fc1c",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1965/540-malaysian-red-crescent-society-incorporation.json": {
+    "sha256": "582ba94267378a20b51186c9218ea733ce3f4c9b6b8c6972650729612b4de9a1",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1965/96-loans-guarantee-bodies-corporate.json": {
+    "sha256": "723d83904fa162e6af3ae32f4a82f2927ec199c3eb9501237390dcbf2540089e",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1966/118-housing-development-control-and-licensing.json": {
+    "sha256": "9bbf70102120dc79bb8b1735a4413209581e6a35f944345be41d1023e3364f6a",
+    "bytes": 333
+  },
+  "structural/instruments/acts/1966/350-children-and-young-persons-employment.json": {
+    "sha256": "2722827223fe3a6670e614954470874f482b200ba23afbc1643c55e7fe16fed7",
+    "bytes": 764
+  },
+  "structural/instruments/acts/1966/352-population-and-family-development.json": {
+    "sha256": "1bfe87e2c603a3a479f290a1a4efc6221653df275c9445dd9d0f78a38752020c",
+    "bytes": 292
+  },
+  "structural/instruments/acts/1966/389-tunku-abdul-rahman-foundation-fund.json": {
+    "sha256": "3e8265ae95a8505baf15ae798858e0ea97eefb06122c23b4304a3fbc0c596ac2",
+    "bytes": 325
+  },
+  "structural/instruments/acts/1966/392-convention-on-the-settlement-of-investment-disputes.json": {
+    "sha256": "e07b480b7d757e677dcbb7d2223bb7054a2303a90262cda8d7cb97948b36af02",
+    "bytes": 288
+  },
+  "structural/instruments/acts/1966/405-extended-credit.json": {
+    "sha256": "1b7bf5b5f5bda1f4069b57ff6299b84843c6292f04dae862e47d38a580be38ba",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1966/406-development-funds.json": {
+    "sha256": "6746071c074407805d8937a6de9f60e2660c952050c9103b322860f76456d20b",
+    "bytes": 276
+  },
+  "structural/instruments/acts/1966/408-malaysia-productivity-corporation-incorporation.json": {
+    "sha256": "ccd6d47794084a1215ff130dcb81be97b89b26c6bb880cddebef2f983912890c",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1966/436-midwives.json": {
+    "sha256": "bf278bf0aa1001fc53a395c175f885d41638f116500acecf3eeaf452f9918758",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1966/462-asian-development-bank.json": {
+    "sha256": "a548b3c572444c041c843d0aa9c25a9f4e86ebfa4e09e0d47370cdcc3ea1ecdd",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1966/489-majlis-amanah-rakyat.json": {
+    "sha256": "ca563c21af65c5e49a17c010ac66de3b9fb5fa8f4f9cd04f71716f716c13ba23",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1966/636-diplomatic-privileges-vienna-convention.json": {
+    "sha256": "79263a0108b82c031787e4b1525c0fde5d458611b2ae703f7c11908f86baca80",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1966/95-petroleum-mining.json": {
+    "sha256": "e33b84b874e25417d7a16adf1c21895861b64cac39b6176f3257b6a3a4b060cc",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1967/138-registration-of-engineers.json": {
+    "sha256": "1c68def2841a0aedcace9ce47860ec5e0dae83acd7eadd965a3585c4e82f17e6",
+    "bytes": 285
+  },
+  "structural/instruments/acts/1967/139-factories-and-machinery.json": {
+    "sha256": "c843c6b0b582b00419889cc3bbb32d397dec38d20ba0beca1462f2834aa960ce",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1967/177-industrial-relations.json": {
+    "sha256": "2ab5023dcdf5bd59f601f205494b217d89837e1a29a1e2bd11a178050687b12a",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1967/212-hire-purchase.json": {
+    "sha256": "b0b67ab23c4db2bf90bdaad64d1adb556d9a7d86a121ee68915bc29cc4b3f264",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1967/235-customs.json": {
+    "sha256": "e849ad3493e07507e6a3ea5707613d6f2f1710524de976a5b33fb19c944c8e22",
+    "bytes": 1204
+  },
+  "structural/instruments/acts/1967/344-police.json": {
+    "sha256": "7e4a0d01732bc8609d41e6a4dc9a4424f3e1f25efc0537e514d435ed10d29da8",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1967/360-insolvency.json": {
+    "sha256": "c1791194acb7d514e2a20cfbd4799a6b90d1d0f9e89804e759fcf00f8516a3a9",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1967/384-pool-betting.json": {
+    "sha256": "60365febb522184f1d33bcda72bb22c4040c50863a076eb7b477375764a0553c",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1967/388-interpretation-acts-1948-and-1967.json": {
+    "sha256": "9eb616dc8b174223f5bc30305fb7545c7b1d2c3695c0410c6709182ca80d1522",
+    "bytes": 326
+  },
+  "structural/instruments/acts/1967/417-malaysian-combined-cadet-force.json": {
+    "sha256": "862b925babbea7d4e6def7e8d464552deab60e24dcd61a0652a27681475ad8d5",
+    "bytes": 289
+  },
+  "structural/instruments/acts/1967/487-quantity-surveyors.json": {
+    "sha256": "8672d68a25cdad522f2239e012099eec8425a9a980c3b04a422777ae60d445dc",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1967/541-foreign-representatives-privileges-and-immunities.json": {
+    "sha256": "e81c476fdc0b2cca20b638e02bad555a02ef07aef486a092258409751843bb5c",
+    "bytes": 286
+  },
+  "structural/instruments/acts/1967/543-petroleum-income-tax.json": {
+    "sha256": "df602cccbf5781a3ceb46668c8fc21e7f8b492aefad0c74d21bfd12f5c157909",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1967/780-bernama.json": {
+    "sha256": "ca577a948b12995c3918ff1d1ff8f3cfb14fed83dddd3365d3e4db06d196ccb8",
+    "bytes": 266
+  },
+  "structural/instruments/acts/1967/793-padi-cultivators-control-of-rent-and-security-of-tenure.json": {
+    "sha256": "b68c8fd3dcee771d978a7b3012b3ad60e9e9f9323f37a3081aea3cd33af9ba82",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1967/809-pool-betting.json": {
+    "sha256": "41907ecff645da1cefe36331477c3fb9130881c23d48e3040c2a913e8d246cde",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1967/94-accountants.json": {
+    "sha256": "b974c84cd98fd73ed4fb44973f577bd48f4bb8d57aed15de4c49c85caed05531",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1968/1-revision-of-laws.json": {
+    "sha256": "f14eac5781cff0a790ce6521800cb2bc634b9a32479ed290871ad9a51e3b7dc7",
+    "bytes": 635
+  },
+  "structural/instruments/acts/1968/410-loans-asian-development-bank.json": {
+    "sha256": "3fb77153be8cfc725fbbc841e457b9575462a935a6e57b389989040f38e17cd6",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1968/437-co-operative-college-incorporation.json": {
+    "sha256": "c6f443fa7b07e5dab69460bfc0d7608fb59302456b444a8897002b7e3c551752",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1968/779-legislature-of-sarawak-application-of-monies-borrowed-from-t.json": {
+    "sha256": "1b370dafdfc1885997c8d8e1722113559dffc789bb062e4c7a991b17188af28c",
+    "bytes": 297
+  },
+  "structural/instruments/acts/1968/784-scouts-association-of-malaysia-incorporation.json": {
+    "sha256": "39e5a163a9c2ca1c5d402f467c51957464885b942d5f8e1cd0358171fb72ef8b",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1968/794-married-women-and-children-enforcement-of-maintenance.json": {
+    "sha256": "72f313aeb1a8e3ebbb53601866311321a307f6cdf03110735b6ab76d5794302f",
+    "bytes": 344
+  },
+  "structural/instruments/acts/1968/796-employment-restriction.json": {
+    "sha256": "468ecabc5f515b09ee17448bbcca14b10aaab6f6ef0cdb689d03dfa21f697357",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1968/797-sabah-ports-authority-consequential-provisions.json": {
+    "sha256": "97c6ccb475da6f81ce1da044dc411e9745e6a9518eea38480fdb2fde3cdb8790",
+    "bytes": 337
+  },
+  "structural/instruments/acts/1969/11-malaysian-agricultural-research-and-development-institute.json": {
+    "sha256": "2e51c5931ce1a2bb835422a74a43c5265cdd6c3bebd367bc29cca4b90352776f",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1969/12-international-monetary-fund-ratification-of-amendments-to-th.json": {
+    "sha256": "aa08d146cabc1d100e3f0b5adb5dfdd80ba85d49b0a96ab5297bbdec5848b7b7",
+    "bytes": 349
+  },
+  "structural/instruments/acts/1969/2-ministerial-functions.json": {
+    "sha256": "da5ff5d76a4ebbb063f4b39de04aae0000d768812dd77ff44c97851d104219d0",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1969/3-civil-aviation.json": {
+    "sha256": "e3fbc6a5c7d074d0febfb0bf68b794e9304c94f3062e9fd8c45e91dbfa901716",
+    "bytes": 272
+  },
+  "structural/instruments/acts/1969/4-employees-social-security.json": {
+    "sha256": "8a004f7798833707771d947b7a9d570efbe387a6ba6910a49ba106f78634be8a",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1969/7-registration-of-criminals-and-undesirable-persons.json": {
+    "sha256": "17fa4d19b8a2d545e999568f10983887516eb859cb047954358a2e8220b2c113",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1971/21-age-of-majority.json": {
+    "sha256": "8687a8beb9b0f52b2bfff0bd0eae37858b23627ac8a32fd5e87eb9a8e810e466",
+    "bytes": 272
+  },
+  "structural/instruments/acts/1971/22-tunku-abdul-rahman-putra-al-haj-pension.json": {
+    "sha256": "3280459d502c9ec6411ae574c7a1889748091020e83b1a2a55ff8b0f83515f27",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1971/25-summonses-and-warrants-special-provisions.json": {
+    "sha256": "d5819f8431cbc91c316ca5fa34baa0a156f04cf8080202e016e8ea2b1637a2f7",
+    "bytes": 331
+  },
+  "structural/instruments/acts/1971/27-private-agencies.json": {
+    "sha256": "5de475ba8c2d951d69b786cc93a86bc2696d30425d06a6924cc842a9a80716c5",
+    "bytes": 275
+  },
+  "structural/instruments/acts/1971/28-kootu-funds-prohibition.json": {
+    "sha256": "b64e2311ca07f57e3cc8c4baaf2707f8d57200feaa9b53a78f5a8334fa980af1",
+    "bytes": 1259
+  },
+  "structural/instruments/acts/1971/29-national-sports-council-of-malaysia.json": {
+    "sha256": "304c3d54138d395fe11174efbb478fedb79332df247179e5eada3ebee670348d",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1971/30-universities-and-university-colleges.json": {
+    "sha256": "29afdd9ceec03a312c7ce16b53552fb551a4791155ab70c5b2237b7b1c566f09",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1971/36-synod-of-the-diocese-of-west-malaysia-incorporation.json": {
+    "sha256": "16304c8c4b41ac77023df2433cdb9a6119acacab16ed21f7fc72ac8f7bc2e060",
+    "bytes": 287
+  },
+  "structural/instruments/acts/1971/37-firearms-increased-penalties.json": {
+    "sha256": "1950b5b9b80e6fbdce080888d784e95aae9de006e43cdbfd0c1c21264645c62c",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1971/39-inheritance-family-provision.json": {
+    "sha256": "7b3d612652b079e96339e50158725d43cd63673e3e505bea4a4b4537e1b19c46",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1971/41-loan-international-tin-buffer-stock.json": {
+    "sha256": "e3d3285918bb37c770fead436082056dd0d321c0490d2a060241ef8a6c29c0b5",
+    "bytes": 271
+  },
+  "structural/instruments/acts/1971/44-fishermens-associations.json": {
+    "sha256": "c817c249cca44e9aa96c91eea768fa056c00d06c156d8becb7e1aafcc31d1cb0",
+    "bytes": 619
+  },
+  "structural/instruments/acts/1971/45-judges-remuneration.json": {
+    "sha256": "5517b2431b5db78c9fc43ee50cd3d594eae519aaba525986a0c2731854474d28",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1971/49-lembaga-kemajuan-ikan-malaysia.json": {
+    "sha256": "7c28f44c31ab65eeeeda5254a67e6032febf4ac9bb620ea83bd455fa6e427236",
+    "bytes": 289
+  },
+  "structural/instruments/acts/1971/50-medical.json": {
+    "sha256": "0661b9b8e064ad974105d8467b6857e346eadb808922f8911700e3723dfa0615",
+    "bytes": 622
+  },
+  "structural/instruments/acts/1971/51-dental.json": {
+    "sha256": "febfe9a81185c51c0a0917b7ba3d11cdaf24103c8bc169200857818269807780",
+    "bytes": 617
+  },
+  "structural/instruments/acts/1971/59-city-of-kuala-lumpur.json": {
+    "sha256": "81dda12eee4cc7c78a11b23ec62d8470b5d3b00cdc576471e75b794d3d450f41",
+    "bytes": 256
+  },
+  "structural/instruments/acts/1972/65-gaming-tax.json": {
+    "sha256": "240a34b715704ddb08c855d97bbcd29e2a742b4c4ae62c5ee3b3bb3e286763f0",
+    "bytes": 246
+  },
+  "structural/instruments/acts/1972/66-loan-guarantee.json": {
+    "sha256": "ec2113ff40c7d4c0db9b309019bcd6bdc4a1e4cdee54018583082b1942e5f034",
+    "bytes": 1183
+  },
+  "structural/instruments/acts/1972/69-kemubu-agricultural-development-authority.json": {
+    "sha256": "f62ca2ad6f43b3b3060d0f10ab427e55abeaa3d432b9df194be441713bd0c244",
+    "bytes": 332
+  },
+  "structural/instruments/acts/1972/70-muda-agricultural-development-authority.json": {
+    "sha256": "c32d67938293acbdf9cc5c91dafdd81a822386e71e1095b6ef1f6513c335c200",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1972/74-st-john-ambulance-of-malaysia-incorporation.json": {
+    "sha256": "194b5de192ac957041cad95d550ba13843eaa0e7645e4f9379d5ca6f87cde166",
+    "bytes": 301
+  },
+  "structural/instruments/acts/1972/75-lembaga-kemajuan-johor-tenggara.json": {
+    "sha256": "27583b202f81636b75778a2bf8e28b59c4e7b23dbf907cd58c1b775236447d6d",
+    "bytes": 322
+  },
+  "structural/instruments/acts/1972/77-armed-forces.json": {
+    "sha256": "37859ea4a234db6182e9c6875ea65f653306bf3b430d101afe5033b976224349",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1972/80-national-library.json": {
+    "sha256": "610a0d7e0496146e6e104d9e6e90cf881e488d053cc04a995555a041e51aea27",
+    "bytes": 274
+  },
+  "structural/instruments/acts/1972/81-pawnbrokers.json": {
+    "sha256": "64d3f753a8dffef437eccfba268ebc51b7396ece084711b5e18920cd7a9b6147",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1972/85-rubber-industry-smallholders-development-authority.json": {
+    "sha256": "56d2f7c7220da2864d2eda063027f4e49468488d1a6fffeae05313e2c89a1ae2",
+    "bytes": 341
+  },
+  "structural/instruments/acts/1972/86-superior-of-the-institute-of-the-congregation-of-the-brother.json": {
+    "sha256": "615965201ef40b80bc77acb375fc7ff0026760f6ad69934ad3dbb0b4b36c8a8e",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1972/88-official-secrets.json": {
+    "sha256": "0b1eeb23782cd84a196e03d98434ef3352911b6fd20ea7cbf3447d7e2d871fe9",
+    "bytes": 274
+  },
+  "structural/instruments/acts/1973/101-tabung-angkatan-tentera.json": {
+    "sha256": "7163609c63bc6e1039abc487837ab1bcca8f6615d4822dbd4020701b90c9abdc",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1973/105-malaysian-timber-industry-board-incorporation.json": {
+    "sha256": "10dc84301dab6b62d728ea73e98e38cd71522b62761312b8b7a01756be80202a",
+    "bytes": 338
+  },
+  "structural/instruments/acts/1973/108-good-shepherd-nuns-incorporation.json": {
+    "sha256": "de53a8b03f969fc34670a44b4cab6d189b0e49e425dd57b5552620750154dbed",
+    "bytes": 269
+  },
+  "structural/instruments/acts/1973/109-farmers-organization.json": {
+    "sha256": "98d9fd08c0b73639e30b4ddecfd1796bd656bf09364f97bf670fcaa27f1d89d8",
+    "bytes": 280
+  },
+  "structural/instruments/acts/1973/110-farmers-organization-authority.json": {
+    "sha256": "edfa3d8fe0e575b7bd8c45273105b4a8f5971a3f84c8f070ef18a2ffe3359c3e",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1974/127-environmental-quality.json": {
+    "sha256": "264d2a21699e110191364a216009c2d3b10e807bf6d898d8e07683021daabdf9",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1974/128-petroleum-and-electricity-control-of-supplies.json": {
+    "sha256": "80910aef0203e6d1fec777f41b0787a849450d0b6ae0074a23ab83dc52ce9d68",
+    "bytes": 304
+  },
+  "structural/instruments/acts/1974/129-geological-survey.json": {
+    "sha256": "47331eac88af3913f7ad0c091bb882a5597b865f958a247cb7f4bcbfaaaae251",
+    "bytes": 308
+  },
+  "structural/instruments/acts/1974/130-human-tissues.json": {
+    "sha256": "e7aa2b711b0ac37dca67a0ecdad3b0022e86ba8bd69a9e19881a318ee528045d",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1974/132-income-tax-tin-buffer-stock-contributions-and-repayments.json": {
+    "sha256": "923f455ae101bf96931fee8c51488a1276622f47779a0bc3cabfd38b9aca9f16",
+    "bytes": 347
+  },
+  "structural/instruments/acts/1974/133-street-drainage-and-building.json": {
+    "sha256": "c98d371742ce59dfed3987ae0289b77ca98669c7af0f4bc431daf8791c1f8646",
+    "bytes": 321
+  },
+  "structural/instruments/acts/1974/142-kootu-funds-validation.json": {
+    "sha256": "b72f550c0cbdc84491cd8da6f831b4754c83ba4f820d688a6099bbe91b01e893",
+    "bytes": 280
+  },
+  "structural/instruments/acts/1974/144-petroleum-development.json": {
+    "sha256": "8b0c9dc394fbe45a85118ad55b40949c09fe94f45c580fcf4c3fd5e497bfefbb",
+    "bytes": 647
+  },
+  "structural/instruments/acts/1974/145-politeknik-ungku-omar.json": {
+    "sha256": "a817b713892ebf20e65a0ff336dc622933167a3c4b6d705812a07f1c40229220",
+    "bytes": 280
+  },
+  "structural/instruments/acts/1974/146-bank-simpanan-nasional.json": {
+    "sha256": "ad0a00ffce5f547ad6f3c29d2e2aa49ad562b06c2979fbff15ffa0d5904ec818",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1974/147-veterinary-surgeons.json": {
+    "sha256": "f13ba8dd6d0723124bce2086839c7589c8a857421c315e7af7f09fe1e09e87e4",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1974/148-carriage-by-air.json": {
+    "sha256": "08d37b7e0271501c0f2c2d24a7b630173be3e72e8ea588c144827634a09b106a",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1974/149-pesticides.json": {
+    "sha256": "29890e0d680742d4409e898bc3625a9cf096d59e49d65dd1d8c9c1d5c6d083d3",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1975/152-registration-of-births-and-deaths-special-provisions.json": {
+    "sha256": "89c0e05b7eadc3e8ad8255a73756d272795ee4d694c85f69d276a879a97ad832",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1975/153-islamic-development-bank.json": {
+    "sha256": "edef315bf07570b13935c043fd3596d2a9ba73d62f762e1cc13aa8aa4e666ef7",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1975/154-destruction-of-disease-bearing-insects.json": {
+    "sha256": "6b9c36434b317f5ff6307bd1dd1e9fba3dafb795818bb4f58983dc6f8d120bde",
+    "bytes": 684
+  },
+  "structural/instruments/acts/1975/156-industrial-co-ordination.json": {
+    "sha256": "6765c3fb49b2634ad8fbe3fb82a5deac56d0e4adae6b465ef58b0b01cea3c8a9",
+    "bytes": 283
+  },
+  "structural/instruments/acts/1975/158-chemists.json": {
+    "sha256": "82703a4aab5e70fcb07741100a8dc2840b26a77fb5e01fefbc14cb26a6047f46",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1975/160-malaysian-currency-ringgit.json": {
+    "sha256": "76202163cd22f8c4251aa982998fec83f2d314bc0ae682273c397adbaf956ee0",
+    "bytes": 943
+  },
+  "structural/instruments/acts/1975/161-rubber-price-stabilization.json": {
+    "sha256": "aa7d9778dc26fdaa36c860169a363a62e675730fd466c410365a17ec1a733d7e",
+    "bytes": 284
+  },
+  "structural/instruments/acts/1975/162-malaysian-red-cross-society-change-of-name.json": {
+    "sha256": "31e2089948d54e96b71d3ee2c32f7e58bc29ede847a09bb9238bf90ed11faaaa",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1976/163-extra-territorial-offences.json": {
+    "sha256": "9e83010f38dbad35932dafd1fba5613cd6c4765c2d1ba44dd69dd786d0de12dc",
+    "bytes": 263
+  },
+  "structural/instruments/acts/1976/164-law-reform-marriage-and-divorce.json": {
+    "sha256": "00af1004716b793342575c649d8e59e71477883d09c561d7465203d3a5f98d78",
+    "bytes": 324
+  },
+  "structural/instruments/acts/1976/165-law-reform-eradication-of-illicit-samsu.json": {
+    "sha256": "1695ae39124dc7969806d69eb2400d65a0de4abad6bb277228a9d5bf69fe03a1",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1976/167-plant-quarantine.json": {
+    "sha256": "ae43dbc3e286d6405f98ca2f1fa027cb9addf0aa6cc02b018e090d119ee99139",
+    "bytes": 276
+  },
+  "structural/instruments/acts/1976/169-real-property-gains-tax.json": {
+    "sha256": "ffcc2fc259e98696473e8c3e3fc158093068de28513735718dd148a8d4caa146",
+    "bytes": 1564
+  },
+  "structural/instruments/acts/1976/170-martial-arts-societies.json": {
+    "sha256": "cf0f15e8bb5aaea83e87cdb76db1e40c2397eb978cf52b77a3d38d1ef5f965e7",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1976/171-local-government.json": {
+    "sha256": "45d02979109332aa3102fa0a420a2005e58ffdc842995ebae5f8912f6d097387",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1976/172-town-and-country-planning.json": {
+    "sha256": "8dd734ad6d7f2c9d62e6ce4719778a98ca66a0cb60cf3cefd00c834f52494a99",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1976/173-universiti-teknologi-mara.json": {
+    "sha256": "2324bee5cc205f74336bb40fc65bbb90ff09c326d93e51a715a86e04908817bb",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1976/174-educational-institutions-discipline.json": {
+    "sha256": "d33b2c09cd294487e27847217359db32485524849deb0f98eb42afa18a4803d6",
+    "bytes": 326
+  },
+  "structural/instruments/acts/1976/176-excise.json": {
+    "sha256": "eb5b58593daae6cf43d5ba17223d74dcd439f784a9eaf1e3a74b93862e212425",
+    "bytes": 1577
+  },
+  "structural/instruments/acts/1976/178-tun-razak-foundation.json": {
+    "sha256": "0cdf72e2b4820880a8bfa280c1fb12fed7e491b77a8deaf06ebf7fd2c6ded8ee",
+    "bytes": 258
+  },
+  "structural/instruments/acts/1977/180-medical-assistants-registration.json": {
+    "sha256": "c63a229611f91bfd2e3e359180505d136c3e2648ff39a850d7477b6cbff7d6c5",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1977/183-destitute-persons.json": {
+    "sha256": "554749168a9e6dbaab8636e184f450b1e4b8a394e43e5899ae39abe663e30341",
+    "bytes": 276
+  },
+  "structural/instruments/acts/1977/184-international-monetary-fund-ratification-of-second-amendment.json": {
+    "sha256": "8b14436d837ba528c32fadb84bd2314aeb09ab1acf4b8a4e2f05497f891a9aba",
+    "bytes": 725
+  },
+  "structural/instruments/acts/1977/185-statutory-and-local-authorities-superannuation-fund.json": {
+    "sha256": "447f41013b19827f54c193bfc85f23fdd9b99f15b98ab1eb0f68de80bd47f104",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1977/187-loans-islamic-development-bank.json": {
+    "sha256": "f17818ad2109ee7136eb086bc6e6fd280947c0619158db78f2798b3110f30e26",
+    "bytes": 301
+  },
+  "structural/instruments/acts/1978/202-bank-kerjasama-rakyat-malaysia-berhad-special-provisions.json": {
+    "sha256": "be7e3921e4378f0e961e324ac8e22984f7f2ae71fca72b6dbf536b54243c9d1c",
+    "bytes": 347
+  },
+  "structural/instruments/acts/1978/203-lembaga-kemajuan-kelantan-selatan.json": {
+    "sha256": "f1453b470a594dc97d073d8c2d8784db79f2547597f9f56fe9bd3b63f43d305b",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1979/216-emergency-essential-powers.json": {
+    "sha256": "17eff6e63b4a58d2d63419bf84de967449a3402155011fcc83ad8eca78854f5e",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1979/217-declaration-of-an-area-in-the-bintulu-district-to-be-a-feder.json": {
+    "sha256": "906f89ac46a436d85b4b8d4e383c7b7d2a56039827d74504c4b31268c13d7765",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1979/222-perbadanan-kemajuan-kraftangan-malaysia.json": {
+    "sha256": "0b839853b4b6e6e77170dbe52dddb842987dfaf1cb270a1ed1c77b32bc270c3a",
+    "bytes": 331
+  },
+  "structural/instruments/acts/1980/225-malaysian-examinations-council.json": {
+    "sha256": "3d313cf55683437cff001df0d630f8c5e8fd292ab59d680c748410e801929419",
+    "bytes": 322
+  },
+  "structural/instruments/acts/1980/226-national-parks.json": {
+    "sha256": "b486bad9aa2f641feba9d04c09888c4717ff1bdf4091a5c7b75b9bb417ecc8cc",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1980/227-pensions.json": {
+    "sha256": "64034442b9f0b0082bc14a0fee64108966d93fa86391ef306271fbe760597cc1",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1980/228-pensions-re-computation.json": {
+    "sha256": "c48bbae88eefcfb5e900037d7ab06c030fb8d33d69947f1def75f7357f8f1238",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1980/230-state-water-supply-fund-financial-and-accounting-procedure.json": {
+    "sha256": "d75fca4bf2f34776a40467f818b9e074770b9ca8773e0f3a160903041d1766b5",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1980/231-highway-authority-malaysia-incorporation.json": {
+    "sha256": "56ccf904119f6799f1cd669445a470ed68c517201b786c8e86ec753a6786c4cc",
+    "bytes": 299
+  },
+  "structural/instruments/acts/1980/237-members-of-parliament-remuneration.json": {
+    "sha256": "c9608c99a47871e9e4a82d4a432db44a852791134242f49e3a3c9780f5a7a792",
+    "bytes": 294
+  },
+  "structural/instruments/acts/1980/238-pensions-adjustment.json": {
+    "sha256": "4aa434b7d4e39a535fb26c2919d1c53d3601c17250da405caff117e49dccf6b4",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1980/239-statutory-and-local-authorities-pensions.json": {
+    "sha256": "36a389858e2533b4187c7387cbe6c532e99d0207f12b09c1a89af58d0292758b",
+    "bytes": 722
+  },
+  "structural/instruments/acts/1980/240-statutory-bodies-accounts-and-annual-reports.json": {
+    "sha256": "6cbf81e5f5df637993a3461ca4e154ad51fcfa1a63f024a3d9886a11688a6d8c",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1981/241-finance.json": {
+    "sha256": "7c286eec9c84c957a01fb1ff5885cc3edae3a445de21e50c31dbb40d49771b12",
+    "bytes": 3785
+  },
+  "structural/instruments/acts/1981/242-valuers-appraisers-and-estate-agents.json": {
+    "sha256": "9183e138e4a292954d9684ea66c5708337f00923ecfe1ed1da02c29f504e8450",
+    "bytes": 328
+  },
+  "structural/instruments/acts/1981/243-bintulu-port-authority.json": {
+    "sha256": "20d2e45a4e3867bd2b6ccc2a4073f4b3ea61f2635f3261a70d262eac1d01520f",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1981/244-perbadanan-kemajuan-filem-nasional-malaysia.json": {
+    "sha256": "64335d68758c1ad0739eacd8c297b8a2a602b95735f9f3be9bcc14b6193516de",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1981/245-state-grants-maintenance-of-local-authorities.json": {
+    "sha256": "305f0eb10b69c1bf2fb5aface846a035da4df3312f60a130ce5a19cb6d166ca2",
+    "bytes": 282
+  },
+  "structural/instruments/acts/1981/246-private-employment-agencies.json": {
+    "sha256": "4200168029696df9353000d300044906dffb91eb4329655d7677810ad0f8061f",
+    "bytes": 630
+  },
+  "structural/instruments/acts/1981/249-lembaga-kemajuan-wilayah-kedah.json": {
+    "sha256": "877beccddfb88ced2142015872849d26e050d8a7ffa4352d5526af2ae554a74f",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1981/251-planters-loans-fund-dissolution.json": {
+    "sha256": "7f685474051058e43d1dcc80e36e1d43b0503579f96acdb22bbac101fcf89c0a",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1981/261-malaysian-standard-time.json": {
+    "sha256": "0902492e8bf4e8ead3238238de026b289408cec691ba97b03774c55f473129e7",
+    "bytes": 260
+  },
+  "structural/instruments/acts/1982/264-finance.json": {
+    "sha256": "369ea2d1e14fd753f098bef6f811af1f508e42960ee29da99b4e62e047223874",
+    "bytes": 3861
+  },
+  "structural/instruments/acts/1982/266-federal-territory-financial-arrangement.json": {
+    "sha256": "4e80e4524a51410bed4f28c141c26ff404bec22063f440db45d6436bb2e4a9ac",
+    "bytes": 276
+  },
+  "structural/instruments/acts/1982/267-federal-territory-planning.json": {
+    "sha256": "a1da7f024bd2aa00fa978ce419cd5360ca4b8f0a8ebfbeda0389474b6fbcc4f9",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1982/269-civil-list.json": {
+    "sha256": "f02fe71307611d57382914d06736bf03403db50246980aa2491966fc2218faad",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1982/270-istana-negara-royal-allowances.json": {
+    "sha256": "03379435701b01331c599d254439245a96d71a37e45e6b022b82d4ee0cb8f3e4",
+    "bytes": 288
+  },
+  "structural/instruments/acts/1982/274-finance-no-2.json": {
+    "sha256": "9877bca4103d878ed8c67797ac1756223bccb04dc46ce2bc826bfba366e55989",
+    "bytes": 6695
+  },
+  "structural/instruments/acts/1983/275-government-funding.json": {
+    "sha256": "7f6efc8868c78cbbfdc98629e7de314ff2654ec8e9a22d43f6a339c0ee4dac70",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1983/279-perbadanan-pembekalan-letrik-sarawak.json": {
+    "sha256": "777d31640fb80646d45a9e151ac4cc8d93bc9020694b3fc0dd6f9f63266c64d6",
+    "bytes": 328
+  },
+  "structural/instruments/acts/1983/281-food.json": {
+    "sha256": "f60310502cf587e5fa08db0f3f7fdf68c0dde3690c8796499b1bf01de9fda44d",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1983/282-lembaga-kemajuan-wilayah-pulau-pinang.json": {
+    "sha256": "a484e7e92457552f674898ae725e889e74b00ccdab971040448263af0aac071a",
+    "bytes": 297
+  },
+  "structural/instruments/acts/1983/283-drug-dependants-treatment-and-rehabilitation.json": {
+    "sha256": "ff43a2dacd5da4b0cee07f2e9e49f68d2adad97a64bdb8ba5a89e07ee10953e1",
+    "bytes": 2351
+  },
+  "structural/instruments/acts/1983/284-raja-raja-and-the-yang-di-pertua-yang-di-pertua-negeri-highe.json": {
+    "sha256": "095bf29f8e451fd1502e4ebec2989b678830ad1c1a1871bd177e2ca686b48a46",
+    "bytes": 319
+  },
+  "structural/instruments/acts/1983/291-patents.json": {
+    "sha256": "75e6619dc0d31a7343263ded89589005d8d6519643808a6d7fd2d3087ce919a8",
+    "bytes": 10155
+  },
+  "structural/instruments/acts/1983/292-lembaga-kemajuan-ternakan-negara-dissolution.json": {
+    "sha256": "1cea551c0541bac8d7e8be81e10fbfe6b212eca76c6101c8f1d3f70f9447323d",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1983/293-finance.json": {
+    "sha256": "54810f0a7a16379a5d1b9701acae408346122e0f41fece264f8f0ae8c5f4df64",
+    "bytes": 9205
+  },
+  "structural/instruments/acts/1983/294-goods-vehicle-levy.json": {
+    "sha256": "31696824bc3ca6a5669ba2d2b15a47cdd8803d5c03508d638127f56e9a1e1689",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1983/295-military-manoeuvres.json": {
+    "sha256": "6a0f53db72292110cbdb4fd293893729e30bd9f34fcc9b966664de17ce5fd925",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1984/301-printing-presses-and-publications.json": {
+    "sha256": "74354ba516522e81faf4925a5897b7b5772bce5fb2d6a3d7a570457c5a59caa8",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1984/302-petroleum-safety-measures.json": {
+    "sha256": "c91a21d9ac044bda0402438f5d069651196c6f241e15a82dc1a290644ae951ad",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1984/303-islamic-family-law-federal-territory.json": {
+    "sha256": "b2ff0d6629ac12fb89d1c3df8f6759d8f200ff7c02442e93df4595864f9e3404",
+    "bytes": 1948
+  },
+  "structural/instruments/acts/1984/304-atomic-energy-licensing.json": {
+    "sha256": "82c4f0c77d95f19413bf484c9f875938205a88e46a70448e5fed82975f845493",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1984/305-national-defence-fund-dissolution-and-transfer.json": {
+    "sha256": "958527089dd749329533ab7ad948ebe57a406c36e59c71947580cb334a86aa63",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1984/306-federal-roads-private-management.json": {
+    "sha256": "d21e2e1cfc9fefd8f01d0a18bb1cc794af5889d889eae074c2c9b966fb7756eb",
+    "bytes": 323
+  },
+  "structural/instruments/acts/1984/308-child-care-centre.json": {
+    "sha256": "a0d8fb08f50dab6bfc27f477f16d9b48800550ba9c38f20948d1fc9c0f5de6a6",
+    "bytes": 276
+  },
+  "structural/instruments/acts/1984/311-exclusive-economic-zone.json": {
+    "sha256": "35e688afd3de2003ed483b72ddbfc32ebbf1ec286766210f992e7b8a23e194dd",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1984/313-national-forestry.json": {
+    "sha256": "c87a8a898f090f3b68654d619f9e77b308a9de02892572ac936313d0ec6b4d79",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1984/314-wood-based-industries-state-legislatures-competency.json": {
+    "sha256": "b5eb0debc57614e265d85b2419763158be2db0d58f3a55fbcffc9f3e0edf77ec",
+    "bytes": 288
+  },
+  "structural/instruments/acts/1985/315-finance.json": {
+    "sha256": "6a3708ac56bf8279ea7f78125d0046a84781d8ce10653fe55e84bd03c4e26f9d",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1985/316-dangerous-drugs-special-preventive-measures.json": {
+    "sha256": "a80c67648b08119a4580c904b576182a6276d1f9af9a95479e887e9c0a02679f",
+    "bytes": 1017
+  },
+  "structural/instruments/acts/1985/318-strata-titles.json": {
+    "sha256": "a19c40c1a205d64c62f1b58b93c5cafe54f6c5a33ca5d87cc02f1e673c03e31e",
+    "bytes": 634
+  },
+  "structural/instruments/acts/1985/321-rubber-statutory-bodies.json": {
+    "sha256": "306985f4f18ba99fa2c8ca996badf1a6e12507d573a63d9cc81626f7d59a3024",
+    "bytes": 649
+  },
+  "structural/instruments/acts/1985/322-telecommunication-services-successor-company.json": {
+    "sha256": "da5ad040d8f9c3bfdafe35714a63c987b55fec2418958ef445d100fa9241d4c5",
+    "bytes": 334
+  },
+  "structural/instruments/acts/1985/323-finance-no-2.json": {
+    "sha256": "d6154fbbf846d9ba80fb2a126779308dae7489fe3dfd4ac044e78712a0b06cfb",
+    "bytes": 6805
+  },
+  "structural/instruments/acts/1985/325-kedah-and-penang-alteration-of-boundary.json": {
+    "sha256": "f877dacebf27df4f3fa2756b4aa3ed2bc899ba13e875180cc7a9909ef5dd1a60",
+    "bytes": 297
+  },
+  "structural/instruments/acts/1986/326-printing-of-quranic-texts.json": {
+    "sha256": "17c41cd99849a6d488f69b5cccf4cae79e4f4440e930d9c75088408eb8ccfbe7",
+    "bytes": 317
+  },
+  "structural/instruments/acts/1986/328-finance.json": {
+    "sha256": "a40a6af3ce6e0d5722eec0cc3374e2caf4bd3169c8dde83c3b00db412b472fe0",
+    "bytes": 1865
+  },
+  "structural/instruments/acts/1986/330-finance-banking-and-financial-institutions.json": {
+    "sha256": "5ec55522731f73af212e608727e344480844853cd6c468920a4205d75ad6f58d",
+    "bytes": 2349
+  },
+  "structural/instruments/acts/1986/331-deposit-of-library-material.json": {
+    "sha256": "47a5a48f24f9a429228f71bc45228e5f1e5350884e1c15446227027631d49386",
+    "bytes": 286
+  },
+  "structural/instruments/acts/1987/332-copyright.json": {
+    "sha256": "417fd6c3c3bca6e1226a1dd4c7352accb462b0c45fca96cb6c5f0dbb77abe182",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1987/333-road-transport.json": {
+    "sha256": "06b2ec9301e905c4b53f4d2987fffa332750162f7bfda6d3a6cdced4940ecd06",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1987/334-commercial-vehicles-licensing-board.json": {
+    "sha256": "f7710ce77d286af4565b723cae11bc6daf28fda8a0e6dc836773624e32703b1f",
+    "bytes": 677
+  },
+  "structural/instruments/acts/1988/339-national-trust-fund.json": {
+    "sha256": "475754f2365aeac331ff19084ba8f0caa126b1ec0272388fbc26fa524437e3bc",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1988/340-dangerous-drugs-forfeiture-of-property.json": {
+    "sha256": "3b2f4641da0a0adfffaf1145f79d59b080d00d702dd70c5b5f1d28d92fd8d815",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1988/341-fire-services.json": {
+    "sha256": "bd82fca4f9162ebff52f55a3ba45eb54e0fb21a1184a8ae169ade6812a5842f0",
+    "bytes": 306
+  },
+  "structural/instruments/acts/1988/342-prevention-and-control-of-infectious-diseases.json": {
+    "sha256": "a986ec6647cf7557869de27fbc002294f332412f7a896b088cde92e6107ebd9d",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1988/364-finance.json": {
+    "sha256": "ba69c3bf6b80cd490cbeb7fa58d264bfe8a59d91549347dd7a108e311106f02f",
+    "bytes": 1575
+  },
+  "structural/instruments/acts/1990/420-finance.json": {
+    "sha256": "1acb47db8ad268a47bb0e51dcc34aca8b57071b9ec05d64acc5938974f0fa22d",
+    "bytes": 2468
+  },
+  "structural/instruments/acts/1990/421-finance-no-2.json": {
+    "sha256": "008eb6142600b8f2c5ddde3b504692848ec8af999d83fffb04cb37c209f8c369",
+    "bytes": 1605
+  },
+  "structural/instruments/acts/1990/422-ports-privatisation.json": {
+    "sha256": "ddc1845a237bdffb3e2c8123d0b96b0edf3158d9f8788b6320cad12a9ac37410",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1990/423-lembaga-pembangunan-langkawi.json": {
+    "sha256": "6f6059b22634b47897e5b75a1d25f0f7a53b79494d4d077fef6cd48264e0c44b",
+    "bytes": 288
+  },
+  "structural/instruments/acts/1990/438-free-zones.json": {
+    "sha256": "caeabba06339e041ef8101e26ac0bf9f0b0fa7a7de15f98d9d3cbdfc79410c4e",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1990/439-seri-pahlawan-gagah-perkasa-remembrance-allowance.json": {
+    "sha256": "529e657822556514c7a8c81dd0c49f954d3cc4c54da5131847b2bfe069ba3305",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1990/440-malaysia-thailand-joint-authority.json": {
+    "sha256": "44b47f6aef596351b1f315dd780a4aa77c83d413b78885e4231e9d21d8846cd7",
+    "bytes": 293
+  },
+  "structural/instruments/acts/1990/441-labuan-companies.json": {
+    "sha256": "c28da4eacfdb3f01c4287cd2a180c7776f5f6c794a8cb25282607a3218ebfc55",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1990/445-labuan-business-activity-tax.json": {
+    "sha256": "fb4b2b6b3cc1512c2016f143c21c443bb5ce422b436447586f63df235eb939fe",
+    "bytes": 321
+  },
+  "structural/instruments/acts/1990/446-workers-minimum-standards-of-housing-and-amenities.json": {
+    "sha256": "2b88b3e9676392ce550a62249090aa6e4360c62498ae4f6a240c5b769f218ec2",
+    "bytes": 342
+  },
+  "structural/instruments/acts/1990/447-electricity-supply.json": {
+    "sha256": "722841473408f9b7d23f9e025b41f35fbe37b1fdea57634c7fe0bfc0d0919918",
+    "bytes": 311
+  },
+  "structural/instruments/acts/1990/448-electricity-supply-successor-company.json": {
+    "sha256": "2026eb86fd4b421c29d719338be680419237e4b0b599588488a403c4e2f7f1af",
+    "bytes": 326
+  },
+  "structural/instruments/acts/1991/451-finance.json": {
+    "sha256": "faabddaeaab3d2584096a92febb2cfa1e0308f9cc820d8a9745e824a8654cad8",
+    "bytes": 2812
+  },
+  "structural/instruments/acts/1991/452-employees-provident-fund.json": {
+    "sha256": "170ef291cf48d5d5c58af8baa68f275f06597301bc92ba4823f269d9976faa1a",
+    "bytes": 318
+  },
+  "structural/instruments/acts/1991/453-securities-industry-central-depositories.json": {
+    "sha256": "13c31831956096483f737dbc24120d1de988e0f426f72c09547ccf3b15bbed0b",
+    "bytes": 333
+  },
+  "structural/instruments/acts/1991/464-railways-successor-company.json": {
+    "sha256": "771df13a7cc7946bf4d021808c88aa95930507b8dc1d26004b0965e037270a98",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1991/466-postal-services-successor-company.json": {
+    "sha256": "0d79d93b8ac989d6176cf0bfac65418ecefeed13bdc523a5f7281278a89bb201",
+    "bytes": 291
+  },
+  "structural/instruments/acts/1991/467-airport-and-aviation-services-operating-company.json": {
+    "sha256": "3e014bb7a562c4bdd50aa1d25ff9292b7fa9e4c4253e42e07990f747c71e9c46",
+    "bytes": 305
+  },
+  "structural/instruments/acts/1991/469-optical.json": {
+    "sha256": "a39e1e02dac7d83da585144cbd24d89908fece8eee9d4f1826022f44310a4b18",
+    "bytes": 267
+  },
+  "structural/instruments/acts/1991/470-social-and-welfare-services-lotteries-board-dissolution.json": {
+    "sha256": "a5a0a5c18b804ccf4df047c092215ec51e0515b6647c0f945261349e59864897",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1991/471-native-courts-criminal-jurisdiction.json": {
+    "sha256": "469fec8b35ea1583fd31d70d75beafad4c4b769ea7c5d2ba6c71c927aafc7dff",
+    "bytes": 272
+  },
+  "structural/instruments/acts/1992/476-finance.json": {
+    "sha256": "b97f27edff713a8c7887c578fbb76e4c700dbb209416e42b3213f73e811cbe0a",
+    "bytes": 1550
+  },
+  "structural/instruments/acts/1992/477-import-duties-validation.json": {
+    "sha256": "75862f9483d61db08cb30af503ccf9d98b69c0a7c969304295f81454222bd66a",
+    "bytes": 261
+  },
+  "structural/instruments/acts/1992/478-revocation-of-exemption-from-payment-of-stamp-duties.json": {
+    "sha256": "e0b7b9740472bcd43af7db64f405c800378a15a01963607af2743d1a441bfa9f",
+    "bytes": 289
+  },
+  "structural/instruments/acts/1992/479-extradition.json": {
+    "sha256": "2178a34a79472d6532fd173ad1e7e883ad5be88e37d5c68d8542fbe670b4e4d5",
+    "bytes": 271
+  },
+  "structural/instruments/acts/1992/481-malaysia-tourism-promotion-board.json": {
+    "sha256": "ed57be5fd39df93b1abe5dbce269a7bcc7ae828b0ebff478b18d91b073efb0ef",
+    "bytes": 324
+  },
+  "structural/instruments/acts/1992/482-tourism-industry.json": {
+    "sha256": "a5a72e7dcd08ae7e6134cec14907ee2e67c180aa677ebeadd873611944fc12ac",
+    "bytes": 308
+  },
+  "structural/instruments/acts/1992/483-international-fund-for-agricultural-development.json": {
+    "sha256": "7ce351d283087503bba88e74fb62143f280727620c8bf81cf6bcd5a75471b987",
+    "bytes": 337
+  },
+  "structural/instruments/acts/1992/484-loans-international-fund-for-agricultural-development.json": {
+    "sha256": "ab8c94915df3f676b7481ad3d326d0c087a14d785ef3191e301af7e8417f5851",
+    "bytes": 325
+  },
+  "structural/instruments/acts/1992/485-international-organizations-privileges-and-immunities.json": {
+    "sha256": "d0dcc46e73eba9afe398c72157119bd4986e2fa31c0bef5383453831ffdc6a2e",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1992/490-malaysia-external-trade-development-corporation.json": {
+    "sha256": "e80c0f5e1bd87cfbcae022c0e7c82cf7fa02835f71013595f04e8db71f519aba",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1992/493-entertainment-federal-territory-of-kuala-lumpur.json": {
+    "sha256": "86201399335d95d52a899f1badc3a14125e092e34bfeff8f8851ad54f22d1937",
+    "bytes": 338
+  },
+  "structural/instruments/acts/1993/497-finance.json": {
+    "sha256": "02578499464bcd2476465a1bf5529d91e29838ba61b1a710c63491f3110dd401",
+    "bytes": 908
+  },
+  "structural/instruments/acts/1993/498-securities-commission.json": {
+    "sha256": "850f15d68bdd89b09192d7bb69cd93a2a86bca5f3451dfeb6af40a87ffcd1be1",
+    "bytes": 315
+  },
+  "structural/instruments/acts/1993/500-direct-sales-and-anti-pyramid-scheme.json": {
+    "sha256": "749b37993d10d7fcf282634a03db07933dda5f3996cf3e393fb00b1b8067da7d",
+    "bytes": 328
+  },
+  "structural/instruments/acts/1993/501-gas-supply.json": {
+    "sha256": "41ff85f19dca875fa5f31008abf52125465272600eeedcc354d617fa330cd5df",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1993/502-co-operative-societies.json": {
+    "sha256": "8b8fd4c64be213c6556a94b3717fc3aae22f54396ac849d0ee941b8e4d0cd2a8",
+    "bytes": 720
+  },
+  "structural/instruments/acts/1993/503-capitation-grant.json": {
+    "sha256": "77a10de44a3621c553ea4b2c8ed7ab47b9b3a4725aad4cd8ddac4b2d0d933b87",
+    "bytes": 253
+  },
+  "structural/instruments/acts/1993/504-countervailing-and-anti-dumping-duties.json": {
+    "sha256": "74ae96bca4d65f1dec82f138e97b04a72d7dc3640ba201360fd4354c01c572a1",
+    "bytes": 330
+  },
+  "structural/instruments/acts/1993/505-administration-of-islamic-law-federal-territories.json": {
+    "sha256": "ea7462cc95962b7a5cb77167b91102646b2a7ba14ecaee1cd0c873238f84bd8f",
+    "bytes": 342
+  },
+  "structural/instruments/acts/1993/506-care-centres.json": {
+    "sha256": "cf3ac0f952a2ec5f5528cd7aaa49f62f322ca9b3f4ecefd14003bcbf999b4cbf",
+    "bytes": 272
+  },
+  "structural/instruments/acts/1993/507-abattoirs-privatization.json": {
+    "sha256": "4c134fc2fd23546cb1fe39031d12ae30917f84a941cf55cd4acb60f4c21cdd32",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1994/513-finance.json": {
+    "sha256": "15428a13c3834a191c5ffeca565ea1cd2c440eb488922616168c5981ea3e387c",
+    "bytes": 7537
+  },
+  "structural/instruments/acts/1994/514-occupational-safety-and-health.json": {
+    "sha256": "3498dcd3a55aa67e237fb45860673c23803a7865a0847c7aa270801d5126d7e3",
+    "bytes": 290
+  },
+  "structural/instruments/acts/1994/515-merchant-shipping-oil-pollution.json": {
+    "sha256": "be58d4f6be82d7474221ffa9df9406681cac5af5f822f4f3702856d44388e91e",
+    "bytes": 323
+  },
+  "structural/instruments/acts/1994/520-lembaga-pembangunan-industri-pembinaan-malaysia.json": {
+    "sha256": "86ff599860bc3ddf2f4be31f2d502a4afa2e30352e67d6022570d441f5416b4a",
+    "bytes": 307
+  },
+  "structural/instruments/acts/1994/521-domestic-violence.json": {
+    "sha256": "e447555a2d53cdf8d844ef6c4adef458479ea0a09c4503b5c85d1865f14b04a9",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1994/522-control-of-padi-and-rice.json": {
+    "sha256": "dde22b1fca541290012e0d4917162f435ff769c09c057ed472aaddcd22506ed7",
+    "bytes": 283
+  },
+  "structural/instruments/acts/1994/523-lembaga-padi-dan-beras-negara-successor-company.json": {
+    "sha256": "75a853c7d4964e951f59f7d415552fd6f7b42bb013f5a32d91e1560968c9e49c",
+    "bytes": 337
+  },
+  "structural/instruments/acts/1994/524-academy-of-sciences-malaysia.json": {
+    "sha256": "c147581e58e1c11d4f60eb4146b4e2e3700348cc9a59c9a96ae55baa0146ef11",
+    "bytes": 287
+  },
+  "structural/instruments/acts/1994/525-mineral-development.json": {
+    "sha256": "00079be6e9e82a46918afc085168009f2a52515743a4bcd3956910ebdbf026dd",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1995/531-finance.json": {
+    "sha256": "11166785b20b9e16cb66e0715ddc7d04c04a416c847c55b2455466c36047954b",
+    "bytes": 4880
+  },
+  "structural/instruments/acts/1995/532-public-trust-corporation.json": {
+    "sha256": "20910c2a2bac11dffac90d9e3c8995459ae99c66ee329d2f6627c15c4b1b1273",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1995/533-inland-revenue-board-of-malaysia.json": {
+    "sha256": "89bdd8808a7303361140ad742b8519b118ab029c15c44215ca12d23f3dafcd00",
+    "bytes": 324
+  },
+  "structural/instruments/acts/1995/534-malayan-railway-provident-fund-dissolution.json": {
+    "sha256": "d4776d8b618a99c67d70a3749e2d466353cb4962d531337b922be15abba8585c",
+    "bytes": 332
+  },
+  "structural/instruments/acts/1995/535-tabung-haji.json": {
+    "sha256": "b8f794fbedcccf6b4b0312c54349698f55829e9f837961f8aa198291cb7f4406",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1995/536-perbadanan-putrajaya.json": {
+    "sha256": "6ab708b1f7115fbec3ff5854baeba14426ee9286a1a59d0767fae22792af9b9d",
+    "bytes": 279
+  },
+  "structural/instruments/acts/1995/537-prison.json": {
+    "sha256": "8a301e9bee4051db700f09fc1e9c18f07b022f8b5fff52b78f4e828f3316cf8b",
+    "bytes": 298
+  },
+  "structural/instruments/acts/1995/538-town-planners.json": {
+    "sha256": "8ddddb6ab50f02b74d9104248e4731bb807d51b82d994ffe072a5541585f5ca5",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1995/539-small-and-medium-enterprises-corporation-malaysia.json": {
+    "sha256": "e6b4572274284d9170dc6ef2bc4e71be9a04d6e5b0b53a94476e93ced350deea",
+    "bytes": 309
+  },
+  "structural/instruments/acts/1996/544-finance.json": {
+    "sha256": "f945a11819bab7c6010968f5ffc4a2aaec0d8f14cc18bec9674afccf5e3097ce",
+    "bytes": 1581
+  },
+  "structural/instruments/acts/1996/545-labuan-financial-services-authority.json": {
+    "sha256": "3b61419bb59626cdaa535b1dada5b8adc1450fdf228008c2930d25cc02ba5fd1",
+    "bytes": 327
+  },
+  "structural/instruments/acts/1996/546-national-council-on-higher-education.json": {
+    "sha256": "46ba833021aba0cfeaf61fa88d0af96eb4e8631cb030a5c161fde7fefe333108",
+    "bytes": 295
+  },
+  "structural/instruments/acts/1996/547-perbadanan-pembangunan-bandar-dissolution.json": {
+    "sha256": "e92b4b281389c8fa2fae468f4216ed2d909883ec83afffaf97b2fff5118ade66",
+    "bytes": 331
+  },
+  "structural/instruments/acts/1996/548-perbadanan-pembangunan-bandar-successor-company.json": {
+    "sha256": "0d74140b8c1d5b26979c2dd19e38c4cd8dee22aea202b0352dc632a9b3ab80a1",
+    "bytes": 337
+  },
+  "structural/instruments/acts/1996/549-standards-of-malaysia.json": {
+    "sha256": "92e610ccc1340625c0b0557e07d1d482aa4c689b9fc4c4b3f11f90ca7b5ed686",
+    "bytes": 950
+  },
+  "structural/instruments/acts/1996/550-education.json": {
+    "sha256": "84014b8743da4f97370ee16a2896e445eb59e59651012b3dc0f918bd88c46485",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1996/551-malaysian-rubber-board-incorporation.json": {
+    "sha256": "78816d19b81505996eeebb82dfa8ed793fdd4f47752a66343a43aa99a2108457",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1996/552-industrial-designs.json": {
+    "sha256": "364d3bb500f815ea75b228f9da8aec5129082d3ebcfb5a0c5142138739b3d1df",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1996/554-labuan-offshores-trusts.json": {
+    "sha256": "8225f52ef788df045a6ffc12698c9eef6e997ae7da8073aa1ba7ccf305efa9aa",
+    "bytes": 314
+  },
+  "structural/instruments/acts/1996/555-private-higher-educational-institutions.json": {
+    "sha256": "071eaf14d93e3a489301a32c5ef99ce303c80e366f4b8a98c4b5a7064c8c8c90",
+    "bytes": 300
+  },
+  "structural/instruments/acts/1997/557-finance.json": {
+    "sha256": "437aa802b54f106cb274e4994efcc75b50a5509b9291952888234fa8cfc018e6",
+    "bytes": 1579
+  },
+  "structural/instruments/acts/1997/558-financial-reporting.json": {
+    "sha256": "997e10560d7501dec9e1d29d10379d6c6c04aab0c3f45814eb08a0e9a3b4abda",
+    "bytes": 310
+  },
+  "structural/instruments/acts/1997/559-syariah-criminal-offences-federal-territories.json": {
+    "sha256": "6e67419e3069c3d6694f45e0f8557fe305aa53924cce754326eb1356830d1bec",
+    "bytes": 1349
+  },
+  "structural/instruments/acts/1997/560-syariah-criminal-procedure-federal-territories.json": {
+    "sha256": "08de7c9853fc426625560f67254fc81cbea1b875e5a6f66c486418a11143a2e5",
+    "bytes": 339
+  },
+  "structural/instruments/acts/1997/562-digital-signature.json": {
+    "sha256": "b6a8b5e20842b5a7d17a7319573fe63a8982fb90be323dd363a29e21b4c344e1",
+    "bytes": 277
+  },
+  "structural/instruments/acts/1997/563-computer-crimes.json": {
+    "sha256": "e343f830e6fb97ac9db2e417aa1c8f3f6e4e79aace698ea094d662794abfa6a7",
+    "bytes": 274
+  },
+  "structural/instruments/acts/1997/564-telemedicine.json": {
+    "sha256": "55e23b6f0c4937db200d65b3f728730d5e3c523859825344a2b0ececf58632f6",
+    "bytes": 283
+  },
+  "structural/instruments/acts/1997/566-perbadanan-tabung-pendidikan-tinggi-nasional.json": {
+    "sha256": "a7f17735bcf085b56cce1fc03bb06602d2db489f3a0d3a5ebdc1a310a872cb58",
+    "bytes": 336
+  },
+  "structural/instruments/acts/1997/567-lembaga-kemajuan-wilayah-jengka-dissolution.json": {
+    "sha256": "da7c5dc7143873f51ea473cb0fa23a9179839a12c8fe5f08af4513bcc56f3339",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1997/568-lembaga-kemajuan-johor-tenggara-dissolution.json": {
+    "sha256": "f19d53fb52e7a2eb1bbbfa0fee20de953d17a74af50ace342da9acc4b1ba8d7d",
+    "bytes": 302
+  },
+  "structural/instruments/acts/1997/569-lembaga-kemajuan-pahang-tenggara-dissolution.json": {
+    "sha256": "298bf24fc692d5ab3be98803a7c135de6136c693dfd9a76972c74cd2ef5c2a70",
+    "bytes": 303
+  },
+  "structural/instruments/acts/1997/570-national-land-rehabilitation-and-consolidation-authority-suc.json": {
+    "sha256": "4201694f0e5ae42d4fe4eb6f78ea6f32de15178d2e1a585ef1da40b461eaad85",
+    "bytes": 319
+  },
+  "structural/instruments/acts/1997/571-bank-simpanan-nasional-berhad.json": {
+    "sha256": "349509bf74005b03f8fcedb04280978086dbc4350c71d94c4f76c638f0bb5c43",
+    "bytes": 322
+  },
+  "structural/instruments/acts/1997/572-control-of-rent-repeal.json": {
+    "sha256": "fc7384fd4c3f50f54507750ed7f4d9984a75b6c80a841f4d247b1d1386a91f74",
+    "bytes": 313
+  },
+  "structural/instruments/acts/1997/573-joint-service-islamic-affairs-officers.json": {
+    "sha256": "48cb0820e70080f8c9e0f3d7a4a26b9cb3ddfd9ac2f57a1e28bb6d6a151829b4",
+    "bytes": 296
+  },
+  "structural/instruments/acts/1997/576-sports-development.json": {
+    "sha256": "9f3d329edbe6b418c538f69b50adb1caecdd72ef7b38e50cec7a8b2215706cc3",
+    "bytes": 278
+  },
+  "structural/instruments/acts/1998/578-finance.json": {
+    "sha256": "d404a23292a0c91726b2ec022469313e9a39dcd4d9d20186490d2bd2abbebefa",
+    "bytes": 7214
+  },
+  "structural/instruments/acts/1998/580-counsellors.json": {
+    "sha256": "52e056af5a1b2571c813c4ab49e72ac094415feb7c6ca1ce990167216cb0a187",
+    "bytes": 270
+  },
+  "structural/instruments/acts/1998/581-water-supply-federal-territory-of-kuala-lumpur.json": {
+    "sha256": "115ada09831c218bb359f3f2e477005dcb46cc794e41c7711e656e4dc0f1decf",
+    "bytes": 283
+  },
+  "structural/instruments/acts/1998/582-malaysian-palm-oil-board.json": {
+    "sha256": "49c5f46b0ac15327acac2984e1055dabe28e99ecb18b81096282174a5f850d65",
+    "bytes": 316
+  },
+  "structural/instruments/acts/1998/583-fees-national-planetarium-validation.json": {
+    "sha256": "c4b3ef944ecacf2c976c04d7c5142842b47054ba05a028a52981d74fcac95e93",
+    "bytes": 273
+  },
+  "structural/instruments/acts/1998/584-teachers-superannuation-fund-sabah-dissolution.json": {
+    "sha256": "23aa1f813e52284a52fd91ce900ac723439d7d75ab2c9347ed25aef1d89ac864",
+    "bytes": 337
+  },
+  "structural/instruments/acts/1998/585-syariah-court-civil-procedure-federal-territories.json": {
+    "sha256": "a9c9b0ebb3230515a3ae05d2d9bc8fc4f62fa2c56a00e32625f512ebf9ba035e",
+    "bytes": 342
+  },
+  "structural/instruments/acts/1998/586-private-healthcare-facilities-and-services.json": {
+    "sha256": "b552bb8547c88729a9d97c4a1f8d29786bb3f2d1817abbf2ac52b11aaa80093b",
+    "bytes": 335
+  },
+  "structural/instruments/acts/1998/587-pengurusan-danaharta-nasional-berhad.json": {
+    "sha256": "f80aa1b85f3fecc7c1f0ef7a93ae53225d317b3ac6ab7bf10a5ac2edd93b81cc",
+    "bytes": 328
+  },
+  "structural/instruments/acts/1998/588-communications-and-multimedia.json": {
+    "sha256": "8c9d8e29e1109aa914fd49cb92874bd0e553bd3f2d8df8c3b7f757f06d91a6e8",
+    "bytes": 291
+  },
+  "structural/instruments/acts/1998/589-malaysian-communications-and-multimedia-commission.json": {
+    "sha256": "2efc1e9970c24994cef61ada2994fddba73edede6a85588abcf82e324f9b4d2b",
+    "bytes": 342
+  },
+  "structural/instruments/acts/1998/590-franchise.json": {
+    "sha256": "6d1816c210427e76bd2949f20c862d66455d9838fe05c1ee962c13fd30707291",
+    "bytes": 269
+  },
+  "structural/instruments/acts/1998/591-finance-no-2.json": {
+    "sha256": "78a7f4f811b2ec1c93e048fd64ed896df61271608e2ba628805407a40110a8d3",
+    "bytes": 1283
+  },
+  "structural/instruments/acts/1998/592-windfall-profit-levy.json": {
+    "sha256": "6c69ce8fd1d6f29d0995afdf4ed9b24ae832a715ef53729391f8bd5445033bf5",
+    "bytes": 312
+  },
+  "structural/instruments/acts/1999/594-tourism-vehicles-licensing.json": {
+    "sha256": "6c5845655628897d7a6e95459db6609e1f68bdc901cb1f854bc466897a3f2f8a",
+    "bytes": 659
+  },
+  "structural/instruments/acts/1999/595-consular-relations-vienna-convention.json": {
+    "sha256": "9c470c228389f6305668252a96b6eb2a05efa5bca6bb1fd585abcd2e7abac9f8",
+    "bytes": 327
+  },
+  "structural/instruments/acts/1999/596-south-indian-labour-fund-dissolution.json": {
+    "sha256": "fc8f031645bd113ec7d12c56bf217146e63d8545856faac89198681832cbb811",
+    "bytes": 327
+  },
+  "structural/instruments/acts/1999/597-human-rights-commission-of-malaysia.json": {
+    "sha256": "48bacf46a2d7d762bcd0cd33ce64ac4c2357e7fcc14ac9962701deeb55048acc",
+    "bytes": 326
+  },
+  "structural/instruments/acts/1999/599-consumer-protection.json": {
+    "sha256": "6789eca34d1183f1a63f7fb5c47ce9f9a8bb73d9da187e608edff246b49db2fa",
+    "bytes": 312
+  },
+  "structural/instruments/acts/2000/600-finance.json": {
+    "sha256": "3d072cd05841b37d807e2860991574a4f265ddfbc3e6a28b4a85063e41106dda",
+    "bytes": 2440
+  },
+  "structural/instruments/acts/2000/601-layout-designs-of-integrated-circuits.json": {
+    "sha256": "3a661da8f3c8afe0fb887b9ec42e9a46806cdb84c0115923fcef8503a6d07786",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2000/602-geographical-indications.json": {
+    "sha256": "e60d2cd6845c82a175b932bb670e114acec2913704e585764412ddc9018c5ae3",
+    "bytes": 284
+  },
+  "structural/instruments/acts/2000/603-anti-personnel-mines-convention-implementation.json": {
+    "sha256": "b46acd5c36f86c69587e87e1fbb2672c980ec61f02cd58f1657004a6a778e60c",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2000/604-public-service-tribunal-dissolution.json": {
+    "sha256": "d151286b05cca15b80290513a856537c8567e0ed0d3a5853427ec4e9709709d6",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2000/605-statutory-bodies-discipline-and-surcharge.json": {
+    "sha256": "cccb8dca8a4a85eb851546e178a6e4a50eb3dcb6fe30dfae220d4ec2bcb53594",
+    "bytes": 301
+  },
+  "structural/instruments/acts/2000/606-optical-discs.json": {
+    "sha256": "6f638d566551a9c589f4f15832feec6d54361281b94a3bd8c54c8ebf50250af4",
+    "bytes": 273
+  },
+  "structural/instruments/acts/2000/607-port-workers-regulation-of-employment-dissolution.json": {
+    "sha256": "ca9359888cf3f05204591b018a66eaeb9c62f9d84e5573468f10c87cf5c6b797",
+    "bytes": 340
+  },
+  "structural/instruments/acts/2000/608-finance-no-2.json": {
+    "sha256": "7859c6a59fc81685d7a34eeab55c294240b3bb47a5c7e7adafc760b34f1fd553",
+    "bytes": 6487
+  },
+  "structural/instruments/acts/2001/609-perbadanan-labuan.json": {
+    "sha256": "4fa1b0703673bfcf54b3352d4be2892cda6946b1d6c28c0a8c74e21a1673229b",
+    "bytes": 277
+  },
+  "structural/instruments/acts/2001/610-energy-commission.json": {
+    "sha256": "e6c4ec9525b55b2529660ff28956f0bd954711abc6237323c5098293fcd7149a",
+    "bytes": 276
+  },
+  "structural/instruments/acts/2001/612-pembangunan-sumber-manusia-berhad.json": {
+    "sha256": "f662281839baf4449b7dd8bfa74b96d7ff493b2a8d60648356bb3d46bfa824c7",
+    "bytes": 325
+  },
+  "structural/instruments/acts/2001/613-anti-money-laundering-anti-terrorism-financing-anti-restrict.json": {
+    "sha256": "382f94ca20b36bfcb135229d2612bc97241d6c3899b33e7669a34746991de8a4",
+    "bytes": 354
+  },
+  "structural/instruments/acts/2001/614-companies-commission-of-malaysia.json": {
+    "sha256": "60e85d3bf6226a0075d849fb7696c862e6b27fd214660c2e0cbf15f12693dadc",
+    "bytes": 324
+  },
+  "structural/instruments/acts/2001/615-mental-health.json": {
+    "sha256": "11b10ece9af8790e2d09ecedb21a49e10d1180352359bcee767f47324895822e",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2001/616-panglima-gagah-berani-remembrance-allowance.json": {
+    "sha256": "9ba46149422743bc8114f71a0bb57fe2d24e09c3300c656c64abc3e5119d5c1b",
+    "bytes": 301
+  },
+  "structural/instruments/acts/2002/617-intellectual-property-corporation-of-malaysia.json": {
+    "sha256": "f694881e339420d0fb10bc5c0918c230ef1e8da739d591ba611970503a4c6853",
+    "bytes": 305
+  },
+  "structural/instruments/acts/2002/618-development-financial-institutions.json": {
+    "sha256": "7afa5614841de1735d6024a3316e4107e37ff2786c4e0a72bd816441fbbf3a6a",
+    "bytes": 327
+  },
+  "structural/instruments/acts/2002/619-finance.json": {
+    "sha256": "db6622315953b659f90e760335c03e8d934fd4fb0c98fb4a4a7756d870e3156b",
+    "bytes": 1262
+  },
+  "structural/instruments/acts/2002/620-film-censorship.json": {
+    "sha256": "cd8ca0a4591af09118186308b1f824ff30c27eafc2c2f0e7f843df3a6ae29557",
+    "bytes": 275
+  },
+  "structural/instruments/acts/2002/621-mutual-assistance-in-criminal-matters.json": {
+    "sha256": "16376418101e8defbd5c775da7c980f1e756bb235dc81aef60a0b050c8405d25",
+    "bytes": 329
+  },
+  "structural/instruments/acts/2002/622-capitation-grant.json": {
+    "sha256": "9c60cf62c7fb364d8f2382b59d80971ed39716eac9e2735462b639a3bcf527d9",
+    "bytes": 253
+  },
+  "structural/instruments/acts/2002/623-islamic-financial-services-board.json": {
+    "sha256": "e35e666a5a4bcb8a961b96a3f3a59e6814c1f6c92dad047cb31bbba7d4ac973e",
+    "bytes": 291
+  },
+  "structural/instruments/acts/2002/624-finance-no-2.json": {
+    "sha256": "a9625c547dc4db32915021a040d46ef4b1c2af5bd7d5bac02b595e3593dfa017",
+    "bytes": 4825
+  },
+  "structural/instruments/acts/2003/625-national-land-code-validation.json": {
+    "sha256": "233eb8acd0b49c4b64238fb2bd1694705cb0d0db13c110944a801837e5ec41ce",
+    "bytes": 644
+  },
+  "structural/instruments/acts/2003/626-hotels-federal-territory-of-kuala-lumpur.json": {
+    "sha256": "6df0ce3eed49311b3a06d862974844baae10c436dab9bdded111ad06bd7a4e0d",
+    "bytes": 332
+  },
+  "structural/instruments/acts/2003/628-national-service-training.json": {
+    "sha256": "2802fe0eae6cdfc3f6f6b5efdbd87929bb67c269c5b7c894a9a6f8d7e4f6042d",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2003/629-national-archives.json": {
+    "sha256": "049f59204a8da37702b6d2787011197cbf35d97980851137eaf45845f6b43f52",
+    "bytes": 277
+  },
+  "structural/instruments/acts/2003/630-langkawi-international-yacht-registry.json": {
+    "sha256": "e91ecb52806e5ed22fdb5bf3f122939e85e1f9902d2b2e4b34452c21e27ab7bd",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2003/631-finance.json": {
+    "sha256": "64ec9789404bddf48ba8b1bb5bfe6a3314a463d935e564488d60f0188fa13466",
+    "bytes": 5039
+  },
+  "structural/instruments/acts/2003/632-demutualisation-kuala-lumpur-stock-exchange.json": {
+    "sha256": "9fcccf42a3501ac10faf335af2720965e3127c632865cbc307c4f254ab4e7da8",
+    "bytes": 334
+  },
+  "structural/instruments/acts/2004/633-malaysian-maritime-enforcement-agency.json": {
+    "sha256": "2207c358cbba9ddecba99c525662e4d4639fc7f34dac1c0d21668b7998b49e46",
+    "bytes": 328
+  },
+  "structural/instruments/acts/2004/634-protection-of-new-plant-varieties.json": {
+    "sha256": "f7e4f025b1294aaf98275ff064ca63ba74dfb3634aa84cfbd35466acfebf9a0d",
+    "bytes": 293
+  },
+  "structural/instruments/acts/2004/635-fees-marine-parks-malaysia-validation.json": {
+    "sha256": "71c6726ed0c80ca44ba64e7a55b591fe2730f08987d18eae3538edc5a014f0d7",
+    "bytes": 274
+  },
+  "structural/instruments/acts/2004/638-national-anti-drugs-agency.json": {
+    "sha256": "dd71ad8ee8a20477cc68811f5e9c5a830b13ea0b9d8e01e420931580435b3f45",
+    "bytes": 931
+  },
+  "structural/instruments/acts/2004/639-finance.json": {
+    "sha256": "94bcd1bdec5b990dc478eab4c44754d3d1aece63df8691a001152c3a7ba4d7fe",
+    "bytes": 5472
+  },
+  "structural/instruments/acts/2004/640-skills-development-fund.json": {
+    "sha256": "1533576acea73a49bed1e9b7cbe0fcb98c4ee922d558ce25da061983ca658aa0",
+    "bytes": 315
+  },
+  "structural/instruments/acts/2005/641-chemical-weapons-convention.json": {
+    "sha256": "99c87e9c7a736b2d7c6a2a33e1a348c98acbf354373bff2970ffa614df15072f",
+    "bytes": 287
+  },
+  "structural/instruments/acts/2005/643-langkawi-international-yachting-companies.json": {
+    "sha256": "3a1fa279fbb0354762a23a78322b23fd5d36555084bcae1b33614aab8dbccecb",
+    "bytes": 334
+  },
+  "structural/instruments/acts/2005/644-finance.json": {
+    "sha256": "137308808df95398cb514b251d3bda84fab65acc661e628c617f57f2162889fa",
+    "bytes": 6750
+  },
+  "structural/instruments/acts/2005/645-national-heritage.json": {
+    "sha256": "f21ba42a9a0e2a25ddb15d855b342eba9a6a21bae88c249f87c8c9d1b9b77fc8",
+    "bytes": 278
+  },
+  "structural/instruments/acts/2005/646-arbitration.json": {
+    "sha256": "00f27a4e1e14611844970f85620ba283057bfb2011fc264eeab9eebd3ccaed8c",
+    "bytes": 271
+  },
+  "structural/instruments/acts/2006/651-malaysian-health-promotion-board.json": {
+    "sha256": "b1f9059d19d1328d5d17e11a62d744e6d62d57a27ab5cf9ecb4b5ccbbcf4e4cb",
+    "bytes": 291
+  },
+  "structural/instruments/acts/2006/652-national-skills-development.json": {
+    "sha256": "bcc71d3db7aa50483f356ce5f00f0f0abc0f8b5eef46b576f21206c44fca098a",
+    "bytes": 287
+  },
+  "structural/instruments/acts/2006/653-akademi-seni-budaya-dan-warisan-kebangsaan.json": {
+    "sha256": "0f29f3e8242cd8dff8ffb62e7039b39cf859ad829fe927da0daa4d2ddf240eb2",
+    "bytes": 334
+  },
+  "structural/instruments/acts/2006/654-suruhanjaya-perkhidmatan-air-negara.json": {
+    "sha256": "e9578a76e326d965abc83cc0a52fb7b60eddadf39f1bc0242f88e8481c564a76",
+    "bytes": 294
+  },
+  "structural/instruments/acts/2006/655-water-services-industry.json": {
+    "sha256": "bdd3d3e39b8272c452218f410e7acc8177d2147f480837d15d578549aad2438a",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2006/656-malaysian-pepper-board.json": {
+    "sha256": "5d8ed5ad65883d055c1148aeba1eb6e51c74098e022eaae26c7be4e2db4e4d4c",
+    "bytes": 282
+  },
+  "structural/instruments/acts/2006/657-safeguards.json": {
+    "sha256": "58129c7c62a189ea026eb659d957711191b8daa1e58d34b60df41f6880bcc61d",
+    "bytes": 302
+  },
+  "structural/instruments/acts/2006/658-electronic-commerce.json": {
+    "sha256": "108413f8cf0cdb238a505a52726fef31b45708d7d5ca17888fc82c8e099f94a8",
+    "bytes": 278
+  },
+  "structural/instruments/acts/2006/659-international-interests-in-mobile-equipment-aircraft.json": {
+    "sha256": "079f9d06e9cd39704e4d514c943a364be7237e55f673930a0d3b0bfed6098a71",
+    "bytes": 310
+  },
+  "structural/instruments/acts/2006/660-baselines-of-maritime-zones.json": {
+    "sha256": "dabbaa441c66539b653e0938c06aa690473141e7f346da94f33a5404dea30c79",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2006/661-finance.json": {
+    "sha256": "ad8f26be93c806381c1ef711f2c6aab3ac18aa48f7ea476356aba4154059ab76",
+    "bytes": 5441
+  },
+  "structural/instruments/acts/2007/662-retirement-fund.json": {
+    "sha256": "313b3ec23027c7346c75bd63854eaec98e2b94d5b5c6d87bb0bf1190d9c2e51e",
+    "bytes": 307
+  },
+  "structural/instruments/acts/2007/664-iskandar-regional-development-authority.json": {
+    "sha256": "285bed12896e48c8604fbde7cf7358c7284ef51794ff8294c464d2894b713e76",
+    "bytes": 331
+  },
+  "structural/instruments/acts/2007/665-malaysia-co-operative-societies-commission.json": {
+    "sha256": "40b7be3fa87e47fcf1ff4eec65099416836aa1048df5cdd1a838c69eabccae55",
+    "bytes": 335
+  },
+  "structural/instruments/acts/2007/666-malaysian-biofuel-industry.json": {
+    "sha256": "69e31061a6ce6a45566928b58cbad8ec86a924c741e14c435e189e3e228ceeb7",
+    "bytes": 286
+  },
+  "structural/instruments/acts/2007/667-labuan-native-title.json": {
+    "sha256": "4dd14281e5f724f4d934d11236296869afbee63bca7c23cf8d24c0f20b27ca2c",
+    "bytes": 310
+  },
+  "structural/instruments/acts/2007/668-youth-societies-and-youth-development.json": {
+    "sha256": "6b545576c34030bf5d91a42c63501ffbb13602810ec36624ce8053b218acee51",
+    "bytes": 298
+  },
+  "structural/instruments/acts/2007/669-international-islamic-trade-finance-corporation.json": {
+    "sha256": "47492d533e025c6154c72dc50fa37d6ae7edc0cd24172742bf43f2d079dca7bd",
+    "bytes": 284
+  },
+  "structural/instruments/acts/2007/670-anti-trafficking-in-persons-and-anti-smuggling-of-migrants.json": {
+    "sha256": "9bdcc2730a062828e66f41ca45fc66bac7fa0c0a34b70cc17d074ddddbdcda08",
+    "bytes": 350
+  },
+  "structural/instruments/acts/2007/671-capital-markets-and-services.json": {
+    "sha256": "397dfd273e0a558af41e2650cbdcfb0b3d2be87decfc0f0cca4a3b8bd88f4186",
+    "bytes": 1081
+  },
+  "structural/instruments/acts/2007/672-solid-waste-and-public-cleansing-management.json": {
+    "sha256": "07489157e2b5020b0d17392aeb521cdbb3595fe34966bbe7bdaf39f16c878199",
+    "bytes": 336
+  },
+  "structural/instruments/acts/2007/673-solid-waste-and-public-cleansing-management-corporation.json": {
+    "sha256": "785f9f2e07f5b8bf27d63e6ae2f112f5c70fa3e6479f77e1b4e698b8670f9cb5",
+    "bytes": 346
+  },
+  "structural/instruments/acts/2007/674-pathology-laboratory.json": {
+    "sha256": "52be40063385205e031b3ae2c8496a662c0b411f8a72a9c5cd09cf25198b8fd3",
+    "bytes": 280
+  },
+  "structural/instruments/acts/2007/675-national-measurement-system.json": {
+    "sha256": "e8e32661149411e7adeae63d5e26ed4b7000a3eb865a5afb5b3b2aa8b1d858db",
+    "bytes": 286
+  },
+  "structural/instruments/acts/2007/676-evidence-of-child-witness.json": {
+    "sha256": "e34815c51316f4abcca3c0e15b49a746540555c8e294a3829e5fc6200a8841f6",
+    "bytes": 316
+  },
+  "structural/instruments/acts/2007/677-hire-purchase-registration-sarawak-repeal.json": {
+    "sha256": "ef7f534a6741bfbe065b8c91b92ee006edc1d120c64ab767b1fb4524f799b33c",
+    "bytes": 331
+  },
+  "structural/instruments/acts/2007/678-biosafety.json": {
+    "sha256": "d2a904aeeebe4cbdb14252610fbf110df4a544daefbd5fe59d3fd9b28bbec046",
+    "bytes": 269
+  },
+  "structural/instruments/acts/2007/679-malaysian-qualifications-agency.json": {
+    "sha256": "27cf5c0fef36114e96b2a845220773c882f5d0f4dfa4510e3526db50a666280d",
+    "bytes": 292
+  },
+  "structural/instruments/acts/2007/680-electronic-government-activities.json": {
+    "sha256": "98325f886d60a0f7cd53a7cc0b91e95fb1ba6e999888d874606c76d74df4ea2c",
+    "bytes": 323
+  },
+  "structural/instruments/acts/2007/683-finance.json": {
+    "sha256": "8d8c8adc5b4c5f3f9009702c16eec3e3c167e4c16a10977bb1f256a72527df7f",
+    "bytes": 11772
+  },
+  "structural/instruments/acts/2008/684-bank-pertanian-malaysia-berhad.json": {
+    "sha256": "a9fc80bdb0e16cc876bffed1b264b399156c9de9a498968e61cad25c5a14cd5e",
+    "bytes": 289
+  },
+  "structural/instruments/acts/2008/685-persons-with-disabilities.json": {
+    "sha256": "7adbc31299fe933a596f9f19c8e9504c2b4da8161b704903be0da2392d29a9f6",
+    "bytes": 284
+  },
+  "structural/instruments/acts/2008/686-international-trade-in-endangered-species.json": {
+    "sha256": "904b9615bfe0a6590ce2b3f147b5e50ddef5d45367c739338de56e306cdaca93",
+    "bytes": 333
+  },
+  "structural/instruments/acts/2008/687-northern-corridor-implementation-authority.json": {
+    "sha256": "4e2b5dbe973eabf980b2d114b8f483311b892cd020db8e2be2b29bf0b8642c7e",
+    "bytes": 334
+  },
+  "structural/instruments/acts/2008/688-east-coast-economic-region-development-council.json": {
+    "sha256": "a054a9da0a55c12347bb01f0e8830086a24e194a6666ca50309d504a911e41c4",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2008/689-geologists.json": {
+    "sha256": "ee2017e910940609aa0794f4fd5e435a25dd3669bc4c8593310b37f8325a04f8",
+    "bytes": 302
+  },
+  "structural/instruments/acts/2009/692-national-kenaf-and-tobacco-board.json": {
+    "sha256": "40c7275cfaaf9e72ff695105bdb61bb7c0b07bb4e97407010af2fd9766db90f7",
+    "bytes": 293
+  },
+  "structural/instruments/acts/2009/693-finance.json": {
+    "sha256": "ade639cfea5a0642ea906c3a2aa4ff1c5c09633b35acd4946136dfdb0789849d",
+    "bytes": 9322
+  },
+  "structural/instruments/acts/2009/694-malaysian-anti-corruption-commission.json": {
+    "sha256": "09381be79a7dd2b47206d70b2592984d5283d89e63f18d78b05c62257a40932a",
+    "bytes": 329
+  },
+  "structural/instruments/acts/2009/695-judicial-appointments-commission.json": {
+    "sha256": "3d16a8e0c28203f85b61bda56d8ff0501442a7380db6f47c572a705bc3837f5a",
+    "bytes": 291
+  },
+  "structural/instruments/acts/2009/696-witness-protection.json": {
+    "sha256": "62fc0d47f9f2ea926f76f9c06f86546caa2c61c34fb2c7640c6441071d4fde15",
+    "bytes": 277
+  },
+  "structural/instruments/acts/2009/697-fee-national-agriculture-training-council-validation.json": {
+    "sha256": "0732f03e709241f199098dd173ef14c74901f7d34949bf262c9131b2e351fc3d",
+    "bytes": 289
+  },
+  "structural/instruments/acts/2009/698-feed.json": {
+    "sha256": "3fa22caa24a482892559041bc278a67b13c153e00515b8bbbb688c91a6455eb7",
+    "bytes": 264
+  },
+  "structural/instruments/acts/2009/699-deoxyribonucleic-acid-dna-identification.json": {
+    "sha256": "03850999814d1b601d66ff05a754b12f3ec290458726d23cd84eec958774ee28",
+    "bytes": 300
+  },
+  "structural/instruments/acts/2009/700-enforcement-agency-integrity-commission.json": {
+    "sha256": "25e3291af0140a833228f6a6641f3d3cafc262306c72b8607a10827e134cf8d5",
+    "bytes": 299
+  },
+  "structural/instruments/acts/2009/701-central-bank-of-malaysia.json": {
+    "sha256": "1bee1446c028d8bfb2a94447be5a315b1cee1d0d1c514220b7ec9e2157e14d34",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2010/703-judges-ethics-committee.json": {
+    "sha256": "64b194dd4bc71af17ea983e50e37cc6aa8a024ad38a9d2f723e16927402313de",
+    "bytes": 282
+  },
+  "structural/instruments/acts/2010/704-labuan-financial-services-and-securities.json": {
+    "sha256": "d1b194d45c4d3930889dc8704878ad992bdd0cbcae5d08318caabdc104601a66",
+    "bytes": 334
+  },
+  "structural/instruments/acts/2010/705-labuan-islamic-financial-services-and-securities.json": {
+    "sha256": "9241b9315d2af0a8ae33d60222c516b94b0b1509c06203ea5ef4d6fd09da5a04",
+    "bytes": 342
+  },
+  "structural/instruments/acts/2010/706-labuan-foundations.json": {
+    "sha256": "43c3f899509c1f8599e3ca3528bf2f05cda5a1ec9bbb49f5dc52a1e6423bd52f",
+    "bytes": 310
+  },
+  "structural/instruments/acts/2010/707-labuan-limited-partnerships-and-limited-liability-partnershi.json": {
+    "sha256": "f1ed539fa9dd631826bb64b0a42df5eb4d4e05b1048ce0656da4b3d0e780c26d",
+    "bytes": 352
+  },
+  "structural/instruments/acts/2010/708-strategic-trade.json": {
+    "sha256": "c0ec15f7072786a2ab05aff2f94cc7363891083361bd018155fdf9b9290018e3",
+    "bytes": 307
+  },
+  "structural/instruments/acts/2010/709-personal-data-protection.json": {
+    "sha256": "1af6477895928e25e679ddd28b86a12486f049c0e876b711dd799f7f4586ed9e",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2010/710-credit-reporting-agencies.json": {
+    "sha256": "464cb081986ccdaa686a9868131ab0c4bfc44f358c4bf64a0e13a54d1c0c6206",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2010/711-whistleblower-protection.json": {
+    "sha256": "907f820aa5bbfbe6193dc9c4451dbf437d1cc3ed3d4e46e14c6078da5c753dcb",
+    "bytes": 283
+  },
+  "structural/instruments/acts/2010/712-competition.json": {
+    "sha256": "9342212e8c37474a44a218d5a39d543b15a03887ba49d825c605e7b1ed18897d",
+    "bytes": 303
+  },
+  "structural/instruments/acts/2010/713-competition-commission.json": {
+    "sha256": "bfe9f864e288191adcf3fceab73fbdc6314330d4a554b33d26faf3baf3ed1647",
+    "bytes": 314
+  },
+  "structural/instruments/acts/2010/714-suruhanjaya-pengangkutan-awam-darat.json": {
+    "sha256": "a179c5b48472ac3ff9ad25e02f81d861d873222efcffcf75dad81c8cd3925a7a",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2010/715-land-public-transport.json": {
+    "sha256": "ace397fcca72a2b53d311991946fb37d098c1e047d7754b3a3fed21e9640796d",
+    "bytes": 315
+  },
+  "structural/instruments/acts/2010/716-wildlife-conservation.json": {
+    "sha256": "cd8056772f1e065ebc1e15f1958687d9b8108d7e0308782cb4a6e7d61f34e0d2",
+    "bytes": 314
+  },
+  "structural/instruments/acts/2010/717-perbadanan-stadium-malaysia.json": {
+    "sha256": "224c5e15f515ce253946d2fda4986c6b517f831428b593bb5535d47acfbe4e60",
+    "bytes": 287
+  },
+  "structural/instruments/acts/2010/718-agensi-inovasi-malaysia.json": {
+    "sha256": "a1cad5502ff72c14b3da4eb080f1e15112e6cc6e4839c8efa5a18cb9b093887b",
+    "bytes": 282
+  },
+  "structural/instruments/acts/2010/722-fees-malaysian-meteorological-department-validation.json": {
+    "sha256": "9088839a7274b9c5f89a859a2722f254b900a4fb39f6e2ba6a4294d01653208a",
+    "bytes": 288
+  },
+  "structural/instruments/acts/2011/720-malaysia-deposit-insurance-corporation.json": {
+    "sha256": "d61b655593e2939359906fe283cf0b16c274b70d09f168d3cb1341fadfa96829",
+    "bytes": 5153
+  },
+  "structural/instruments/acts/2011/721-international-islamic-liquidity-management-corporation.json": {
+    "sha256": "7a5eceb632f395ff27fca3c1279d3a3cd2bed69ba7a0b6409c86ac920e09e61d",
+    "bytes": 292
+  },
+  "structural/instruments/acts/2011/723-price-control-and-anti-profiteering.json": {
+    "sha256": "760892e7963e60f2917bb2c9e5afe4c4970718e2428a5ca06a5fefaf1ee6d36c",
+    "bytes": 327
+  },
+  "structural/instruments/acts/2011/724-national-visual-arts-development-board.json": {
+    "sha256": "67ed275d62607fa9aa150a2d6654cd97df3d00cd0b9dcff0eceef0e576ef26e0",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2011/725-renewable-energy.json": {
+    "sha256": "66def80ba6f0c27787008368128714f062f1e5b0077609e7ed549c48082abc99",
+    "bytes": 308
+  },
+  "structural/instruments/acts/2011/726-sustainable-energy-development-authority.json": {
+    "sha256": "f7698ea9ff871d30d8276ed60f912c133f88012a2efe0d419813eebbdc476ae0",
+    "bytes": 300
+  },
+  "structural/instruments/acts/2011/727-food-analysts.json": {
+    "sha256": "51d8d33c974340540b59b44c8cd627f7b179cf821f8ce23b1cfb42c12f457911",
+    "bytes": 273
+  },
+  "structural/instruments/acts/2011/728-malaysian-quarantine-and-inspection-services.json": {
+    "sha256": "55fa57fe57244fee6b14de14bdc3fa09788a9fa0218b2d26b1610abc06c33da6",
+    "bytes": 303
+  },
+  "structural/instruments/acts/2011/729-national-sports-institute.json": {
+    "sha256": "f0d71a37c4b039a6986b6692defa475db968cca4d9d950bbc874c0b570a63376",
+    "bytes": 284
+  },
+  "structural/instruments/acts/2011/730-trade-descriptions.json": {
+    "sha256": "5f959adf30e9ffa591e6bcf003de9225ca2554ed280a60619d01372893f4b284",
+    "bytes": 310
+  },
+  "structural/instruments/acts/2011/731-money-services-business.json": {
+    "sha256": "d938c7d87bd8879627b1b255c2491d55af6c682055fe0b553452c81ee09f879a",
+    "bytes": 316
+  },
+  "structural/instruments/acts/2011/732-national-wages-consultative-council.json": {
+    "sha256": "2e9d4ed477ca1813dbf267d09dd7d01fffce2d0343faeed3dc41ba47da4db281",
+    "bytes": 327
+  },
+  "structural/instruments/acts/2011/733-kampong-bharu-development-corporation.json": {
+    "sha256": "4a716592b4bb608f4093b2f2c61a6dab299b66fb656767abf2d10fd74a348b87",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2011/734-restricted-residence-repeal.json": {
+    "sha256": "e46cd10ccdd6a380b4546c9a15cc581258c07a46588e4891e919dfc197be97a7",
+    "bytes": 264
+  },
+  "structural/instruments/acts/2011/735-banishment-repeal.json": {
+    "sha256": "24dbc340ec1c2c967f8ee3c8ed26dff4de06118af0cfd17ac141c2b2e7669438",
+    "bytes": 254
+  },
+  "structural/instruments/acts/2012/736-peaceful-assembly.json": {
+    "sha256": "be8bf87933942a7b7a03cd7718d7f7046709b3a5ee183a02d60b8f947abe0d31",
+    "bytes": 277
+  },
+  "structural/instruments/acts/2012/737-medical-device.json": {
+    "sha256": "acd53cf04802d513672186dd5cb1fb0f87e32b0dff088f5a3220a5e73ce65a91",
+    "bytes": 274
+  },
+  "structural/instruments/acts/2012/738-medical-device-authority.json": {
+    "sha256": "8f13acc48b99903b7c03c9ffdd4d2f9c3d243a4a709ca401338f76fc0acedbd2",
+    "bytes": 283
+  },
+  "structural/instruments/acts/2012/739-perumahan-rakyat-1malaysia.json": {
+    "sha256": "f01df093ad02cfa572033aafadb87f2bf0833b9288676e831716dd4a691db819",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2012/740-veterans.json": {
+    "sha256": "888d9e17309b650c07b9392f5d6474f4a0d4b04caf28386405aeae54df0cf1e3",
+    "bytes": 268
+  },
+  "structural/instruments/acts/2012/741-postal-services.json": {
+    "sha256": "369a94ac9a30d1ca6150faf845f6206951f4a723348f857d7a28169162de4641",
+    "bytes": 276
+  },
+  "structural/instruments/acts/2012/742-finance.json": {
+    "sha256": "ed171ec314f6872f2cad787c59b92981f53a5d59ff9b30d702ac4e8d478e0370",
+    "bytes": 5629
+  },
+  "structural/instruments/acts/2012/743-limited-liability-partnerships.json": {
+    "sha256": "26cb20c0deeab3dd72c5d7def0b7639c27c203231acbe5b57153cae9dd530efa",
+    "bytes": 322
+  },
+  "structural/instruments/acts/2012/744-jasa-perkasa-persekutuan-remembrance-allowance.json": {
+    "sha256": "0f15b4a8356f4f16ec057d6869729d4aa3175f1348b01147fb34ebd32beee9ee",
+    "bytes": 304
+  },
+  "structural/instruments/acts/2012/745-pingat-tentera-udara-remembrance-allowance.json": {
+    "sha256": "6fb8e2b42c184e1352cc565d9b89e09aa561b5b452703a111159dd2471c562bb",
+    "bytes": 300
+  },
+  "structural/instruments/acts/2012/746-construction-industry-payment-and-adjudication.json": {
+    "sha256": "fd8316f4e9a1eeebe14a4ed7d7ab54525205584febc052c251941af1ec4f2c74",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2012/747-security-offences-special-measures.json": {
+    "sha256": "a84cd40ba36d731bdeb1598abdb4430eb53a3a685e5e01f5c3094ca55ad293c3",
+    "bytes": 326
+  },
+  "structural/instruments/acts/2012/748-malaysian-institute-of-road-safety-research.json": {
+    "sha256": "913a9e7abcec654eb8a56004bb9b13f96100db1ef8ab1bf9612b7d6d3d1bafd1",
+    "bytes": 335
+  },
+  "structural/instruments/acts/2012/749-mediation.json": {
+    "sha256": "04f14d220b8fde69989486a7776752e7606856e934c917e76143fe11ae59e082",
+    "bytes": 268
+  },
+  "structural/instruments/acts/2012/750-territorial-sea.json": {
+    "sha256": "41f7a0cd7eb805160ada02a8839c6b2096155b74f435cc210e334d9bae4e976a",
+    "bytes": 286
+  },
+  "structural/instruments/acts/2012/751-rukun-tetangga.json": {
+    "sha256": "2c7b03dbbe66a68c36889aa1bd5a766eccec95de285495af7db6764020759aa3",
+    "bytes": 274
+  },
+  "structural/instruments/acts/2012/752-malaysia-volunteers-corps.json": {
+    "sha256": "d4bbb92ef0cc4beb4aef1a296af5e602e79bdc3ffe8a425c4d702507d56e07e1",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2012/753-minimum-retirement-age.json": {
+    "sha256": "c37a73dfae8496b7b822dd21c50c5b9681c4cadda95a7a582fb1ebf118c9c763",
+    "bytes": 314
+  },
+  "structural/instruments/acts/2012/754-international-transfer-of-prisoners.json": {
+    "sha256": "15ccefddff77bcd2d223b1b4c77ad6ea58507f8fee3202d3f7a5077edb2cc491",
+    "bytes": 326
+  },
+  "structural/instruments/acts/2013/758-financial-services.json": {
+    "sha256": "695c2814e6fc302acecfa5e2b0a5c1cec8e8e0ca9282486361fd0efff5ff6ff1",
+    "bytes": 313
+  },
+  "structural/instruments/acts/2013/759-islamic-financial-services.json": {
+    "sha256": "d5dc8cc38fd936d0e6881497127ef87d9f6b254b3339e9d9d7ec448ea8dd6d84",
+    "bytes": 321
+  },
+  "structural/instruments/acts/2014/760-fees-department-of-museums-malaysia-validation.json": {
+    "sha256": "673dd39dd73f27d2d59eff804ad53bbadf62c86f5d6986f9660d021b3d9d9bc5",
+    "bytes": 283
+  },
+  "structural/instruments/acts/2014/763-yayasan-guru-tun-hussein-onn.json": {
+    "sha256": "7fbc7eb0ca7f7ba8c5d2f6e688c2a964b39a0a6b6612024c0c68cd377e0a6806",
+    "bytes": 319
+  },
+  "structural/instruments/acts/2015/765-malaysian-airline-system-berhad-administration.json": {
+    "sha256": "44140ab08fd24811c55180e880d3c40374481f37e4bc781e812c885151067763",
+    "bytes": 338
+  },
+  "structural/instruments/acts/2015/766-netting-of-financial-agreements.json": {
+    "sha256": "11080a0f9749588aa120d80fef2aa784140f4740c83597f3db33f62ee030db00",
+    "bytes": 321
+  },
+  "structural/instruments/acts/2015/768-technologists-and-technicians.json": {
+    "sha256": "6ec0fca5d58f49cad905c933ff7a7d84880ef67e8d3aa60278d54be3cf02af33",
+    "bytes": 289
+  },
+  "structural/instruments/acts/2015/769-prevention-of-terrorism.json": {
+    "sha256": "33ec1c76364cb4e030efce319fb07fd0f034af8aaf9e888679fc3c785ac3ac63",
+    "bytes": 315
+  },
+  "structural/instruments/acts/2015/770-special-measures-against-terrorism-in-foreign-countries.json": {
+    "sha256": "a8ac3ce1f6c1e982c69dd93d2ceb2f3d0832272e281d0c4a7d4754a2cb866557",
+    "bytes": 346
+  },
+  "structural/instruments/acts/2015/772-animal-welfare.json": {
+    "sha256": "848f8b1208fa9f9cf18d494a2a3c13a7c03d063fb232b3878acdfb4c40e6b637",
+    "bytes": 306
+  },
+  "structural/instruments/acts/2016/774-allied-health-professions.json": {
+    "sha256": "f2c68596a66b7ee81a975203fb3148aacb2e79b4c90153dce0de7d840145c4d7",
+    "bytes": 285
+  },
+  "structural/instruments/acts/2016/776-national-security-council.json": {
+    "sha256": "056a5b82ad72e45eb40cfbc68f2a90faf10579b96527ddf0b8adac6742a3a075",
+    "bytes": 285
+  },
+  "structural/instruments/acts/2016/777-companies.json": {
+    "sha256": "d5c8c8203efd58220479ac23385f20273f054d054ceedeaee505d2db2290bb1f",
+    "bytes": 304
+  },
+  "structural/instruments/acts/2016/778-interest-schemes.json": {
+    "sha256": "5f2ba3ef10171fd9aa9c8619abe02350bb1eaef17991e7f7cb90aa85405ed12e",
+    "bytes": 308
+  },
+  "structural/instruments/acts/2016/782-forest-research-institute-malaysia.json": {
+    "sha256": "f3027fab39723100c536679045f7060cf3837b1a73b51a160a4bbc15d544f2f1",
+    "bytes": 326
+  },
+  "structural/instruments/acts/2017/787-offences-relating-to-awards.json": {
+    "sha256": "79ac25471dbcb779934e11c00268dcbf8e24e6147bd28631f1f85ff55ab47332",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2017/789-self-employment-social-security.json": {
+    "sha256": "a96553a4f73830fb2b51a94119e638a3d51d53c69656a0e7ebe04c4a43bacb35",
+    "bytes": 323
+  },
+  "structural/instruments/acts/2017/790-courts-modes-of-commencement-of-civil-actions.json": {
+    "sha256": "39d7a07ab6491701d3c086b567ad4c676b72f2ba726bbc9b0b993c64470e1e4e",
+    "bytes": 316
+  },
+  "structural/instruments/acts/2017/791-tourism-tax.json": {
+    "sha256": "33e1faee4773cb6f6152afac2eeeec36ba2447312a8c0124a540557c0426cf40",
+    "bytes": 686
+  },
+  "structural/instruments/acts/2017/792-sexual-offences-against-children.json": {
+    "sha256": "396e317a0e2dd7e3f31bb857ce78be4a08ba0875c780e4102e663de7893d37f6",
+    "bytes": 985
+  },
+  "structural/instruments/acts/2017/795-access-to-biological-resources-and-benefit-sharing.json": {
+    "sha256": "d2fa284e3f9738c6a2f67f09e215fd9b9cf551658522cf9996fd359d5a7bdb25",
+    "bytes": 310
+  },
+  "structural/instruments/acts/2017/799-malaysian-border-security-agency.json": {
+    "sha256": "16385ec7deaf674cd9fabfbff652c43969f5b94552006d51314d9b54b4dcbcd0",
+    "bytes": 323
+  },
+  "structural/instruments/acts/2017/800-employment-insurance-system.json": {
+    "sha256": "294faaed3b7e5a4db965fb02de9593b0333a2624525dd9db08bd35e54e01b2ff",
+    "bytes": 319
+  },
+  "structural/instruments/acts/2018/803-anti-fake-news.json": {
+    "sha256": "96d2d8cbcf44bb8c73516d2a6150200750bb9d15ed3c469baa9f86b1a6a96cc4",
+    "bytes": 273
+  },
+  "structural/instruments/acts/2018/805-goods-and-services-repeal.json": {
+    "sha256": "f2939b6bf1d8720b522636aea814b54f5eba09d9b30d726c34aae1c52e4bada4",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2018/806-sales-tax.json": {
+    "sha256": "f6b489624098bc2b54d9c31134ee5c434838068400af7fda4aa40c2e1553800d",
+    "bytes": 304
+  },
+  "structural/instruments/acts/2018/807-service-tax.json": {
+    "sha256": "35bb9b661ba27fb168bc623f2fc92364e67c322f7ec625cd46744c996ade9ea9",
+    "bytes": 305
+  },
+  "structural/instruments/acts/2018/811-suruhanjaya-pengangkutan-awam-darat-dissolution.json": {
+    "sha256": "ed21040ba0c85c21fb3279c1099c209bac54b6d8db82ae436372724ae855382e",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2018/812-finance.json": {
+    "sha256": "e854101b1f33650e4a6ba3b43f9690c6b2efb950c90205227bd5cc12f1a0f979",
+    "bytes": 5787
+  },
+  "structural/instruments/acts/2019/813-departure-levy.json": {
+    "sha256": "0d604820498e69caa7af5a467b2b2af6cfbc6883c7b3118bfab49c4881a49f86",
+    "bytes": 307
+  },
+  "structural/instruments/acts/2019/814-syarie-legal-profession-federal-territories.json": {
+    "sha256": "c0109e3a77450507f2612b75f791621a215116bbdd39e3ee811c9168e4a9fd9f",
+    "bytes": 335
+  },
+  "structural/instruments/acts/2019/815-trademarks.json": {
+    "sha256": "f59b85912491230a047567c446a2d44ccf2adf63f093ec28c1abd4e4a32c7f95",
+    "bytes": 305
+  },
+  "structural/instruments/acts/2019/816-visitor-in-the-federation-of-malaya-of-the-christian-brother.json": {
+    "sha256": "9ad9556cb4ad730f9473f492ae6b0594565c139400446d5c918bca4dd8ba3f48",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2019/817-lady-superior-of-the-society-of-saint-maur-incorporation-act.json": {
+    "sha256": "f147add8af865adb758ce5fa568615c9ee4635b6475b98bacc9d16f71a1d89e5",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2019/818-overseas-missionary-fellowship-incorporation-act-1957-revise.json": {
+    "sha256": "1a8152a66535aaca7bce6955c5593f75b8d93fdfd6516c381fa58d7692d13dc6",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2019/819-daughters-of-charity-of-the-canossian-institute-incorporatio.json": {
+    "sha256": "ebfefe89cc624d05dfb0ccb15b817125e4b7c70915c165de3841b997baff045b",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2019/820-superior-of-the-institute-of-the-franciscan-missionaries-of.json": {
+    "sha256": "a9f34b68da6f0e2a4a064a5676f24b7506fe28a119bbb3aa3e7745b7887210c7",
+    "bytes": 317
+  },
+  "structural/instruments/acts/2019/822-national-anti-financial-crime-centre.json": {
+    "sha256": "55c3b78a1adbd5b5a0b621bdecb03657973ec3c39fb87fff6111783b7113d97c",
+    "bytes": 295
+  },
+  "structural/instruments/acts/2019/823-finance.json": {
+    "sha256": "3b3886732eaa27452a863f9adf085932300d9eb791a2b32aced8bf59a8976e09",
+    "bytes": 6847
+  },
+  "structural/instruments/acts/2019/824-malaysian-health-promotion-board-dissolution.json": {
+    "sha256": "b9928e9181ac81ab5dc268afa936354e862a84b21903d7c712dc3d20f7b23bb0",
+    "bytes": 281
+  },
+  "structural/instruments/acts/2020/826-food-donors-protection.json": {
+    "sha256": "b99bd3c8b9170dd1643fb6b586f672153086cdc8091851062e80306318fbd161",
+    "bytes": 259
+  },
+  "structural/instruments/acts/2020/827-currency.json": {
+    "sha256": "5152160f10e48494645c5594dea839c5114c18dc166b2d3295e5e7946f91dfb6",
+    "bytes": 300
+  },
+  "structural/instruments/acts/2020/828-national-land-code-revised-2020.json": {
+    "sha256": "9f4a93acdfb4d35e63302a666ac17f9a8e60c544e409350d376f38557ea31d1c",
+    "bytes": 673
+  },
+  "structural/instruments/acts/2020/829-temporary-measures-for-reducing-the-impact-of-coronavirus-di.json": {
+    "sha256": "860224100446c0384e253b5287b21473a42c28fb80c13ebfbf0c708aa00b4994",
+    "bytes": 1069
+  },
+  "structural/instruments/acts/2020/830-temporary-measures-for-government-financing-coronavirus-dise.json": {
+    "sha256": "7774dc180d4a0eb8628a6486c57d78ae60a0db4ba7cd5def17d37468e80d2317",
+    "bytes": 350
+  },
+  "structural/instruments/acts/2022/834-malaysian-space-board.json": {
+    "sha256": "d1f63a42e17a2218b91a7b1d80ab79c6890b1cd3b5b58a264a3ac11192939e2b",
+    "bytes": 281
+  },
+  "structural/instruments/acts/2022/835-factories-and-machinery-repeal.json": {
+    "sha256": "f22c53012135a27c031a291ac363205d7d34fcdd4c32e0b829d82672f04a54fd",
+    "bytes": 301
+  },
+  "structural/instruments/acts/2022/837-malaysian-border-security-agency-dissolution.json": {
+    "sha256": "26cde1ee4d2e981c6397f5210a8f6503199d190e5bc53d1feb69ed227300f165",
+    "bytes": 315
+  },
+  "structural/instruments/acts/2022/838-housewives-social-security.json": {
+    "sha256": "677a2a5daaee42f627daeb6b06d81fa08111a09d56613454f96eadf8d20f85f6",
+    "bytes": 318
+  },
+  "structural/instruments/acts/2022/839-independent-police-conduct-commission.json": {
+    "sha256": "e9dc3f0f5c4b3f85f0e308e608bc0aa6d9059d20e665d9dcc4930a235adc7fb0",
+    "bytes": 330
+  },
+  "structural/instruments/acts/2023/846-abolition-of-mandatory-death-penalty.json": {
+    "sha256": "313a637f828932648c8664ee27c3069f467543c99fa02929f1ea8f53fc4bbfd5",
+    "bytes": 2265
+  },
+  "structural/instruments/acts/2023/847-revision-of-sentence-of-death-and-imprisonment-for-natural-l.json": {
+    "sha256": "f69aec7fc992f8f7a57b15f89803802bb0116c9c1b3934c2f09b8fece5f3a636",
+    "bytes": 297
+  },
+  "structural/instruments/acts/2023/851-finance-no-2.json": {
+    "sha256": "64b29a089640d189af96f1bf3e57605e211ff774a4173c7906526bf0814039c3",
+    "bytes": 59235
+  },
+  "structural/instruments/acts/2024/852-control-of-smoking-products-for-public-health.json": {
+    "sha256": "d68af75c8e86e7626d6e64aef9b8d8cad2631905e266f7a4bd5d9af3d912c4a6",
+    "bytes": 337
+  },
+  "structural/instruments/acts/2024/853-jurisdictional-immunities-of-foreign-states.json": {
+    "sha256": "f6c96e9eab08170fb57985904e54651b6be805b1e661f2a08ef3adf8b04f24c6",
+    "bytes": 302
+  },
+  "structural/instruments/acts/2024/854-cyber-security.json": {
+    "sha256": "4e62902252a8108e14cb1091fbc50464ef46c7b3bc28f55aa27555d469a32b02",
+    "bytes": 274
+  },
+  "structural/instruments/acts/2024/860-malaysia-border-control-and-protection-agency.json": {
+    "sha256": "c157935a1760e937ff1a0b4e15c33f2fa76cc7edfceb019878245c2fc81ad2f5",
+    "bytes": 14446
+  },
+  "structural/instruments/acts/2024/861-energy-efficiency-and-conservation.json": {
+    "sha256": "1c8fb78ad75ba802adc97b2ebcea5aeb1dba8cfe253e82eee1e571462c93ccd3",
+    "bytes": 294
+  },
+  "structural/instruments/acts/2025/866-online-safety.json": {
+    "sha256": "a45280734b941f7f104945c667ec090ff611a0d709839c04c5163d1985b43cb6",
+    "bytes": 305
+  },
+  "structural/instruments/acts/2025/867-government-service-efficiency-commitment.json": {
+    "sha256": "011fd608837ce2c77c52b7e6a315b720c596c5dc852bc1951e5d2fe0a8339824",
+    "bytes": 299
+  },
+  "structural/instruments/acts/2025/870-carbon-capture-utilization-and-storage.json": {
+    "sha256": "a0c12f2e3e6a0af868dc21760c5c1a9fb96503a8b3f5b3e1fe10f488cd873c15",
+    "bytes": 298
+  },
+  "structural/instruments/acts/2025/872-gig-workers.json": {
+    "sha256": "b121b68b607ced05646dfde17bfe42deca9a23a33dc9faf43200950cc71f92e8",
+    "bytes": 304
+  },
+  "structural/instruments/acts/2026/876-anti-bully.json": {
+    "sha256": "f0be5655a45470caa1e37c3780c5ead8ce410987cdca8734f4866ff9f00eed8f",
+    "bytes": 301
+  },
+  "structural/instruments/acts/2026/880-capitation-grant.json": {
+    "sha256": "5f42e85c78bf9b9683abe3199db0d51648aaaacec2448e905da7defa158046b8",
+    "bytes": 253
+  },
+  "structural/instruments/constitution.json": {
+    "sha256": "769470402859e87b4fff2c6234a7a7a796bf1220bc73970993fd05b1ad1fb2f3",
+    "bytes": 2568
+  },
+  "structural/summary.json": {
+    "sha256": "e318e0b126083c0caa25eae7f402054ece06c1f22143663f775e32182aa4f3b9",
+    "bytes": 11562
+  },
+  "structural-console.json": {
+    "sha256": "e318e0b126083c0caa25eae7f402054ece06c1f22143663f775e32182aa4f3b9",
+    "bytes": 11562
+  },
+  "summary.json": {
+    "sha256": "fb73c2dc08f4fcad1f8b97bd76917e4916fcfcfc53d94b391e184799f7bec83d",
+    "bytes": 25051
+  },
+  "tests.log": {
+    "sha256": "026b27ac65396583fd27c184b85c81815eea95a6a27e1c337a74733102d79983",
+    "bytes": 4587
+  }
+}

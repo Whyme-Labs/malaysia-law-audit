@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1968/794-married-women-and-children-enforcement-of-maintenance",
+  "snapshot_date": "2017-10-16",
+  "coverage": "provision_files",
+  "provision_files": 15,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

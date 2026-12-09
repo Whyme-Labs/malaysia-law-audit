@@ -1,0 +1,43 @@
+{
+  "instrument": "acts/1971/28-kootu-funds-prohibition",
+  "snapshot_date": "2011-08-16",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 4,
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 3
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/28-kootu-funds-prohibition/s-009.md",
+      "line": 11,
+      "source_sha256": "a9b8fbdd172d9d55f7cd024a7aeedf7c34a1824baecc49f7507e08afa83ad346",
+      "target": "205",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/28-kootu-funds-prohibition/s-009.md",
+      "line": 11,
+      "source_sha256": "a9b8fbdd172d9d55f7cd024a7aeedf7c34a1824baecc49f7507e08afa83ad346",
+      "target": "205",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1971/28-kootu-funds-prohibition/s-009.md",
+      "line": 11,
+      "source_sha256": "a9b8fbdd172d9d55f7cd024a7aeedf7c34a1824baecc49f7507e08afa83ad346",
+      "target": "205",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

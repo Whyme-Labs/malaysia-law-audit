@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/129-geological-survey",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 22,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 5
+  },
+  "candidates": [],
+  "deferred_context": []
+}

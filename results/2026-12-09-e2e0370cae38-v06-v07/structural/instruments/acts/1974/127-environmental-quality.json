@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/127-environmental-quality",
+  "snapshot_date": "2024-07-07",
+  "coverage": "provision_files",
+  "provision_files": 91,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 33,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

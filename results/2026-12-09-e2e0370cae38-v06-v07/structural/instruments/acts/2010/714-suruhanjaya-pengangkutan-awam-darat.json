@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/2010/714-suruhanjaya-pengangkutan-awam-darat",
+  "snapshot_date": "2010-06-03",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

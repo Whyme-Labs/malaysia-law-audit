@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2017/799-malaysian-border-security-agency",
+  "snapshot_date": "2017-12-29",
+  "coverage": "provision_files",
+  "provision_files": 30,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

@@ -1,0 +1,42 @@
+{
+  "instrument": "acts/1963/412-loan-guarantee",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 4,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 3,
+    "resolved": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1963/412-loan-guarantee/s-002.md",
+      "line": 5,
+      "source_sha256": "43b2d3cea2068ae4c4546c27c377bf419751ecb7fe0e1677b6c87b9b3867468c",
+      "target": "7",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1963/412-loan-guarantee/s-002.md",
+      "line": 7,
+      "source_sha256": "43b2d3cea2068ae4c4546c27c377bf419751ecb7fe0e1677b6c87b9b3867468c",
+      "target": "11",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1963/412-loan-guarantee/s-002.md",
+      "line": 7,
+      "source_sha256": "43b2d3cea2068ae4c4546c27c377bf419751ecb7fe0e1677b6c87b9b3867468c",
+      "target": "12",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

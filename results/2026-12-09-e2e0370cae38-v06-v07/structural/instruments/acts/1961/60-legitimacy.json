@@ -1,0 +1,33 @@
+{
+  "instrument": "acts/1961/60-legitimacy",
+  "snapshot_date": "2006-01-01",
+  "coverage": "provision_files",
+  "provision_files": 12,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "missing_from_snapshot": 2,
+    "resolved": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1961/60-legitimacy/s-003.md",
+      "line": 17,
+      "source_sha256": "e86b660cc1b0de00cf66b34f43f2d1bdeef5689a85b0f1a0c074b52a17805be5",
+      "target": "109",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1961/60-legitimacy/s-003.md",
+      "line": 17,
+      "source_sha256": "e86b660cc1b0de00cf66b34f43f2d1bdeef5689a85b0f1a0c074b52a17805be5",
+      "target": "23",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

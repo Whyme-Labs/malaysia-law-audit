@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1966/118-housing-development-control-and-licensing",
+  "snapshot_date": "2015-06-01",
+  "coverage": "provision_files",
+  "provision_files": 78,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 51,
+    "external_or_uncertain": 4
+  },
+  "candidates": [],
+  "deferred_context": []
+}

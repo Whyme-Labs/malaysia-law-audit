@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1994/515-merchant-shipping-oil-pollution",
+  "snapshot_date": "2015-06-01",
+  "coverage": "provision_files",
+  "provision_files": 35,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 1,
+    "resolved": 58
+  },
+  "candidates": [],
+  "deferred_context": []
+}

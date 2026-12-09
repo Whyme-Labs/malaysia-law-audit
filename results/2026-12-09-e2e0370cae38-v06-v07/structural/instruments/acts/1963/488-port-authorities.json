@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1963/488-port-authorities",
+  "snapshot_date": "2020-12-01",
+  "coverage": "provision_files",
+  "provision_files": 110,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 26,
+    "external_or_uncertain": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

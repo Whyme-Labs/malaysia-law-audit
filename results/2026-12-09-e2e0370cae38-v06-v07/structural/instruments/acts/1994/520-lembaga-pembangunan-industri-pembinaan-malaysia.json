@@ -1,0 +1,13 @@
+{
+  "instrument": "acts/1994/520-lembaga-pembangunan-industri-pembinaan-malaysia",
+  "snapshot_date": "2017-02-10",
+  "coverage": "provision_files",
+  "provision_files": 80,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 21
+  },
+  "candidates": [],
+  "deferred_context": []
+}

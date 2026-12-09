@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1974/148-carriage-by-air",
+  "snapshot_date": "2007-10-08",
+  "coverage": "provision_files",
+  "provision_files": 15,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 2,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

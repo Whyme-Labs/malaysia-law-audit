@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2001/613-anti-money-laundering-anti-terrorism-financing-anti-restrict",
+  "snapshot_date": "2026-03-01",
+  "coverage": "provision_files",
+  "provision_files": 130,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 17,
+    "resolved": 67
+  },
+  "candidates": [],
+  "deferred_context": []
+}

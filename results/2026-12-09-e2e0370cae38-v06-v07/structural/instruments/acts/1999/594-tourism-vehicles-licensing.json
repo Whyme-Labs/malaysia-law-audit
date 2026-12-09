@@ -1,0 +1,25 @@
+{
+  "instrument": "acts/1999/594-tourism-vehicles-licensing",
+  "snapshot_date": "2011-01-31",
+  "coverage": "provision_files",
+  "provision_files": 41,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "resolved": 12,
+    "missing_from_snapshot": 1
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1999/594-tourism-vehicles-licensing/s-028.md",
+      "line": 3,
+      "source_sha256": "13cb25668eaa985b51bde477ced43b1b703f814de9fda912692cd5cfb74dd001",
+      "target": "112",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

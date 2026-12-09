@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2006/660-baselines-of-maritime-zones",
+  "snapshot_date": "2012-11-01",
+  "coverage": "provision_files",
+  "provision_files": 9,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 3,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

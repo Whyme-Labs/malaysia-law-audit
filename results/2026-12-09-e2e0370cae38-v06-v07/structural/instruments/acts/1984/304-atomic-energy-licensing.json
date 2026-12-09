@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1984/304-atomic-energy-licensing",
+  "snapshot_date": "2011-12-01",
+  "coverage": "provision_files",
+  "provision_files": 71,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 24,
+    "external_or_uncertain": 1
+  },
+  "candidates": [],
+  "deferred_context": []
+}

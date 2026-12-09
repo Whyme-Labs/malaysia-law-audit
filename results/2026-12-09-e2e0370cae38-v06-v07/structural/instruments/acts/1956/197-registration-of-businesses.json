@@ -1,0 +1,27 @@
+{
+  "instrument": "acts/1956/197-registration-of-businesses",
+  "snapshot_date": "2017-01-31",
+  "coverage": "provision_files",
+  "provision_files": 33,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 8,
+    "external_or_uncertain": 1,
+    "inactive_or_empty_target": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1956/197-registration-of-businesses/s-012.md",
+      "line": 9,
+      "source_sha256": "b70710d54902f641efccf51c1dfc36e41d98b5792c37801277ba4de7216b4b64",
+      "target": "10",
+      "target_paths": [
+        "acts/1956/197-registration-of-businesses/s-010.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

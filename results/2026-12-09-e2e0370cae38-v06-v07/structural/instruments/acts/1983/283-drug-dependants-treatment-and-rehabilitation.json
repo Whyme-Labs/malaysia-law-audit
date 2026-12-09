@@ -1,0 +1,71 @@
+{
+  "instrument": "acts/1983/283-drug-dependants-treatment-and-rehabilitation",
+  "snapshot_date": "1998-09-01",
+  "coverage": "provision_files",
+  "provision_files": 28,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 21,
+    "external_or_uncertain": 5,
+    "missing_from_snapshot": 6,
+    "declared_inactive_slot": 2
+  },
+  "candidates": [
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 3,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "38",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 3,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "38A",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 3,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "38B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 7,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "6B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 7,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "39B",
+      "target_paths": []
+    },
+    {
+      "kind": "missing_from_snapshot",
+      "scope": "unqualified",
+      "source": "acts/1983/283-drug-dependants-treatment-and-rehabilitation/s-031.md",
+      "line": 7,
+      "source_sha256": "98d740c80bb9e90e1010f1c4b323adf2e141086a7574ed3bed1d558a9b5f3d5c",
+      "target": "39A",
+      "target_paths": []
+    }
+  ],
+  "deferred_context": []
+}

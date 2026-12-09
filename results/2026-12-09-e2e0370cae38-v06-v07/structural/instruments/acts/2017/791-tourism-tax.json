@@ -1,0 +1,27 @@
+{
+  "instrument": "acts/2017/791-tourism-tax",
+  "snapshot_date": "2024-01-01",
+  "coverage": "provision_files",
+  "provision_files": 85,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "resolved": 42,
+    "external_or_uncertain": 9,
+    "inactive_or_empty_target": 1
+  },
+  "candidates": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/2017/791-tourism-tax/s-003.md",
+      "line": 5,
+      "source_sha256": "3d58dd497379d5e25cd806de18a429e8f734294a5e49a7bb87303917cafde6c3",
+      "target": "66",
+      "target_paths": [
+        "acts/2017/791-tourism-tax/s-066.md"
+      ]
+    }
+  ],
+  "deferred_context": []
+}

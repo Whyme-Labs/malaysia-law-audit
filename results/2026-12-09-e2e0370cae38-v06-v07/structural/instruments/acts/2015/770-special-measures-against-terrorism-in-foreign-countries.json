@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/2015/770-special-measures-against-terrorism-in-foreign-countries",
+  "snapshot_date": "2015-06-15",
+  "coverage": "provision_files",
+  "provision_files": 10,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 6,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

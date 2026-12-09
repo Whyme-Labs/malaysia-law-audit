@@ -1,0 +1,14 @@
+{
+  "instrument": "acts/1971/37-firearms-increased-penalties",
+  "snapshot_date": "2023-07-04",
+  "coverage": "provision_files",
+  "provision_files": 13,
+  "page_files": 0,
+  "decode_failures": [],
+  "references": {
+    "external_or_uncertain": 5,
+    "resolved": 2
+  },
+  "candidates": [],
+  "deferred_context": []
+}

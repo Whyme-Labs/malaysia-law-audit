@@ -1,0 +1,21 @@
+{
+  "A1667": {
+    "mode": "territorial",
+    "commencement_blob_sha1": "02711cc829dce60a0a30c7dcabac4282d1711aa3",
+    "sources": ["https://www.forestry.gov.my/muat-turun/25/fail#page=3"],
+    "rules": [
+      {"jurisdictions": ["perlis"], "sections": ["*"], "effective": "2023-04-01", "adoption": "full", "instrument": "Perlis Enactment A66 of 2023, ss1(2), 2", "sources": ["https://www.perlis.gov.my/phocadownload/DUN/EnakmenPindaan/1%20Jun%202023.pdf#page=18"]},
+      {"jurisdictions": ["kuala-lumpur", "labuan", "putrajaya"], "sections": ["*"], "effective": "2025-02-01", "adoption": "full", "instrument": "P.U.(B) 57/2025 (AGC register)", "sources": ["https://lom.agc.gov.my/principal-act.php?type=amendment", "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2849977_BI/Act%20313%20%28Online%202025%29.pdf#page=108"]}
+    ]
+  },
+  "A1727": {
+    "mode": "phased",
+    "commencement_blob_sha1": "399ddf9b87bf1f09dea54c3b3fce0564e82827f3",
+    "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"],
+    "rules": [
+      {"jurisdictions": ["*"], "sections": ["7", "11", "13", "14"], "effective": "2025-01-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(a)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]},
+      {"jurisdictions": ["*"], "sections": ["2", "3", "4", "5", "8", "10", "12"], "effective": "2025-04-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(b)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]},
+      {"jurisdictions": ["*"], "sections": ["6", "9"], "effective": "2025-06-01", "adoption": "full", "instrument": "P.U.(B) 522/2024(c)", "sources": ["https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf#page=3"]}
+    ]
+  }
+}

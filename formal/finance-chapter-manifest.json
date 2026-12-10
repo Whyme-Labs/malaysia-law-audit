@@ -1,0 +1,949 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "2e8d9dc48d4d0a70af5c789f8b12f595cf727f8f",
+  "scope": "Manually selected chapter declarations for two Finance Acts; index derives chapter intervals from pinned arrangement of sections. Not a generic chapter parser or independent accuracy benchmark.",
+  "records": [
+    {
+      "folder": "acts/1994/513-finance",
+      "readme_blob": "3cb7b7169fb0ae659f95ea7f2cb94a6ad0cb21d3",
+      "baseline_blob": "0eaea8db595d4898dee7eb6607f28674376794ec",
+      "decls": [
+        {
+          "start": 3,
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "alias": "principal Act",
+          "file": "s-004.md",
+          "line": 3,
+          "blob": "4fe8efd0c9dfee012a2bef726219df8ee7f5d270"
+        },
+        {
+          "start": 30,
+          "title": "Petroleum (Income Tax) Act 1967",
+          "act": "543",
+          "alias": "principal Act",
+          "file": "s-031.md",
+          "line": 3,
+          "blob": "5af49a87cdfb55e00a54a0828eb557a9bfe53db7"
+        },
+        {
+          "start": 37,
+          "title": "Stamp Act 1949",
+          "act": "378",
+          "alias": "principal Act",
+          "file": "s-038.md",
+          "line": 3,
+          "blob": "69d8eb75cc2ffb02408e76d1bcd2baeaf80bb660"
+        }
+      ],
+      "index": {
+        "entries": [
+          {
+            "n": 1,
+            "file": "s-001.md",
+            "heading": "Short title",
+            "line": 9
+          },
+          {
+            "n": 2,
+            "file": "s-002.md",
+            "heading": "Amendments of Acts",
+            "line": 10
+          },
+          {
+            "n": 3,
+            "file": "s-003.md",
+            "heading": "Commencement of amendments to the Income Tax Act 1967",
+            "line": 11
+          },
+          {
+            "n": 4,
+            "file": "s-004.md",
+            "heading": "Amendment of section 2",
+            "line": 12
+          },
+          {
+            "n": 5,
+            "file": "s-005.md",
+            "heading": "Amendment of section 6A",
+            "line": 13
+          },
+          {
+            "n": 6,
+            "file": "s-006.md",
+            "heading": "Amendment of section 34",
+            "line": 14
+          },
+          {
+            "n": 7,
+            "file": "s-007.md",
+            "heading": "Amendment of section 34B",
+            "line": 15
+          },
+          {
+            "n": 8,
+            "file": "s-008.md",
+            "heading": "Amendment of section 44",
+            "line": 16
+          },
+          {
+            "n": 9,
+            "file": "s-009.md",
+            "heading": "Amendment of section 48",
+            "line": 17
+          },
+          {
+            "n": 10,
+            "file": "s-010.md",
+            "heading": "Amendment of section 49",
+            "line": 18
+          },
+          {
+            "n": 11,
+            "file": "s-011.md",
+            "heading": "Amendment of section 50",
+            "line": 19
+          },
+          {
+            "n": 12,
+            "file": "s-012.md",
+            "heading": "Amendment of section 60D",
+            "line": 20
+          },
+          {
+            "n": 13,
+            "file": "s-013.md",
+            "heading": "Amendment of section 60E",
+            "line": 21
+          },
+          {
+            "n": 14,
+            "file": "s-014.md",
+            "heading": "Amendment of section 76",
+            "line": 22
+          },
+          {
+            "n": 15,
+            "file": "s-015.md",
+            "heading": "Amendment of section 108",
+            "line": 23
+          },
+          {
+            "n": 16,
+            "file": "s-016.md",
+            "heading": "Amendment of section 110",
+            "line": 24
+          },
+          {
+            "n": 17,
+            "file": "s-017.md",
+            "heading": "Amendment of section 112",
+            "line": 25
+          },
+          {
+            "n": 18,
+            "file": "s-018.md",
+            "heading": "Amendment of section 113",
+            "line": 26
+          },
+          {
+            "n": 19,
+            "file": "s-019.md",
+            "heading": "Amendment of section 114",
+            "line": 27
+          },
+          {
+            "n": 20,
+            "file": "s-020.md",
+            "heading": "Amendment of section 115",
+            "line": 28
+          },
+          {
+            "n": 21,
+            "file": "s-021.md",
+            "heading": "Amendment of section 116",
+            "line": 29
+          },
+          {
+            "n": 22,
+            "file": "s-022.md",
+            "heading": "Amendment of section 117",
+            "line": 30
+          },
+          {
+            "n": 23,
+            "file": "s-023.md",
+            "heading": "Amendment of section 118",
+            "line": 31
+          },
+          {
+            "n": 24,
+            "file": "s-024.md",
+            "heading": "Amendment of section 119",
+            "line": 32
+          },
+          {
+            "n": 25,
+            "file": "s-025.md",
+            "heading": "Amendment of section 120",
+            "line": 33
+          },
+          {
+            "n": 26,
+            "file": "s-026.md",
+            "heading": "Amendment of Schedule 1",
+            "line": 34
+          },
+          {
+            "n": 27,
+            "file": "s-027.md",
+            "heading": "Amendment of Schedule 3",
+            "line": 35
+          },
+          {
+            "n": 28,
+            "file": "s-028.md",
+            "heading": "Amendment of Schedule 6",
+            "line": 36
+          },
+          {
+            "n": 29,
+            "file": "s-029.md",
+            "heading": "Amendment of Schedule 7A",
+            "line": 37
+          },
+          {
+            "n": 30,
+            "file": "s-030.md",
+            "heading": "Commencement of amendments to the Petroleum (Income Tax) Act",
+            "line": 38
+          },
+          {
+            "n": 31,
+            "file": "s-031.md",
+            "heading": "Amendment of section 2",
+            "line": 39
+          },
+          {
+            "n": 32,
+            "file": "s-032.md",
+            "heading": "Amendment of section 4",
+            "line": 40
+          },
+          {
+            "n": 33,
+            "file": "s-033.md",
+            "heading": "Amendment of section 13A",
+            "line": 41
+          },
+          {
+            "n": 34,
+            "file": "s-034.md",
+            "heading": "Amendment of section 23",
+            "line": 42
+          },
+          {
+            "n": 35,
+            "file": "s-035.md",
+            "heading": "New section 65B",
+            "line": 43
+          },
+          {
+            "n": 36,
+            "file": "s-036.md",
+            "heading": "Amendment of Schedule 2",
+            "line": 44
+          },
+          {
+            "n": 37,
+            "file": "s-037.md",
+            "heading": "Commencement of amendments to the Stamp Act 1949",
+            "line": 45
+          },
+          {
+            "n": 38,
+            "file": "s-038.md",
+            "heading": "Amendment of section 2",
+            "line": 46
+          },
+          {
+            "n": 39,
+            "file": "s-039.md",
+            "heading": "Amendment of section 9",
+            "line": 47
+          },
+          {
+            "n": 40,
+            "file": "s-040.md",
+            "heading": "Amendment of section 80",
+            "line": 48
+          },
+          {
+            "n": 41,
+            "file": "s-041.md",
+            "heading": "Amendment of First Schedule",
+            "line": 49
+          },
+          {
+            "n": 42,
+            "file": "s-042.md",
+            "heading": "Amendment of Second Schedule",
+            "line": 50
+          },
+          {
+            "n": 43,
+            "file": "s-043.md",
+            "heading": "Amendment of Fifth Schedule",
+            "line": 51
+          }
+        ],
+        "chapters": [
+          {
+            "start": 3,
+            "end": 29,
+            "title": "Income Tax Act 1967",
+            "act": "53",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-004.md",
+              "line": 3,
+              "blob": "4fe8efd0c9dfee012a2bef726219df8ee7f5d270"
+            },
+            "toc_line": 11
+          },
+          {
+            "start": 30,
+            "end": 36,
+            "title": "Petroleum (Income Tax) Act 1967",
+            "act": "543",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-031.md",
+              "line": 3,
+              "blob": "5af49a87cdfb55e00a54a0828eb557a9bfe53db7"
+            },
+            "toc_line": 38
+          },
+          {
+            "start": 37,
+            "end": 43,
+            "title": "Stamp Act 1949",
+            "act": "378",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-038.md",
+              "line": 3,
+              "blob": "69d8eb75cc2ffb02408e76d1bcd2baeaf80bb660"
+            },
+            "toc_line": 45
+          }
+        ]
+      }
+    },
+    {
+      "folder": "acts/1983/293-finance",
+      "readme_blob": "70d9608ccf9af013e37ac1307737daf5309177cd",
+      "baseline_blob": "630ed2169bbe3595be17f04d2fe378967220541c",
+      "decls": [
+        {
+          "start": 3,
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "alias": "principal Act",
+          "file": "s-004.md",
+          "line": 3,
+          "blob": "9dafa9da1f44993defb251685e1108440b326912"
+        },
+        {
+          "start": 39,
+          "title": "Stamp Ordinance (Sarawak)",
+          "act": null,
+          "alias": "Ordinance",
+          "file": "s-040.md",
+          "line": 3,
+          "blob": "415da6c1aefdc33ee12a1c90ddd87dfb501c6cd6"
+        },
+        {
+          "start": 45,
+          "title": "Sales Tax Act 1972",
+          "act": "64",
+          "alias": "principal Act",
+          "file": "s-046.md",
+          "line": 3,
+          "blob": "a76757090c6e868c2bce4002186a94489a7a1f4f"
+        },
+        {
+          "start": 67,
+          "title": "Customs Act 1967",
+          "act": "235",
+          "alias": "principal Act",
+          "file": "s-068.md",
+          "line": 3,
+          "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+        }
+      ],
+      "index": {
+        "entries": [
+          {
+            "n": 1,
+            "file": "s-001.md",
+            "heading": "Short title and commencement",
+            "line": 9
+          },
+          {
+            "n": 2,
+            "file": "s-002.md",
+            "heading": "Amendments of Acts and Ordinances",
+            "line": 10
+          },
+          {
+            "n": 3,
+            "file": "s-003.md",
+            "heading": "Commencement of amendments to the Income Tax Act 1967",
+            "line": 11
+          },
+          {
+            "n": 4,
+            "file": "s-004.md",
+            "heading": "Amendment of section 2",
+            "line": 12
+          },
+          {
+            "n": 5,
+            "file": "s-005.md",
+            "heading": "New section 4A",
+            "line": 13
+          },
+          {
+            "n": 6,
+            "file": "s-006.md",
+            "heading": "Amendment of section 6",
+            "line": 14
+          },
+          {
+            "n": 7,
+            "file": "s-007.md",
+            "heading": "Amendment of section 13",
+            "line": 15
+          },
+          {
+            "n": 8,
+            "file": "s-008.md",
+            "heading": "Deletion of section 13A",
+            "line": 16
+          },
+          {
+            "n": 9,
+            "file": "s-009.md",
+            "heading": "New section 15A",
+            "line": 17
+          },
+          {
+            "n": 10,
+            "file": "s-010.md",
+            "heading": "Amendment of section 24",
+            "line": 18
+          },
+          {
+            "n": 11,
+            "file": "s-011.md",
+            "heading": "Amendment of section 39",
+            "line": 19
+          },
+          {
+            "n": 12,
+            "file": "s-012.md",
+            "heading": "Amendment of section 54",
+            "line": 20
+          },
+          {
+            "n": 13,
+            "file": "s-013.md",
+            "heading": "Amendment of section 54A",
+            "line": 21
+          },
+          {
+            "n": 14,
+            "file": "s-014.md",
+            "heading": "Deletion of section 54B",
+            "line": 22
+          },
+          {
+            "n": 15,
+            "file": "s-015.md",
+            "heading": "Amendment of section 67",
+            "line": 23
+          },
+          {
+            "n": 16,
+            "file": "s-016.md",
+            "heading": "Amendment of section 103",
+            "line": 24
+          },
+          {
+            "n": 17,
+            "file": "s-017.md",
+            "heading": "Amendment of section 104",
+            "line": 25
+          },
+          {
+            "n": 18,
+            "file": "s-018.md",
+            "heading": "Amendment of section 107A",
+            "line": 26
+          },
+          {
+            "n": 19,
+            "file": "s-019.md",
+            "heading": "New section 109B",
+            "line": 27
+          },
+          {
+            "n": 20,
+            "file": "s-020.md",
+            "heading": "Amendment of section 110",
+            "line": 28
+          },
+          {
+            "n": 21,
+            "file": "s-021.md",
+            "heading": "Amendment of section 127",
+            "line": 29
+          },
+          {
+            "n": 22,
+            "file": "s-022.md",
+            "heading": "Amendment of section 145",
+            "line": 30
+          },
+          {
+            "n": 23,
+            "file": "s-023.md",
+            "heading": "Amendment of Schedule 1",
+            "line": 31
+          },
+          {
+            "n": 24,
+            "file": "s-024.md",
+            "heading": "Amendment of Schedule 3",
+            "line": 32
+          },
+          {
+            "n": 25,
+            "file": "s-025.md",
+            "heading": "Amendment of Schedule 6",
+            "line": 33
+          },
+          {
+            "n": 26,
+            "file": "s-026.md",
+            "heading": "Commencement of amendments to the Petroleum (Income Tax) Act",
+            "line": 34
+          },
+          {
+            "n": 27,
+            "file": "s-027.md",
+            "heading": "Amendment of section 18",
+            "line": 35
+          },
+          {
+            "n": 28,
+            "file": "s-028.md",
+            "heading": "Commencement of amendments to the Real Property Gains Tax Act",
+            "line": 36
+          },
+          {
+            "n": 29,
+            "file": "s-029.md",
+            "heading": "Amendment of Schedule 2",
+            "line": 37
+          },
+          {
+            "n": 30,
+            "file": "s-030.md",
+            "heading": "Amendment of Schedule 4",
+            "line": 38
+          },
+          {
+            "n": 31,
+            "file": "s-031.md",
+            "heading": "Commencement of amendments to the Stamp Ordinance 1949",
+            "line": 39
+          },
+          {
+            "n": 32,
+            "file": "s-032.md",
+            "heading": "Amendment of section 2",
+            "line": 40
+          },
+          {
+            "n": 33,
+            "file": "s-033.md",
+            "heading": "Amendment of section 15",
+            "line": 41
+          },
+          {
+            "n": 34,
+            "file": "s-034.md",
+            "heading": "Amendment of First Schedule",
+            "line": 42
+          },
+          {
+            "n": 35,
+            "file": "s-035.md",
+            "heading": "Commencement of amendments to the Stamp Ordinance (Sabah)",
+            "line": 43
+          },
+          {
+            "n": 36,
+            "file": "s-036.md",
+            "heading": "Amendment of section 2",
+            "line": 44
+          },
+          {
+            "n": 37,
+            "file": "s-037.md",
+            "heading": "Amendment of section 15",
+            "line": 45
+          },
+          {
+            "n": 38,
+            "file": "s-038.md",
+            "heading": "Amendment of First Schedule",
+            "line": 46
+          },
+          {
+            "n": 39,
+            "file": "s-039.md",
+            "heading": "Commencement of amendments to the Stamp Ordinance (Sarawak)",
+            "line": 47
+          },
+          {
+            "n": 40,
+            "file": "s-040.md",
+            "heading": "Amendment of section 2",
+            "line": 48
+          },
+          {
+            "n": 41,
+            "file": "s-041.md",
+            "heading": "Amendment of First Schedule",
+            "line": 49
+          },
+          {
+            "n": 42,
+            "file": "s-042.md",
+            "heading": "Commencement of amendments to the Finance (Estate Duty) Act 1980",
+            "line": 50
+          },
+          {
+            "n": 43,
+            "file": "s-043.md",
+            "heading": "Amendment of the First Schedule",
+            "line": 51
+          },
+          {
+            "n": 44,
+            "file": "s-044.md",
+            "heading": "Amendment of the Second Schedule",
+            "line": 52
+          },
+          {
+            "n": 45,
+            "file": "s-045.md",
+            "heading": "Commencement of amendments to the Sales Tax Act 1972",
+            "line": 53
+          },
+          {
+            "n": 46,
+            "file": "s-046.md",
+            "heading": "Amendment of section 2",
+            "line": 54
+          },
+          {
+            "n": 47,
+            "file": "s-047.md",
+            "heading": "Amendment of section 9",
+            "line": 55
+          },
+          {
+            "n": 48,
+            "file": "s-048.md",
+            "heading": "Amendment of section 15",
+            "line": 56
+          },
+          {
+            "n": 49,
+            "file": "s-049.md",
+            "heading": "Amendment of section 22",
+            "line": 57
+          },
+          {
+            "n": 50,
+            "file": "s-050.md",
+            "heading": "Amendment of section 23",
+            "line": 58
+          },
+          {
+            "n": 51,
+            "file": "s-051.md",
+            "heading": "Amendment of section 30",
+            "line": 59
+          },
+          {
+            "n": 52,
+            "file": "s-052.md",
+            "heading": "New section 60A",
+            "line": 60
+          },
+          {
+            "n": 53,
+            "file": "s-053.md",
+            "heading": "Deletion of Part XV",
+            "line": 61
+          },
+          {
+            "n": 54,
+            "file": "s-054.md",
+            "heading": "Commencement of amendments to the Service Tax Act 1975",
+            "line": 62
+          },
+          {
+            "n": 55,
+            "file": "s-055.md",
+            "heading": "Amendment of section 5",
+            "line": 63
+          },
+          {
+            "n": 56,
+            "file": "s-056.md",
+            "heading": "Commencement of amendments to the Excise Act 1976",
+            "line": 64
+          },
+          {
+            "n": 57,
+            "file": "s-057.md",
+            "heading": "Amendment of section 6",
+            "line": 65
+          },
+          {
+            "n": 58,
+            "file": "s-058.md",
+            "heading": "Amendment of section 12",
+            "line": 66
+          },
+          {
+            "n": 59,
+            "file": "s-059.md",
+            "heading": "Amendment of section 13",
+            "line": 67
+          },
+          {
+            "n": 60,
+            "file": "s-060.md",
+            "heading": "Amendment of section 28",
+            "line": 68
+          },
+          {
+            "n": 61,
+            "file": "s-061.md",
+            "heading": "Amendment of section 69",
+            "line": 69
+          },
+          {
+            "n": 62,
+            "file": "s-062.md",
+            "heading": "Amendment of section 73",
+            "line": 70
+          },
+          {
+            "n": 63,
+            "file": "s-063.md",
+            "heading": "Amendment of section 74",
+            "line": 71
+          },
+          {
+            "n": 64,
+            "file": "s-064.md",
+            "heading": "Amendment of section 78",
+            "line": 72
+          },
+          {
+            "n": 65,
+            "file": "s-065.md",
+            "heading": "Amendment of section 79",
+            "line": 73
+          },
+          {
+            "n": 66,
+            "file": "s-066.md",
+            "heading": "Amendment of section 81",
+            "line": 74
+          },
+          {
+            "n": 67,
+            "file": "s-067.md",
+            "heading": "Commencement of amendments to the Customs Act 1967",
+            "line": 75
+          },
+          {
+            "n": 68,
+            "file": "s-068.md",
+            "heading": "Amendment of section 11",
+            "line": 76
+          },
+          {
+            "n": 69,
+            "file": "s-069.md",
+            "heading": "Amendment of section 14",
+            "line": 77
+          },
+          {
+            "n": 70,
+            "file": "s-070.md",
+            "heading": "New section 14A",
+            "line": 78
+          },
+          {
+            "n": 71,
+            "file": "s-071.md",
+            "heading": "Amendment of section 16",
+            "line": 79
+          },
+          {
+            "n": 72,
+            "file": "s-072.md",
+            "heading": "New section 29A",
+            "line": 80
+          },
+          {
+            "n": 73,
+            "file": "s-073.md",
+            "heading": "Amendment of section 57",
+            "line": 81
+          },
+          {
+            "n": 74,
+            "file": "s-074.md",
+            "heading": "Amendment of section 69",
+            "line": 82
+          },
+          {
+            "n": 75,
+            "file": "s-075.md",
+            "heading": "Amendment of section 75",
+            "line": 83
+          },
+          {
+            "n": 76,
+            "file": "s-076.md",
+            "heading": "Amendment of section 93",
+            "line": 84
+          },
+          {
+            "n": 77,
+            "file": "s-077.md",
+            "heading": "Amendment of section 99",
+            "line": 85
+          },
+          {
+            "n": 78,
+            "file": "s-078.md",
+            "heading": "Amendment of section 121",
+            "line": 86
+          },
+          {
+            "n": 79,
+            "file": "s-079.md",
+            "heading": "New sections 122A and 122B",
+            "line": 87
+          },
+          {
+            "n": 80,
+            "file": "s-080.md",
+            "heading": "Amendment of section 123",
+            "line": 88
+          },
+          {
+            "n": 81,
+            "file": "s-081.md",
+            "heading": "Amendment of section 131",
+            "line": 89
+          },
+          {
+            "n": 82,
+            "file": "s-082.md",
+            "heading": "Amendment of section 135",
+            "line": 90
+          },
+          {
+            "n": 83,
+            "file": "s-083.md",
+            "heading": "Amendment of section 137",
+            "line": 91
+          },
+          {
+            "n": 84,
+            "file": "s-084.md",
+            "heading": "Amendment of section 138",
+            "line": 92
+          }
+        ],
+        "chapters": [
+          {
+            "start": 3,
+            "end": 25,
+            "title": "Income Tax Act 1967",
+            "act": "53",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-004.md",
+              "line": 3,
+              "blob": "9dafa9da1f44993defb251685e1108440b326912"
+            },
+            "toc_line": 11
+          },
+          {
+            "start": 39,
+            "end": 41,
+            "title": "Stamp Ordinance (Sarawak)",
+            "act": null,
+            "alias": "Ordinance",
+            "declaration": {
+              "file": "s-040.md",
+              "line": 3,
+              "blob": "415da6c1aefdc33ee12a1c90ddd87dfb501c6cd6"
+            },
+            "toc_line": 47
+          },
+          {
+            "start": 45,
+            "end": 53,
+            "title": "Sales Tax Act 1972",
+            "act": "64",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-046.md",
+              "line": 3,
+              "blob": "a76757090c6e868c2bce4002186a94489a7a1f4f"
+            },
+            "toc_line": 53
+          },
+          {
+            "start": 67,
+            "end": 84,
+            "title": "Customs Act 1967",
+            "act": "235",
+            "alias": "principal Act",
+            "declaration": {
+              "file": "s-068.md",
+              "line": 3,
+              "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+            },
+            "toc_line": 75
+          }
+        ]
+      }
+    }
+  ]
+}

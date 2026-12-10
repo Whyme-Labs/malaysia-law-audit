@@ -1,0 +1,498 @@
+{
+  "version": "v0.34",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "scope": "Manual page-image observations of section arrangement only; no copied provision text, no operative version certification",
+  "documents": {
+    "act53_2006": {
+      "principal": "53",
+      "as_at": "2006-01-01",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%2053.pdf",
+      "publisher": "Commissioner of Law Revision, Malaysia",
+      "document_type": "commissioner_reprint",
+      "cover_page": 1,
+      "page_image_reviewed": true,
+      "byte_hash": null,
+      "legal_authentication": "not_independently_completed"
+    },
+    "act53_2023": {
+      "principal": "53",
+      "as_at": "2023-11-01",
+      "url": "https://www.investmalaysia.gov.my/media/wg0bk4hy/income-tax-act-1967.pdf",
+      "publisher": "Attorney General's Chambers; government-hosted copy",
+      "document_type": "online_updated_text",
+      "cover_page": 1,
+      "page_image_reviewed": true,
+      "byte_hash": null,
+      "legal_authentication": "document_explicitly_disclaims_authentic_text"
+    },
+    "act53_2026": {
+      "principal": "53",
+      "as_at": "2026-01-01",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3345910_BI/Act%2053%20%28Online%202026%29.pdf",
+      "corroborating_url": "https://www.hasil.gov.my/wp-content/uploads/Income-Tax-Act-1967-online-version-as-at-1-January-2026.pdf",
+      "publisher": "Attorney General's Chambers; HASiL also hosts a copy",
+      "document_type": "online_updated_text",
+      "cover_page": 1,
+      "page_image_reviewed": true,
+      "byte_hash": null,
+      "legal_authentication": "document_explicitly_disclaims_authentic_text"
+    }
+  },
+  "observations": {
+    "15_2006": {
+      "document": "act53_2006",
+      "printed_pages": [
+        4
+      ],
+      "pdf_pages": [
+        4
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "15A",
+          true
+        ],
+        [
+          "16",
+          true
+        ]
+      ]
+    },
+    "15_2023": {
+      "document": "act53_2023",
+      "printed_pages": [
+        4
+      ],
+      "pdf_pages": [
+        4
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "15A",
+          true
+        ],
+        [
+          "15B",
+          true
+        ],
+        [
+          "16",
+          true
+        ]
+      ]
+    },
+    "15_2026": {
+      "document": "act53_2026",
+      "printed_pages": [
+        4
+      ],
+      "pdf_pages": [
+        4
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "15A",
+          true
+        ],
+        [
+          "15B",
+          true
+        ],
+        [
+          "15C",
+          true
+        ],
+        [
+          "16",
+          true
+        ]
+      ]
+    },
+    "109_2006": {
+      "document": "act53_2006",
+      "printed_pages": [
+        9
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "109C",
+          true
+        ],
+        [
+          "109D",
+          true
+        ],
+        [
+          "110",
+          true
+        ]
+      ]
+    },
+    "109_2023": {
+      "document": "act53_2023",
+      "printed_pages": [
+        10
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "109C",
+          true
+        ],
+        [
+          "109D",
+          true
+        ],
+        [
+          "109DA",
+          true
+        ],
+        [
+          "109E",
+          true
+        ],
+        [
+          "109F",
+          true
+        ],
+        [
+          "109G",
+          true
+        ],
+        [
+          "109H",
+          true
+        ],
+        [
+          "110",
+          true
+        ]
+      ]
+    },
+    "110_2006": {
+      "document": "act53_2006",
+      "printed_pages": [
+        9
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "110",
+          true
+        ],
+        [
+          "110A",
+          true
+        ],
+        [
+          "111",
+          true
+        ]
+      ]
+    },
+    "110_2023": {
+      "document": "act53_2023",
+      "printed_pages": [
+        10,
+        11
+      ],
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "110",
+          true
+        ],
+        [
+          "110A",
+          false
+        ],
+        [
+          "110B",
+          true
+        ],
+        [
+          "110C",
+          true
+        ],
+        [
+          "111",
+          true
+        ]
+      ]
+    },
+    "111_2006": {
+      "document": "act53_2006",
+      "printed_pages": [
+        9,
+        10
+      ],
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "111B",
+          true
+        ],
+        [
+          "111C",
+          true
+        ],
+        [
+          "112",
+          true
+        ]
+      ]
+    },
+    "111_2023": {
+      "document": "act53_2023",
+      "printed_pages": [
+        11
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "111B",
+          true
+        ],
+        [
+          "111C",
+          true
+        ],
+        [
+          "111D",
+          true
+        ],
+        [
+          "112",
+          true
+        ]
+      ]
+    },
+    "130_2006": {
+      "document": "act53_2006",
+      "printed_pages": [
+        10
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "129A",
+          true
+        ],
+        [
+          "130",
+          true
+        ],
+        [
+          "131",
+          true
+        ]
+      ]
+    },
+    "130_2023": {
+      "document": "act53_2023",
+      "printed_pages": [
+        12
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "scope": "complete_contiguous_arrangement_interval_including_boundaries",
+      "slots": [
+        [
+          "129A",
+          true
+        ],
+        [
+          "130",
+          false
+        ],
+        [
+          "131",
+          true
+        ]
+      ]
+    }
+  },
+  "fixtures": [
+    {
+      "id": "insert_15B",
+      "before": "15_2006",
+      "after": "15_2023",
+      "operations": [
+        {
+          "instrument": "acts/2009/693-finance",
+          "section": 10,
+          "kind": "insert",
+          "target": "15B",
+          "after": "15A"
+        }
+      ],
+      "prior_checkpoint_operations": []
+    },
+    {
+      "id": "insert_15C",
+      "before": "15_2023",
+      "after": "15_2026",
+      "operations": [
+        {
+          "instrument": "acts/2023/851-finance-no-2",
+          "section": 8,
+          "kind": "insert",
+          "target": "15C",
+          "after": "15B"
+        }
+      ],
+      "prior_checkpoint_operations": [
+        {
+          "instrument": "acts/2009/693-finance",
+          "section": 10,
+          "kind": "insert",
+          "target": "15B",
+          "after": "15A"
+        }
+      ]
+    },
+    {
+      "id": "insert_109E_F",
+      "before": "109_2006",
+      "after": "109_2023",
+      "operations": [
+        {
+          "instrument": "acts/2007/683-finance",
+          "section": 22,
+          "kind": "insert",
+          "target": "109E",
+          "after": "109D"
+        },
+        {
+          "instrument": "acts/2009/693-finance",
+          "section": 37,
+          "kind": "insert",
+          "target": "109F",
+          "after": "109E"
+        }
+      ],
+      "prior_checkpoint_operations": [
+        {
+          "instrument": "acts/2004/639-finance",
+          "section": 23,
+          "kind": "insert",
+          "target": "109D",
+          "after": "109C"
+        }
+      ]
+    },
+    {
+      "id": "delete_110A_insert_110B",
+      "before": "110_2006",
+      "after": "110_2023",
+      "operations": [
+        {
+          "instrument": "acts/2007/683-finance",
+          "section": 24,
+          "kind": "delete",
+          "target": "110A",
+          "after": null
+        },
+        {
+          "instrument": "acts/2007/683-finance",
+          "section": 25,
+          "kind": "insert",
+          "target": "110B",
+          "after": "110A"
+        }
+      ],
+      "prior_checkpoint_operations": []
+    },
+    {
+      "id": "insert_111D",
+      "before": "111_2006",
+      "after": "111_2023",
+      "operations": [
+        {
+          "instrument": "acts/2012/742-finance",
+          "section": 18,
+          "kind": "insert",
+          "target": "111D",
+          "after": "111C"
+        }
+      ],
+      "prior_checkpoint_operations": [
+        {
+          "instrument": "acts/2004/639-finance",
+          "section": 25,
+          "kind": "insert",
+          "target": "111C",
+          "after": "111B"
+        }
+      ]
+    },
+    {
+      "id": "delete_130",
+      "before": "130_2006",
+      "after": "130_2023",
+      "operations": [
+        {
+          "instrument": "acts/2009/693-finance",
+          "section": 38,
+          "kind": "delete",
+          "target": "130",
+          "after": null
+        }
+      ],
+      "prior_checkpoint_operations": [
+        {
+          "instrument": "acts/1998/591-finance-no-2",
+          "section": 9,
+          "kind": "replace",
+          "target": "130",
+          "after": null
+        }
+      ]
+    }
+  ],
+  "body_observations": [
+    {
+      "document": "act53_2023",
+      "printed_pages": [
+        54,
+        55
+      ],
+      "facts": "15B body is present, followed by section 16; 15C not listed in this contiguous body interval."
+    },
+    {
+      "document": "act53_2026",
+      "printed_pages": [
+        62
+      ],
+      "facts": "15B and beginning of 15C present; 15C(1) references subsection (2A) and names entity types rather than the original insertion's generic person. Slot-level agreement does not establish identical text."
+    }
+  ]
+}

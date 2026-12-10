@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.29 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.30 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -77,6 +77,8 @@ run_gate finance_reference_review "$NODE" scripts/validate_finance_scope.mjs "$C
 run_gate finance_683_reference_ledger "$NODE" scripts/validate_finance_683.mjs "$CORPUS"
 run_gate reference_span_tests "$PYTHON" reference_spans.py --self-test
 run_gate reference_span_replay "$PYTHON" reference_spans.py "$CORPUS" --output "$OUT/reference-spans.json"
+run_gate reference_context_v30_tests "$PYTHON" reference_context_v30.py --self-test
+run_gate reference_context_v30_replay "$PYTHON" reference_context_v30.py "$CORPUS" --spans "$OUT/reference-spans.json" --output "$OUT/reference-context-v30.json"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"

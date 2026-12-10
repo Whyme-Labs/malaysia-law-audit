@@ -1,0 +1,263 @@
+{
+  "version": "v0.52",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "historical_archive": {
+    "url": "https://www.ssm.com.my/acts/fscommand/CompaniesAct.htm",
+    "advertised_amendment": "A1299/2007",
+    "verification": "official_hosted_arrangement_text_reviewed",
+    "final_pre_repeal_version_verified": false
+  },
+  "successor": {
+    "act": "777",
+    "original_gazette_publication": "2016-09-15",
+    "original_url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+    "pinned_updated_text_as_at": "2025-01-31",
+    "legal_authentication": "not_independently_completed"
+  },
+  "mappings": [
+    {
+      "old_section": "4",
+      "new_sections": [
+        "2",
+        "3"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0004.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          32,
+          33,
+          34,
+          35,
+          42
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "definition_split_and_changed_terms",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "5",
+      "new_sections": [
+        "4"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0005.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          42,
+          43,
+          44
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "substantive_comparison_required",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "5A",
+      "new_sections": [
+        "5"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0005A.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          44
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "topic_correspondence",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "5B",
+      "new_sections": [
+        "6"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0005B.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          44
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "substantive_comparison_required",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "6",
+      "new_sections": [
+        "7"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0006.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          45
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "topic_correspondence",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "6A",
+      "new_sections": [
+        "8"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/bm/acts/fscommand/act125s0006A.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          45
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "scope_and_interest_scheme_changes",
+      "legal_equivalence": "unverified"
+    },
+    {
+      "old_section": "292",
+      "new_sections": [
+        "527"
+      ],
+      "old_source": {
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0292.htm",
+        "verification": "historical_html_text_reviewed"
+      },
+      "new_source": {
+        "url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+        "pages": [
+          462,
+          463
+        ],
+        "verification": "page_images_reviewed"
+      },
+      "relation": "numeric_and_priority_categories_differ",
+      "legal_equivalence": "unverified"
+    }
+  ],
+  "definition_terms": {
+    "books": {
+      "new_section": "2",
+      "relation": "wording_observed_concordant"
+    },
+    "company": {
+      "new_section": "2",
+      "relation": "topic_correspondence"
+    },
+    "corporation": {
+      "new_section": "3",
+      "relation": "express_llp_inclusion_in_new_text"
+    },
+    "director": {
+      "new_section": "2",
+      "relation": "new_majority_of_directors_qualification"
+    },
+    "financial year": {
+      "new_section": "2",
+      "relation": "changed_accounting_concept"
+    },
+    "foreign company": {
+      "new_section": "2",
+      "relation": "topic_correspondence"
+    }
+  },
+  "priority_observation": {
+    "old_address": "292(1)(b)",
+    "new_address": "527(1)(b)",
+    "old_stated_amount_myr": 1500,
+    "new_stated_amount_myr": 15000,
+    "old_version": "SSM historical archive advertised through A1299/2007",
+    "new_version": "original Act777 2016 and pinned updated target",
+    "conditions": "Both texts permit a prescribed amount; observed stated figures only, not a legal entitlement.",
+    "old_source_url": "https://www.ssm.com.my/acts/fscommand/act125s0292.htm",
+    "new_source_url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+    "new_pdf_pages": [
+      462,
+      463
+    ]
+  },
+  "successor_pins": {
+    "2": "1865a24d55428559866be02a7a11e3ca3b2533d3",
+    "3": "d6018453687a4a3da6d230269404af513a970e69",
+    "4": "00c613cf8cf628299ff914413c9f1271e029d84b",
+    "5": "077a1c3c59cac13f9412e27af941955db2254626",
+    "6": "263d6632a954c22fa9157b0c37e83fefeac3f886",
+    "7": "a33f9eb6dc15ebefa1a74b491b9a9eccf8b600eb",
+    "8": "d83ae712b90dcbdb3d74364a632f98c3c4443051",
+    "527": "24da7f96b117c92fc4ba97cb3eca3da12d58c64a",
+    "619": "39dc9f819d1602c009d293c8576d486513095059",
+    "620": "7f9de687ef18af49c428a02329f730d228839d3f"
+  },
+  "source_corroboration": {
+    "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3252974_BI/ACT%20758%20%20AS%20AT%202025.pdf",
+    "as_at": "2025-01-02",
+    "pdf_pages": [
+      1,
+      185,
+      186,
+      187
+    ],
+    "verification": "page_images_reviewed",
+    "authenticity_disclaimer": true,
+    "observed_old_addresses": [
+      "292(1)",
+      "292(1)(a)",
+      "292(1)(f)",
+      "340"
+    ],
+    "editorial_repeal_note": true,
+    "source_pins": {
+      "acts/2013/758-financial-services/s-206.md": "08c3d84e7564196290558eaddc7ebb068f48e282",
+      "acts/2013/758-financial-services/s-207.md": "8d49982f9b73491340c921cee1e86b448e8fd633"
+    }
+  },
+  "transitional": {
+    "source_url": "https://www.ssm.com.my/acts/aktaBI_20160915_CompaniesAct2016Act777.pdf",
+    "pdf_pages": [
+      542,
+      543
+    ],
+    "verification": "page_images_reviewed",
+    "sections": [
+      "619(3)",
+      "619(4)",
+      "619(5)",
+      "619(6)",
+      "619(7)",
+      "620(2)",
+      "620(3)",
+      "620(4)"
+    ],
+    "legal_applicability": "unverified",
+    "general_gate": "Act 388 sections 28–35, including contrary intention and re-enactment"
+  },
+  "limits": [
+    "Historical SSM archive is not certified final pre-repeal text.",
+    "No legal equivalence of old/new addresses or subsections inferred; observed topic or wording differences only.",
+    "No claim that a particular proceeding is saved or that a reference is invalid.",
+    "External page observations are manual, no offline PDF authentication."
+  ]
+}

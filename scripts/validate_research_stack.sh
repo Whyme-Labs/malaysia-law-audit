@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.26 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.27 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -73,6 +73,7 @@ run_gate temporal_audit "$NODE" scripts/validate_temporal_audit.mjs "$CORPUS"
 run_gate cross_act_discovery "$NODE" scripts/scan_cross_act.mjs "$CORPUS" --benchmark
 run_gate inactive_targets "$NODE" scripts/validate_inactive_targets.mjs "$CORPUS"
 run_gate schedule_reference_review "$NODE" scripts/validate_schedule_reference.mjs "$CORPUS"
+run_gate finance_reference_review "$NODE" scripts/validate_finance_scope.mjs "$CORPUS"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -81,6 +82,7 @@ if ! command -v "$LEAN" >/dev/null; then
 fi
 run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel"
 run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel"
+run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
 from pathlib import Path
@@ -89,4 +91,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9 and v0.16 finite Lean compilation; not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16 and v0.27 finite Lean compilation; not proof of legal correctness."

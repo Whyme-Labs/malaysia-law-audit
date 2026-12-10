@@ -1,0 +1,187 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "source": {
+    "path": "acts/1983/293-finance/s-003.md",
+    "blob": "d654b9effc2e4c329e711dc413fb0b44c032ff24"
+  },
+  "supporting_sources": [
+    {
+      "path": "acts/1983/293-finance/s-001.md",
+      "blob": "c6f49a566b5a85bffaf81c04e8f35d7e6bd7c160",
+      "role": "effect as provided by Act"
+    },
+    {
+      "path": "acts/1983/293-finance/s-002.md",
+      "blob": "5430a4efb5cfa2d26e46e93c207aab9881e47ef7",
+      "role": "amendment mapping outside Chapter II"
+    },
+    {
+      "path": "acts/1983/293-finance/s-022.md",
+      "blob": "40711d909ca68933e9724bfe0579a1f4381c4e86",
+      "role": "substantive amendment to Income Tax s145"
+    }
+  ],
+  "official_evidence": {
+    "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20293%20REPRINT%202006.pdf",
+    "page": 10,
+    "document_as_at": "2006-01-01",
+    "verification": "Page image inspected: s3(1) ends with section 22; s3(2) ends with section 2; no 22 in s3(3)-(4)."
+  },
+  "alternative_transcription": {
+    "url": "https://www.mylawyer.com.my/finance-act-1983/",
+    "note": "Secondary transcription ends s3(2) list with 22; not an authoritative correction."
+  },
+  "original_gazette": "not_retrieved",
+  "malay_text": "not_retrieved",
+  "code_blob": "1bd90fdde31f739971a827ea020f172e2cd2f443",
+  "lean_blob": "3dc30286e03c66210861123c9559ab7298835b8f",
+  "lean_kernel": "not_executed",
+  "synthetic_assertions": 8,
+  "observed": {
+    "sets": [
+      {
+        "subsection": 1,
+        "line": 3,
+        "ids": [
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "subsection": 2,
+        "line": 5,
+        "ids": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          2
+        ]
+      },
+      {
+        "subsection": 3,
+        "line": 7,
+        "ids": [
+          7
+        ]
+      },
+      {
+        "subsection": 4,
+        "line": 9,
+        "ids": [
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "excluded_count": 18,
+    "specified_count": 18,
+    "uncovered": [
+      22
+    ],
+    "unexpected": [
+      2
+    ],
+    "duplicate_special_assignments": [],
+    "scope": "Literal section-list consistency within Act 293 s3 only; not a conclusion about default legal commencement"
+  },
+  "hypothetical_repair": {
+    "sets": [
+      {
+        "subsection": 1,
+        "line": 3,
+        "ids": [
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "subsection": 2,
+        "line": 5,
+        "ids": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "subsection": 3,
+        "line": 7,
+        "ids": [
+          7
+        ]
+      },
+      {
+        "subsection": 4,
+        "line": 9,
+        "ids": [
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "excluded_count": 18,
+    "specified_count": 18,
+    "uncovered": [],
+    "unexpected": [],
+    "duplicate_special_assignments": [],
+    "scope": "Literal section-list consistency within Act 293 s3 only; not a conclusion about default legal commencement"
+  },
+  "classification": "verified_literal_reprint_discrepancy",
+  "legal_status": "independent_review_pending",
+  "ir_eligible": false
+}

@@ -2,7 +2,7 @@ name: Pinned research validation (home-ci-01)
 on:
   push:
     branches:
-      - research/v34-reprint-checkpoints
+      - research/v35-residual-closure
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v34-reprint-checkpoints'
+    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v35-residual-closure'
     # The runner name is checked at runtime; custom labels have not been confirmed.
     runs-on: self-hosted
     timeout-minutes: 30
@@ -108,7 +108,7 @@ jobs:
             } >> "$GITHUB_STEP_SUMMARY"
           fi
           # Surface compiler diagnostics before the job-local directory is removed.
-          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log" "$work/validation/reprint_checkpoint_lean_kernel.log"; do
+          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log" "$work/validation/reprint_checkpoint_lean_kernel.log" "$work/validation/residual_closure_lean_kernel.log"; do
             if [[ -f "$log" ]]; then
               echo "Kernel diagnostics: $(basename "$log")"
               cat "$log"
@@ -152,6 +152,15 @@ jobs:
             if [[ -f "$work/validation/reprint_v34_replay.log" ]]; then
               cat "$work/validation/reprint_v34_replay.log"
             fi
+            if [[ -f "$work/validation/residual-closure-v35.json" ]]; then
+              cp "$work/validation/residual-closure-v35.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/ResidualGenerated.lean" ]]; then
+              cp "$work/validation/ResidualGenerated.lean" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/residual_v35_replay.log" ]]; then
+              cat "$work/validation/residual_v35_replay.log"
+            fi
             if [[ -f "$work/validation/status.tsv" ]]; then
               cp "$work/validation/status.tsv" "$artifact_dir/"
             fi
@@ -175,5 +184,5 @@ jobs:
           set -euo pipefail
           expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
-          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/reprint-checkpoints-v34.json" "$expected/ReprintGenerated.lean" "$expected/status.tsv"
+          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/reprint-checkpoints-v34.json" "$expected/ReprintGenerated.lean" "$expected/residual-closure-v35.json" "$expected/ResidualGenerated.lean" "$expected/status.tsv"
           rmdir -- "$expected"

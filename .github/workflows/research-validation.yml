@@ -1,0 +1,86 @@
+name: Pinned research validation (home-ci-01)
+on:
+  push:
+    branches:
+      - research/v28-finance-683-ledger
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: malaysia-law-audit-home-ci
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v28-finance-683-ledger'
+    # The runner name is checked at runtime; custom labels have not been confirmed.
+    runs-on: self-hosted
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Validate pinned research and corpus on home-ci-01
+        env:
+          AUDIT_REVISION: ${{ github.sha }}
+          CORPUS_REVISION: e2e0370cae38ddf8a944581bbabdbce4c56377a6
+          GIT_TERMINAL_PROMPT: '0'
+          GIT_CONFIG_GLOBAL: /dev/null
+          GIT_CONFIG_NOSYSTEM: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          printf 'Runner: %s\n' "$RUNNER_NAME"
+          [[ "$RUNNER_NAME" == home-ci-01 ]] || { echo 'Wrong runner; no code executed.' >&2; exit 2; }
+          command -v git
+          command -v python3
+          command -v node
+          python3 --version
+          node --version
+          if ! command -v lean >/dev/null && [[ -x "$HOME/.elan/bin/lean" ]]; then
+            export PATH="$HOME/.elan/bin:$PATH"
+          fi
+          if command -v lean >/dev/null; then
+            lean --version || echo 'Lean executable found but toolchain is not ready'
+          else
+            echo 'Lean not installed; non-Lean gates will run and kernel gate will remain pending'
+          fi
+          work="$(mktemp -d "$RUNNER_TEMP/law-audit.XXXXXXXX")"
+          trap 'rm -rf -- "$work"' EXIT
+          fetch_pin() {
+            local url="$1" pin="$2" dst="$3"
+            git init -q "$dst"
+            git -C "$dst" -c credential.helper= fetch --depth=1 --no-tags "$url" "$pin"
+            git -C "$dst" -c core.hooksPath=/dev/null checkout --detach -q FETCH_HEAD
+            [[ "$(git -C "$dst" rev-parse HEAD)" == "$pin" ]]
+            [[ -z "$(git -C "$dst" status --porcelain)" ]]
+          }
+          fetch_pin https://github.com/Whyme-Labs/malaysia-law-audit.git "$AUDIT_REVISION" "$work/audit"
+          fetch_pin https://github.com/lexifina/malaysia-law.git "$CORPUS_REVISION" "$work/corpus"
+          cd "$work/audit"
+          printf 'Audit revision: %s\nCorpus revision: %s\n' "$AUDIT_REVISION" "$CORPUS_REVISION"
+          # Independently exercise v0.28 even if an earlier consolidated gate fails.
+          set +e
+          node scripts/validate_finance_683.mjs "$work/corpus"
+          finance_status=$?
+          bash scripts/validate_research_stack.sh "$work/corpus" "$work/validation"
+          stack_status=$?
+          set -e
+          if [[ -f "$work/validation/status.tsv" ]]; then
+            echo 'Consolidated gate status:'
+            cat "$work/validation/status.tsv"
+            {
+              echo '### Pinned validation'
+              echo 'Runner: home-ci-01'
+              printf 'Audit revision: %s\n\n' "$AUDIT_REVISION"
+              printf 'Corpus revision: %s\n\n' "$CORPUS_REVISION"
+              echo '~~~'
+              cat "$work/validation/status.tsv"
+              echo '~~~'
+              printf '\nIndependent v0.28 exit: %s; consolidated stack exit: %s\n' "$finance_status" "$stack_status"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          printf 'Independent v0.28 exit: %s; stack exit: %s\n' "$finance_status" "$stack_status"
+          [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]

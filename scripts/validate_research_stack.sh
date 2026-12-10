@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.34 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.35 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -87,6 +87,8 @@ run_gate interaction_v33_tests "$PYTHON" amendment_interactions_v33.py --self-te
 run_gate interaction_v33_replay "$PYTHON" amendment_interactions_v33.py "$CORPUS" --context "$OUT/reference-context-v30.json" --replay "$OUT/amendment-replay-v31.json" --commencement "$OUT/commencement-v32.json" --output "$OUT/amendment-interactions-v33.json" --lean "$OUT/InteractionGenerated.lean"
 run_gate reprint_v34_tests "$PYTHON" reprint_checkpoints_v34.py --self-test
 run_gate reprint_v34_replay "$PYTHON" reprint_checkpoints_v34.py "$CORPUS" --context "$OUT/reference-context-v30.json" --commencement "$OUT/commencement-v32.json" --output "$OUT/reprint-checkpoints-v34.json" --lean "$OUT/ReprintGenerated.lean"
+run_gate residual_v35_tests "$PYTHON" residual_closure_v35.py --self-test
+run_gate residual_v35_replay "$PYTHON" residual_closure_v35.py "$CORPUS" --context "$OUT/reference-context-v30.json" --commencement "$OUT/commencement-v32.json" --checkpoint "$OUT/reprint-checkpoints-v34.json" --output "$OUT/residual-closure-v35.json" --lean "$OUT/ResidualGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -102,6 +104,7 @@ run_gate amendment_replay_lean_kernel "$LEAN" formal/AmendmentReplay.lean || ker
 run_gate commencement_evidence_lean_kernel "$LEAN" formal/CommencementEvidence.lean || kernel_status=1
 run_gate amendment_interaction_lean_kernel "$LEAN" "$OUT/InteractionGenerated.lean" || kernel_status=1
 run_gate reprint_checkpoint_lean_kernel "$LEAN" "$OUT/ReprintGenerated.lean" || kernel_status=1
+run_gate residual_closure_lean_kernel "$LEAN" "$OUT/ResidualGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -111,4 +114,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33 and v0.34 Lean compilation; not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34 and v0.35 Lean compilation; not proof of legal correctness."

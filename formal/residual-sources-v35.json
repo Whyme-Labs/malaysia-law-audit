@@ -1,0 +1,155 @@
+{
+  "version": "v0.35",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-10",
+  "scope": "Metadata transcribed from AGC-hosted page images; no PDF bytes or authoritative Gazette authentication; all legal effects unresolved.",
+  "groups": [
+    {
+      "id": "act833_s21",
+      "window": "insert_109E_F",
+      "source": {
+        "act": "833",
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1719465_BI/ACT%20833.pdf",
+        "published": "2021-12-31",
+        "royal_assent": "2021-12-30",
+        "publication_page": 2,
+        "principal": "53",
+        "section": 21,
+        "operation_pages": [
+          21
+        ],
+        "commencement": {
+          "section": 3,
+          "subsection": 1,
+          "page": 8,
+          "label": {
+            "axis": "calendar",
+            "start": "2022-01-01",
+            "end": null,
+            "form": "date_from",
+            "deemed": false
+          }
+        },
+        "image_reviewed": true,
+        "byte_hash": null,
+        "authority": "AGC-hosted English text; not authenticated Gazette"
+      },
+      "after": "109D",
+      "targets": [
+        "109DA"
+      ]
+    },
+    {
+      "id": "act755_s30",
+      "window": "insert_109E_F",
+      "source": {
+        "act": "755",
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/767_BI/ACT%20755.pdf",
+        "published": "2013-01-10",
+        "royal_assent": "2012-12-27",
+        "publication_page": 2,
+        "principal": "53",
+        "section": 30,
+        "operation_pages": [
+          19,
+          20,
+          21
+        ],
+        "commencement": {
+          "section": 3,
+          "subsection": 5,
+          "page": 8,
+          "label": {
+            "axis": "calendar",
+            "start": "2013-01-01",
+            "end": null,
+            "form": "date_from",
+            "deemed": false
+          }
+        },
+        "image_reviewed": true,
+        "byte_hash": null,
+        "authority": "AGC-hosted English text; not authenticated Gazette"
+      },
+      "after": "109F",
+      "targets": [
+        "109G",
+        "109H"
+      ]
+    },
+    {
+      "id": "act764_s16",
+      "window": "delete_110A_insert_110B",
+      "source": {
+        "act": "764",
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/776_BI/ACT%20764.pdf",
+        "published": "2014-12-30",
+        "royal_assent": "2014-12-24",
+        "publication_page": 2,
+        "principal": "53",
+        "section": 16,
+        "operation_pages": [
+          13
+        ],
+        "commencement": {
+          "section": 3,
+          "subsection": 1,
+          "page": 6,
+          "label": {
+            "axis": "assessment_year",
+            "start": 2015,
+            "end": null,
+            "form": "assessment_year_interval",
+            "deemed": false
+          }
+        },
+        "image_reviewed": true,
+        "byte_hash": null,
+        "authority": "AGC-hosted English text; not authenticated Gazette"
+      },
+      "after": "110B",
+      "targets": [
+        "110C"
+      ]
+    }
+  ],
+  "content_only": [
+    {
+      "id": "act785_s21",
+      "source": {
+        "act": "785",
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/797_BI/ACT%20785.pdf",
+        "published": "2017-01-16",
+        "royal_assent": "2017-01-09",
+        "publication_page": 2,
+        "principal": "53",
+        "section": 21,
+        "operation_pages": [
+          24
+        ],
+        "commencement": {
+          "section": 3,
+          "subsection": 3,
+          "page": 8,
+          "label": {
+            "axis": "calendar",
+            "start": "2013-06-30",
+            "end": null,
+            "form": "date_from",
+            "deemed": true
+          }
+        },
+        "image_reviewed": true,
+        "byte_hash": null,
+        "authority": "AGC-hosted English text; not authenticated Gazette"
+      },
+      "operation": "subsection_word_substitution",
+      "target": "110C",
+      "subsection": "1",
+      "old_words": "an operator",
+      "new_words": "a takaful operator",
+      "structural_replay_eligible": false,
+      "legal_status": "independent_review_pending"
+    }
+  ]
+}

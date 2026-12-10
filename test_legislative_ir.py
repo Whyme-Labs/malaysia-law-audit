@@ -86,5 +86,8 @@ class IRTests(unittest.TestCase):
         self.assertEqual(lean.count(' : (worlds'),16)
         self.assertNotIn('sorry',lean); self.assertNotIn('axiom ',lean)
         self.assertIn('assignments 6',lean); self.assertNotIn('assignments 13',lean)
+        rules=[line for line in lean.splitlines() if line.startswith('def r') and ': Rule := {' in line]
+        self.assertEqual(len(rules),10)
+        self.assertTrue(all('condition := (fun w => ' in line and 'exception := (fun w => ' in line and line.endswith(') }') for line in rules))
 
 if __name__=='__main__':unittest.main(verbosity=2)

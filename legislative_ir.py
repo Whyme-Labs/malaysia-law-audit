@@ -188,7 +188,7 @@ class Model:
         for i,r in enumerate(self.rules):
             last='none' if r.scope.end is None else f'some {iso(r.scope.end)}'; mode={Mode.MUST:'.must',Mode.MUST_NOT:'.mustNot',Mode.MAY:'.may'}[r.mode]
             regions=', '.join(str(jx[j]) for j in r.scope.jurisdictions)
-            out.extend([f'-- {r.id}'+(' (SYNTHETIC CONTROL)' if r.synthetic else ''),f'def r{i} : Rule := {{ mode := {mode}, event := {ev[r.event]}, first := {iso(r.scope.start)}, last := {last}, regions := [{regions}],',f'  condition := fun w => {r.condition.lean(ix)}, exception := fun w => {r.exception.lean(ix)} }}'])
+            out.extend([f'-- {r.id}'+(' (SYNTHETIC CONTROL)' if r.synthetic else ''),f'def r{i} : Rule := {{ mode := {mode}, event := {ev[r.event]}, first := {iso(r.scope.start)}, last := {last}, regions := [{regions}], condition := (fun w => {r.condition.lean(ix)}), exception := (fun w => {r.exception.lean(ix)}) }}'])
         # Check a complete binary assignment list in Lean, not a Python-derived truth table.
         out.extend(['def assignments : Nat → List (List Bool)', '  | 0 => [[]]', '  | n + 1 => (assignments n).flatMap (fun xs => [false :: xs, true :: xs])',
                     'def admissible (w : World) : Bool := '+(' && '.join(e.lean(ix) for e in self.constraints) or 'true')])

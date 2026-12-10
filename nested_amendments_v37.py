@@ -19,7 +19,7 @@ BRANCH = re.compile(r"^\(([a-z])\)\s+(.+)$",re.I)
 INSERT = re.compile(r"^by inserting after (subsection|paragraph) "+LABEL+r" the following (subsections?|paragraphs?)\s*:\s*$",re.I)
 REPLACE = re.compile(r"^by substituting for (subsection|paragraph) "+LABEL+r" the following (subsection|paragraph)\s*:\s*$",re.I)
 DELETE = re.compile(r"^by deleting (subsection|paragraph) "+LABEL+r"\s*[.;,]?(?:\s+and)?\s*$",re.I)
-RENUMBER = re.compile(r"^by renumbering (subsection|paragraph) "+LABEL+r" as (?:subsection|paragraph) "+LABEL+r"\s*[.;,]?(?:\s+and)?\s*$",re.I)
+RENUMBER = re.compile(r"^by renumbering (subsection|paragraph) "+LABEL+r" as (subsection|paragraph) "+LABEL+r"\s*[.;,]?(?:\s+and)?\s*$",re.I)
 ROW = re.compile(r"^\s*[\u201c]?\s*\(([a-z0-9]+)\)\s+",re.I)
 ROMAN = re.compile(r"^\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)\s+",re.I)
 
@@ -110,8 +110,8 @@ def nested_ops(heading, lines):
             accepted.append(op); return block[1]
         if d: op.update(operation="delete",targets=[anchor],after=None)
         else:
-            target=r[3].upper()
-            if not kind_ok(child,target) or target==anchor:
+            target=r[4].upper()
+            if r[3].lower()!=child or not kind_ok(child,target) or target==anchor:
                 deferred.append({"line":i+1,"reason":"invalid_renumber_target"}); return next_i
             op.update(operation="renumber",targets=[anchor],new_label=target,after=None)
         accepted.append(op); return next_i
@@ -311,6 +311,9 @@ class Tests(unittest.TestCase):
         ops,defers=nested_ops("Amendment of section 27",lines)
         self.assertEqual((ops[0]["operation"],ops[0]["targets"],ops[0]["new_label"]),("renumber",["2"],"3"))
         self.assertFalse(defers)
+        lines[2]=lines[2].replace("as subsection","as paragraph")
+        ops,defers=nested_ops("Amendment of section 27",lines)
+        self.assertFalse(ops);self.assertTrue(defers)
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

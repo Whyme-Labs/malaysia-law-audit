@@ -19,7 +19,7 @@ ITEM = rf'(?:{NUMBER}(?:\([a-z0-9]+\))*|(?:\([a-z0-9]+\))+)'
 LIST = rf'{ITEM}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+){ITEM})*'
 GROUP = re.compile(r'\b(?P<kind>sections?|paragraphs?|subparagraphs?)\s+(?P<items>'+LIST+r')',re.I)
 ONLY_SECTIONS = re.compile(r'sections?\s+(?P<items>'+NUMBER+r'(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)'+NUMBER+r')*)',re.I)
-PREDICATE = re.compile(r'\b(?:(?:shall|is|are)\s+)?(?:(?:be\s+)?deemed\s+to\s+have\s+)?(?:comes?|has|have|had)\s+(?:into\s+(?:operation|force)|effect)\s+',re.I)
+PREDICATE = re.compile(r'\b(?:(?:shall\s+be|is|are|was|were)\s+deemed\s+to\s+have\s+(?:come\s+into\s+(?:operation|force)|(?:had\s+)?effect)|(?:shall\s+)?(?:comes?|come)\s+into\s+(?:operation|force)|(?:shall\s+)?(?:has|have)\s+effect)\s+',re.I)
 MONTHS = {x.lower():i for i,x in enumerate(('January','February','March','April','May','June','July','August','September','October','November','December'),1)}
 DAY = r'\d{1,2}\s+[A-Za-z]+\s+\d{4}'
 JURISDICTION = re.compile(r'\b(?:States?|Federal Territories|Sabah|Sarawak|Labuan|Peninsular Malaysia|different dates|appointed by|notification in the Gazette)\b',re.I)
@@ -178,13 +178,14 @@ def partition_check(statements):
     Only one chapter-except clause and whole-section explicit lists supported."""
     defaults=[s for s in statements if s['status']=='candidate' and s['selector']['mode']=='chapter_except']
     if len(defaults)!=1:return None
+    if any(s['subsection'] is not None and s['status']!='candidate' for s in statements):return None
     specials=[s for s in statements if s['status']=='candidate' and s['selector']['mode']=='explicit']
-    if any(s['selector']['mixed'] for s in specials):return None
+    if not specials or any(s['selector']['mixed'] for s in specials):return None
     excluded=defaults[0]['selector']['excluded']
     specified=[i for s in specials for i in s['selector']['whole']]
     return {'excluded_count':len(excluded),'specified_count':len(specified),
-            'uncovered':sorted(set(excluded)-set(specified),key=int),
-            'unexpected':sorted(set(specified)-set(excluded),key=int),
+            'uncovered':sorted(set(excluded)-set(specified),key=lambda x:(int(re.match(r'\d+',x)[0]),x)),
+            'unexpected':sorted(set(specified)-set(excluded),key=lambda x:(int(re.match(r'\d+',x)[0]),x)),
             'duplicate_special_assignments':sorted(k for k,v in Counter(specified).items() if v>1)}
 
 def run(corpus,context_path,replay_path,output):
@@ -287,6 +288,17 @@ class Tests(unittest.TestCase):
     def test_assessment(self):
         a=self.statement('Section 2 is deemed to have effect for the year of assessment 2005 and subsequent years of assessment.')
         self.assertEqual(a['label'],label('assessment_year',2005,None,'assessment_year_interval',True))
+    def test_deemed_calendar_and_had_effect(self):
+        a=self.statement('Section 2 shall be deemed to have come into force on 21 October 1983.')
+        b=self.statement('Section 2 is deemed to have had effect for the year of assessment 2005.')
+        self.assertTrue(a['label']['deemed'])
+        self.assertEqual(a['label']['start'],'1983-10-21')
+        self.assertEqual(b['label']['start'],2005)
+    def test_partition_refuses_unparsed_numbered_clause(self):
+        a=self.statement('Except for sections 4 and 22, the provisions of this Chapter shall have effect for the year of assessment 1984 and subsequent years of assessment.')
+        b=self.statement('Sections 4 and 2 come into operation on 21 October 1983.')
+        c=self.statement('Section 22 comes into operation on a date appointed by the Minister.')
+        self.assertIsNone(partition_check([a,b,c]))
     def test_year_range(self):
         a=self.statement('Section 2 has effect from the year of assessment 2024 until the year of assessment 2026.')
         self.assertEqual(a['label']['end'],2026)

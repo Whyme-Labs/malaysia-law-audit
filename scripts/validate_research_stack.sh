@@ -95,6 +95,8 @@ run_gate nested_v37_tests "$PYTHON" nested_amendments_v37.py
 run_gate cross_act_corpus_scan "$NODE" scripts/scan_cross_act.mjs "$CORPUS" --scan "$OUT/cross-act-corpus"
 run_gate amendment_triage_v40_tests "$PYTHON" amendment_triage_v40.py --self-test
 run_gate amendment_triage_v40_replay "$PYTHON" amendment_triage_v40.py "$CORPUS" --context "$OUT/reference-context-v30.json" --scoped "$OUT/scoped-content-v36.json" --cross-act "$OUT/cross-act-corpus/cross-act-review.json" --output "$OUT/amendment-triage-v40.json"
+run_gate discrepancy_v44_tests "$PYTHON" discrepancy_certificates_v44.py --self-test
+run_gate discrepancy_v44_replay "$PYTHON" discrepancy_certificates_v44.py "$CORPUS" --triage "$OUT/amendment-triage-v40.json" --output "$OUT/discrepancy-certificates-v44.json"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -113,6 +115,7 @@ run_gate reprint_checkpoint_lean_kernel "$LEAN" "$OUT/ReprintGenerated.lean" || 
 run_gate residual_closure_lean_kernel "$LEAN" "$OUT/ResidualGenerated.lean" || kernel_status=1
 run_gate scoped_content_lean_kernel "$LEAN" formal/ScopedContent.lean || kernel_status=1
 run_gate nested_amendment_impact_lean_kernel "$LEAN" formal/NestedAmendmentImpact.lean || kernel_status=1
+run_gate discrepancy_certificates_lean_kernel "$LEAN" formal/DiscrepancyCertificates.lean || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

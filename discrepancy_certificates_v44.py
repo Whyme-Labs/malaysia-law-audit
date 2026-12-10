@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+"""Literal amendment address screening and source-bound discrepancy certificates.
+No automatic repair or legal-validity inference; manual external evidence remains manual."""
+from __future__ import annotations
+import argparse
+import json
+import re
+import unittest
+from collections import Counter
+from pathlib import Path
+from reference_spans import ROOT, PIN, git, require, sha256, canonical
+from reference_context_v30 import Sources, target_index
+from amendment_audit import parse_file
+from commencement_v32 import parse_chapter, partition_check
+
+FOLDER=re.compile(r"^(?:a\d+-|\d+-finance(?:-|$))",re.I)
+ID=r"\d+[a-z]*"
+HEAD=re.compile(r"^#\s+Section\s+(?P<amending>"+ID+r")\.\s+(?P<kind>Amendment|Deletion|Substitution) of section\s+(?P<target>"+ID+r")\s*$",re.I)
+BODY_HEAD=re.compile(r"^(?P<amending>"+ID+r")\.\s+",re.I)
+DIRECT=re.compile(r"^(?P<form>Section|Subsection)\s+(?P<target>"+ID+r")(?P<sub>\([a-z0-9]+\))?\s+of the principal Act\s+is amended\b",re.I)
+PASSIVE=re.compile(r"^The principal Act\s+is amended\s+in section\s+(?P<target>"+ID+r")(?=\s|[—–:.,;]|$)",re.I)
+DELETE=re.compile(r"^The principal Act\s+is amended\s+by deleting section\s+(?P<target>"+ID+r")\s*\.\s*$",re.I)
+SUBSTITUTE=re.compile(r"^The principal Act\s+is amended\s+by substituting for section\s+(?P<target>"+ID+r")\s+the following section\s*:\s*$",re.I)
+NAMED=re.compile(r"^The\s+[^“”\n]+?\s+\[Act\s+\d+\],\s+which\s+is referred to as the [“\"]principal Act[”\"]\s+in this (?:Act|Chapter),\s+is amended\s+in section\s+(?P<target>"+ID+r")(?=\s|[—–:.,;]|$)",re.I)
+LIST_PREFIX=re.compile(r"^\s*[“\"]licensed premises[”\"]\s+includes\b.*?\bunder sections\s+([0-9A-Z, ]+?)\s+and\s+("+ID+r")\s+of this Act\b",re.I)
+PINS={
+"acts/1976/176-excise/s-002.md":"90e4dbc4bdf13982edfa884804daab5d59b7cd6a",
+"acts/1976/176-excise/s-024.md":"1725c02e742c14d4af1b5edf27d93eac06094f40",
+"acts/1976/176-excise/README.md":"749cc18f66982b22eb707270ebbacadce83b0916",
+"acts/2019/a1594-excise-amendment/s-025.md":"cf63439724f9adfcffc8916a1e95ca27a747c2f6",
+"acts/2019/a1594-excise-amendment/s-080.md":"59c64a502c961fc4a378afd9b23cafc11cd4510a",
+"acts/2019/a1594-excise-amendment/s-074.md":"13e63d7462f70666572c36fba64df333864908d9",
+"acts/1976/176-excise/s-091-de.md":"9e80391ec9e4b9b32994ae49671dff25fb124b94",
+"acts/1983/293-finance/s-003.md":"d654b9effc2e4c329e711dc413fb0b44c032ff24",
+}
+
+def canonical_id(x):
+    m=re.fullmatch(r"(\d+)([a-z]*)",x,re.I)
+    require(m is not None,"invalid section ID")
+    return str(int(m[1]))+m[2].upper()
+
+def token_span(line,m,group,offset=0):
+    start,end=m.span(group)
+    start+=offset;end+=offset
+    return {"span_codepoints":[start,end],"span_utf8_bytes":[len(line[:start].encode()),len(line[:end].encode())],
+            "identifier":canonical_id(line[start:end])}
+
+def screen(path,lines):
+    """First-body direct address only. Do not confuse insertion anchors or
+    embedded references with an amendment destination."""
+    if not lines:return None
+    h=HEAD.fullmatch(lines[0])
+    if not h:return None
+    heading_id=canonical_id(h["target"])
+    result={"heading_target":heading_id,"heading_line":1,
+            "heading_span":token_span(lines[0],h,"target"),"heading_kind":h["kind"].lower()}
+    expected=parse_file(path.rsplit("/",1)[-1])
+    if expected!=canonical_id(h["amending"]):
+        return {**result,"status":"heading_filename_mismatch"}
+    n=next((i for i,l in enumerate(lines[1:],2) if l.strip()),None)
+    if n is None:return {**result,"status":"body_missing"}
+    line=lines[n-1]; b=BODY_HEAD.match(line)
+    if not b or canonical_id(b["amending"])!=expected:
+        return {**result,"status":"body_section_number_unconfirmed","body_line":n}
+    tail=line[b.end():]
+    patterns={"amendment":[("direct",DIRECT),("passive",PASSIVE),("named_declaration",NAMED),
+                           ("substitution",SUBSTITUTE)],
+              "deletion":[("deletion",DELETE)],"substitution":[("substitution",SUBSTITUTE),
+                                                             ("direct",DIRECT)]}
+    found=None
+    for form,p in patterns[result["heading_kind"]]:
+        m=p.match(tail)
+        if not m:continue
+        if form=="direct":
+            # Require section/subsection syntax to agree.
+            if (m["form"].casefold()=="subsection")!=bool(m["sub"]):continue
+        found=(form,m);break
+    if not found:return {**result,"status":"direct_body_target_unresolved","body_line":n}
+    form,m=found
+    body=token_span(line,m,"target",b.end())
+    return {**result,"status":"address_match" if body["identifier"]==heading_id else "address_mismatch_review",
+            "body_target":body["identifier"],"body_line":n,"body_span":body,"body_form":form}
+
+def verify_span(lines,line,span):
+    s=lines[line-1];a,b=span["span_codepoints"];x,y=span["span_utf8_bytes"]
+    require(0<=a<b<=len(s) and 0<=x<y<=len(s.encode()),"invalid span bounds")
+    require(s[a:b].encode()==s.encode()[x:y],"span byte mismatch")
+    require(canonical_id(s[a:b])==span["identifier"],"span identity mismatch")
+
+def scan(sources):
+    rows=[];scanned=0;folders=set()
+    for path in sorted(sources.blobs):
+        bits=path.split("/")
+        if len(bits)!=4 or bits[0]!="acts" or not FOLDER.match(bits[2]) or not parse_file(bits[3]):continue
+        lines,blob,digest=sources.get(path);scanned+=1;folders.add("/".join(bits[:3]))
+        r=screen(path,lines)
+        if not r:continue
+        verify_span(lines,r["heading_line"],r["heading_span"])
+        if "body_span" in r:verify_span(lines,r["body_line"],r["body_span"])
+        rid=sha256(canonical([PIN,path,blob,r]))
+        rows.append({"id":rid,"source_path":path,"source_blob":blob,"source_sha256":digest,
+                     **r,"legal_replay_eligible":False,"review_required":True})
+    require(len({r["id"] for r in rows})==len(rows),"row identity collision")
+    return rows,scanned,len(folders)
+
+def pin(sources,path):
+    got=sources.get(path)
+    require(got and got[1]==PINS[path],"source pin drift "+path)
+    return got
+
+def cert(kind,identity,payload):
+    c={"kind":kind,"identity":identity,"evidence":payload,
+       "corpus_revision":PIN,"legal_status":"independent_review_pending",
+       "legal_replay_eligible":False}
+    return {**c,"certificate_sha256":sha256(canonical(c))}
+
+def source_cases(sources,rows,v40,manifest):
+    require(manifest["version"]=="v0.44" and manifest["corpus_revision"]==PIN,"manifest version")
+    cases={c["id"]:c for c in manifest["cases"]}
+    require(set(cases)=={"act176_s2_to_s24","actA1594_s74"} and len(manifest["cases"])==2,"manifest cases")
+    for c in cases.values():
+        require(c["legal_status"]=="unresolved" and c["remaining"],"authority promotion")
+        for s in c["sources"]:
+            require(s["verification"] in {"page_images_reviewed","indexed_text_only"}
+                    and all(type(n) is int and n>0 for n in s["pages"]),"source observation anchors")
+    p2="acts/1976/176-excise/s-002.md"
+    p24="acts/1976/176-excise/s-024.md"
+    pdel="acts/2019/a1594-excise-amendment/s-025.md"
+    psav="acts/2019/a1594-excise-amendment/s-080.md"
+    p74="acts/2019/a1594-excise-amendment/s-074.md"
+    p91="acts/1976/176-excise/s-091-de.md"
+    p293="acts/1983/293-finance/s-003.md"
+    s2=pin(sources,p2); s24=pin(sources,p24); d=pin(sources,pdel); saving=pin(sources,psav)
+    pin(sources,"acts/1976/176-excise/README.md")
+    matches=[(n,m) for n,line in enumerate(s2[0],1) if (m:=LIST_PREFIX.match(line))]
+    require(len(matches)==1 and matches[0][0]==57,"definition anchor drift")
+    n,m=matches[0]
+    ids=[canonical_id(x) for x in re.findall(ID,m[1],re.I)]+[canonical_id(m[2])]
+    require(ids==["20","24","25","35"],"licensed premises list drift")
+    require(any(re.fullmatch(r"24\.\s+\(Deleted by Act A1594\)\.",x,re.I) for x in s24[0]),"deletion marker")
+    dr=screen(pdel,d[0])
+    require(dr and dr["status"]=="address_match" and dr["body_target"]=="24","deletion instruction")
+    # Only the explicit special saving in this provision is checked; general saving law is not ruled out.
+    require(sum("section 69" in line.casefold() for line in saving[0])==1
+            and not any(re.search(r"\bsection 24\b",x,re.I) for x in saving[0]),"specific saving cue drift")
+    acts,folders=target_index(sources)
+    require(len(folders.get("176",[]))==1,"Act 176 scope ambiguous")
+    require(acts["176"]["24"]==[p24],"target identity drift")
+    other=[x for x in ids if x!="24"]
+    require(all(len(acts["176"].get(x,[]))==1 for x in other),"active comparator missing")
+    for x in other:
+        got=sources.get(acts["176"][x][0])
+        require(not any(re.match(r"^\s*"+x+r"\.\s*\((?:Deleted|Repealed|Omitted)\b",l,re.I) for l in got[0]),
+                "comparator unexpectedly deleted")
+    obs=cases["act176_s2_to_s24"]["sources"]
+    for language in ("en","ms"):
+        aligned=[s for s in obs if s["language"]==language and s["document"]=="Act 176 updated text"]
+        require(len(aligned)==1 and aligned[0]["internal_reference_ids"]==ids
+                and aligned[0]["deleted_section"]=="24" and aligned[0]["authenticity_disclaimer"] is True,
+                "bilingual reference observation drift")
+    c1=cert("definition_reference_to_deleted_slot","act176_s2_to_s24",
+            {"source":sources.evidence(p2,n),"target":sources.evidence(p24,3),
+             "literal_references":ids,"deleted":["24"],"other_targets_observed":other,
+             "deletion_instruction":sources.evidence(pdel,3),"special_saving":sources.evidence(psav,3),
+             "external_observation":cases["act176_s2_to_s24"],
+             "classification":"bilingual_dated_textual_discrepancy"})
+    pin(sources,p74); r91=pin(sources,p91)
+    m74=[r for r in rows if r["source_path"]==p74]
+    require(len(m74)==1 and m74[0]["status"]=="address_mismatch_review"
+            and m74[0]["heading_target"]=="91DE" and m74[0]["body_target"]=="90DE","A1594 mismatch regression")
+    require(acts["176"].get("91DE")==[p91] and not acts["176"].get("90DE"),"full-tree target control drift")
+    require(any(re.search(r"^\(c\).*vehicles, vessels or aircraft",l,re.I) for l in r91[0]),"observed wording drift")
+    bilingual=[s for s in cases["actA1594_s74"]["sources"] if s["document"]=="Act A1594"]
+    require([(s["language"],s["heading_target"],s["body_target"]) for s in bilingual]
+            ==[("en","91DE","90DE"),("ms","91DE","91DE")],"bilingual address observation drift")
+    c2=cert("bilingual_amendment_address_disagreement","actA1594_s74",
+            {"scanner_row":m74[0],"target_observed":sources.evidence(p91),
+             "body_target_absent_from_pinned_principal_index":True,
+             "external_observation":cases["actA1594_s74"],
+             "classification":"bilingual_target_disagreement_observed_consolidation_matches_malay_address"})
+    a293=pin(sources,p293);blocks=parse_chapter(a293[0]);partition=partition_check(blocks)
+    require(partition and partition["uncovered"]==["22"] and partition["unexpected"]==["2"],"Act293 regression")
+    temporal=[x for x in v40["temporal_chapters"] if x["source_path"]==p293]
+    require(len(temporal)==1 and temporal[0]["literal_partition"]==partition,"upstream partition drift")
+    c3=cert("literal_commencement_partition_disagreement","act293_s3",
+            {"source":sources.evidence(p293),"partition":partition,"source_status":"pinned_english_text",
+             "prior_external_evidence":{"url":"https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20293%20REPRINT%202006.pdf",
+                                        "page":10,"verification":"prior_project_evidence_not_rechecked"},
+             "classification":"literal_list_mismatch_not_effective_date_conclusion",
+             "remaining":["authentic Gazette and Malay text","legal effect and correction history"]})
+    return [c1,c2,c3]
+
+class Tests(unittest.TestCase):
+    def fixture(self,head,body):
+        return screen("acts/2020/a1-example/s-002.md",["# Section 2. "+head,"",body])
+    def test_mismatch(self):
+        x=self.fixture("Amendment of section 91de","2. Section 90DE of the principal Act is amended by substituting words.")
+        self.assertEqual((x["heading_target"],x["body_target"],x["status"]),("91DE","90DE","address_mismatch_review"))
+    def test_equal_case_and_subsection(self):
+        x=self.fixture("Amendment of section 91de","2. Subsection 91DE(1) of the principal Act is amended by inserting words.")
+        self.assertEqual(x["status"],"address_match")
+    def test_unsupported_and_anchor(self):
+        self.assertIsNone(self.fixture("New section 10","2. The principal Act is amended by inserting after section 9 the following section:"))
+        x=self.fixture("Amendment of section 10","2. The principal Act is amended by inserting after section 9 the following section:")
+        self.assertEqual(x["status"],"direct_body_target_unresolved")
+        self.assertEqual(self.fixture("Amendment of section 10","2. Subject to section 9 of the principal Act, section 10 applies.")["status"],"direct_body_target_unresolved")
+    def test_number(self):
+        self.assertEqual(self.fixture("Amendment of section 10","3. Section 10 of the principal Act is amended.")["status"],"body_section_number_unconfirmed")
+    def test_delete(self):
+        self.assertEqual(self.fixture("Deletion of section 10","2. The principal Act is amended by deleting section 10.")["status"],"address_match")
+        self.assertEqual(self.fixture("Deletion of section 10","2. The principal Act is amended by deleting section 9.")["status"],"address_mismatch_review")
+    def test_spans(self):
+        lines=["# Section 2. Amendment of section 91de","","2. Section 90DE of the principal Act is amended."]
+        x=screen("s-002.md",lines)
+        verify_span(lines,1,x["heading_span"]);verify_span(lines,3,x["body_span"])
+        mutant={**x["body_span"],"identifier":"91DE"}
+        with self.assertRaises(ValueError):verify_span(lines,3,mutant)
+    def test_certificate_integrity(self):
+        x=cert("test","case",{"status":"literal"})
+        h=x.pop("certificate_sha256")
+        self.assertEqual(h,sha256(canonical(x)))
+        x["evidence"]["status"]="changed"
+        self.assertNotEqual(h,sha256(canonical(x)))
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("corpus",nargs="?",type=Path);p.add_argument("--triage",type=Path)
+    p.add_argument("--output",type=Path);p.add_argument("--self-test",action="store_true")
+    a=p.parse_args()
+    if a.self_test:unittest.main(argv=["discrepancy_certificates_v44.py"],verbosity=2);return
+    if not all((a.corpus,a.triage,a.output)):p.error("supply corpus, triage and output")
+    sources=Sources(a.corpus);rev=git(ROOT,"rev-parse","HEAD")
+    raw=a.triage.read_bytes();v40=json.loads(raw)
+    require(v40["version"]=="v0.40" and v40["corpus_revision"]==PIN
+            and v40["research_revision"]==rev,"triage provenance")
+    mr=(ROOT/"formal/discrepancy-evidence-v44.json").read_bytes();manifest=json.loads(mr)
+    rows,scanned,folders=scan(sources)
+    require(scanned==v40["counts"]["amendment_provision_files_screened"]
+            and folders==v40["counts"]["amendment_instruments_screened"],"amendment inventory drift")
+    reviewed=source_cases(sources,rows,v40,manifest)
+    mismatch=[r for r in rows if r["status"]=="address_mismatch_review"]
+    certs=[cert("literal_amendment_address_disagreement",r["id"],r) for r in mismatch]
+    status=Counter(r["status"] for r in rows)
+    report={"version":"v0.44","corpus_revision":PIN,"research_revision":rev,
+            "inputs":{"triage_sha256":sha256(raw),"manual_observation_sha256":sha256(mr)},
+            "scope":"Exact supported singular section-address heading/body patterns only; not comprehensive legal review. External evidence manually observed, never automatically authenticated.",
+            "counts":{"instruments_screened":folders,"files_screened":scanned,
+                      "supported_heading_rows":len(rows),"files_without_supported_heading":scanned-len(rows),
+                      "address_matches":status["address_match"],"address_mismatches":len(mismatch),
+                      "unresolved_supported_headings":len(rows)-status["address_match"]-len(mismatch),
+                      "reviewed_case_certificates":len(reviewed),"new_confirmed_legal_defects":0,"legal_replays_eligible":0},
+            "status_counts":dict(status),"screen_rows":rows,"address_mismatch_certificates":certs,
+            "reviewed_case_certificates":reviewed}
+    out=a.output.resolve()
+    require(not out.exists() and out!=sources.root and sources.root not in out.parents,"unsafe output")
+    with out.open("xb") as f:f.write(json.dumps(report,indent=2,ensure_ascii=False).encode()+b"\n")
+    print(json.dumps({"counts":report["counts"],"status_counts":dict(status),
+                      "mismatches":[{"path":r["source_path"],"heading":r["heading_target"],"body":r["body_target"]} for r in mismatch],
+                      "report_sha256":sha256(out.read_bytes())},indent=2))
+
+if __name__=="__main__":main()

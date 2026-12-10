@@ -1,7 +1,7 @@
 {
   "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
   "baseline_commit": "cc9c6003edaab46ffa45c980b43f3d017c9fd74a",
-  "execution": "V8 on the four reviewed-cluster baseline reports plus frozen corpus summary; full 671-report replay pending",
+  "execution": "Frozen reviewed-cluster expectations; full checkout CI replay required. Initial home-ci-01 run 48499858522 exposed repeated unreviewed line keys; revised ledger preserves multiplicity and rejects ambiguous reviewed matches.",
   "baseline_summary_blob": "42262f06d4f17e387a3a0aaaf74b91ff8a35c481",
   "review_report_blobs": {
     "formal/schedule-reference-report.json": "c8769af95a840f0018ae3e129c462f5b077138f0",
@@ -14,7 +14,7 @@
     "acts/1983/293-finance": "630ed2169bbe3595be17f04d2fe378967220541c",
     "acts/2007/683-finance": "8ae945efcb0613d49c4321f5dabc4b1393400a0d"
   },
-  "core_blob": "793ca9b262ea92d5e5807546b05b4b7d898ff91f",
+  "core_blob": "f357caf130d0287cc14c2e3d8a02b916aa39decc",
   "selected_baseline_occurrences": 113,
   "result": {
     "baseline_missing_occurrences": 440,
@@ -43,5 +43,9 @@
     "unverified current-law target promotion",
     "different corpus revision",
     "bad baseline total"
+  ],
+  "baseline_tree": "2d70b73541dff8a0a73494efe24a529f91f5d8cb",
+  "positive_controls": [
+    "unreviewed repeated line key retained"
   ]
 }

@@ -22,7 +22,7 @@ Sections 24 and 25 are especially useful as a test of an amendment engine: secti
 
 ## Cumulative reference ledger
 
-The four reviewed instrument reports account for 113 unique occurrences; identity is source path, line, target identifier and source SHA256. The baseline summary gives 440 missing occurrences; 327 are not yet classified. None of the reviewed cases is a confirmed current legal defect.
+The four reviewed instrument reports account for 113 uniquely matched occurrences. Source path, line, target identifier and source SHA256 form a line-level key, not a guaranteed occurrence ID. The frozen scanner can emit repeated matches at the same key. The ledger preserves the multiplicity of unreviewed keys, rejects ambiguous reviewed matches and records collision diagnostics; it does not deduplicate the baseline. The baseline summary gives 440 missing occurrences; 327 are not yet classified. None of the reviewed cases is a confirmed current legal defect.
 
 | Review category | Occurrences |
 | --- | ---: |
@@ -32,7 +32,7 @@ The four reviewed instrument reports account for 113 unique occurrences; identit
 | Historical context only | 22 |
 | Total classified | 113 |
 
-V8 execution checked all 22 source classifications, four chapter designations, five operation evidence rows, 12 historical-review negative controls, four operation mutations and nine ledger negative controls. The selected four baseline reports and frozen baseline summary were retrieved from GitHub; all 113 identities matched. The full 671-report checkout replay and exact byte/hash checks remain pending. The figures are known-cluster coverage, not a random precision/recall benchmark or nationwide defect count. No source text redistributed. No new Lean claims.
+V8 execution checked all 22 source classifications, four chapter designations, five operation evidence rows, 12 historical-review negative controls, four operation mutations and nine ledger negative controls. The selected four baseline reports and frozen baseline summary were retrieved from GitHub; all 113 identities matched. The first home-ci-01 checkout replay (run 48499858522) passed 22 consolidated gates and exposed the line-key collision bug in this ledger. The correction pins the full baseline Git tree and adds an explicit positive regression control for repeated unreviewed keys. The corrected complete replay and Lean gates require a successful CI run. The figures are known-cluster coverage, not a random precision/recall benchmark or nationwide defect count. No source text redistributed. No new Lean claims.
 
 ## Reproduce
 

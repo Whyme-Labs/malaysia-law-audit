@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {buildFinanceIndex} from '../finance_scope.mjs';
 import {buildScope,verifyOperations,classifyAnchor,selfTest} from '../finance_683_review.mjs';
-import {reconcileLedger,ledgerSelfTest} from '../missing_reference_ledger.mjs';
+import {baselineDiagnostics,reconcileLedger,ledgerSelfTest} from '../missing_reference_ledger.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=p=>readFileSync(resolve(root,p));
 const json=p=>JSON.parse(read(p).toString('utf8'));
@@ -70,6 +70,8 @@ rejectOperation('inserted label changed',()=>verifyOperations(m,f=>f==='s-022.md
 rejectOperation('interaction reversed',()=>verifyOperations({...m,operation_interaction:{...m.operation_interaction,deletion_section:25,insertion_section:24}},text,index));
 assert.deepEqual(operationMutationChecks,test.operation_mutation_checks);
 const base='results/2026-12-09-e2e0370cae38-v06-v07/structural/';
+assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD:'+base.replace(/\/$/,'')],{encoding:'utf8'}).trim(),ledger.baseline_tree,'Frozen full baseline tree drift');
+assert.equal(execFileSync('git',['-C',root,'status','--porcelain','--',base],{encoding:'utf8'}).trim(),'','Baseline working tree drift');
 const summary=pin(base+'summary.json',ledger.baseline_summary_blob);
 assert.equal(summary.revision,m.revision);
 const reports=['formal/schedule-reference-report.json','formal/finance-reference-report.json',mPath].map(p=>pin(p,ledger.review_report_blobs[p]));
@@ -79,6 +81,7 @@ const total=summary.candidate_counts.missing_from_snapshot;
 const replay=ledgerSelfTest(reports,selected,total,false);
 assert.deepEqual(replay.result,ledger.result);
 assert.deepEqual(replay.negative_controls,ledger.negative_controls);
+assert.deepEqual(replay.positive_controls,ledger.positive_controls);
 const all=[],instruments=new Set(),counts={missing_from_snapshot:0,inactive_or_empty_target:0};
 function walk(dir){
  for(const e of readdirSync(dir,{withFileTypes:true})){
@@ -95,4 +98,4 @@ walk(resolve(root,base+'instruments'));
 assert.equal(instruments.size,summary.instrument_count);
 assert.deepEqual(counts,summary.candidate_counts);
 assert.deepEqual(reconcileLedger(reports,all,total,true),ledger.result);
-console.log(JSON.stringify({source_classifications:classifications,source_files:sourceCache.size,operation_evidence:test.operation_evidence_passed,negative_controls:checked.negative_controls.length+operationMutationChecks.length+replay.negative_controls.length,baseline_reports:instruments.size,ledger:ledger.result,scope:'Exact-byte historical reference review; no current-law target validation or legal determination'},null,2));
+console.log(JSON.stringify({source_classifications:classifications,source_files:sourceCache.size,operation_evidence:test.operation_evidence_passed,negative_controls:checked.negative_controls.length+operationMutationChecks.length+replay.negative_controls.length,positive_controls:replay.positive_controls,baseline_reports:instruments.size,baseline_identity_multiplicity:baselineDiagnostics(all),ledger:ledger.result,scope:'Exact-byte historical reference review; no current-law target validation or legal determination'},null,2));

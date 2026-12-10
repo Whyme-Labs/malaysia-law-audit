@@ -65,6 +65,29 @@ jobs:
           set +e
           node scripts/validate_finance_683.mjs "$work/corpus"
           finance_status=$?
+          set -e
+          # No host installation. Use the official Linux x86_64 asset in job temp,
+          # verifying the release's SHA-256 before extraction or execution.
+          if ! command -v lean >/dev/null || ! lean --version >/dev/null 2>&1; then
+            if [[ "$(uname -s)" == Linux && "$(uname -m)" == x86_64 ]] &&
+               command -v curl >/dev/null && command -v zstd >/dev/null &&
+               command -v sha256sum >/dev/null; then
+              asset="$work/lean-4.24.0-linux.tar.zst"
+              if curl --fail --location --retry 2 --max-time 300 --silent --show-error \
+                   'https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst' -o "$asset" &&
+                 printf '%s  %s\n' 'b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec' "$asset" | sha256sum -c - &&
+                 tar --zstd -xf "$asset" -C "$work" &&
+                 "$work/lean-4.24.0-linux/bin/lean" --version; then
+                export LEAN="$work/lean-4.24.0-linux/bin/lean"
+                echo "Using verified job-local Lean 4.24.0"
+              else
+                echo 'Temporary Lean provisioning failed; kernel gate remains pending' >&2
+              fi
+            else
+              echo 'Job-local Lean provisioning prerequisites unavailable; kernel gate remains pending' >&2
+            fi
+          fi
+          set +e
           bash scripts/validate_research_stack.sh "$work/corpus" "$work/validation"
           stack_status=$?
           set -e

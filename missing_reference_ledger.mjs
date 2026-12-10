@@ -35,14 +35,33 @@ function collect(schedule,finance,historical){
  check(schedule.results.length===43&&finance.results.length===48&&historical.cases.length===22,"Reviewed cluster count drift");
  return rows;
 }
+// A line-level key is not necessarily a unique occurrence: the frozen scanner
+// does not retain a match offset. Preserve multiplicity and defer collisions.
+function baselineMultiplicity(baseline){
+ const observed=new Map();
+ for(const c of baseline){const k=baselineKey(c);observed.set(k,(observed.get(k)||0)+1);}
+ return observed;
+}
+function baselineDiagnostics(baseline){
+ const observed=baselineMultiplicity(baseline),collisions=[];
+ for(const [id,count] of observed)if(count>1){
+  const [source,line,target,source_sha256]=JSON.parse(id);
+  collisions.push({source,line,target,source_sha256,count});
+ }
+ collisions.sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)));
+ return {occurrences:baseline.length,distinct_line_keys:observed.size,
+  ambiguous_key_groups:collisions.length,ambiguous_occurrences:collisions.reduce((n,x)=>n+x.count,0),
+  excess_occurrences:baseline.length-observed.size,collisions};
+}
 function reconcileLedger(reports,baseline,baselineTotal,complete=false){
  check(Number.isInteger(baselineTotal)&&baselineTotal>0,"Invalid baseline total");
  check(complete?baseline.length===baselineTotal:baseline.length<=baselineTotal,"Baseline coverage mismatch");
- const observed=new Set(baseline.map(baselineKey));check(observed.size===baseline.length,"Duplicate baseline occurrence");
+ const observed=baselineMultiplicity(baseline);
  const reviewed=new Set(),by_version={},by_bucket={};
  for(const r of collect(...reports)){
   check(!reviewed.has(r.id),"Review double count");
   check(observed.has(r.id),"Reviewed occurrence not in baseline");
+  check(observed.get(r.id)===1,"Ambiguous reviewed occurrence: "+r.id);
   reviewed.add(r.id);by_version[r.version]=(by_version[r.version]||0)+1;by_bucket[r.bucket]=(by_bucket[r.bucket]||0)+1;
  }
  check(reviewed.size<=baselineTotal,"Reviewed count exceeds baseline");
@@ -55,8 +74,11 @@ function ledgerSelfTest(reports,baseline,total,complete=false){
   const r=clone(reports),b=clone(baseline),args={total,complete};fn(r,b,args);
   let failed=false;try{reconcileLedger(r,b,args.total,args.complete)}catch{failed=true}check(failed,"Accepted "+name);negative_controls.push(name);
  }
- reject("duplicate baseline row",(_,b)=>b.push(b[0]));
- reject("missing reviewed baseline row",(_,b)=>b.splice(0,1));
+ const reviewedKey=collect(...reports)[0].id;
+ const reviewedIndex=baseline.findIndex(c=>baselineKey(c)===reviewedKey);
+ check(reviewedIndex>=0,"Missing reviewed fixture");
+ reject("duplicate baseline row",(_,b,a)=>{b.push(clone(b[reviewedIndex]));a.total++;});
+ reject("missing reviewed baseline row",(_,b,a)=>{b.splice(reviewedIndex,1);if(a.complete)a.total--;});
  reject("review double count",r=>r[0].results[1]=r[0].results[0]);
  reject("cross-version duplicate",r=>{const s=r[0].results[0],h=r[2].cases[0];h.source=s.source;h.line=s.line;h.target=s.target;h.source_sha256=s.baseline_source_sha256;});
  reject("changed source hash",r=>r[0].results[0].baseline_source_sha256="0".repeat(64));
@@ -64,6 +86,13 @@ function ledgerSelfTest(reports,baseline,total,complete=false){
  reject("unverified current-law target promotion",r=>r[2].cases[0].target_state="present");
  reject("different corpus revision",r=>r[2].revision="0".repeat(40));
  reject("bad baseline total",(_,__,a)=>a.total=0);
- return {result,negative_controls};
+ // Two unreviewed matches at the same line and target must remain two occurrences.
+ const repeated={...clone(baseline[reviewedIndex]),source:"synthetic/unreviewed.md"};
+ const extended=[...baseline,repeated,clone(repeated)];
+ const extendedResult=reconcileLedger(reports,extended,total+2,complete);
+ check(extendedResult.classified_for_review===result.classified_for_review&&extendedResult.not_yet_classified===result.not_yet_classified+2,"Unreviewed duplicate lost or promoted");
+ const before=baselineDiagnostics(baseline),after=baselineDiagnostics(extended);
+ check(after.occurrences===before.occurrences+2&&after.distinct_line_keys===before.distinct_line_keys+1&&after.ambiguous_key_groups===before.ambiguous_key_groups+1&&after.ambiguous_occurrences===before.ambiguous_occurrences+2,"Multiplicity diagnostics mismatch");
+ return {result,negative_controls,positive_controls:["unreviewed repeated line key retained"]};
 }
-export {baselineKey,collect,reconcileLedger,ledgerSelfTest};
+export {baselineKey,baselineDiagnostics,collect,reconcileLedger,ledgerSelfTest};

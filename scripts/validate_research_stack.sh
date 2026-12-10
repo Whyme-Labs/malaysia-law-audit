@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.30 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.31 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -79,6 +79,8 @@ run_gate reference_span_tests "$PYTHON" reference_spans.py --self-test
 run_gate reference_span_replay "$PYTHON" reference_spans.py "$CORPUS" --output "$OUT/reference-spans.json"
 run_gate reference_context_v30_tests "$PYTHON" reference_context_v30.py --self-test
 run_gate reference_context_v30_replay "$PYTHON" reference_context_v30.py "$CORPUS" --spans "$OUT/reference-spans.json" --output "$OUT/reference-context-v30.json"
+run_gate amendment_replay_v31_tests "$PYTHON" amendment_replay_v31.py --self-test
+run_gate amendment_replay_v31_replay "$PYTHON" amendment_replay_v31.py "$CORPUS" --context "$OUT/reference-context-v30.json" --output "$OUT/amendment-replay-v31.json"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -90,6 +92,7 @@ kernel_status=0
 run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel" || kernel_status=1
 run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel" || kernel_status=1
 run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean || kernel_status=1
+run_gate amendment_replay_lean_kernel "$LEAN" formal/AmendmentReplay.lean || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -99,4 +102,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16 and v0.27 finite Lean compilation; not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27 and v0.31 Lean compilation; not proof of legal correctness."

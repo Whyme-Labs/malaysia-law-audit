@@ -87,17 +87,17 @@ theorem finite_totals :
 
 structure Scope where
   act : Nat
-  section : Nat
+  sectionId : Nat
   path : List Nat
   deriving DecidableEq, Repr
 
-def prefix : List Nat → List Nat → Bool
+def pathPrefix : List Nat → List Nat → Bool
   | [], _ => true
   | _ :: _, [] => false
-  | x :: xs, y :: ys => x == y && prefix xs ys
+  | x :: xs, y :: ys => x == y && pathPrefix xs ys
 
 def overlap (a b : Scope) : Bool :=
-  a.act == b.act && a.section == b.section && (prefix a.path b.path || prefix b.path a.path)
+  a.act == b.act && a.sectionId == b.sectionId && (pathPrefix a.path b.path || pathPrefix b.path a.path)
 
 theorem whole_section_overlaps_subsection : overlap ⟨53,44,[]⟩ ⟨53,44,[6,2]⟩ = true := by decide
 theorem sibling_not_overlap : overlap ⟨53,44,[6,1]⟩ ⟨53,44,[6,2]⟩ = false := by decide

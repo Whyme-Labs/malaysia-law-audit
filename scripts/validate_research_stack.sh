@@ -99,6 +99,8 @@ run_gate discrepancy_v44_tests "$PYTHON" discrepancy_certificates_v44.py --self-
 run_gate discrepancy_v44_replay "$PYTHON" discrepancy_certificates_v44.py "$CORPUS" --triage "$OUT/amendment-triage-v40.json" --output "$OUT/discrepancy-certificates-v44.json"
 run_gate dvns_v47_tests "$PYTHON" dvns_audit_v47.py --self-test
 run_gate dvns_v47_replay "$PYTHON" dvns_audit_v47.py "$CORPUS" --output "$OUT/dvns-audit-v47.json" --sample "$OUT/dvns-blind-sample-v47.json" --lean "$OUT/DVNSAuditGenerated.lean"
+run_gate dated_repeal_v48_tests "$PYTHON" dated_repeal_v48.py --self-test
+run_gate dated_repeal_v48_replay "$PYTHON" dated_repeal_v48.py "$CORPUS" --output "$OUT/dated-repeal-v48.json" --lean "$OUT/DatedRepealGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -119,6 +121,7 @@ run_gate scoped_content_lean_kernel "$LEAN" formal/ScopedContent.lean || kernel_
 run_gate nested_amendment_impact_lean_kernel "$LEAN" formal/NestedAmendmentImpact.lean || kernel_status=1
 run_gate discrepancy_certificates_lean_kernel "$LEAN" formal/DiscrepancyCertificates.lean || kernel_status=1
 run_gate dvns_v47_lean_kernel "$LEAN" "$OUT/DVNSAuditGenerated.lean" || kernel_status=1
+run_gate dated_repeal_v48_lean_kernel "$LEAN" "$OUT/DatedRepealGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -128,4 +131,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.47 Lean compilation (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 Lean compilation (v0.43 separately tracked); not proof of legal correctness."

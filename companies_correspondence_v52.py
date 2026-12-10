@@ -213,6 +213,8 @@ def lean_text(results,counts):
     links=[len(r["mapping_links"]) for r in results]
     out=["-- Generated finite scope and numerical observations; no legal effect claims.",
          "namespace CompaniesCorrespondenceV52",
+         "set_option maxRecDepth 10000",
+         "set_option maxHeartbeats 5000000",
          "def scopeCodes : List Nat := ["+",".join(map(str,statuses))+"]",
          "def linkCounts : List Nat := ["+",".join(map(str,links))+"]",
          "theorem conserved : scopeCodes.length = 230 := by decide",

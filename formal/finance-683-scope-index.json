@@ -1,0 +1,490 @@
+{
+  "entries": [
+    {
+      "n": 1,
+      "file": "s-001.md",
+      "heading": "Short title",
+      "line": 9
+    },
+    {
+      "n": 2,
+      "file": "s-002.md",
+      "heading": "Amendment of Acts",
+      "line": 10
+    },
+    {
+      "n": 3,
+      "file": "s-003.md",
+      "heading": "Commencement of amendments to the Income Tax Act 1967",
+      "line": 11
+    },
+    {
+      "n": 4,
+      "file": "s-004.md",
+      "heading": "Amendment of section 3b",
+      "line": 12
+    },
+    {
+      "n": 5,
+      "file": "s-005.md",
+      "heading": "Amendment of section 5",
+      "line": 13
+    },
+    {
+      "n": 6,
+      "file": "s-006.md",
+      "heading": "Amendment of section 6",
+      "line": 14
+    },
+    {
+      "n": 7,
+      "file": "s-007.md",
+      "heading": "Amendment of section 27",
+      "line": 15
+    },
+    {
+      "n": 8,
+      "file": "s-008.md",
+      "heading": "Amendment of section 34",
+      "line": 16
+    },
+    {
+      "n": 9,
+      "file": "s-009.md",
+      "heading": "New section 34c",
+      "line": 17
+    },
+    {
+      "n": 10,
+      "file": "s-010.md",
+      "heading": "Amendment of section 44",
+      "line": 18
+    },
+    {
+      "n": 11,
+      "file": "s-011.md",
+      "heading": "Amendment of section 44a",
+      "line": 19
+    },
+    {
+      "n": 12,
+      "file": "s-012.md",
+      "heading": "Amendment of section 46",
+      "line": 20
+    },
+    {
+      "n": 13,
+      "file": "s-013.md",
+      "heading": "Deletion of section 46a",
+      "line": 21
+    },
+    {
+      "n": 14,
+      "file": "s-014.md",
+      "heading": "Amendment of section 54a",
+      "line": 22
+    },
+    {
+      "n": 15,
+      "file": "s-015.md",
+      "heading": "Amendment of section 60aa",
+      "line": 23
+    },
+    {
+      "n": 16,
+      "file": "s-016.md",
+      "heading": "New section 60i",
+      "line": 24
+    },
+    {
+      "n": 17,
+      "file": "s-017.md",
+      "heading": "Amendment of section 67",
+      "line": 25
+    },
+    {
+      "n": 18,
+      "file": "s-018.md",
+      "heading": "Amendment of section 80",
+      "line": 26
+    },
+    {
+      "n": 19,
+      "file": "s-019.md",
+      "heading": "Amendment of section 107c",
+      "line": 27
+    },
+    {
+      "n": 20,
+      "file": "s-020.md",
+      "heading": "Amendment of section 108",
+      "line": 28
+    },
+    {
+      "n": 21,
+      "file": "s-021.md",
+      "heading": "Amendment of section 109",
+      "line": 29
+    },
+    {
+      "n": 22,
+      "file": "s-022.md",
+      "heading": "New section 109e",
+      "line": 30
+    },
+    {
+      "n": 23,
+      "file": "s-023.md",
+      "heading": "Amendment of section 110",
+      "line": 31
+    },
+    {
+      "n": 24,
+      "file": "s-024.md",
+      "heading": "Deletion of section 110a",
+      "line": 32
+    },
+    {
+      "n": 25,
+      "file": "s-025.md",
+      "heading": "New section 110b",
+      "line": 33
+    },
+    {
+      "n": 26,
+      "file": "s-026.md",
+      "heading": "Amendment of section 111",
+      "line": 34
+    },
+    {
+      "n": 27,
+      "file": "s-027.md",
+      "heading": "Deletion of section 111a",
+      "line": 35
+    },
+    {
+      "n": 28,
+      "file": "s-028.md",
+      "heading": "Amendment of section 120",
+      "line": 36
+    },
+    {
+      "n": 29,
+      "file": "s-029.md",
+      "heading": "Amendment of section 127",
+      "line": 37
+    },
+    {
+      "n": 30,
+      "file": "s-030.md",
+      "heading": "New section 142a",
+      "line": 38
+    },
+    {
+      "n": 31,
+      "file": "s-031.md",
+      "heading": "Amendment of section 152a",
+      "line": 39
+    },
+    {
+      "n": 32,
+      "file": "s-032.md",
+      "heading": "Amendment of section 153",
+      "line": 40
+    },
+    {
+      "n": 33,
+      "file": "s-033.md",
+      "heading": "Amendment of Schedule 1",
+      "line": 41
+    },
+    {
+      "n": 34,
+      "file": "s-034.md",
+      "heading": "Amendment of Schedule 3",
+      "line": 42
+    },
+    {
+      "n": 35,
+      "file": "s-035.md",
+      "heading": "Amendment of Schedule 5",
+      "line": 43
+    },
+    {
+      "n": 36,
+      "file": "s-036.md",
+      "heading": "Amendment of Schedule 6",
+      "line": 44
+    },
+    {
+      "n": 37,
+      "file": "s-037.md",
+      "heading": "Amendment of Schedule 7a",
+      "line": 45
+    },
+    {
+      "n": 38,
+      "file": "s-038.md",
+      "heading": "General provisions",
+      "line": 46
+    },
+    {
+      "n": 39,
+      "file": "s-039.md",
+      "heading": "Balance for credit",
+      "line": 47
+    },
+    {
+      "n": 40,
+      "file": "s-040.md",
+      "heading": "Dividend paid by company",
+      "line": 48
+    },
+    {
+      "n": 41,
+      "file": "s-041.md",
+      "heading": "Dividend paid on or before 31 December 2007",
+      "line": 49
+    },
+    {
+      "n": 42,
+      "file": "s-042.md",
+      "heading": "Tax deemed deducted",
+      "line": 50
+    },
+    {
+      "n": 43,
+      "file": "s-043.md",
+      "heading": "Revision in tax rate",
+      "line": 51
+    },
+    {
+      "n": 44,
+      "file": "s-044.md",
+      "heading": "Certificate to shareholder",
+      "line": 52
+    },
+    {
+      "n": 45,
+      "file": "s-045.md",
+      "heading": "Statement to Director General",
+      "line": 53
+    },
+    {
+      "n": 46,
+      "file": "s-046.md",
+      "heading": "Revised 108 balance",
+      "line": 54
+    },
+    {
+      "n": 47,
+      "file": "s-047.md",
+      "heading": "Reduction of 108 balance",
+      "line": 55
+    },
+    {
+      "n": 48,
+      "file": "s-048.md",
+      "heading": "Dividend paid in excess of revised 108 balance",
+      "line": 56
+    },
+    {
+      "n": 49,
+      "file": "s-049.md",
+      "heading": "Non-deduction of tax",
+      "line": 57
+    },
+    {
+      "n": 50,
+      "file": "s-050.md",
+      "heading": "Option to disregard balance",
+      "line": 58
+    },
+    {
+      "n": 51,
+      "file": "s-051.md",
+      "heading": "Set-off under section 110",
+      "line": 59
+    },
+    {
+      "n": 52,
+      "file": "s-052.md",
+      "heading": "108 balance or revised 108 balance after 31 December 2013",
+      "line": 60
+    },
+    {
+      "n": 53,
+      "file": "s-053.md",
+      "heading": "Statutory income deemed total income",
+      "line": 61
+    },
+    {
+      "n": 54,
+      "file": "s-054.md",
+      "heading": "Debt discharge",
+      "line": 62
+    },
+    {
+      "n": 55,
+      "file": "s-055.md",
+      "heading": "Power to remit",
+      "line": 63
+    },
+    {
+      "n": 56,
+      "file": "s-056.md",
+      "heading": "Tax shall be deducted",
+      "line": 64
+    },
+    {
+      "n": 57,
+      "file": "s-057.md",
+      "heading": "Non-applicability",
+      "line": 65
+    },
+    {
+      "n": 58,
+      "file": "s-058.md",
+      "heading": "Commencement of amendments to the Stamp Act 1949",
+      "line": 66
+    },
+    {
+      "n": 59,
+      "file": "s-059.md",
+      "heading": "Amendment of section 2",
+      "line": 67
+    },
+    {
+      "n": 60,
+      "file": "s-060.md",
+      "heading": "New sections 36a and 36b",
+      "line": 68
+    },
+    {
+      "n": 61,
+      "file": "s-061.md",
+      "heading": "Amendment of section 37",
+      "line": 69
+    },
+    {
+      "n": 62,
+      "file": "s-062.md",
+      "heading": "Amendment of section 38",
+      "line": 70
+    },
+    {
+      "n": 63,
+      "file": "s-063.md",
+      "heading": "Amendment of section 38a",
+      "line": 71
+    },
+    {
+      "n": 64,
+      "file": "s-064.md",
+      "heading": "Amendment of section 39",
+      "line": 72
+    },
+    {
+      "n": 65,
+      "file": "s-065.md",
+      "heading": "Commencement of amendments to the Petroleum (Income Tax) Act 1967",
+      "line": 73
+    },
+    {
+      "n": 66,
+      "file": "s-066.md",
+      "heading": "Amendment of section 16",
+      "line": 74
+    },
+    {
+      "n": 67,
+      "file": "s-067.md",
+      "heading": "Amendment of section 22",
+      "line": 75
+    },
+    {
+      "n": 68,
+      "file": "s-068.md",
+      "heading": "Amendment of section 33",
+      "line": 76
+    },
+    {
+      "n": 69,
+      "file": "s-069.md",
+      "heading": "Amendment of Third Schedule",
+      "line": 77
+    },
+    {
+      "n": 70,
+      "file": "s-070.md",
+      "heading": "Commencement of amendments to the Labuan Offshore Business Activity",
+      "line": 78
+    },
+    {
+      "n": 71,
+      "file": "s-071.md",
+      "heading": "Amendment of section 2",
+      "line": 79
+    },
+    {
+      "n": 72,
+      "file": "s-072.md",
+      "heading": "New section 3a",
+      "line": 80
+    }
+  ],
+  "chapters": [
+    {
+      "start": 3,
+      "end": 57,
+      "title": "Income Tax Act 1967",
+      "act": "53",
+      "alias": "principal Act",
+      "declaration": {
+        "file": "s-004.md",
+        "line": 3,
+        "blob": "6056c99237e5f5fc50bd1a3db252fc73b9765836"
+      },
+      "toc_line": 11
+    },
+    {
+      "start": 58,
+      "end": 64,
+      "title": "Stamp Act 1949",
+      "act": "378",
+      "alias": "principal Act",
+      "declaration": {
+        "file": "s-059.md",
+        "line": 3,
+        "blob": "d428fdc709a56d80bffc7430936fdd35fc7e0aab"
+      },
+      "toc_line": 66
+    },
+    {
+      "start": 65,
+      "end": 69,
+      "title": "Petroleum (Income Tax) Act 1967",
+      "act": "543",
+      "alias": "principal Act",
+      "declaration": {
+        "file": "s-066.md",
+        "line": 3,
+        "blob": "09fcf8a407c259a0a7837e685bad5f604f60fedc"
+      },
+      "toc_line": 73
+    },
+    {
+      "start": 70,
+      "end": 72,
+      "title": "Labuan Offshore Business Activity Tax Act 1990",
+      "act": "445",
+      "alias": "principal Act",
+      "declaration": {
+        "file": "s-071.md",
+        "line": 3,
+        "blob": "e943d070ed8a522410cfbbe708123b2228b11253"
+      },
+      "toc_line": 78
+    }
+  ]
+}

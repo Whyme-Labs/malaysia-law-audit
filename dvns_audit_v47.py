@@ -282,10 +282,10 @@ def monthDays (m y : Nat) : Nat :=
 def dateValid (d m y : Nat) : Bool :=
   decide (0 < y ∧ 1 ≤ m ∧ m ≤ 12 ∧ 1 ≤ d ∧ d ≤ monthDays m y)
 def repeated (a b : List String) : Bool := !a.isEmpty && a == b
-def targetResult (inventorySize matches : Nat) (deleted : Bool) : Nat :=
+def targetResult (inventorySize matchCount : Nat) (deleted : Bool) : Nat :=
   if inventorySize == 0 then 0
-  else if matches == 0 then 1
-  else if matches != 1 then 0
+  else if matchCount == 0 then 1
+  else if matchCount != 1 then 0
   else if deleted then 2 else 3
 theorem leapCentury : dateValid 29 2 2000 = true := by decide
 theorem nonLeapCentury : dateValid 29 2 2100 = false := by decide

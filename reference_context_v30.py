@@ -90,18 +90,24 @@ def mapping(line):
         return None
     left, right = m.groups()
     acts = []
-    end = 0
-    for a in ACT.finditer(left):
-        gap = norm(left[end:a.start()])
-        if (not acts and gap) or (acts and gap not in {',', 'and', ', and'}):
+    pos = 0
+    item = re.compile(r'(?:the\s+)?([^,\[\]]+?)\s+\[Act\s+(\d+)\]',re.I)
+    separator = re.compile(r'\s*(?:,\s*(?:and\s+)?|and\s+)',re.I)
+    while pos < len(left):
+        if acts:
+            sep = separator.match(left,pos)
+            if not sep:
+                return None
+            pos = sep.end()
+        a = item.match(left,pos)
+        if not a:
             return None
-        title = re.sub(r'^the\s+','',a[1].strip(),flags=re.I)
-        # A leading conjunction can be consumed by the title group.
-        if title.casefold().startswith('and '):
-            title = re.sub(r'^and\s+(?:the\s+)?','',title,flags=re.I)
+        title = a[1].strip()
+        if not title or re.match(r'^(?:and|the)\b',title,re.I):
+            return None
         acts.append({'title':title,'act':a[2]})
-        end = a.end()
-    if left[end:].strip() or not acts or len(acts)>len(ROMANS):
+        pos = a.end()
+    if not acts or len(acts)>len(ROMANS):
         return None
     if len({x['act'] for x in acts}) != len(acts):
         return None
@@ -479,6 +485,14 @@ class Tests(unittest.TestCase):
         x=mapping('2. The Income Tax Act 1967 [Act 53], the Stamp Act 1949 [Act 378] and the Labuan Business Activity Tax Act 1990 [Act 445] are amended in the manner specified in Chapters II, III and IV respectively.')
         self.assertEqual([a['act'] for a in x],['53','378','445'])
         self.assertEqual(x[-1]['title'],'Labuan Business Activity Tax Act 1990')
+    def test_two_act_mapping(self):
+        x=mapping('2. The A Act 2000 [Act 1] and the B Act 2001 [Act 2] are amended in the manner specified in Chapters II and III respectively.')
+        self.assertEqual(x,[{'title':'A Act 2000','act':'1'},{'title':'B Act 2001','act':'2'}])
+    def test_oxford_comma_mapping(self):
+        x=mapping('2. The A Act 2000 [Act 1], the B Act 2001 [Act 2], and the C Act 2002 [Act 3] are amended in the manner specified in Chapters II, III and IV respectively.')
+        self.assertEqual([r['title'] for r in x],['A Act 2000','B Act 2001','C Act 2002'])
+    def test_missing_separator(self):
+        self.assertIsNone(mapping('2. The A Act 2000 [Act 1] the B Act 2001 [Act 2] are amended in the manner specified in Chapters II and III respectively.'))
     def test_mapping_drift(self):
         self.assertIsNone(mapping('2. The A Act 2000 [Act 1] and the B Act 2001 [Act 2] are amended in the manner specified in Chapters II and IV respectively.'))
     def test_mapping_duplicate(self):

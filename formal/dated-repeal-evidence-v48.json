@@ -1,0 +1,95 @@
+{
+  "version": "v0.48",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "target": {
+    "act": "139",
+    "title": "Factories and Machinery Act 1967",
+    "folder": "acts/1967/139-factories-and-machinery",
+    "readme_blob": "4a881dcf886f35360e4806c29dbf427fff34d368"
+  },
+  "repeal": {
+    "act": "835",
+    "section": "3",
+    "effective": "2024-06-01",
+    "folder": "acts/2022/835-factories-and-machinery-repeal",
+    "commencement_instrument": "P.U. (B) 127/2024",
+    "gazette_date": "2024-04-02"
+  },
+  "source_observations": [
+    {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1725650_BI/Act%20835.pdf",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "verification": "page_images_reviewed",
+      "observations": [
+        "section 1(2) appointed commencement",
+        "section 2 identifies Act 139",
+        "section 3 repeals Act 139",
+        "sections 4–6 contain savings and transition provisions"
+      ]
+    },
+    {
+      "url": "https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-835-PUB-127-2024.pdf",
+      "pages": [
+        2
+      ],
+      "verification": "page_image_reviewed",
+      "observations": [
+        "P.U. (B) 127/2024",
+        "Gazette dated 2024-04-02",
+        "Act 835 commences 2024-06-01 in both language texts"
+      ]
+    }
+  ],
+  "savings": [
+    {
+      "section": "4(1)",
+      "scope": "specified registrations, orders, notices, directions, authorisations, approvals, certificates and inspection schemes are dealt with under Act 514",
+      "replacement_act": "514"
+    },
+    {
+      "section": "4(2)",
+      "scope": "specified notices remain dealt with under repealed Act",
+      "references": [
+        "19(2)",
+        "39(3)",
+        "40(4)"
+      ]
+    },
+    {
+      "section": "5",
+      "scope": "specified pending applications, inspections and appeals remain dealt with under repealed Act",
+      "references": [
+        "29(2)",
+        "34(2)",
+        "36(1)",
+        "36(3)",
+        "36(6)",
+        "40",
+        "40(5)"
+      ]
+    },
+    {
+      "section": "6",
+      "scope": "specified pending proceedings, investigations and pre-commencement enforcement matters remain subject to transitional treatment"
+    }
+  ],
+  "pinned_files": {
+    "README.md": "2bfb684e9342edb5cd3cc7e161ab0bbb5a9289d3",
+    "s-001.md": "21119773357b4982ced00504688f83ccf16cae82",
+    "s-002.md": "183a8e52d622bb3ab8a73a8b08042927e443511c",
+    "s-003.md": "ecf0fb13fc3f8ffd9b05b4996569366ebb8cf5b3",
+    "s-004.md": "da110bcecc67245f3e93e751aeb4088b842a2a1b",
+    "s-005.md": "1ee2e5de7ff0ae89f7a369c235ae64ecebab556a",
+    "s-006.md": "a15e155ea2a9d67a53272d3409d4d1e77f024158"
+  },
+  "limits": [
+    "External PDFs manually observed; bytes not retained or authenticated by offline CI.",
+    "No assumption that a later version date is the provision's own enactment date or that a snapshot is current.",
+    "No automatic conclusion that a reference is invalid, nor determination of savings applicability, general savings, later revival or subsequent amendment."
+  ]
+}

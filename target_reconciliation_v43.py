@@ -70,7 +70,8 @@ def binding(sources, inst, paths, index):
     if not paths_expected.issubset(set(paths)):
         return {"status":"arrangement_source_missing"}
     records=[]
-    for p in sorted(paths_expected):
+    # Inspect extra provision files too; do not ignore competing declarations.
+    for p in sorted(paths):
         got=sources.get(p)
         if got: records.append((p,got[0],got[1]))
     ds,unknown=decls(records)
@@ -316,6 +317,10 @@ def scan(sources,v40,context):
             require(o["principal_act"]==principal and o["section"]==sec,"control scope mismatch")
             result=byid[o["operation_id"]]
             require(result.get("target_source",{}).get("blob")==tblob,"target pin drift")
+            if inst==OSHA:
+                require(result["target_metadata_date"]=="2006-01-01" and result["metadata_date_relation"]=="target_metadata_precedes_amendment_metadata","OSHA historical snapshot control")
+            else:
+                require(result["target_metadata_date"]=="2025-06-01" and o["commencement_evidence"]["effective"]=="2025-04-01" and o["commencement_evidence"]["mode"]=="phased","PDPA provision timing control")
             found.extend((o["operation"],t["label"],t["status"]) for t in result["targets"])
         require(found==expected,"control observation mismatch "+path+": "+str(found))
         controls.append({"source":sources.evidence(path),"target_blob":tblob,

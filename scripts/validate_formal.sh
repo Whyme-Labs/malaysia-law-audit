@@ -28,7 +28,11 @@ if grep -Eq '(^|[^[:alnum:]_])(sorry|admit|axiom|native_decide)([^[:alnum:]_]|$)
   echo 'Unexpected proof escape hatch in generated source.' >&2; exit 1
 fi
 "$LEAN" --version > "$OUT/lean-version.txt" 2>&1
-"$LEAN" "$OUT/Generated.lean" > "$OUT/lean.log" 2>&1
+if ! "$LEAN" "$OUT/Generated.lean" > "$OUT/lean.log" 2>&1; then
+  cat "$OUT/lean.log" >&2
+  exit 1
+fi
+cat "$OUT/lean.log"
 if grep -Eiq 'uses .?sorry|declaration.*sorry' "$OUT/lean.log"; then
   echo 'Lean reported a sorry warning.' >&2; exit 1
 fi

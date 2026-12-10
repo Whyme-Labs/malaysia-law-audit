@@ -26,35 +26,25 @@ def hardConflict (a b : Rule) (w : World) : Bool :=
   active a w && active b w && decide (a.event = b.event) &&
   (decide (a.mode = .must ∧ b.mode = .mustNot) || decide (a.mode = .mustNot ∧ b.mode = .must))
 -- breach_commissioner
-def r0 : Rule := { mode := .must, event := 0, first := 20250601, last := none, regions := [0],
-  condition := fun w => ((w.fact 0) && (w.fact 1)), exception := fun w => false }
+def r0 : Rule := { mode := .must, event := 0, first := 20250601, last := none, regions := [0], condition := (fun w => ((w.fact 0) && (w.fact 1))), exception := (fun w => false) }
 -- breach_subject
-def r1 : Rule := { mode := .must, event := 1, first := 20250601, last := none, regions := [0],
-  condition := fun w => ((w.fact 0) && (w.fact 1) && (w.fact 2)), exception := fun w => false }
+def r1 : Rule := { mode := .must, event := 1, first := 20250601, last := none, regions := [0], condition := (fun w => ((w.fact 0) && (w.fact 1) && (w.fact 2))), exception := (fun w => false) }
 -- portability_request
-def r2 : Rule := { mode := .may, event := 6, first := 20250601, last := none, regions := [0],
-  condition := fun w => ((w.fact 0) && (w.fact 3) && (w.fact 4) && (w.fact 5) && (w.fact 6)), exception := fun w => false }
+def r2 : Rule := { mode := .may, event := 6, first := 20250601, last := none, regions := [0], condition := (fun w => ((w.fact 0) && (w.fact 3) && (w.fact 4) && (w.fact 5) && (w.fact 6))), exception := (fun w => false) }
 -- portability_transmit
-def r3 : Rule := { mode := .must, event := 2, first := 20250601, last := none, regions := [0],
-  condition := fun w => ((w.fact 0) && (w.fact 3) && (w.fact 4) && (w.fact 5) && (w.fact 6) && (w.fact 7)), exception := fun w => false }
+def r3 : Rule := { mode := .must, event := 2, first := 20250601, last := none, regions := [0], condition := (fun w => ((w.fact 0) && (w.fact 3) && (w.fact 4) && (w.fact 5) && (w.fact 6) && (w.fact 7))), exception := (fun w => false) }
 -- plant_no_uncertified_operation
-def r4 : Rule := { mode := .mustNot, event := 5, first := 20240601, last := none, regions := [0],
-  condition := fun w => ((w.fact 8) && (w.fact 11)), exception := fun w => (w.fact 12) }
+def r4 : Rule := { mode := .mustNot, event := 5, first := 20240601, last := none, regions := [0], condition := (fun w => ((w.fact 8) && (w.fact 11))), exception := (fun w => (w.fact 12)) }
 -- plant_regular_inspection
-def r5 : Rule := { mode := .must, event := 3, first := 20240601, last := none, regions := [0],
-  condition := fun w => ((w.fact 8) && (w.fact 9)), exception := fun w => (w.fact 10) }
+def r5 : Rule := { mode := .must, event := 3, first := 20240601, last := none, regions := [0], condition := (fun w => ((w.fact 8) && (w.fact 9))), exception := (fun w => (w.fact 10)) }
 -- plant_special_inspection
-def r6 : Rule := { mode := .must, event := 4, first := 20240601, last := none, regions := [0],
-  condition := fun w => ((w.fact 8) && (w.fact 9) && (w.fact 10)), exception := fun w => false }
+def r6 : Rule := { mode := .must, event := 4, first := 20240601, last := none, regions := [0], condition := (fun w => ((w.fact 8) && (w.fact 9) && (w.fact 10))), exception := (fun w => false) }
 -- mutant_breach_prohibition (SYNTHETIC CONTROL)
-def r7 : Rule := { mode := .mustNot, event := 1, first := 20250601, last := none, regions := [0],
-  condition := fun w => ((w.fact 0) && (w.fact 1) && (w.fact 2)), exception := fun w => false }
+def r7 : Rule := { mode := .mustNot, event := 1, first := 20250601, last := none, regions := [0], condition := (fun w => ((w.fact 0) && (w.fact 1) && (w.fact 2))), exception := (fun w => false) }
 -- mutant_operation_duty (SYNTHETIC CONTROL)
-def r8 : Rule := { mode := .must, event := 5, first := 20240601, last := none, regions := [0],
-  condition := fun w => ((w.fact 8) && (w.fact 11)), exception := fun w => false }
+def r8 : Rule := { mode := .must, event := 5, first := 20240601, last := none, regions := [0], condition := (fun w => ((w.fact 8) && (w.fact 11))), exception := (fun w => false) }
 -- mutant_regular_without_exception (SYNTHETIC CONTROL)
-def r9 : Rule := { mode := .must, event := 3, first := 20240601, last := none, regions := [0],
-  condition := fun w => ((w.fact 8) && (w.fact 9)), exception := fun w => false }
+def r9 : Rule := { mode := .must, event := 3, first := 20240601, last := none, regions := [0], condition := (fun w => ((w.fact 8) && (w.fact 9))), exception := (fun w => false) }
 def assignments : Nat → List (List Bool)
   | 0 => [[]]
   | n + 1 => (assignments n).flatMap (fun xs => [false :: xs, true :: xs])

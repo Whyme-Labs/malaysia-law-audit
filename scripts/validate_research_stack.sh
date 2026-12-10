@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.27 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.29 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -74,15 +74,21 @@ run_gate cross_act_discovery "$NODE" scripts/scan_cross_act.mjs "$CORPUS" --benc
 run_gate inactive_targets "$NODE" scripts/validate_inactive_targets.mjs "$CORPUS"
 run_gate schedule_reference_review "$NODE" scripts/validate_schedule_reference.mjs "$CORPUS"
 run_gate finance_reference_review "$NODE" scripts/validate_finance_scope.mjs "$CORPUS"
+run_gate finance_683_reference_ledger "$NODE" scripts/validate_finance_683.mjs "$CORPUS"
+run_gate reference_span_tests "$PYTHON" reference_spans.py --self-test
+run_gate reference_span_replay "$PYTHON" reference_spans.py "$CORPUS" --output "$OUT/reference-spans.json"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
   echo "Non-Lean gates passed. Lean kernel gate remains pending: compiler not found." >&2
   exit 3
 fi
-run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel"
-run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel"
-run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean
+# Run every kernel gate even if one fails; keep the overall result strict.
+kernel_status=0
+run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel" || kernel_status=1
+run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel" || kernel_status=1
+run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean || kernel_status=1
+[[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
 from pathlib import Path

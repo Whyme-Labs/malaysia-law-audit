@@ -105,5 +105,12 @@ jobs:
               printf '\nIndependent v0.28 exit: %s; consolidated stack exit: %s\n' "$finance_status" "$stack_status"
             } >> "$GITHUB_STEP_SUMMARY"
           fi
+          # Surface compiler diagnostics before the job-local directory is removed.
+          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log"; do
+            if [[ -f "$log" ]]; then
+              echo "Kernel diagnostics: $(basename "$log")"
+              cat "$log"
+            fi
+          done
           printf 'Independent v0.28 exit: %s; stack exit: %s\n' "$finance_status" "$stack_status"
           [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]

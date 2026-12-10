@@ -81,9 +81,12 @@ if ! command -v "$LEAN" >/dev/null; then
   echo "Non-Lean gates passed. Lean kernel gate remains pending: compiler not found." >&2
   exit 3
 fi
-run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel"
-run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel"
-run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean
+# Run every kernel gate even if one fails; keep the overall result strict.
+kernel_status=0
+run_gate lean_kernel bash scripts/validate_formal.sh "$CORPUS" "$OUT/formal-kernel" || kernel_status=1
+run_gate relational_lean_kernel "$NODE" scripts/validate_relational_lean.mjs --kernel "$OUT/relational-kernel" || kernel_status=1
+run_gate finance_commencement_lean_kernel "$LEAN" formal/Finance293Commencement.lean || kernel_status=1
+[[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
 from pathlib import Path

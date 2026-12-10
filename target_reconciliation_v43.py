@@ -57,6 +57,21 @@ def decls(records):
                        "principal_act":m[3],"principal_title":m[2],"suffix":m[4]})
     return result,unknown
 
+A_TOC = re.compile(r"^\|\s*\[((?:s|sec)-\d+\.md)\]\(\1\)\s*\|\s*Section\s+(\d+)(?:\.\s+(.+?))?\s*\|\s*$",re.I)
+
+def a_arrangement(lines):
+    """A-act tables permit bare Section N rows; retain them for continuity only."""
+    entries=[]
+    for n,line in enumerate(lines,1):
+        m=A_TOC.fullmatch(line)
+        if not m: continue
+        file,section,heading=m.groups()
+        if int(section)!=int(re.search(r"\d+",file).group()): return None
+        entries.append({"file":file,"section":int(section),"heading":heading or "","toc_line":n})
+    if not entries or len({e["file"] for e in entries})!=len(entries): return None
+    if [e["section"] for e in entries]!=list(range(1,len(entries)+1)): return None
+    return entries
+
 def binding(sources, inst, paths, index):
     rd=sources.get(inst+"/README.md")
     if not rd: return {"status":"missing_amendment_readme"}
@@ -64,7 +79,7 @@ def binding(sources, inst, paths, index):
     ident=AMEND_ID.match(inst.rsplit("/",1)[1])
     if not am or not ident or am[2].upper()!=ident[1].upper():
         return {"status":"amendment_title_unconfirmed"}
-    entries=arrangement(rd[0])
+    entries=a_arrangement(rd[0])
     if not entries: return {"status":"arrangement_unconfirmed"}
     paths_expected={inst+"/"+e["file"] for e in entries}
     if not paths_expected.issubset(set(paths)):
@@ -265,7 +280,7 @@ def scan(sources,v40,context):
         entries={}
         if confirmed:
             rd=sources.get(inst+"/README.md")
-            entries={e["file"]:e for e in arrangement(rd[0])}
+            entries={e["file"]:e for e in a_arrangement(rd[0])}
         for path in paths:
             lines,blob,rawsha=sources.get(path)
             cue_lines=[i for i,line in enumerate(lines,1) if CUE.search(line)]
@@ -322,7 +337,7 @@ def scan(sources,v40,context):
             else:
                 require(result["target_metadata_date"]=="2025-06-01" and o["commencement_evidence"]["effective"]=="2025-04-01" and o["commencement_evidence"]["mode"]=="phased","PDPA provision timing control")
             found.extend((o["operation"],t["label"],t["status"]) for t in result["targets"])
-        require(found==expected,"control observation mismatch "+path+": "+str(found))
+        require(found==expected,"control observation mismatch "+path+": "+str(found)+"; binding="+str(next((b for b in bindings if b["instrument"]==inst),None))+"; deferred="+str([d for d in deferred if d["source_path"]==path]))
         controls.append({"source":sources.evidence(path),"target_blob":tblob,
                          "expected":expected,"matched":True})
     oldindex=build_operation_index(oldops,context["operation_candidates"])
@@ -357,6 +372,16 @@ def scan(sources,v40,context):
             "prior_noncue_diagnostics":base_diagnostics,"observations":results,"cross_act_references":refs,"controls":controls}
 
 class Tests(unittest.TestCase):
+    def test_bare_arrangement_rows(self):
+        rows=["| [s-001.md](s-001.md) | Section 1. Short title and commencement |",
+              "| [s-002.md](s-002.md) | Section 2 |",
+              "| [s-003.md](s-003.md) | Section 3. Amendment of section 5 |"]
+        es=a_arrangement(rows)
+        self.assertEqual([e["section"] for e in es],[1,2,3])
+        self.assertEqual(es[1]["heading"],"")
+        self.assertFalse(correct_heading(es[1],["# Section 2"]))
+        self.assertTrue(correct_heading(es[2],["# Section 3. Amendment of section 5"]))
+        self.assertIsNone(a_arrangement([rows[0],rows[2]]))
     def test_decl(self):
         l=["# Section 2. Amendment of section 1","",
            "2. The Example Act 1994 [Act 514], which is referred to as the “principal Act” in this Act, is amended in section 1—"]

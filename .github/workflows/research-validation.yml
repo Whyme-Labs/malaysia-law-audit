@@ -2,7 +2,7 @@ name: Pinned research validation (home-ci-01)
 on:
   push:
     branches:
-      - research/v28-finance-683-ledger
+      - research/v30-reference-context
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v28-finance-683-ledger'
+    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v30-reference-context'
     # The runner name is checked at runtime; custom labels have not been confirmed.
     runs-on: self-hosted
     timeout-minutes: 30
@@ -119,6 +119,15 @@ jobs:
             artifact_dir="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
             mkdir -m 700 "$artifact_dir"
             cp "$work/validation/reference-spans.json" "$artifact_dir/"
+            if [[ -f "$work/validation/reference-context-v30.json" ]]; then
+              cp "$work/validation/reference-context-v30.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/status.tsv" ]]; then
+              cp "$work/validation/status.tsv" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/reference_context_v30_replay.log" ]]; then
+              cat "$work/validation/reference_context_v30_replay.log"
+            fi
             printf 'REFERENCE_ARTIFACT_DIR=%s\n' "$artifact_dir" >> "$GITHUB_ENV"
           fi
           [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]
@@ -127,7 +136,7 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: reference-spans-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ env.REFERENCE_ARTIFACT_DIR }}/reference-spans.json
+          path: ${{ env.REFERENCE_ARTIFACT_DIR }}/
           if-no-files-found: error
           retention-days: 14
       - name: Clean temporary reference index
@@ -136,5 +145,5 @@ jobs:
           set -euo pipefail
           expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
-          rm -f -- "$expected/reference-spans.json"
+          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/status.tsv"
           rmdir -- "$expected"

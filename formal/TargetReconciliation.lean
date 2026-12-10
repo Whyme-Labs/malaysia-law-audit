@@ -89,7 +89,7 @@ theorem no_declaration_no_binding (a b c : Bool) :
     bindingAllowed [] a b c = false := by cases a <;> cases b <;> cases c <;> decide
 
 theorem ambiguous_declaration_no_binding (a b : Nat) :
-    bindingAllowed [a,b] true true true = false := by decide
+    bindingAllowed [a,b] true true true = false := by rfl
 
 theorem wrong_title_no_binding :
     bindingAllowed [514] false true true = false := by decide

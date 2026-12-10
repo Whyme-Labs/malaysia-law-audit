@@ -48,6 +48,8 @@ jobs:
             echo 'Lean not installed; non-Lean gates will run and kernel gate will remain pending'
           fi
           work="$(mktemp -d "$RUNNER_TEMP/law-audit.XXXXXXXX")"
+          # Export only a metadata report into a separate temporary output path.
+          # The work directory and temporary compiler are still removed by the trap.
           trap 'rm -rf -- "$work"' EXIT
           fetch_pin() {
             local url="$1" pin="$2" dst="$3"
@@ -113,4 +115,26 @@ jobs:
             fi
           done
           printf 'Independent v0.28 exit: %s; stack exit: %s\n' "$finance_status" "$stack_status"
+          if [[ -f "$work/validation/reference-spans.json" ]]; then
+            artifact_dir="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            mkdir -m 700 "$artifact_dir"
+            cp "$work/validation/reference-spans.json" "$artifact_dir/"
+            printf 'REFERENCE_ARTIFACT_DIR=%s\n' "$artifact_dir" >> "$GITHUB_ENV"
+          fi
           [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]
+      - name: Upload metadata-only reference index
+        if: ${{ always() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reference-spans-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.REFERENCE_ARTIFACT_DIR }}/reference-spans.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Clean temporary reference index
+        if: ${{ always() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        run: |
+          set -euo pipefail
+          expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
+          rm -f -- "$expected/reference-spans.json"
+          rmdir -- "$expected"

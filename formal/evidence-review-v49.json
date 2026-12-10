@@ -1,0 +1,369 @@
+{
+  "version": "v0.49",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "input_run": 48607169909,
+  "scope": "Complete disposition of v0.47 selected witness set, plus the single v0.48 post-repeal candidate. Manual source observations, not a claim of authentic or current legal text.",
+  "rows": [
+    {
+      "observation_id": "bcc2fd881447b019e3dc81a1a0d7c1fd8ee2c9303e09df207fc927520408724e",
+      "status": "pdf_repetition_corroborated",
+      "reason": "Adjacent identical tokens appear visibly in the hosted PDF's provision, not only the Markdown extraction.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20167.pdf",
+        "pdf_page": 12,
+        "as_at": "2006-01-01",
+        "provision": "10(4)",
+        "verification": "page_image_reviewed",
+        "observed_tokens": [
+          "of",
+          "of"
+        ]
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "ff56955eb5d05ba9435c6c68bd9bfaac94e2bf61ae1083a8afe3b40ea71d56c8",
+      "status": "pdf_repetition_corroborated",
+      "reason": "Adjacent identical tokens appear visibly in the hosted PDF's provision, not only the Markdown extraction.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1740125_BI/DRAF%20MUKTAMAD%20ACT%20174%2009022023.pdf",
+        "pdf_page": 17,
+        "as_at": "2019-03-15",
+        "provision": "19(2)",
+        "verification": "page_image_reviewed",
+        "observed_tokens": [
+          "the",
+          "the"
+        ]
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "d409a342b3a99ddc3b0c884029df646e66d61399a32f662fbb61e7beca0c5f36",
+      "status": "pdf_repetition_corroborated",
+      "reason": "Adjacent identical tokens appear visibly in the hosted PDF's provision, not only the Markdown extraction.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BI/ACT%20176%20AS%20AT%2030.12.2023%20(FINAL).pdf",
+        "pdf_page": 64,
+        "as_at": "2023-12-30",
+        "provision": "40G",
+        "verification": "page_image_reviewed",
+        "observed_tokens": [
+          "in",
+          "in"
+        ]
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "eb2019fa1b996e7c4f36eea4acc16d7e4dd3f36e125e6b0d194f6b9c05ba54c1",
+      "status": "pdf_repetition_corroborated",
+      "reason": "Adjacent identical tokens appear visibly in the hosted PDF's provision, not only the Markdown extraction.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3252974_BI/ACT%20758%20%20AS%20AT%202025.pdf",
+        "pdf_page": 187,
+        "as_at": "2025-01-02",
+        "provision": "207(2)(c)",
+        "verification": "page_image_reviewed",
+        "observed_tokens": [
+          "to",
+          "to"
+        ]
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "9bf91efc28c40a39b31e8221c7206c4840db8d97f7002e9c93b98a8a6faad0f7",
+      "status": "pdf_repetition_corroborated",
+      "reason": "Adjacent identical tokens appear visibly in the hosted PDF's provision, not only the Markdown extraction.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1688718_BI/Act%20776%20-%20Draf%20Bersih.pdf",
+        "pdf_page": 22,
+        "as_at": "2021-01-15",
+        "provision": "27(4)",
+        "verification": "page_image_reviewed",
+        "observed_tokens": [
+          "the",
+          "the"
+        ]
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "55aca4a729e7d056f90c4dddc210423978c5a6e859b7730e8c26417952d57705",
+      "status": "layout_artifact_suspected",
+      "reason": "Two side-by-side election return declarations interleaved on one extracted line.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "ecfcdf048d3da30fed6c961d27654c01b10caa9912b4fdcbfd46336107262547",
+      "status": "layout_artifact_suspected",
+      "reason": "Interleaved columns of an entity/control/registration table.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "5c8829c8080c51b29dcc753116ce7fddaaadceebb75ea0b5e7cdeb7254e209bd",
+      "status": "layout_artifact_suspected",
+      "reason": "Flattened National Land Code form column headings.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "ccaffed557dd7cd059c2415472c9425e1aea7658c1541d8260680c18704e352b",
+      "status": "layout_artifact_suspected",
+      "reason": "Two parallel execution signature blocks flattened into one line.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "963fc4bd429e77db02d0f1065ca4c63bb6fc049df2a7c457d99581d0c984cea5",
+      "status": "layout_artifact_suspected",
+      "reason": "Same parallel signature blocks, different token span.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "a23c9f3237282f8dcfcd7983a41703e6eb2f30648207116b40ae0c3622eba3e6",
+      "status": "layout_artifact_suspected",
+      "reason": "Port schedule's location and description columns interleave.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "fcbeaff10c71622642a4790d755c7780d255680717c2dfea587cc89820c5156b",
+      "status": "layout_artifact_suspected",
+      "reason": "Land-description and location columns interleave.",
+      "verification": "pinned_text_context_only",
+      "next_review": "check original page layout before definitive exclusion",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "a13f34cd015e0410c632e00742d56f90d66c472b0e6e0397807fcdba8e6eafe8",
+      "status": "syntactic_repetition_not_typo",
+      "reason": "First in completes the phrase dealt in; second introduces the location phrase in any premises.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "c08b80d1e4c79b0833a9e2f25d5f4bf9d87e0b816b17fa9ba1f6f2c0553b0f45",
+      "status": "syntactic_repetition_not_typo",
+      "reason": "First in completes filled in; second begins in respect of.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "978440a7c4b26f3d3a68f0a68c4487654af6e7e0c72a33be3b3cefaa8fc1aeee",
+      "status": "repetition_pdf_review_pending",
+      "reason": "Pinned text appears to duplicate or; matching AGC PDF was not accessible.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20722%20(13042015).pdf",
+      "verification": "pinned_text_only",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "ceed70365d100f4ec266d7e0bdf02fb727be8f86a632414e4a72a2d60db6957b",
+      "status": "repetition_pdf_review_pending",
+      "reason": "Pinned 2025 snapshot appears to duplicate to. An earlier APAD-hosted version does not, and the exact AGC snapshot was not accessible; no same-version claim.",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3391570_BI/Act%20715%20(Online%202026).pdf",
+      "comparison_url": "https://www.apad.gov.my/en/source-of-information/akta/667-act-715-land-public-transport-act-2010/file",
+      "verification": "pinned_text_only",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "18e1313ed60f398dd92e61aeb91535dbfa077f78516fc2d571b5f1709b735aa4",
+      "status": "missing_snapshot_target_insertion_corroborated",
+      "reason": "Pinned principal snapshot omits 6A, but A1714 s4 expressly inserts it and the later SUHAKAM-hosted text includes it.",
+      "evidence": "insertion_evidence",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "1faa85fc021b5a075ca398170f7f2bd56f7666d5931172a501e49189de24c6d5",
+      "status": "missing_snapshot_target_insertion_corroborated",
+      "reason": "Pinned principal snapshot omits 6A, but A1714 s4 expressly inserts it and the later SUHAKAM-hosted text includes it.",
+      "evidence": "insertion_evidence",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "52cabda6bce7c8a809f647e2dcd5fd782e0aeba870e65d6ff679883c96bfd3c1",
+      "status": "missing_snapshot_target_insertion_corroborated",
+      "reason": "Pinned principal snapshot omits 6A, but A1714 s4 expressly inserts it and the later SUHAKAM-hosted text includes it.",
+      "evidence": "insertion_evidence",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "96c1149295c665af7b3257d465e9b15a5ac853408bd690df748c047667bdb4b2",
+      "status": "repeal_instruction_not_dangling",
+      "reason": "The citation is the actual express repeal instruction, not a continuing dependency requiring an active target.",
+      "source_review": {
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20147%20(13.6.2014).pdf",
+        "pdf_page": 34,
+        "as_at": "2014-06-01",
+        "verification": "page_image_reviewed",
+        "provision": "40(1)"
+      },
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "34a021102e1a15c65bdfa984aaca0a4e3a7699bada1ecd8dcff242981af6634e",
+      "status": "historical_conversion_exception_review_pending",
+      "reason": "Reference is inside the exception governing the historical KLSE demutualisation transaction. Target history and legal continuing effect not established.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "a5f0995bfe65eaab47956c1185d26f2833ae0f61d29c17f7959ab597f25d1cdc",
+      "status": "historical_conversion_exception_review_pending",
+      "reason": "Reference is inside the exception governing the historical KLSE demutualisation transaction. Target history and legal continuing effect not established.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "f4fa9e3660a72a697cd8e778d1cd54d161497743d72307566926e0aa2a7cf6be",
+      "status": "historical_conversion_exception_review_pending",
+      "reason": "Reference is inside the exception governing the historical KLSE demutualisation transaction. Target history and legal continuing effect not established.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "912d5bba89cfbc926e4be15c63a84ec58187421cec056fa533d27eda6a9a3be1",
+      "status": "target_history_review_pending",
+      "reason": "Act 498 section 117 referenced in register-of-unit-holders context. Need exact deletion/re-enactment evidence and saving analysis.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "fd613cb9a671737b7800b5f07656cde126f8cd6317c4f3e4b6b5e08e804967e6",
+      "status": "target_history_review_pending",
+      "reason": "Act 498 section 117 referenced in register-of-unit-holders context. Need exact deletion/re-enactment evidence and saving analysis.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "cb61c27498ddff15992854035a2ddebe8a851a6bd1ae863b1fc8485555992b30",
+      "status": "target_history_review_pending",
+      "reason": "Act 502 subsection 35A(4) cited in reporting requirement. Target history/re-enactment unresolved.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    },
+    {
+      "observation_id": "d5c5d5caf0b6e5e7c3e79ef35e9459a0bb328bbd0f708d3c88e94ba358fde13e",
+      "status": "schedule_reference_review_pending",
+      "reason": "Reference appears in an appended Schedule, not the operative section 9 paragraph; the Schedule has legal relevance and is not automatically excluded.",
+      "verification": "pinned_text_context_reviewed",
+      "legal_effect": "unresolved",
+      "legal_replay_eligible": false
+    }
+  ],
+  "insertion_evidence": {
+    "principal_act": "597",
+    "section": "6A",
+    "amending_act": "A1714",
+    "amending_section": "4",
+    "source_pins": {
+      "acts/1999/597-human-rights-commission-of-malaysia/README.md": "5104a871192deb6e598109fb5ac58d8a6e00393f",
+      "acts/2024/a1714-human-rights-commission-of-malaysia-amendment/README.md": "d295c699133b89ab196435a941758c1e41463f48",
+      "acts/2024/a1714-human-rights-commission-of-malaysia-amendment/s-002.md": "69246bb0fa3b3511ab585866b0bf03b9487d9677",
+      "acts/2024/a1714-human-rights-commission-of-malaysia-amendment/s-004.md": "4a8e39807decae9019dd8c906c340be70414839d"
+    },
+    "source_review": [
+      {
+        "url": "https://suhakam.org.my/wp-content/uploads/2024/04/SUHAKAM-ACT-AMENDMENT_2024.pdf",
+        "pdf_page": 5,
+        "verification": "page_image_reviewed",
+        "publisher_note": "SUHAKAM-hosted CLJ copy, not Gazette authentication"
+      },
+      {
+        "url": "https://suhakam.org.my/wp-content/uploads/2026/01/Human-Rights-Commission-of-Malaysia-Act-1999-ACT-597.pdf",
+        "verification": "indexed_text_only",
+        "observation": "6A appears, with A1714 s4 insertion history; page image blocked"
+      }
+    ],
+    "commencement": {
+      "pinned_metadata": "2024-07-09",
+      "commission_statement": "2024-07-10",
+      "statement_url": "https://suhakam.org.my/2024/07/suhakam-act-amendments-in-force-new-era-for-human-rights-in-malaysia/",
+      "notification": "P.U. (B) 247/2024",
+      "status": "date_discrepancy_requires_original_notification"
+    }
+  },
+  "post_repeal": {
+    "observation_id": "f8042ca57ecae28f0fa55c41a5b98d3944d5516d1f82511d1bf99b01b2dd6c71",
+    "status": "pdf_post_repeal_reference_corroborated",
+    "source_review": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3226981_BI/Act%204%20(Online%202026).pdf",
+      "pdf_pages": [
+        1,
+        15
+      ],
+      "as_at": "2024-10-01",
+      "verification": "page_images_reviewed",
+      "authenticity_disclaimer": true,
+      "provision": "2(15)",
+      "definition_terms": [
+        "occupier",
+        "factory"
+      ],
+      "target_act": "139"
+    },
+    "repeal_date": "2024-06-01",
+    "legal_effect": "unresolved",
+    "legal_replay_eligible": false
+  },
+  "interpretation_gate": {
+    "act": "388",
+    "source": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20388%20-%20Pembetulan%20TP.pdf",
+      "as_at": "2015-05-01",
+      "pdf_pages": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "verification": "page_images_reviewed"
+    },
+    "review_required": [
+      "applicability of Act 388",
+      "sections 28–33 general savings and non-revival",
+      "section 35(2) repeal-and-re-enactment mapping",
+      "specific savings",
+      "source version and later amendments",
+      "legal interpretation"
+    ],
+    "status": "mandatory_open_gate"
+  }
+}

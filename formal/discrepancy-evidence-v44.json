@@ -1,0 +1,174 @@
+{
+  "version": "v0.44",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "authority": "Manual observations of hosted page images and separately marked indexed text; not authenticated Gazette evidence. No PDF bytes retained or verified.",
+  "cases": [
+    {
+      "id": "act176_s2_to_s24",
+      "issue": 5,
+      "kind": "definition_reference_to_deleted_slot",
+      "sources": [
+        {
+          "language": "en",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BI/ACT%20176%20AS%20AT%2030.12.2023%20(FINAL).pdf",
+          "document": "Act 176 updated text",
+          "as_at": "2023-12-30",
+          "pages": [
+            1,
+            18,
+            49,
+            147
+          ],
+          "verification": "page_images_reviewed",
+          "authenticity_disclaimer": true,
+          "internal_reference_ids": [
+            "20",
+            "24",
+            "25",
+            "35"
+          ],
+          "deleted_section": "24",
+          "deleting_act": "A1594",
+          "history_date": "2020-01-01"
+        },
+        {
+          "language": "ms",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BM/AKTA%20176%20SEBAGAIMANA%2030.12.2023%20(MUKTAMAD).pdf",
+          "document": "Act 176 updated text",
+          "as_at": "2023-12-30",
+          "pages": [
+            1,
+            22,
+            54
+          ],
+          "verification": "page_images_reviewed",
+          "authenticity_disclaimer": true,
+          "internal_reference_ids": [
+            "20",
+            "24",
+            "25",
+            "35"
+          ],
+          "deleted_section": "24",
+          "deleting_act": "A1594"
+        },
+        {
+          "language": "en",
+          "url": "https://www.customs.gov.my/images/06-prosedur/english/eksais/akta/excise-amendment-act-2019.pdf",
+          "document": "Act A1594",
+          "pages": [
+            19
+          ],
+          "verification": "page_images_reviewed",
+          "amending_section": "25",
+          "deletion_target": "24"
+        },
+        {
+          "language": "en",
+          "url": "https://www.customs.gov.my/images/06-prosedur/english/eksais/akta/excise-amendment-act-2019.pdf",
+          "document": "Act A1594",
+          "pages": [
+            49
+          ],
+          "verification": "indexed_text_only",
+          "saving_section": "80",
+          "saving_target": "69",
+          "screenshot_failed": true
+        },
+        {
+          "language": "en",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2368039_BI/Act%20A1716.pdf",
+          "document": "Act A1716",
+          "pages": [
+            3,
+            4
+          ],
+          "verification": "page_images_reviewed",
+          "amending_section": "2",
+          "express_definition_changes": [
+            "public ruling insertion anchor",
+            "Pulau 1 inserted definition",
+            "principal customs area"
+          ],
+          "does_not_expressly_change_licensed_premises": true
+        }
+      ],
+      "remaining": [
+        "original commencement Gazette P.U. (B) 665/2019 not independently retrieved",
+        "general savings and historical licences",
+        "subsequent amendment and correction completeness",
+        "independent legal review"
+      ],
+      "legal_status": "unresolved"
+    },
+    {
+      "id": "actA1594_s74",
+      "issue": 55,
+      "kind": "bilingual_amendment_address_disagreement",
+      "sources": [
+        {
+          "language": "en",
+          "url": "https://www.customs.gov.my/images/06-prosedur/english/eksais/akta/excise-amendment-act-2019.pdf",
+          "document": "Act A1594",
+          "pages": [
+            45
+          ],
+          "verification": "page_images_reviewed",
+          "amending_section": "74",
+          "heading_target": "91DE",
+          "body_target": "90DE"
+        },
+        {
+          "language": "ms",
+          "url": "https://www.customs.gov.my/images/06-prosedur/eksais/akta/akta-eksaispindaan-2019.pdf",
+          "document": "Act A1594",
+          "pages": [
+            48
+          ],
+          "verification": "page_images_reviewed",
+          "amending_section": "74",
+          "heading_target": "91DE",
+          "body_target": "91DE"
+        },
+        {
+          "language": "en",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BI/ACT%20176%20AS%20AT%2030.12.2023%20(FINAL).pdf",
+          "document": "Act 176 updated text",
+          "as_at": "2023-12-30",
+          "pages": [
+            132,
+            154
+          ],
+          "verification": "page_images_reviewed",
+          "authenticity_disclaimer": true,
+          "observed_section": "91DE",
+          "history_amending_act": "A1594",
+          "history_date": "2020-01-01",
+          "paragraph": "c",
+          "replacement_phrase_observed": true
+        },
+        {
+          "language": "ms",
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BM/AKTA%20176%20SEBAGAIMANA%2030.12.2023%20(MUKTAMAD).pdf",
+          "document": "Act 176 updated text",
+          "as_at": "2023-12-30",
+          "pages": [
+            149
+          ],
+          "verification": "page_images_reviewed",
+          "authenticity_disclaimer": true,
+          "observed_section": "91DE",
+          "paragraph": "c",
+          "replacement_phrase_observed": true
+        }
+      ],
+      "remaining": [
+        "authentic Gazette and corrigenda",
+        "language authority and legal interpretation",
+        "historical completeness"
+      ],
+      "legal_status": "unresolved"
+    }
+  ]
+}

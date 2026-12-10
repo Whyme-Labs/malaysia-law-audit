@@ -70,6 +70,15 @@ def scan_amendments(sources):
         for path in paths:
             record=sources.get(path); require(record is not None,"missing tracked source")
             lines,blob,sha=record
+            # A literal commencement partition can be screened without an Act/Ordinance
+            # mapping. Keep its principal unbound and never use it for operation timing.
+            if finance and path not in schedules and lines and re.fullmatch(
+                    r"# Section \d+\. Commencement of amendments? to .+",lines[0],re.I):
+                statements=parse_chapter(lines)
+                schedules[path]={"source":sources.evidence(path),"principal_act":None,
+                                 "status":"principal_scope_unconfirmed","statements":statements,
+                                 "literal_partition":partition_check(statements),
+                                 "legal_replay_eligible":False}
             cue_lines=[i for i,line in enumerate(lines,1) if CUE.search(line)]
             if not cue_lines: continue
             cue_count+=len(cue_lines)
@@ -200,16 +209,14 @@ def cross_act_ledger(sources,report,index):
 def partition_ledger(schedules):
     rows=[]
     for path,s in sorted(schedules.items()):
-        if s["status"]!="scope_candidate":
-            status="scope_deferred"
-        elif not s.get("literal_partition"):
-            status="no_supported_literal_partition"
+        if not s.get("literal_partition"):
+            status="scope_deferred" if s["status"]!="scope_candidate" else "no_supported_literal_partition"
         else:
             p=s["literal_partition"]
             status=("literal_partition_discrepancy_review" if any(p[k] for k in ("uncovered","unexpected","duplicate_special_assignments"))
                     else "literal_partition_balanced")
         rows.append({"source_path":path,"source_blob":s.get("source",{}).get("blob"),
-                     "principal_act_candidate":s["principal_act"],"status":status,
+                     "principal_act_candidate":s["principal_act"],"scope_status":s["status"],"status":status,
                      "statement_count":len(s["statements"]),
                      "statement_statuses":dict(Counter(x["status"] for x in s["statements"])),
                      "label_axes":dict(Counter(x["label"]["axis"] for x in s["statements"] if x["label"])),
@@ -290,6 +297,7 @@ def main():
             "deferred_reasons":dict(Counter(r["reason"] for r in nested["deferred"])),
             "cross_act_status":dict(Counter(r["status"] for r in refs)),
             "temporal_status":dict(Counter(r["status"] for r in temporal)),
+            "temporal_scope_status":dict(Counter(r["scope_status"] for r in temporal)),
             "synthetic_replay":tally,"nested":nested,"cross_act_references":refs,"temporal_chapters":temporal,
             "limitations":["No non-Finance principal binding for amendment-designated instruments.",
                            "No subordinate grammar, inferred legal scope, text equivalence or authenticated Gazette.",

@@ -1,0 +1,25 @@
+{
+  "parser_report_blob": "c8769af95a840f0018ae3e129c462f5b077138f0",
+  "evidence_blob": "72784b46d83ec0d7f791296b466dcfec05108d68",
+  "review_blob": "043499751bbcf0533ff44bd67da79a28e6b182a1",
+  "execution": "V8; pinned connector metadata and visually reviewed official schedule identifiers",
+  "result": {
+    "occurrences": 43,
+    "cross_act_body_present": 40,
+    "external_coverage_evidence": 2,
+    "title_year_artifact": 1,
+    "legal_defects_confirmed": 0
+  },
+  "negative_controls": [
+    "lost occurrence",
+    "wrong named Act",
+    "duplicate occurrence",
+    "target blob drift",
+    "inactive target presented as recovered",
+    "changed official annotation",
+    "unexplained coverage gap",
+    "incorrect title artifact",
+    "unsupported promotion",
+    "legal conclusion"
+  ]
+}

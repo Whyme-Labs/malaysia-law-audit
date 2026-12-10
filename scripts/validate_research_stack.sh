@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run the v0.9-v0.35 formal research validation stack on the pinned local corpus.
+# Run the v0.9-v0.40 formal research validation stack on the pinned local corpus.
 # This script never installs tools, fetches data, modifies the corpus, or merges PRs.
 set -euo pipefail
 if [[ $# -ne 2 ]]; then
@@ -91,6 +91,10 @@ run_gate residual_v35_tests "$PYTHON" residual_closure_v35.py --self-test
 run_gate residual_v35_replay "$PYTHON" residual_closure_v35.py "$CORPUS" --context "$OUT/reference-context-v30.json" --commencement "$OUT/commencement-v32.json" --checkpoint "$OUT/reprint-checkpoints-v34.json" --output "$OUT/residual-closure-v35.json" --lean "$OUT/ResidualGenerated.lean"
 run_gate scoped_v36_tests "$PYTHON" scoped_content_v36.py --self-test
 run_gate scoped_v36_replay "$PYTHON" scoped_content_v36.py --residual "$OUT/residual-closure-v35.json" --output "$OUT/scoped-content-v36.json"
+run_gate nested_v37_tests "$PYTHON" nested_amendments_v37.py
+run_gate cross_act_corpus_scan "$NODE" scripts/scan_cross_act.mjs "$CORPUS" --scan "$OUT/cross-act-corpus"
+run_gate amendment_triage_v40_tests "$PYTHON" amendment_triage_v40.py --self-test
+run_gate amendment_triage_v40_replay "$PYTHON" amendment_triage_v40.py "$CORPUS" --context "$OUT/reference-context-v30.json" --scoped "$OUT/scoped-content-v36.json" --cross-act "$OUT/cross-act-corpus/cross-act-review.json" --output "$OUT/amendment-triage-v40.json"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -108,6 +112,7 @@ run_gate amendment_interaction_lean_kernel "$LEAN" "$OUT/InteractionGenerated.le
 run_gate reprint_checkpoint_lean_kernel "$LEAN" "$OUT/ReprintGenerated.lean" || kernel_status=1
 run_gate residual_closure_lean_kernel "$LEAN" "$OUT/ResidualGenerated.lean" || kernel_status=1
 run_gate scoped_content_lean_kernel "$LEAN" formal/ScopedContent.lean || kernel_status=1
+run_gate nested_amendment_impact_lean_kernel "$LEAN" formal/NestedAmendmentImpact.lean || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -117,4 +122,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35 and v0.36 Lean compilation; not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.40 Lean compilation; not proof of legal correctness."

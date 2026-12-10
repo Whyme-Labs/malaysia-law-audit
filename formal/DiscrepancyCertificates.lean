@@ -46,7 +46,7 @@ theorem noDeletedSlots (refs : List Nat) :
     dangling refs [] = [] := by
   induction refs with
   | nil => rfl
-  | cons h t ih => simp [dangling] at ih ⊢; exact ih
+  | cons h t ih => simp [dangling]
 
 def difference (a b : List Nat) : List Nat :=
   a.filter (fun x => !b.contains x)

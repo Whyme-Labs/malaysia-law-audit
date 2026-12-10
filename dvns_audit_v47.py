@@ -6,7 +6,6 @@ current-law validity, nationwide coverage or defect-prevalence inference.
 """
 from __future__ import annotations
 import argparse
-import calendar
 import json
 import re
 import unittest
@@ -226,6 +225,18 @@ def scan(sources):
             # deleted markers: the two reviewers may mark a unit not applicable.
             stratum="reference_cue" if ref_bearing else "other"
             review_frames[stratum].append({"path":path,"blob":blob,"source_sha256":digest})
+    # Real, previously reviewed reference from the earlier qualifier-only scanner.
+    # The wider grammar must additionally find the later named reference on the same line.
+    control_path="acts/2012/753-minimum-retirement-age/s-008.md"
+    require(sources.blobs.get(control_path)=="aaab708e5cd557fe9abd574bfb05c9b7adbe78f8",
+            "known reference source drift")
+    control=[r for r in refs if r["source_path"]==control_path and r["line"]==21
+             and r["target_act"]=="177" and r["target_section"]=="20"]
+    require(len(control)==2 and sorted(r["target_suffix"].upper() for r in control)==["","(1A)"],
+            "broad reference source control mismatch")
+    require(all(r["target_state"]=="target_label_observed" and
+                r["target_observation"]["files"][0]["blob"]=="f727f56e289f7bfc229dac1e03c03ab90c815bf1"
+                for r in control),"known reference target drift")
     ids=[r["id"] for r in lexical+refs]
     require(len(ids)==len(set(ids)),"observation ID collision")
     proof_rows=[r for r in lexical if r["kind"]!="deadline_cue" and r["context"]=="unreviewed_provision_text"]
@@ -238,7 +249,7 @@ def scan(sources):
              "named_reference_occurrences":len(refs),
              "reference_target_states":dict(Counter(r["target_state"] for r in refs)),
              "reference_review_statuses":dict(Counter(r["review_status"] for r in refs)),
-             "candidate_proofs":len(proof_rows),"confirmed_legal_defects":0,
+             "candidate_proofs":len(proof_rows),"source_controls_passed":2,"confirmed_legal_defects":0,
              "deadline_legal_chronology_verified":0}
     return summary,lexical,refs,proof_rows,review_frames
 
@@ -269,7 +280,7 @@ def monthDays (m y : Nat) : Nat :=
   if m == 2 then (if leap y then 29 else 28)
   else if [4,6,9,11].contains m then 30 else 31
 def dateValid (d m y : Nat) : Bool :=
-  y > 0 && m >= 1 && m <= 12 && d >= 1 && d <= monthDays m y
+  decide (0 < y ∧ 1 ≤ m ∧ m ≤ 12 ∧ 1 ≤ d ∧ d ≤ monthDays m y)
 def repeated (a b : List String) : Bool := !a.isEmpty && a == b
 def targetResult (inventorySize matches : Nat) (deleted : Bool) : Nat :=
   if inventorySize == 0 then 0

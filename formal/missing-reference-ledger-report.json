@@ -1,0 +1,47 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "baseline_commit": "cc9c6003edaab46ffa45c980b43f3d017c9fd74a",
+  "execution": "V8 on the four reviewed-cluster baseline reports plus frozen corpus summary; full 671-report replay pending",
+  "baseline_summary_blob": "42262f06d4f17e387a3a0aaaf74b91ff8a35c481",
+  "review_report_blobs": {
+    "formal/schedule-reference-report.json": "c8769af95a840f0018ae3e129c462f5b077138f0",
+    "formal/finance-reference-report.json": "95e626bc93013bfa9cfd5ee20a709618991e8fe8",
+    "formal/finance-683-review.json": "0785dfc46ac6f10a2c6265c2a3eb624abdf61917"
+  },
+  "baseline_cluster_blobs": {
+    "acts/2024/860-malaysia-border-control-and-protection-agency": "ee30fc09ae449854de4f1d59189126e9b0a729c9",
+    "acts/1994/513-finance": "0eaea8db595d4898dee7eb6607f28674376794ec",
+    "acts/1983/293-finance": "630ed2169bbe3595be17f04d2fe378967220541c",
+    "acts/2007/683-finance": "8ae945efcb0613d49c4321f5dabc4b1393400a0d"
+  },
+  "core_blob": "793ca9b262ea92d5e5807546b05b4b7d898ff91f",
+  "selected_baseline_occurrences": 113,
+  "result": {
+    "baseline_missing_occurrences": 440,
+    "classified_for_review": 113,
+    "not_yet_classified": 327,
+    "by_version": {
+      "v0.26": 43,
+      "v0.27": 48,
+      "v0.28": 22
+    },
+    "by_bucket": {
+      "cross_instrument_file_present": 48,
+      "target_coverage_gap": 19,
+      "extraction_artifact": 24,
+      "historical_context_only": 22
+    },
+    "confirmed_current_legal_defects": 0
+  },
+  "negative_controls": [
+    "duplicate baseline row",
+    "missing reviewed baseline row",
+    "review double count",
+    "cross-version duplicate",
+    "changed source hash",
+    "unreviewed IR promotion",
+    "unverified current-law target promotion",
+    "different corpus revision",
+    "bad baseline total"
+  ]
+}

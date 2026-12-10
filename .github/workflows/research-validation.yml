@@ -2,7 +2,7 @@ name: Pinned research validation (home-ci-01)
 on:
   push:
     branches:
-      - research/v32-commencement
+      - research/v33-interaction-audit
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v32-commencement'
+    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v33-interaction-audit'
     # The runner name is checked at runtime; custom labels have not been confirmed.
     runs-on: self-hosted
     timeout-minutes: 30
@@ -108,7 +108,7 @@ jobs:
             } >> "$GITHUB_STEP_SUMMARY"
           fi
           # Surface compiler diagnostics before the job-local directory is removed.
-          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log"; do
+          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log"; do
             if [[ -f "$log" ]]; then
               echo "Kernel diagnostics: $(basename "$log")"
               cat "$log"
@@ -134,6 +134,15 @@ jobs:
             if [[ -f "$work/validation/commencement_v32_replay.log" ]]; then
               cat "$work/validation/commencement_v32_replay.log"
             fi
+            if [[ -f "$work/validation/amendment-interactions-v33.json" ]]; then
+              cp "$work/validation/amendment-interactions-v33.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/InteractionGenerated.lean" ]]; then
+              cp "$work/validation/InteractionGenerated.lean" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/interaction_v33_replay.log" ]]; then
+              cat "$work/validation/interaction_v33_replay.log"
+            fi
             if [[ -f "$work/validation/status.tsv" ]]; then
               cp "$work/validation/status.tsv" "$artifact_dir/"
             fi
@@ -157,5 +166,5 @@ jobs:
           set -euo pipefail
           expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
-          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/status.tsv"
+          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/status.tsv"
           rmdir -- "$expected"

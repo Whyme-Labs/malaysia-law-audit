@@ -177,6 +177,8 @@ run_gate compound_offence_v107_v108_tests "$PYTHON" compound_offence_v107_v108.p
 run_gate compound_offence_v107_v108_replay "$PYTHON" compound_offence_v107_v108.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v94 "$OUT/virtual-sections-act246-v94.json" --v100 "$OUT/scoped-reference-census-v100.json" --v102 "$OUT/quarantine-closure-v102.json" --v104 "$OUT/conditional-penalty-v104.json" --v106 "$OUT/compound-sanctions-v106.json" --output "$OUT/compound-offence-v108.json" --lean "$OUT/CompoundOffenceGenerated.lean"
 run_gate root_replay_v109_v110_tests "$PYTHON" root_replay_v109_v110.py --self-test
 run_gate root_replay_v109_v110_replay "$PYTHON" root_replay_v109_v110.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v102 "$OUT/quarantine-closure-v102.json" --v104 "$OUT/conditional-penalty-v104.json" --v108 "$OUT/compound-offence-v108.json" --output "$OUT/root-replay-v110.json" --lean "$OUT/RootReplayGenerated.lean"
+run_gate trigger_purpose_v111_v112_tests "$PYTHON" trigger_purpose_v111_v112.py --self-test
+run_gate trigger_purpose_v111_v112_replay "$PYTHON" trigger_purpose_v111_v112.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v102 "$OUT/quarantine-closure-v102.json" --v104 "$OUT/conditional-penalty-v104.json" --v108 "$OUT/compound-offence-v108.json" --v110 "$OUT/root-replay-v110.json" --output "$OUT/trigger-purpose-v112.json" --lean "$OUT/TriggerPurposeGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -236,6 +238,7 @@ run_gate conditional_penalty_v103_v104_lean_kernel "$LEAN" "$OUT/ConditionalPena
 run_gate compound_sanctions_v105_v106_lean_kernel "$LEAN" "$OUT/CompoundSanctionsGenerated.lean" || kernel_status=1
 run_gate compound_offence_v107_v108_lean_kernel "$LEAN" "$OUT/CompoundOffenceGenerated.lean" || kernel_status=1
 run_gate root_replay_v109_v110_lean_kernel "$LEAN" "$OUT/RootReplayGenerated.lean" || kernel_status=1
+run_gate trigger_purpose_v111_v112_lean_kernel "$LEAN" "$OUT/TriggerPurposeGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -245,4 +248,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.110 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.112 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

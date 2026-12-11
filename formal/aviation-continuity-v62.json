@@ -1,0 +1,348 @@
+{
+  "version": "v0.62",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "target": {
+    "act": "771",
+    "title": "Malaysian Aviation Commission Act 2015",
+    "malay_title": "Akta Suruhanjaya Penerbangan Malaysia 2015",
+    "institution": "Malaysian Aviation Commission",
+    "historical_pdf": "https://www.caam.gov.my/wp-content/uploads/2025/07/MALAYSIAN-AVIATION-COMMISSION-ACT-2015-ACT-771.pdf",
+    "snapshot_as_at": "2018-08-01",
+    "final_pre_repeal_text_verified": false,
+    "reviewed_pages": [
+      1,
+      14,
+      37,
+      38,
+      91,
+      92,
+      93
+    ]
+  },
+  "repeal": {
+    "act": "856",
+    "section": "3",
+    "effective": "2025-08-01",
+    "pdf": "https://www.caam.gov.my/wp-content/uploads/2025/08/Act-856-1.pdf",
+    "reviewed_pages": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "gazette": "P.U. (B) 280/2025",
+    "gazette_url": "https://www.caam.gov.my/wp-content/uploads/2025/09/8.-Appointment-of-Date-of-Coming-Into-Operation-of-Malaysian-Aviation-Commission-Dissolution-Act-2014-P.U.-B-2802025.pdf",
+    "gazette_page": 2,
+    "gazette_publication": "2025-07-25",
+    "minister_signature": "2025-07-18",
+    "filename_year_not_used": true
+  },
+  "successor": {
+    "act": "788",
+    "institution": "Civil Aviation Authority of Malaysia",
+    "amendment": "A1723",
+    "effective": "2025-08-01",
+    "pdf": "https://www.caam.gov.my/wp-content/uploads/2025/08/Act-A1723-PINDAAN-ACT-788.pdf",
+    "reviewed_pages": [
+      3,
+      5,
+      6,
+      13,
+      57,
+      58,
+      59,
+      60
+    ],
+    "gazette": "P.U. (B) 279/2025",
+    "gazette_url": "https://www.caam.gov.my/wp-content/uploads/2025/09/7.-Appointment-of-Date-of-Coming-Into-Operation-of-Civil-Aviation-Authority-of-Malaysia-Amendment-Act-2024-P.U.-B-2792025.pdf",
+    "gazette_page": 2
+  },
+  "rules": [
+    {
+      "section": "4",
+      "kind": "transfer_institutional_powers",
+      "conditions": [
+        "pre_transition_power_or_right_or_duty"
+      ]
+    },
+    {
+      "section": "6",
+      "kind": "existing_contracts",
+      "conditions": [
+        "subsisting_before_transition",
+        "affects_transferred_property_or_money"
+      ]
+    },
+    {
+      "section": "7",
+      "kind": "operating_concession_agreements",
+      "conditions": [
+        "subsisting_before_transition",
+        "unexpired_at_query",
+        "subject_to_terms"
+      ]
+    },
+    {
+      "section": "8",
+      "kind": "pending_applications_complaints",
+      "conditions": [
+        "under_771",
+        "pending_at_transition"
+      ]
+    },
+    {
+      "section": "9",
+      "kind": "existing_licences_permits_rights",
+      "conditions": [
+        "qualifying_valid_at_transition",
+        "unexpired_at_query",
+        "subject_to_terms",
+        "not_cancelled"
+      ]
+    },
+    {
+      "section": "10",
+      "kind": "existing_orders_decisions",
+      "conditions": [
+        "made_before_transition",
+        "under_771",
+        "unexpired_at_query",
+        "subject_to_terms"
+      ]
+    },
+    {
+      "section": "12",
+      "kind": "proceedings_appeals",
+      "conditions": [
+        "qualifying_proceeding_or_appeal"
+      ]
+    },
+    {
+      "section": "13(1)",
+      "kind": "written_law_continuity",
+      "conditions": [
+        "in_force_before_transition",
+        "compatible_with_856",
+        "not_amended_or_revoked"
+      ]
+    },
+    {
+      "section": "13(2)",
+      "kind": "institutional_reference_substitution",
+      "conditions": [
+        "reference_is_to_commission_not_act",
+        "within_written_law_or_document"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "id": "aviation_service_definition",
+      "old": {
+        "kind": "definition",
+        "section": "2",
+        "term": "aviation service",
+        "pages": [
+          14
+        ]
+      },
+      "new": {
+        "kind": "definition",
+        "section": "2",
+        "term": "aviation service",
+        "amendment_section": "3(c)",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "relation": "body_topic_correspondence_with_wording_changes",
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "id": "ground_handling_licence",
+      "old": {
+        "kind": "section",
+        "section": "37",
+        "pages": [
+          37,
+          38
+        ]
+      },
+      "new": {
+        "kind": "section",
+        "section": "36C",
+        "amendment_section": "15",
+        "pages": [
+          13
+        ]
+      },
+      "relation": "body_topic_correspondence_with_wording_changes",
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "id": "aerodrome_operator_licence",
+      "old": {
+        "kind": "section",
+        "section": "38",
+        "pages": [
+          38
+        ]
+      },
+      "new": {
+        "kind": "section",
+        "section": "36D",
+        "amendment_section": "15",
+        "pages": [
+          13
+        ]
+      },
+      "relation": "body_topic_correspondence_with_wording_changes",
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "id": "ground_handling_schedule",
+      "old": {
+        "kind": "schedule",
+        "schedule": 2,
+        "pages": [
+          91,
+          92,
+          93
+        ],
+        "enabling_section": "37"
+      },
+      "new": {
+        "kind": "schedule",
+        "schedule": 2,
+        "amendment_section": "20",
+        "pages": [
+          57,
+          58,
+          59
+        ],
+        "enabling_section": "36C(1)"
+      },
+      "relation": "13_same_numbered_category_topics_not_full_text_equivalence",
+      "old_items": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "new_items": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "observed_differences": [
+        "item 5(d) parking and/or hangar space versus parking or hangar space",
+        "item 13 Commission versus Authority",
+        "minor wording and punctuation changes"
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    }
+  ],
+  "source_controls": [
+    {
+      "path": "acts/1969/3-civil-aviation/s-024-a.md",
+      "blob": "ff64f744ff503bfc46ce12f841cc3783e51bbde6",
+      "line": 3,
+      "expected_kind": "statutory_act",
+      "metadata_date": "2016-10-31"
+    },
+    {
+      "path": "acts/1999/599-consumer-protection/s-099.md",
+      "blob": "7ed187c11d31da96d1d55dd3b0dbba820cfdcb01",
+      "line": 19,
+      "expected_kind": "statutory_act",
+      "expected_mapping": "aviation_service_definition"
+    },
+    {
+      "path": "acts/2010/712-competition/s-067.md",
+      "blob": "22f92adc1587b04984de24b45d8c0be8d2a0cc77",
+      "line": 15,
+      "expected_kind": "statutory_act",
+      "metadata_date": "2024-11-01",
+      "note": "Appended schedule text, not an address in s67."
+    },
+    {
+      "path": "subsidiary/2016/pua-0097-civil-aviation-regulations/reg-139.md",
+      "blob": "da13f064160db7ba7678a106d69ec23e48a26ac0",
+      "line": 7,
+      "expected_kind": "statutory_act",
+      "expected_mapping": "ground_handling_schedule"
+    },
+    {
+      "path": "subsidiary/2019/pua-0099-civil-aviation-security-regulations/reg-002.md",
+      "blob": "094d6efc0c4494b6b9b8239a6ff86f7855c306d4",
+      "line": 45,
+      "expected_kind": "statutory_act",
+      "expected_mapping": "aerodrome_operator_licence"
+    },
+    {
+      "path": "subsidiary/2019/pua-0099-civil-aviation-security-regulations/reg-002.md",
+      "blob": "094d6efc0c4494b6b9b8239a6ff86f7855c306d4",
+      "line": 47,
+      "expected_kind": "statutory_act",
+      "expected_mapping": "ground_handling_licence"
+    },
+    {
+      "path": "subsidiary/2018/pua-0115-malaysian-aviation-commission-code-of-conduct-regulations/preamble.md",
+      "blob": "b329844ff7f36ff26d4feaf40da725291c1d5805",
+      "line": 3,
+      "expected_kind": "statutory_act",
+      "expected_context": "enabling_text_candidate"
+    }
+  ],
+  "regulator_inventory": {
+    "url": "https://www.caam.gov.my/legislation-regulations/general/subsidiary-legislation/",
+    "observed_on": "2026-12-11",
+    "scope": "regulator listed instruments and general continuity statement only, not proof that an individual instrument meets all savings conditions",
+    "listed_keys": [
+      "A:100/2016",
+      "A:289/2016",
+      "A:427/2017",
+      "A:115/2024",
+      "A:136/2024",
+      "A:115/2018",
+      "A:81/2018",
+      "B:305/2016",
+      "B:250/2019",
+      "B:345/2024"
+    ]
+  },
+  "limitations": [
+    "Manual page-image observations; external PDF byte authenticity not established by CI.",
+    "Historical snapshot not certified as last pre-repeal version.",
+    "Typed rules encode necessary evidence gates, not complete statutory interpretation.",
+    "A reference to a statute is not resolved merely by a rule substituting an institution.",
+    "Regulator catalogue listing is corroboration, not adjudication of individual expiry or amendment/revocation.",
+    "Pinned subsidiary files may misclassify schedule items; paths are not automatically legal addresses."
+  ]
+}

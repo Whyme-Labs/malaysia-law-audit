@@ -43,6 +43,8 @@ CASE_PATH="subsidiary/2012/pua-0491-customs-prohibition-of-exports-order/"
 CLAUSE_SHA="02157b4a9aac167d1533a8d6e8f504763918e3e2"
 README_SHA="3f4a88de796578c0c5e3b276c7102ce12ce124c0"
 PARA3_SHA="e297ac1b7904a3ea07e1321395cbd9b0e4b7cee7"
+PARA9_SHA="c3e9576daeef6725b9d82f86488e7a74f2138af9"
+MIRROR="https://www.env.go.jp/en/recycle/asian_net/Country_Information/Law_N_Regulation/Malaysia/pua_20121231_Larangan%20Export.pdf"
 PRIMARY="https://www.customs.gov.my/ms/ip/ip_co1/Pengedaran%20Perintah%20Bil%202%282013%29/pua_20121231_Larangan%20Export.pdf"
 SECONDARY="https://www.ctim.org.my/file/Jan%202013/e-CTIM%2012%20of%202013%20-%20Customs%20%28Prohibition%20of%20Imports%29%20%20Customs%20%28Prohibition%20of%20Exports%29%20Order%202012%20%28F210113%29.pdf"
 DEFAULT_SUFFIX="(the day after its publication in the Gazette; it names no other day (Interpretation Acts 1948 and 1967 [Act 388], s. 19(1)))."
@@ -180,18 +182,34 @@ def source_review(sources,rows):
         h=re.match(r"^\(([a-z])\)\s+",l)
         if h:labels.append({"label":h[1],"line":i,"span":make_span(l,1,2)})
     require([x["label"] for x in labels]==["a","b","b"],"A491 label sequence drift")
+    para9,p9blob,p9digest=sources.get(CASE_PATH+"para-009.md")
+    require(p9blob==PARA9_SHA,"A491 para9 pin")
+    lexical=[]
+    for i,l in enumerate(para9,1):
+        for h in re.finditer(r"\bimportation\b",l,re.I):
+            lexical.append({"line":i,"span":make_span(l,*h.span()),"token":h[0]})
+    require(len(lexical)==1 and not any(re.search(r"\bexportation\b",l,re.I) for l in para9),"A491 savings token drift")
     cases=[
       {"kind":"commencement_metadata_discrepancy","prior_id":r["id"],
        "source_path":r["source_path"],"source_blob":CLAUSE_SHA,"metadata_blob":README_SHA,
        "publication":"2012-12-31","stated_date":"2013-03-01","metadata_date":"2013-01-01","delta_days":-59,
        "month_token":"Mac","primary_source":{"url":PRIMARY,"pages":[1,2,6],"verification":"bilingual_indexed_text_reviewed_images_unavailable"},
        "secondary_source":{"url":SECONDARY,"page":2,"date":"2013-01-21","verification":"page_image_reviewed"},
-       "finding":"pinned_metadata_contradicted_by_hosted_gazette_text_and_contemporary_secondary_source",
+       "page_image_review":{"url":MIRROR,"pages":[1,2,6],"verification":"bilingual_gazette_images_reviewed_on_government_mirror"},
+       "finding":"pinned_metadata_contradicted_by_bilingual_gazette_images_and_secondary_source",
        "legal_effect":"unresolved","legal_replay_eligible":False},
       {"kind":"bilingual_label_sequence_candidate","source_path":CASE_PATH+"para-003.md","source_blob":blob,"source_sha256":digest,
        "english_extracted_labels":labels,"english_hosted_indexed_labels":["a","b","b"],"malay_hosted_indexed_labels":["a","b","c"],
        "primary_source":{"url":PRIMARY,"pages":[2,3,6],"verification":"bilingual_indexed_text_reviewed_images_unavailable"},
-       "finding":"possible_printed_label_discrepancy_requires_page_image_confirmation",
+       "page_image_review":{"url":MIRROR,"pages":[2,3,6],"verification":"bilingual_gazette_images_reviewed_on_government_mirror"},
+       "finding":"page_image_confirmed_duplicate_english_label_and_malay_distinct_labels",
+       "legal_effect":"unresolved","legal_replay_eligible":False},
+      {"kind":"bilingual_trade_direction_discrepancy","source_path":CASE_PATH+"para-009.md",
+       "source_blob":p9blob,"source_sha256":p9digest,"english_tokens":lexical,
+       "english_direction":"importation","malay_direction":"pengeksportan",
+       "normalized_english_direction":"import","normalized_malay_direction":"export",
+       "page_image_review":{"url":MIRROR,"pages":[5,8],"verification":"bilingual_gazette_images_reviewed_on_government_mirror"},
+       "finding":"page_image_confirmed_different_trade_direction_in_savings_clause",
        "legal_effect":"unresolved","legal_replay_eligible":False}
     ]
     for c in cases:c["id"]=exact_id(c)
@@ -261,6 +279,8 @@ def lean_text(counts,review,cases):
       "theorem malay_label_sequence_distinct : ([1,2,3] : List Nat).Nodup := by decide"]
     # Nodup is a proposition; use a negated proposition rather than equality to False.
     out[-2]="theorem english_duplicate_label : ¬ ([1,2,2] : List Nat).Nodup := by decide"
+    out += ["inductive TradeDirection where | imports | exports deriving DecidableEq",
+            "theorem savings_direction_discrepancy : TradeDirection.imports ≠ TradeDirection.exports := by decide"]
     for r in review:
         a=date.fromisoformat(r["date"]).toordinal();b=date.fromisoformat(r["metadata_date"]).toordinal()
         out.append(f"theorem d_{r['prior_id']} : ({b} : Int) - {a} = ({r['diagnostics']['date_delta_days']} : Int) := by decide")
@@ -302,7 +322,7 @@ def main():
       "counts":counts,"preserved_v69_ids":[r["id"] for r in prior["rows"]],"rationale_review":review,
       "withheld_line_review_queue":withheld,"malay_only_month_candidates":months,
       "stratified_review_sample":sample,"source_review":cases,"lean_sha256":sha256(lean.encode()),
-      "limits":"Source replay is not external adjudication; no false-positive estimate or legal validity claim. The bilingual Gazette text is indexed; original page images could not be retrieved."}
+      "limits":"Source replay is not external adjudication; no false-positive estimate or legal validity claim. Customs-hosted indexed text corroborated; bilingual Gazette page images reviewed on Japan Ministry of Environment mirror. No authenticated bytes, correction-history completeness or legal effect asserted."}
     paths=[a.output.resolve(),a.lean.resolve()]
     require(len(set(paths))==2 and all(not x.exists() and x!=src.root and src.root not in x.parents for x in paths),"unsafe output")
     with paths[0].open("x",encoding="utf-8") as f:json.dump(report,f,indent=2,ensure_ascii=False);f.write("\n")

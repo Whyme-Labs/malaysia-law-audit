@@ -1,0 +1,134 @@
+{
+  "version": "v0.65",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "baseline": "v0.64",
+  "baseline_periods": 234,
+  "baseline_deferred_cues": 116,
+  "review_date": "2026-12-11",
+  "limits": "Finite textual intervals only. No legal validity, coverage, expiry or operational status established. Pinned-only rows are not independent primary-source verification. Scoped clauses never become whole-instrument metadata discrepancy findings.",
+  "controls": [
+    {
+      "path": "subsidiary/2024/pua-0093-lembaga-pembangunan-industri-pembinaan-malaysia-imposition-o/para-001.md",
+      "blob": "0cb5852fb83546f44f913d51e2a1f7112deef89b",
+      "metadata_blob": "d87592d5a84a24611310d5bf94cffbfb3df6f6ca",
+      "instrument_key": "A:93/2024",
+      "periods": [
+        [
+          "whole",
+          "2024-01-01",
+          "2024-12-31",
+          87
+        ]
+      ],
+      "verification": "bilingual_gazette_images_reviewed",
+      "source_url": "https://www.cidb.gov.my/wp-content/uploads/2024/04/PUA-93-2024.pdf",
+      "source_pages": [
+        2,
+        3
+      ],
+      "publication": "2024-03-27",
+      "printed_reference": "P.U. (A) 93",
+      "publication_identity": "2024 issue identity via publication date and order title",
+      "note": "Both language page images establish paragraph 1(2). The README's default 2024-03-28 contradicts the expressly deemed 2024-01-01 date. This is metadata error, not a drafting defect."
+    },
+    {
+      "path": "subsidiary/2023/pua-0190-customs-anti-dumping-duties-no-3-2020-amendment-order/para-001.md",
+      "blob": "8ef585b1e51f27c351cfc3a53327576b1e4258ec",
+      "metadata_blob": "f1393826b214d24f2e64d88ea90a3e2217cfe105",
+      "instrument_key": "A:190/2023",
+      "periods": [
+        [
+          "except",
+          "2023-06-27",
+          "2025-12-11",
+          null
+        ],
+        [
+          "named",
+          "2022-06-01",
+          "2025-12-11",
+          null
+        ]
+      ],
+      "verification": "official_catalogue_text_corroborated",
+      "source_url": "https://lom.agc.gov.my/act-detail.php?a=dHlwZT0mYWN0PTUwNCZsYW5nPUJNJmxhbmd1YWdlPUJJfDMzZDZkYTZkNzRlOTJkNmNmNDVkNDI2MDI5YjBhZGY0Y2IxNGVhMTIyYWViOWJjYWZlODBlYzQ0N2M0ODg3MTg%3D",
+      "source_pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/1829548/PUA190.pdf",
+      "note": "Catalogue independently confirms separate dates; original PDF image unavailable. The single README date cannot establish whole-instrument commencement."
+    },
+    {
+      "path": "subsidiary/2013/pua-0171-customs-values-palm-kernel-no-6-order/para-001.md",
+      "blob": "490ddfb13380cf40c594204ddc11dea881ddf5a6",
+      "metadata_blob": "3a26d3ff5c912df15564cfbbacce8be671a2ab7e",
+      "instrument_key": "A:171/2013",
+      "periods": [
+        [
+          "whole",
+          "2013-06-01",
+          "2013-06-30",
+          3
+        ]
+      ],
+      "verification": "pinned_extraction_only"
+    },
+    {
+      "path": "subsidiary/2024/pua-0448-lembaga-pembangunan-industri-pembinaan-malaysia-imposition-o/para-001.md",
+      "blob": "bdfd79f78d9432535e4054d849e525b964d23ebe",
+      "metadata_blob": "4fc8b91e1fd3b8614f41c347176d7ca59eebc71f",
+      "instrument_key": "A:448/2024",
+      "periods": [
+        [
+          "whole",
+          "2025-01-01",
+          "2025-12-31",
+          0
+        ]
+      ],
+      "verification": "pinned_extraction_only"
+    },
+    {
+      "path": "subsidiary/2013/pua-0339-customs-anti-dumping-duties-no-3-order/para-001.md",
+      "blob": "75c00130e57b4a43ad4245c86d65d894cc72e430",
+      "metadata_blob": "4be738c0befb4ad3f3feba1fdc09790a1385f297",
+      "instrument_key": "A:339/2013",
+      "periods": [
+        [
+          "whole",
+          "2013-11-16",
+          "2018-11-15",
+          0
+        ]
+      ],
+      "verification": "pinned_extraction_only"
+    },
+    {
+      "path": "subsidiary/2015/pua-0029-diplomatic-and-consular-officers-oaths-and-fees-remission-of/reg-001.md",
+      "blob": "065982f454114a05a12c22b6b6b896a1d08c5117",
+      "metadata_blob": "510967b99261bb09768900dede354b565f367541",
+      "instrument_key": "A:29/2015",
+      "periods": [
+        [
+          "whole",
+          "2015-02-15",
+          "2015-12-31",
+          0
+        ]
+      ],
+      "verification": "pinned_extraction_only"
+    },
+    {
+      "path": "subsidiary/2020/pua-0133-prevention-and-control-of-infectious-diseases-measures-withi/reg-001.md",
+      "blob": "a17904995b1d75eb88eefc8362303d36a0374d59",
+      "metadata_blob": "05ec6e77c79af322088d821c3a895bbb6b88f108",
+      "instrument_key": "A:133/2020",
+      "periods": [
+        [
+          "whole",
+          "2020-04-29",
+          "2020-05-12",
+          0
+        ]
+      ],
+      "verification": "pinned_extraction_only"
+    }
+  ]
+}

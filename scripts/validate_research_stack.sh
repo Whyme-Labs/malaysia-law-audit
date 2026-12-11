@@ -167,6 +167,8 @@ run_gate marker_closure_v98_v99_tests "$PYTHON" marker_closure_v98_v99.py --self
 run_gate marker_closure_v98_v99_replay "$PYTHON" marker_closure_v98_v99.py "$CORPUS" --v93 "$OUT/embedded-address-actors-v93.json" --v94 "$OUT/virtual-sections-act246-v94.json" --v96 "$OUT/root-context-virtual-v96.json" --v97 "$OUT/part-qualified-address-v97.json" --output "$OUT/marker-closure-v99.json" --lean "$OUT/MarkerClosureGenerated.lean"
 run_gate scoped_reference_census_v100_tests "$PYTHON" scoped_reference_census_v100.py --self-test
 run_gate scoped_reference_census_v100_replay "$PYTHON" scoped_reference_census_v100.py "$CORPUS" --spans "$OUT/reference-spans.json" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v94 "$OUT/virtual-sections-act246-v94.json" --v96 "$OUT/root-context-virtual-v96.json" --v97 "$OUT/part-qualified-address-v97.json" --v99 "$OUT/marker-closure-v99.json" --output "$OUT/scoped-reference-census-v100.json" --lean "$OUT/ScopedReferenceGenerated.lean"
+run_gate quarantine_closure_v101_v102_tests "$PYTHON" quarantine_closure_v101_v102.py --self-test
+run_gate quarantine_closure_v101_v102_replay "$PYTHON" quarantine_closure_v101_v102.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v94 "$OUT/virtual-sections-act246-v94.json" --v97 "$OUT/part-qualified-address-v97.json" --v100 "$OUT/scoped-reference-census-v100.json" --output "$OUT/quarantine-closure-v102.json" --lean "$OUT/QuarantineClosureGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -221,6 +223,7 @@ run_gate root_context_virtual_v95_v96_lean_kernel "$LEAN" "$OUT/RootContextVirtu
 run_gate part_qualified_address_v97_lean_kernel "$LEAN" "$OUT/PartQualifiedGenerated.lean" || kernel_status=1
 run_gate marker_closure_v98_v99_lean_kernel "$LEAN" "$OUT/MarkerClosureGenerated.lean" || kernel_status=1
 run_gate scoped_reference_census_v100_lean_kernel "$LEAN" "$OUT/ScopedReferenceGenerated.lean" || kernel_status=1
+run_gate quarantine_closure_v101_v102_lean_kernel "$LEAN" "$OUT/QuarantineClosureGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -230,4 +233,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.100 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.102 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

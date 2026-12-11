@@ -123,6 +123,8 @@ run_gate finite_exemption_v64_tests "$PYTHON" finite_exemption_v64.py --self-tes
 run_gate finite_exemption_v64_replay "$PYTHON" finite_exemption_v64.py "$CORPUS" --aviation "$OUT/aviation-continuity-v62.json" --closure "$OUT/aviation-schedule-closure-v63.json" --output "$OUT/finite-exemption-v64.json" --lean "$OUT/FiniteExemptionsGenerated.lean"
 run_gate temporal_scope_v65_tests "$PYTHON" temporal_scope_v65.py --self-test
 run_gate temporal_scope_v65_replay "$PYTHON" temporal_scope_v65.py "$CORPUS" --baseline "$OUT/finite-exemption-v64.json" --output "$OUT/temporal-scope-v65.json" --lean "$OUT/TemporalScopeGenerated.lean"
+run_gate period_closure_v66_v67_tests "$PYTHON" period_closure_v66_v67.py --self-test
+run_gate period_closure_v66_v67_replay "$PYTHON" period_closure_v66_v67.py "$CORPUS" --prior "$OUT/temporal-scope-v65.json" --output "$OUT/period-closure-v67.json" --lean "$OUT/PeriodClosureGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -155,6 +157,7 @@ run_gate aviation_continuity_v62_lean_kernel "$LEAN" "$OUT/AviationContinuityGen
 run_gate aviation_schedule_closure_v63_lean_kernel "$LEAN" "$OUT/AviationScheduleClosureGenerated.lean" || kernel_status=1
 run_gate finite_exemption_v64_lean_kernel "$LEAN" "$OUT/FiniteExemptionsGenerated.lean" || kernel_status=1
 run_gate temporal_scope_v65_lean_kernel "$LEAN" "$OUT/TemporalScopeGenerated.lean" || kernel_status=1
+run_gate period_closure_v66_v67_lean_kernel "$LEAN" "$OUT/PeriodClosureGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -164,4 +167,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.65 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.67 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

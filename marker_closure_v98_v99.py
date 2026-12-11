@@ -166,7 +166,7 @@ def marker_triage(src,v94,v96,v97,new,lab):
                        command_anchor=unique_phrase(ls,phrase,n),qualification="pinned_extraction_context_only")
         elif p==MP and section in MP_MARKERS:
             row.update(disposition="schedule_paragraph_context_recovered",target_kind="schedule_paragraph",
-                       schedule_heading=unique_phrase(ls,"First Schedule",n),
+                       schedule_heading=anchor(ls,15,"First Schedule"),
                        schedule_reference=unique_phrase(ls,"[Sections 8, 10, 12 and 13]",n),
                        qualification="pinned_extraction_context_only")
         elif k==(LAB,"29"):
@@ -190,7 +190,7 @@ def marker_triage(src,v94,v96,v97,new,lab):
              "marker_anchor":m["marker_anchor"],"section":m["marker_section"],"legal_replay_eligible":False}
         if p==MP:
             row.update(disposition="same_number_schedule_paragraph",
-                       schedule_heading=unique_phrase(ls,"First Schedule",n),
+                       schedule_heading=anchor(ls,15,"First Schedule"),
                        schedule_reference=unique_phrase(ls,"[Sections 8, 10, 12 and 13]",n))
         elif p==LAB:
             row.update(disposition="same_number_appended_amending_act_note",origin_record_id=lab[0]["id"])

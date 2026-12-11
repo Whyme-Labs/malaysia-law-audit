@@ -149,6 +149,8 @@ run_gate gap_penalty_replay_v84_v85_tests "$PYTHON" gap_penalty_replay_v84_v85.p
 run_gate gap_penalty_replay_v84_v85_replay "$PYTHON" gap_penalty_replay_v84_v85.py "$CORPUS" --v81 "$OUT/offence-gap-review-v81.json" --v83 "$OUT/inserted-gap-penalty-v83.json" --output "$OUT/gap-penalty-replay-v85.json" --lean "$OUT/GapPenaltyReplayGenerated.lean"
 run_gate direct_offence_coverage_v86_tests "$PYTHON" direct_offence_coverage_v86.py --self-test
 run_gate direct_offence_coverage_v86_replay "$PYTHON" direct_offence_coverage_v86.py "$CORPUS" --v75 "$OUT/structural-lineage-v75.json" --v79 "$OUT/suffix-inventory-v79.json" --v83 "$OUT/inserted-gap-penalty-v83.json" --v85 "$OUT/gap-penalty-replay-v85.json" --output "$OUT/direct-offence-coverage-v86.json" --lean "$OUT/DirectOffenceCoverageGenerated.lean"
+run_gate tiered_sanctions_v87_v88_tests "$PYTHON" tiered_sanctions_v87_v88.py --self-test
+run_gate tiered_sanctions_v87_v88_replay "$PYTHON" tiered_sanctions_v87_v88.py "$CORPUS" --v75 "$OUT/structural-lineage-v75.json" --v79 "$OUT/suffix-inventory-v79.json" --v85 "$OUT/gap-penalty-replay-v85.json" --v86 "$OUT/direct-offence-coverage-v86.json" --output "$OUT/tiered-sanctions-v88.json" --lean "$OUT/TieredSanctionsGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -194,6 +196,7 @@ run_gate offence_gap_review_v80_v81_lean_kernel "$LEAN" "$OUT/OffenceGapReviewGe
 run_gate inserted_gap_penalty_v82_v83_lean_kernel "$LEAN" "$OUT/InsertedGapPenaltyGenerated.lean" || kernel_status=1
 run_gate gap_penalty_replay_v84_v85_lean_kernel "$LEAN" "$OUT/GapPenaltyReplayGenerated.lean" || kernel_status=1
 run_gate direct_offence_coverage_v86_lean_kernel "$LEAN" "$OUT/DirectOffenceCoverageGenerated.lean" || kernel_status=1
+run_gate tiered_sanctions_v87_v88_lean_kernel "$LEAN" "$OUT/TieredSanctionsGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -203,4 +206,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.86 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.88 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

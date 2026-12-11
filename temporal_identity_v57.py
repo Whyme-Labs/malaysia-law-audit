@@ -24,7 +24,7 @@ MISMATCH=lambda r:r["status"].startswith("literal_disagreement")
 DEFINITION=re.compile(r'“Professional Quantity Surveyor”\s+has the same meaning assigned to it in the Quantity Surveyors Act 1967\s+\[Act 438\]',re.I)
 NEW_CODES={"supplemental_identity_concordance":1,"supplemental_historical_alias":2,
            "typographic_title_concordance":3,"expanded_title_number_disagreement":4,
-           "title_variant_ambiguous":5,"still_unresolved":6}
+           "title_variant_ambiguous":5,"still_unresolved":6,"supplemental_revised_alias":7}
 
 def normalized(s):
     # Only typography changes. Preserve all words, apostrophe position,
@@ -197,6 +197,12 @@ def mismatch_dispositions(sources,d,m,aliases):
     require(Counter(x["disposition"] for x in out)=={"documented_historical_number":5,"source_supported_discrepancy_family":4},"disposition counts")
     return out,families
 
+def revised_alias(aliases,title,expected,observed):
+    # A supplemental record can hold the predecessor rather than the revised number.
+    a=aliases.get((normalized(title),expected))
+    return a if a and a["old"]==expected and a["new"]==observed else None
+
+
 def expand_unresolved(sources,d,m,aliases):
     registered,numbers,_=registry55(sources)
     # External records must actually be absent from the pinned registry.
@@ -223,7 +229,11 @@ def expand_unresolved(sources,d,m,aliases):
                 alias=aliases.get((normalized(expected["title"]),observed))
                 if alias and alias["new"]==expected["number"]:
                     st="supplemental_historical_alias";md=source_metadata(sources,r)
-                else:st="expanded_title_number_disagreement";alias=None
+                else:
+                    alias=revised_alias(aliases,expected["title"],expected["number"],observed)
+                    if alias:
+                        st="supplemental_revised_alias";md=source_metadata(sources,r)
+                    else:st="expanded_title_number_disagreement";alias=None
         require(st in NEW_CODES,"unrecognized disposition")
         rows.append({"observation_id":r["id"],"source_path":r["source_path"],"line":r["line"],
                     "bracket_span":r["bracket_span"],"title_span":ts,"observed_number":r["observed_number"],
@@ -234,6 +244,8 @@ def expand_unresolved(sources,d,m,aliases):
     # Independent real control: known absent Income Tax Act identity.
     controls=[r for r in rows if r["source_path"]=="acts/2000/608-finance-no-2/s-002.md" and r["observed_number"]=="53"]
     require(len(controls)==1 and controls[0]["disposition"]=="supplemental_identity_concordance","external recovery control")
+    revised=[r for r in rows if r["source_path"]=="acts/2013/759-islamic-financial-services/s-002.md" and r["observed_number"]=="832"]
+    require(len(revised)==1 and revised[0]["disposition"]=="supplemental_revised_alias","revised alias recovery control")
     return rows
 
 def lean_text(dispositions,families,expanded,counts):
@@ -288,7 +300,7 @@ def replay(sources,d,m):
             "alias_metadata_timing":dict(Counter(r["timing"] for r in dispositions if "timing" in r)),
             "expanded_unresolved_brackets":len(expanded),"expanded_dispositions":dict(Counter(r["disposition"] for r in expanded)),
             "supplemental_by_number":dict(Counter(r["observed_number"] for r in expanded
-                if r["disposition"] in ("supplemental_identity_concordance","supplemental_historical_alias"))),
+                if r["disposition"] in ("supplemental_identity_concordance","supplemental_historical_alias","supplemental_revised_alias"))),
             "additional_review_candidates":sum(r["disposition"]=="expanded_title_number_disagreement" for r in expanded),
             "confirmed_legal_defects":0,"legal_replay_eligible":0}
     return counts,dispositions,families,expanded,rest
@@ -313,6 +325,12 @@ class Tests(unittest.TestCase):
         idx=build_index({},[{"title":"Companies Act 1965","number":"125"}])
         s="Unknown Companies Act 1965 [Act 125]";h=next(BRACKET.finditer(s))
         self.assertEqual(recover_prefix(s,0,h.start(),idx)[2],"still_unresolved")
+    def test_revised_alias(self):
+        a={"title":"Societies Act 1966","old":"335","new":"832","old_from":"1987-10-19","new_from":"2021-12-01"}
+        aliases={(normalized(a["title"]),a["old"]):a}
+        self.assertEqual(revised_alias(aliases,"Societies Act 1966","335","832"),a)
+        self.assertIsNone(revised_alias(aliases,"Societies Act 1966","335","60"))
+        self.assertIsNone(revised_alias(aliases,"Different Act 1966","335","832"))
     def test_alias(self):
         a={"old_from":"1970-04-14","new_from":"2016-11-17"}
         self.assertEqual(alias_timing({"date":"2016-11-16"},a),"metadata_during_documented_old_number")

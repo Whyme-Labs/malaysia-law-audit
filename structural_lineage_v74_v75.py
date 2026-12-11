@@ -165,7 +165,7 @@ def scan(sources):
         states[status]+=1;families[identity["family"]]+=1
         for g in local:
             g.update(file_id=row["id"],source_path=path,source_blob=blob,
-                     "legal_effect":"unresolved","legal_replay_eligible":False)
+                     legal_effect="unresolved",legal_replay_eligible=False)
             g["id"]=exact_id(g);groups.append(g);gs[g["state"]]+=1
         # Bound retained corpus text; metadata ledger does not store full text.
         sources.cache.pop(path,None)

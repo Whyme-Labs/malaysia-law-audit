@@ -17,7 +17,7 @@ from reference_context_v30 import Sources
 from independent_replay_v70_v71 import exact_id
 from structural_lineage_v74_v75 import classify_path,extract_tokens,classify_file
 
-SUFFIX=re.compile(r"^(?P<prefix>(?:s|sec|art|para|reg|rule|order)-)(?P<number>\d+)(?P<suffix>(?:-?[a-z]+)+)\.md$",re.I)
+SUFFIX=re.compile(r"^(?P<prefix>(?:s|sec|art|para|reg|rule|order)-)(?P<number>\d+)(?P<suffix>-?[a-z]+(?:-[a-z]+)*)\.md$",re.I)
 CONTROLS={
     "acts/1996/550-education/s-009-a.md":("9A","140d7181cdad0b2a46c407326f019b9b50a3c433"),
     "acts/1996/550-education/s-029-a.md":("29A","9a1f183a824b7e801ad2aca225bc80ecd0522248"),

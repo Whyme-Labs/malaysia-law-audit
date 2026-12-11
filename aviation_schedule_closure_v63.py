@@ -101,7 +101,7 @@ def lean_text():
     return """-- Witnesses about the recorded schedule inventories and event order, not legal validity.
 namespace AviationScheduleClosureV63
 inductive Address where
-  | section (act section : Nat)
+  | sectionAddress (act sectionNumber : Nat)
   | scheduleItem (act schedule : Nat) (item : String)
   deriving DecidableEq
 inductive Window where | before | between | after deriving DecidableEq
@@ -110,7 +110,7 @@ def window (d : Nat) : Window :=
 def oldActs : List Nat := [588,610,144,771]
 def newActs : List Nat := [588,610,144,788,501,741]
 theorem source_heading_not_schedule :
-  Address.section 712 67 ≠ Address.scheduleItem 712 1 "4" := by decide
+  Address.sectionAddress 712 67 ≠ Address.scheduleItem 712 1 "4" := by decide
 theorem old_reference_present : 771 ∈ oldActs := by decide
 theorem replacement_removes_old_reference : 771 ∉ newActs := by decide
 theorem replacement_contains_successor : 788 ∈ newActs := by decide
@@ -120,7 +120,7 @@ theorem before_replacement : window 20261130 = .between := by decide
 theorem replacement_boundary : window 20261201 = .after := by decide
 theorem after_replacement : window 20261211 = .after := by decide
 theorem exact_address_not_section :
-  Address.scheduleItem 712 1 "d" ≠ Address.section 712 33 := by decide
+  Address.scheduleItem 712 1 "d" ≠ Address.sectionAddress 712 33 := by decide
 end AviationScheduleClosureV63
 """
 

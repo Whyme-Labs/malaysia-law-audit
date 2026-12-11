@@ -190,7 +190,7 @@
       "number": "360",
       "title": "Bankruptcy Act 1967",
       "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/20170518_A1534_BI_Act%20A1534.pdf",
-      "verification": "official_amendment_text_and_pinned_source",
+      "verification": "official_amendment_image_and_pinned_source",
       "pinned_source": {
         "path": "acts/2017/a1534-bankruptcy-amendment/s-002.md",
         "blob": "a908b1c58bd22d17a5a36b07fcbe1bb9465f0411"
@@ -199,7 +199,11 @@
       "amendment": "A1534 ss4-5",
       "note": "Express reference construction; no applicability adjudication",
       "operative_status": "not_inferred",
-      "provision_inventory": "not_supplied"
+      "provision_inventory": "not_supplied",
+      "pdf_pages": [
+        3,
+        4
+      ]
     },
     {
       "number": "445",
@@ -216,7 +220,7 @@
       "number": "613",
       "title": "Anti-Money Laundering Act 2001",
       "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/625_BI/ACT%20613.pdf",
-      "pdf_page": 27,
+      "pdf_page": 1,
       "verification": "official_original_text_image",
       "note": "Original title; date of historical reference not inferred",
       "operative_status": "not_inferred",

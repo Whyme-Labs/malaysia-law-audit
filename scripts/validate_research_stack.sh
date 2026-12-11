@@ -117,6 +117,8 @@ run_gate catalogue_schedule_v61_tests "$PYTHON" catalogue_schedule_v61.py --self
 run_gate catalogue_schedule_v61_replay "$PYTHON" catalogue_schedule_v61.py "$CORPUS" --title-audit "$OUT/title-number-v55.json" --identity "$OUT/temporal-identity-v57.json" --scope "$OUT/residual-identity-scope-v59.json" --output "$OUT/catalogue-schedule-v61.json" --lean "$OUT/CatalogueScheduleGenerated.lean"
 run_gate aviation_continuity_v62_tests "$PYTHON" aviation_continuity_v62.py --self-test
 run_gate aviation_continuity_v62_replay "$PYTHON" aviation_continuity_v62.py "$CORPUS" --repeals "$OUT/multi-repeal-v50.json" --output "$OUT/aviation-continuity-v62.json" --lean "$OUT/AviationContinuityGenerated.lean"
+run_gate aviation_schedule_closure_v63_tests "$PYTHON" aviation_schedule_closure_v63.py --self-test
+run_gate aviation_schedule_closure_v63_replay "$PYTHON" aviation_schedule_closure_v63.py "$CORPUS" --aviation "$OUT/aviation-continuity-v62.json" --output "$OUT/aviation-schedule-closure-v63.json" --lean "$OUT/AviationScheduleClosureGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -146,6 +148,7 @@ run_gate temporal_identity_v57_lean_kernel "$LEAN" "$OUT/TemporalIdentityGenerat
 run_gate residual_identity_scope_v59_lean_kernel "$LEAN" "$OUT/ResidualIdentityScopeGenerated.lean" || kernel_status=1
 run_gate catalogue_schedule_v61_lean_kernel "$LEAN" "$OUT/CatalogueScheduleGenerated.lean" || kernel_status=1
 run_gate aviation_continuity_v62_lean_kernel "$LEAN" "$OUT/AviationContinuityGenerated.lean" || kernel_status=1
+run_gate aviation_schedule_closure_v63_lean_kernel "$LEAN" "$OUT/AviationScheduleClosureGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -155,4 +158,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.62 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.63 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

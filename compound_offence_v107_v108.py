@@ -16,7 +16,6 @@ from gap_penalty_replay_v84_v85 import restored,normal_address,fine_value
 from direct_offence_coverage_v86 import make_anchor,VERB
 from embedded_address_actors_v92_v93 import parse_variant
 from conditional_penalty_v103_v104 import prior_bound
-from compound_sanctions_v105_v106 import REPEAT
 
 HEADER=re.compile(r"^#\s+Section\s+(\d+[A-Za-z]*)(?:[.\s]|$)",re.I)
 ROOT_LINE=re.compile(r"^\s*(?P<stars>\*{0,2})(?P<number>\d+[A-Za-z]*)\.\s+(?P<body>\S.*)$")
@@ -53,9 +52,10 @@ BANK_DECL=re.compile(r",\s+(?P<declaration>it shall be guilty of an offence)\s+a
 LLP_DECL=re.compile(r",\s+(?P<declaration>the limited liability partnership and every partner of the limited liability partnership commit an offence)\s+and\s+shall\s*,?\s*on conviction\s*,?\s*be liable",re.I)
 DIRECT_TAIL=re.compile(r"\s+to\s+(?P<sanction>.+)\.",re.I)
 BRANCH_TAIL=re.compile(r"(?:\s+to)?[—–-]",re.I)
+EXPLICIT_REPEAT=re.compile(r"(?:,\s+and\s+|\s+and,\s+)(?P<condition>for a second or subsequent offence)(?:,?\s+(?:(?:he|it|the offender) shall be liable\s+)?)\s*to\s+",re.I)
 DAILY=re.compile(
  r",?\s+and,?\s+in the case of a continuing offence,?\s+"
- r"(?:(?:shall,?\s+in addition,?\s+be liable to a daily fine)|(?:to a further fine))\s+not exceeding\s+(?P<cap>[a-z0-9 -]+?)\s+ringgit\s+for\s+(?P<unit>each day|every day(?: or part of a day)?)\s+(?:(?:during which the offence continues(?P<after> after conviction)?)|(?:the offence continues to be committed))",re.I)
+ r"(?:(?:shall,?\s+in addition,?\s+be liable to a daily fine)|(?:to a further fine))\s+not exceeding\s+(?P<cap>[a-z0-9 -]+?)\s+ringgit\s+for\s+(?P<unit>each day|every day(?: or part of a day)?)\s+(?:(?:during which the offence continues(?:(?P<after> after conviction)| to be committed)?)|(?:the offence continues to be committed))$",re.I)
 ACT_BRANCH=re.compile(r"\((?P<label>[ab])\)\s+(?P<condition>if such person is (?P<negative>not )?a (?P<actor>body corporate(?:, partnership or society)?)),\s+to\s+(?P<sanction>.+?)(?P<ending>; or|;|\.)",re.I)
 TOKEN=re.compile(LABEL)
 # Controls are full physical offence lines pinned to the extraction. Expected
@@ -165,7 +165,7 @@ def parse_prefix(text):
             "declaration_range":declaration.span("declaration"),"kind":kind,"tail_offset":pos}
 
 def tiers(ls,i,off,text,branch=None):
-    repeat=list(REPEAT.finditer(text))
+    repeat=list(EXPLICIT_REPEAT.finditer(text))
     if len(repeat)>1:return None
     chunks=[("single",0,len(text),None)]
     if repeat:
@@ -378,6 +378,18 @@ class Tests(unittest.TestCase):
         bad=ls[:-1]+[ls[-1].replace("(1A)","(3A)")]
         b=scope_blocks(bad,"1",root,None)
         self.assertEqual(parse_clause(bad,b["2"],"1",b)[1],"target_label_not_observed")
+    def test_exact_daily_and_repeat_alternatives(self):
+        root={"root_state":"single_verified_root"}
+        ls=["# Section 1. Test","1. (1) Duty.","(2) Subject to subsection (1), a person who contravenes subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding ten thousand ringgit or to imprisonment for a term not exceeding five years or to both, and in the case of a continuing offence shall, in addition, be liable to a daily fine not exceeding five hundred ringgit for each day during which the offence continues to be committed."]
+        b=scope_blocks(ls,"1",root,None)
+        r,e=parse_clause(ls,b["2"],"1",b)
+        self.assertIsNone(e)
+        self.assertEqual(r["continuing_sanction"]["maximum_ringgit_per_stated_unit"],500)
+        self.assertFalse(r["continuing_sanction"]["after_conviction_explicit"])
+        ls=["a fine not exceeding one million ringgit and, for a second or subsequent offence, to a fine not exceeding two million ringgit"]
+        t=tiers(ls,0,0,ls[0])
+        self.assertEqual([x["fine_upper_ringgit"] for x in t],[1000000,2000000])
+        self.assertEqual(t[1]["tier"],"second_or_subsequent")
     def test_branches(self):
         ls=["# Section 1. Test","1. (1) Duty.","(2) Any person who contravenes subsection (1) shall be guilty of an offence and shall, on conviction, be liable—",
             "(a) if such person is a body corporate, partnership or society, to a fine not exceeding one million ringgit;",

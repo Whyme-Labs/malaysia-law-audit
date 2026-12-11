@@ -178,7 +178,7 @@ def lean_text(rows,counts):
          "set_option maxHeartbeats 2000000",
          "inductive TierKind where | single | baseline | repeat deriving DecidableEq",
          "inductive Choice where | fineOnly | custodyOnly | alternativeOrBoth | combined deriving DecidableEq",
-         "structure Address where", "  targetPath : String", "  section : String", "  subsection : Option String", "  deriving DecidableEq",
+         "structure Address where", "  targetPath : String", "  sectionNumber : String", "  subsectionNumber : Option String", "  deriving DecidableEq",
          "structure Tier where", "  condition : TierKind", "  choice : Choice", "  fineLower : Option Nat", "  fineUpper : Option Nat", "  custodyMax : Option Nat",
          "structure DailyRate where", "  maximum : Nat", "  dayOrPart : Bool", "  afterConviction : Bool",
          "structure Clause where", "  cueId : String", "  targets : List Address", "  tiers : List Tier", "  daily : Option DailyRate",

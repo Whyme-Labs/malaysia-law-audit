@@ -31,7 +31,7 @@ for kind,body in FORMS:
     PATTERNS.append((kind,"whole",re.compile(r"\(2\)\s+"+SUBJECT+r"\s+"+body+r"\.",re.I)))
     PATTERNS.append((kind,"except",re.compile(r"\(2\)\s+Except for (?P<address>"+ADDRESS+r"),\s+"+SUBJECT+r"\s+"+body+r"\.",re.I)))
     PATTERNS.append((kind,"named",re.compile(r"\(3\)\s+(?P<address>"+ADDRESS+r")\s+"+body+r"\.",re.I)))
-    PATTERNS.append((kind,"whole",re.compile(r"1\.\s+"+SUBJECT+r"\s+may be cited as (?:the )?[^.!?;]{1,400}?\s+and\s+"+body+r"\.",re.I)))
+    PATTERNS.append((kind,"whole",re.compile(r"1\.\s+"+SUBJECT+r"\s+may be cited as (?:the )?(?:[^.!?;]|No\.){1,400}?\s+and\s+"+body+r"\.",re.I)))
 ANCHOR=re.compile(r"^(?:\(2\)|\(3\)|1\.\s+"+SUBJECT+r"\s+may be cited as\b)",re.I)
 BOUNDARY=re.compile(r"^(?:#|\(?\d+\)[.)]?\s|\d+\.\s|[a-z]\))",re.I)
 CUE=re.compile(r"^\(2\).*?\b(?:period from|period until)\b",re.I)

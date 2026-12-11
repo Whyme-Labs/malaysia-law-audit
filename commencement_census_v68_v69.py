@@ -106,7 +106,8 @@ def classify(lines):
         p=parse_block(t,parts)
         # A title only mentioning commencement is still inventoried. It is
         # not accepted as a dated clause or treated as a competing provision.
-        title_only=PURE_TITLE.fullmatch(t) is not None and p is None
+        title_only=(PURE_TITLE.fullmatch(t) is not None and p is None and
+                    all(re.fullmatch(r"coming\s+into\s+(?:operation|force|effect)|commencement",h[0],re.I) for h in hits))
         observations.append({
             "source_parts":source_parts(lines,parts,0,len(t)),
             "cue_parts":[source_parts(lines,parts,h.start(),h.end()) for h in hits],
@@ -336,6 +337,9 @@ class Tests(unittest.TestCase):
         self.assertEqual(status,"no_active_temporal_cue")
         self.assertIsNone(c)
         self.assertEqual(cues[0]["classification"],"title_only")
+        status,_,c=classify(self.fixture("1. This Order may be cited as the Test Order and comes into operation on 31 April 2024.", "(2) This Order comes into operation on 1 May 2024."))
+        self.assertEqual(status,"unsupported_or_multiple_temporal_clauses")
+        self.assertIsNone(c)
     def test_metadata(self):
         text="This instrument, as published in the Federal Government Gazette on 2020-01-01"
         default="In force: 2020-01-02 (the day after its publication in the Gazette; it names no other day (Interpretation Acts 1948 and 1967 [Act 388], s. 19(1)))."

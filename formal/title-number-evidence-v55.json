@@ -1,0 +1,72 @@
+{
+  "version": "v0.55",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "case": {
+    "id": "act578-s54-customs-number",
+    "source": {
+      "path": "acts/1998/578-finance/s-054.md",
+      "blob": "246deb9c86cd68ed8f38a63360727200a9396d27",
+      "line": 5
+    },
+    "expected_title": "Customs Act 1967",
+    "expected_number": "235",
+    "observed_number": "438",
+    "source_observation": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20578.pdf",
+      "pdf_pages": [
+        7,
+        34
+      ],
+      "incorporates_through": "2006-01-01",
+      "verification": "page_images_reviewed",
+      "same_document_concordant_section": "2",
+      "mismatching_section": "54"
+    },
+    "same_document_control": {
+      "path": "acts/1998/578-finance/s-002.md",
+      "blob": "b354d458e45b62470f1d1922ff21a322a3bc7fbd",
+      "line": 3
+    },
+    "expected_identity": {
+      "path": "acts/1967/235-customs/README.md",
+      "blob": "cb4a0d3888d37926b0ebd9ea573e11f684dd0f34"
+    },
+    "observed_identity": {
+      "path": "acts/1990/438-free-zones/README.md",
+      "blob": "6ce78e49f91b74e4e6be9733172a2eea14e7397f"
+    },
+    "later_principal_observation": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3226821_BI/Act%20438%20(Online%202026).pdf",
+      "as_at": "2025-12-15",
+      "pdf_pages": [
+        1,
+        10
+      ],
+      "verification": "page_images_reviewed",
+      "authenticity_disclaimer": true,
+      "source": {
+        "path": "acts/1990/438-free-zones/s-002.md",
+        "blob": "4bfe931f0a3683c9ec0a971a6fb298e745786898",
+        "line": 45
+      },
+      "observed_title": "Customs Act 1967",
+      "observed_target_section": "2",
+      "bracketed_number_absent": true
+    },
+    "correction_instrument": "unverified",
+    "legal_effect": "unresolved"
+  },
+  "later_match_control": {
+    "path": "acts/2016/778-interest-schemes/s-002.md",
+    "blob": "07d5624dcba90e5dcede0b3211d9f8aadb36d0ae",
+    "line": 35,
+    "title": "Capital Markets and Services Act 2007",
+    "number": "671"
+  },
+  "limitations": [
+    "Manual government-hosted page observations; no authentication of PDF bytes by CI.",
+    "Registered titles are corpus snapshot identities, not proof that a citation has the same historical meaning.",
+    "Later source omits the erroneous bracket; amendment/correction mechanism remains unverified."
+  ]
+}

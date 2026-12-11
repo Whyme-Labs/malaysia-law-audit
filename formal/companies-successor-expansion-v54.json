@@ -1,0 +1,738 @@
+{
+  "version": "v0.54",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "archive": {
+    "url": "https://www.ssm.com.my/acts/fscommand/CompaniesAct.htm",
+    "advertised_amendment": "A1299/2007",
+    "verification": "official_hosted_arrangement_text_reviewed",
+    "final_pre_repeal_version_verified": false,
+    "agc_timeline_url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTEyNSZsYW5nPUJJfDQwMmUyY2Q3NmMxYzg4ZTc4YjQ3NzhiZTk2NTU3NjlmMzMyNGY2YjI3YmNhNzYxZDU3ODU2NTVkY2JmYTg0NzA%3D",
+    "later_entry": "2013-01-04",
+    "later_change_scope": "unverified"
+  },
+  "successor_inventories": {
+    "777": {
+      "folder": "acts/2016/777-companies",
+      "readme_blob": "271477d31eea17247b3fd0876d9c2324e05af67f",
+      "as_at": "2025-01-31"
+    },
+    "778": {
+      "folder": "acts/2016/778-interest-schemes",
+      "readme_blob": "4cac899e45ad227735d1e5c4c1da7c45ef9742a1",
+      "as_at": "2018-03-01"
+    }
+  },
+  "rows": [
+    {
+      "old_section": "84",
+      "archive_line": 149,
+      "topic": "interest scheme definitions",
+      "status": "candidate_topic_links",
+      "evidence_level": "body_topic_observed_cross_act",
+      "targets": [
+        {
+          "act": "778",
+          "section": "2",
+          "heading_prefix": "Interpretation"
+        },
+        {
+          "act": "778",
+          "section": "4",
+          "heading_prefix": "Nature of schemes"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "96",
+      "archive_line": 161,
+      "topic": "exemptions and nonapplication of interest scheme provisions",
+      "status": "candidate_topic_links",
+      "evidence_level": "body_topic_observed_cross_act",
+      "targets": [
+        {
+          "act": "778",
+          "section": "73",
+          "heading_prefix": "Power to exempt from compliance"
+        },
+        {
+          "act": "778",
+          "section": "91",
+          "heading_prefix": "Power to declare interests"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "64",
+      "archive_line": 108,
+      "topic": "capital reduction",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "115",
+          "heading_prefix": "Company may reduce its share capital"
+        },
+        {
+          "act": "777",
+          "section": "116",
+          "heading_prefix": "Reduction of share capital by Court"
+        },
+        {
+          "act": "777",
+          "section": "117",
+          "heading_prefix": "Reduction of share capital by private or public company"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "8",
+      "archive_line": 35,
+      "topic": "approval of auditors and liquidators",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "263",
+          "heading_prefix": "Company auditors to be approved"
+        },
+        {
+          "act": "777",
+          "section": "433",
+          "heading_prefix": "Qualification of liquidator"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "176",
+      "archive_line": 286,
+      "topic": "compromise with creditors or members",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "366",
+          "heading_prefix": "Power of Court to order compromise or arrangement"
+        },
+        {
+          "act": "777",
+          "section": "368",
+          "heading_prefix": "Power of Court to restrain proceedings"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "223",
+      "archive_line": 346,
+      "topic": "avoidance of property dispositions",
+      "status": "candidate_topic_links",
+      "evidence_level": "merged_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "472",
+          "heading_prefix": "Avoidance of dispositions of property or certain attachment"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "224",
+      "archive_line": 347,
+      "topic": "avoidance of attachments",
+      "status": "candidate_topic_links",
+      "evidence_level": "merged_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "472",
+          "heading_prefix": "Avoidance of dispositions of property or certain attachment"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "222",
+      "archive_line": 345,
+      "topic": "stay or restraint before winding up",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "470",
+          "heading_prefix": "Power of Court to stay or restrain proceedings"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "296",
+      "archive_line": 431,
+      "topic": "disclaimer of onerous property",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "531",
+          "heading_prefix": "Disclaimer of onerous property"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "293",
+      "archive_line": 428,
+      "topic": "undue preference",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "528",
+          "heading_prefix": "Undue preference"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "132",
+      "archive_line": 214,
+      "topic": "officer duties and liability",
+      "status": "candidate_topic_links",
+      "evidence_level": "partial_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "213",
+          "heading_prefix": "Duties and responsibilities of directors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "130",
+      "archive_line": 209,
+      "topic": "disqualification from management",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "199",
+          "heading_prefix": "Power of Court to disqualify persons"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "130A",
+      "archive_line": 210,
+      "topic": "disqualification involving insolvent companies",
+      "status": "candidate_topic_links",
+      "evidence_level": "partial_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "199",
+          "heading_prefix": "Power of Court to disqualify persons"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "132C",
+      "archive_line": 217,
+      "topic": "approval of disposal of property",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "223",
+          "heading_prefix": "Approval of company required for disposal by directors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "132D",
+      "archive_line": 218,
+      "topic": "approval for share allotments",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "75",
+          "heading_prefix": "Exercise of power of directors to allot shares"
+        },
+        {
+          "act": "777",
+          "section": "76",
+          "heading_prefix": "Allotment of shares or grant of rights with company approval"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "132E",
+      "archive_line": 219,
+      "topic": "property transactions involving directors and substantial shareholders",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "228",
+          "heading_prefix": "Transactions with directors, substantial shareholders"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "234",
+      "archive_line": 358,
+      "topic": "statement of affairs",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "484",
+          "heading_prefix": "Submission of statement of affairs"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "300",
+      "archive_line": 436,
+      "topic": "offences in company liquidation",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "536",
+          "heading_prefix": "Offences by officers of companies in liquidation"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "236",
+      "archive_line": 360,
+      "topic": "liquidator powers",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "486",
+          "heading_prefix": "Powers of liquidator in winding up by Court"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "16",
+      "archive_line": 49,
+      "topic": "registration and incorporation",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "15",
+          "heading_prefix": "Registration for incorporation"
+        },
+        {
+          "act": "777",
+          "section": "17",
+          "heading_prefix": "Certificate of incorporation"
+        },
+        {
+          "act": "777",
+          "section": "18",
+          "heading_prefix": "Effect of incorporation"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "128",
+      "archive_line": 207,
+      "topic": "removal of directors",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "206",
+          "heading_prefix": "Removal of directors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "9",
+      "archive_line": 36,
+      "topic": "company auditors",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "264",
+          "heading_prefix": "Company auditors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "174",
+      "archive_line": 282,
+      "topic": "audit powers and duties",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "266",
+          "heading_prefix": "Powers and duties of auditors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "226",
+      "archive_line": 349,
+      "topic": "lodgement of winding-up order",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "474",
+          "heading_prefix": "Lodgement of winding up order"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "291",
+      "archive_line": 425,
+      "topic": "proof of debts",
+      "status": "candidate_topic_links",
+      "evidence_level": "split_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "523",
+          "heading_prefix": "Description of debts provable in winding up"
+        },
+        {
+          "act": "777",
+          "section": "524",
+          "heading_prefix": "Rights and duties of secured creditors"
+        },
+        {
+          "act": "777",
+          "section": "525",
+          "heading_prefix": "Rights and duties of unsecured creditors"
+        },
+        {
+          "act": "777",
+          "section": "526",
+          "heading_prefix": "Mutual credit and set off"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "304",
+      "archive_line": 440,
+      "topic": "fraudulent trading",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "540",
+          "heading_prefix": "Responsibility for fraudulent trading"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "255",
+      "archive_line": 383,
+      "topic": "provisional liquidator in voluntary winding up",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "440",
+          "heading_prefix": "Interim liquidators"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "260",
+      "archive_line": 390,
+      "topic": "creditors meeting in voluntary winding up",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "449",
+          "heading_prefix": "Meeting of creditors"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "363",
+      "archive_line": 510,
+      "topic": "restrictions on offering securities",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "596",
+          "heading_prefix": "Restriction on offering shares, debentures"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "70",
+      "archive_line": 134,
+      "topic": "debenture holders register and trust deed",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "60",
+          "heading_prefix": "Register of debenture holders and copies of trust deed"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "135",
+      "archive_line": 225,
+      "topic": "general duty of disclosure",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "219",
+          "heading_prefix": "General duty to make disclosure"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "139",
+      "archive_line": 229,
+      "topic": "secretary",
+      "status": "candidate_topic_links",
+      "evidence_level": "partial_topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "235",
+          "heading_prefix": "Requirement for a secretary"
+        },
+        {
+          "act": "777",
+          "section": "236",
+          "heading_prefix": "Appointment of a secretary"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "319",
+      "archive_line": 459,
+      "topic": "investment companies interpretation",
+      "status": "unresolved_no_verified_successor",
+      "evidence_level": "unresolved_no_verified_successor",
+      "targets": [],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "219",
+      "archive_line": 342,
+      "topic": "commencement of court winding up",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "467",
+          "heading_prefix": "Commencement of winding up by the Court"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    },
+    {
+      "old_section": "340",
+      "archive_line": 483,
+      "topic": "foreign company cessation of business",
+      "status": "candidate_topic_links",
+      "evidence_level": "topic_heading",
+      "targets": [
+        {
+          "act": "777",
+          "section": "578",
+          "heading_prefix": "Cessation of business in Malaysia"
+        }
+      ],
+      "legal_equivalence": "unverified",
+      "automatic_rewrite_allowed": false
+    }
+  ],
+  "cross_act_evidence": {
+    "old_sections": [
+      {
+        "section": "84",
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0084.htm",
+        "verification": "historical_html_body_reviewed"
+      },
+      {
+        "section": "96",
+        "url": "https://www.ssm.com.my/acts/fscommand/act125s0096.htm",
+        "verification": "historical_html_body_reviewed"
+      }
+    ],
+    "new_act": "778",
+    "original_pdf": "https://ssm.com.my/Pages/Legal_Framework/PDF%20Tab%203/aktabi_20160915_wjw007260aktaskimkepentingan2016bi%20(1).pdf",
+    "pdf_pages": [
+      10,
+      11,
+      14,
+      72,
+      83,
+      84
+    ],
+    "verification": "page_images_reviewed",
+    "migration_basis": "Definition/scheme classification and exemption/regulatory allocation topics recur under a separate instrument, with transitional preservation in s92.",
+    "old_scope": {
+      "part": "IV",
+      "division": "5",
+      "archive_lines": [
+        148,
+        161
+      ]
+    },
+    "body_pins": {
+      "2": "07d5624dcba90e5dcede0b3211d9f8aadb36d0ae",
+      "4": "4443e9fc69560bbd567e832f9234a1e5d8e65532",
+      "73": "837a15784bc17c5e6892d970f31c442c18bb8261",
+      "91": "3267ae88c54820f087f76f51fa7dda9d059c1750",
+      "92": "6cbe8d983dc3638544069723551156fc82a9b5a3"
+    },
+    "savings": {
+      "section": "92",
+      "applicability": "unverified"
+    }
+  },
+  "structural_discrepancies": [
+    {
+      "id": "act778-s2-title-number",
+      "section": "2(1)",
+      "pdf_page": 11,
+      "observed_title": "Capital Markets and Services Act 2007",
+      "observed_number": "617",
+      "expected_number": "671",
+      "target_title_source": {
+        "path": "acts/2007/671-capital-markets-and-services/README.md",
+        "blob": "4433540e782da9082fdd53a7db1294cb4d305521"
+      },
+      "pinned_source": {
+        "path": "acts/2016/778-interest-schemes/s-002.md",
+        "blob": "07d5624dcba90e5dcede0b3211d9f8aadb36d0ae",
+        "observed_number": "671"
+      },
+      "status": "original_image_mismatch_pinned_later_text_differs",
+      "correction_instrument": "unverified"
+    },
+    {
+      "id": "act778-s92-hierarchy",
+      "section": "92(4)",
+      "pdf_page": 84,
+      "observed_order": [
+        "Division:5",
+        "Part:IV"
+      ],
+      "archive_order": [
+        "Part:IV",
+        "Division:5"
+      ],
+      "pinned_source": {
+        "path": "acts/2016/778-interest-schemes/s-092.md",
+        "blob": "6cbe8d983dc3638544069723551156fc82a9b5a3"
+      },
+      "status": "original_image_hierarchy_mismatch_pinned_later_text_retains",
+      "legal_effect": "unverified"
+    }
+  ],
+  "limits": [
+    "Archive headings are not proof of identical legal scope, nor final pre-repeal text.",
+    "Candidate topic links may be partial, split or merged. No subsection-level replacement inferred.",
+    "Original page images reviewed manually; later AGC Act778 PDF not accessible. Later comparisons use pinned Markdown only.",
+    "Specific and general savings, Act388 and applicable later amendments remain open."
+  ]
+}

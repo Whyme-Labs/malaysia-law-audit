@@ -1,0 +1,298 @@
+{
+  "version": "v0.59",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "external": [
+    {
+      "number": "17",
+      "title": "Exchange Control Act 1953",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/625_BI/ACT%20613.pdf",
+      "verification": "official_cross_citation_image",
+      "pdf_page": 27,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "519",
+      "title": "Central Bank of Malaysia Act 1958",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1867241_BI/Act%20618%20-%20Final%20%286.10.2023%29.pdf",
+      "verification": "official_editorial_identity_image",
+      "pdf_page": 14,
+      "note": "Repeal note names Act701 s99; partial continuation and dates not adjudicated here.",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "151",
+      "title": "Service Tax Act 1975",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2039373_BI/ACT%20806%20-%20FINAL%2030.12.2024.pdf",
+      "verification": "official_cross_citation_image",
+      "pdf_page": 42,
+      "repeal_note": "Act762 s181; savings not adjudicated",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "64",
+      "title": "Sales Tax Act 1972",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2039373_BI/ACT%20806%20-%20FINAL%2030.12.2024.pdf",
+      "verification": "official_cross_citation_image",
+      "pdf_page": 42,
+      "repeal_note": "Act762 s178; savings not adjudicated",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "762",
+      "title": "Goods and Services Tax Act 2014",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2039373_BI/ACT%20806%20-%20FINAL%2030.12.2024.pdf",
+      "verification": "official_cross_citation_image",
+      "pdf_page": 42,
+      "repeal_note": "Act805 s3; subsequent repeal of Act805 noted; no inference of revival",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "280",
+      "title": "Securities Industry Act 1983",
+      "url": "https://www.sc.com.my/resources/media/media-release/sc-charges-chin-chan-leong-and-hiew-yoke-lan-for-manipulating-fountain-view-shares",
+      "verification": "regulator_html_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "327",
+      "title": "Promotion of Investments Act 1986",
+      "url": "https://www.hasil.gov.my/en/perundangan/akta/",
+      "verification": "official_html_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "117",
+      "title": "Architects Act 1967",
+      "url": "https://www.lam.gov.my/menuActRules",
+      "verification": "regulator_html_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "611",
+      "title": "Child Act 2001",
+      "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTYxMSZsYW5nPUJJJmRhdGU9MDEtMDctMjAyM3xkMWQyOWJiYzE4YTViY2U4ZDczZDA0ZmJlZjFkMjEwYzJlYWQ2MjQxMmIyMjM0MWIwZjMxMGQzOGJlZDMzMDM1",
+      "verification": "official_catalogue_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "93",
+      "title": "Arbitration Act 1952",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20646%20%28REPRINT%202018%29.pdf",
+      "verification": "official_repeal_clause_image",
+      "pdf_page": 45,
+      "repeal_note": "Act646 s51; pending proceedings savings",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "317",
+      "title": "Fisheries Act 1985",
+      "url": "https://www.dof.gov.my/en/corporate-info/introduction/establishment-history/",
+      "verification": "official_html_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "20",
+      "title": "Telecommunications Act 1950",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20588.pdf",
+      "verification": "official_repeal_clause_image",
+      "pdf_page": 140,
+      "repeal_note": "Act588 s273; savings not adjudicated",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "A206",
+      "title": "Constitution (Amendment) (No. 2) Act 1973",
+      "url": "https://lom.agc.gov.my/principal-act.php?type=amendment",
+      "verification": "official_catalogue_identity",
+      "commencement_note": "Part I and Schedule 1974-02-01; Parts II and III 1973-08-23; do not infer whole-instrument date",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "102",
+      "title": "Banking Act 1973",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2222512_BI/Act%2088%20Reprint%202006.pdf",
+      "verification": "official_amendment_table_image",
+      "pdf_page": 28,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "82",
+      "title": "Internal Security Act 1960",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%2082%20%28repealed%29.pdf",
+      "verification": "official_title_page_image",
+      "pdf_page": 1,
+      "repeal_note": "Act747 named on cover",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "83",
+      "title": "Continental Shelf Act 1966",
+      "url": "https://bhess.jpm.gov.my/wp-content/uploads/2024/08/Continental-Shelf-Act-1966-Act-83.pdf",
+      "verification": "official_title_page_image",
+      "pdf_page": 1,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "767",
+      "title": "Public Sector Home Financing Board Act 2015",
+      "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTc2NyZsYW5nPUJNfDg5MmUyMjkyYzg2NjdkODYxZjdiMTg4NDE3ZTJhODc0ZDZiMzU1YTI2MWZjOTVlZWFjMjdmZmVmMmJhODdlODQ%3D",
+      "verification": "official_catalogue_identity",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "6",
+      "title": "Finance Companies Act 1969",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2222512_BI/Act%2088%20Reprint%202006.pdf",
+      "verification": "official_amendment_table_image",
+      "pdf_page": 28,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "338",
+      "title": "Broadcasting Act 1988",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20588.pdf",
+      "verification": "official_repeal_clause_image",
+      "pdf_page": 140,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "320",
+      "title": "Convention on the Recognition and Enforcement of Foreign Arbitral Awards Act 1985",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20646%20%28REPRINT%202018%29.pdf",
+      "verification": "official_repeal_clause_image",
+      "pdf_page": 45,
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    }
+  ],
+  "aliases": [
+    {
+      "number": "360",
+      "title": "Bankruptcy Act 1967",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/20170518_A1534_BI_Act%20A1534.pdf",
+      "verification": "official_amendment_image_and_pinned_source",
+      "pinned_source": {
+        "path": "acts/2017/a1534-bankruptcy-amendment/s-002.md",
+        "blob": "a908b1c58bd22d17a5a36b07fcbe1bb9465f0411"
+      },
+      "successor_title": "Insolvency Act 1967",
+      "amendment": "A1534 ss4-5",
+      "note": "Express reference construction; no applicability adjudication",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied",
+      "pdf_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "number": "445",
+      "title": "Labuan Offshore Business Activity Tax Act 1990",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3667676_BI/ACT%20702%20-%20REPRINT%202019.pdf",
+      "pdf_page": 7,
+      "verification": "official_cross_citation_image",
+      "successor_title": "Labuan Business Activity Tax Act 1990",
+      "note": "Same-number title observation; exact transition date not certified",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "613",
+      "title": "Anti-Money Laundering Act 2001",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/625_BI/ACT%20613.pdf",
+      "pdf_page": 1,
+      "verification": "official_original_text_image",
+      "note": "Original title; date of historical reference not inferred",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "613",
+      "title": "Anti-Money Laundering and Anti-Terrorism Financing Act 2001",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/20140808_A1467_BI_WJW002868%20BI.pdf",
+      "pdf_page": 4,
+      "verification": "official_amendment_image",
+      "amendment": "A1467 s3",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "613",
+      "title": "Anti-Money Laundering, Anti-Terrorism Financing and Proceeds of Unlawful Activities Act 2001",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3285881_BI/Act%20613%20%28Online%202026%29.pdf",
+      "pdf_page": 9,
+      "verification": "official_editorial_identity_image",
+      "amendment": "A1761 s3",
+      "new_title_effective": "2026-03-01",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "613",
+      "title": "Anti-Money Laundering, Anti-Terrorism Financing, Anti-Restricted Activity Financing and Proceeds of Unlawful Activities Act 2001",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3285881_BI/Act%20613%20%28Online%202026%29.pdf",
+      "pdf_page": 9,
+      "verification": "official_title_page_image",
+      "note": "Spelling differs from pinned README's Proceeeds; source-level title evidence only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    }
+  ],
+  "labuan": {
+    "folder": "acts/1990/441-labuan-companies",
+    "readme_blob": "da6c07d1136922a4955e5c5acb3ab1e0e99eed0d",
+    "definition": {
+      "path": "acts/1990/441-labuan-companies/s-002.md",
+      "blob": "df08a4bdde035c01e1e1e85cec20b6544c4ddf0f",
+      "line": 123,
+      "case_issue": 74
+    },
+    "known_direct_files": {
+      "s-048-a.md": "11362da88ba241dfcbbe882282a906408f43fc90",
+      "s-053.md": "010b66e40120a5842a55c0429ce026e483993694",
+      "s-055.md": "20616287022c8d58a53c23440fd9d5763469912f",
+      "s-092.md": "ec7db2e9f58fb8d8a231c6122694c22d577c149a",
+      "s-118-a.md": "3e4ece3598ced6eb5a9d9e67c809798f2c99fa13",
+      "s-118-c.md": "89ec4b2d5b875d7502965e486baec4605edadc00"
+    },
+    "reverse_control": {
+      "path": "acts/1990/441-labuan-companies/s-138.md",
+      "blob": "ab4554be2c16766e8ee0f112d1756fbfe5934f54"
+    },
+    "amendment_control": {
+      "path": "acts/2022/a1653-labuan-companies-amendment/s-017.md",
+      "blob": "6feec6df9ec77df38e21b0f6828d8769e90cc342"
+    },
+    "subsidiary_readmes": {
+      "subsidiary/2013/pua-0076-labuan-companies-amendment-regulations/README.md": "a3abd54e92562a3b693b4c7b33555d45a3ee60e2",
+      "subsidiary/2022/pua-0346-labuan-companies-amendment-regulations/README.md": "8caffc07598979bc12e2895c9fe386bccafeb53f",
+      "subsidiary/2026/pua-0241-labuan-companies-amendment-regulations/README.md": "07fb205cda24ab5a2bd44dfd2f99ffeed79605ff"
+    }
+  },
+  "limits": [
+    "Identity source evidence does not supply missing operative provisions.",
+    "Exact same-number title variants are documented observations, not legal-equivalence or applicability claims.",
+    "A unique number alone never confirms a title. All prior unresolved IDs are conserved.",
+    "Labuan scope scan enumerates pinned files in supported folders only, not all Malaysian laws or Gazette history; dependency is a literal term occurrence, not proof of legal impact."
+  ]
+}

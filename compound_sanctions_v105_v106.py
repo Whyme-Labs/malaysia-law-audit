@@ -217,7 +217,7 @@ def overlay(src,v104):
 
 MULT=re.compile(r"\(a\) where the value of the goods can be ascertained, shall be liable to a fine of not less than (?P<lo>[a-z -]+) times and not more than (?P<hi>[a-z -]+) times the value of the goods; or")
 UNKNOWN=re.compile(r"\(b\) where the value of the goods cannot be ascertained, shall be liable to (?P<fine>.+)\.”\.")
-MAX_EXPR=re.compile(r"\((?P<label>aa|bb)\) be liable for (?:the first offence|a second offence or any subsequent offence) to a fine of not less than (?P<lm>[a-z -]+) times the amount of the customs duty or (?P<lf>[a-z -]+) ringgit, whichever is the greater amount, and of not more than (?P<um>[a-z -]+) times the amount of the customs duty or (?P<uf>[a-z -]+) ringgit, whichever is the greater amount, or to imprisonment for a term not exceeding (?P<term>[a-z -]+) years or to both[;:]?(?: and)?")
+MAX_EXPR=re.compile(r"\((?P<label>aa|bb)\) be liable for (?P<tier>the first offence|a second offence or any subsequent offence) to a fine of not less than (?P<lm>[a-z -]+) times the amount of the customs duty or (?P<lf>[a-z -]+) ringgit, whichever is the greater amount, and of not more than (?P<um>[a-z -]+) times the amount of the customs duty or (?P<uf>[a-z -]+) ringgit, whichever is the greater amount, or to imprisonment for a term not exceeding (?P<term>[a-z -]+) years or to both[;:]?(?: and)?")
 def exact_value(src):
     ls,b,d=pin(src,A578,"ce5bae20998f837ac3132bfcb3e9b0ff7d39df04")
     require(ls[2]=="47. The principal Act is amended by inserting after section 100 the following section:" and ls[6].startswith("100A. (1) ") and ls[8]=="(2) Any person who contravenes subsection (1) shall be guilty of an offence and—","quoted historical scope")
@@ -231,7 +231,7 @@ def exact_value(src):
     history=finish({"source_path":A578,"source_blob":b,"source_sha256":d,"source_address":"Act 578 s47 quoted s100A(2)",
         "instrument_scope":"quoted_amendment_payload","command_anchor":whole(ls,2),"offence_anchor":whole(ls,8),
         "branches":[{"condition":"value_ascertainable","unit":"value_of_goods_ringgit","lower":{"multiplier":lo},"upper":{"multiplier":hi},"source_anchor":whole(ls,10),"amount_parts":{k:anchor(ls,10,0,m.span(k)) for k in ("lo","hi")}},
-            {"condition":"value_unascertainable","unit":"ringgit","lower":{"fixed":100000},"upper":{"fixed":500000},"source_anchor":whole(ls,12)}],
+            {"condition":"value_unascertainable","unit":"ringgit","lower":{"fixed":100000},"upper":{"fixed":500000},"source_anchor":whole(ls,12),"amount_parts":{k:anchor(ls,12,n.start("fine"),v) for k,v in fixed["amount_ranges"].items()}}],
         "later_principal_extraction":{"path":A235_100A,"blob":cb,"sha256":cd,"source_address":"100A(7)","anchor":whole(current,last),
             "comparison":"different_text_and_address_not_complete_amendment_history"},
         "disposition":"historical_source_expression_not_current_penalty","legal_replay_eligible":False})
@@ -242,11 +242,11 @@ def exact_value(src):
     a,b=nonblank[:2]
     result=[]
     for j,label,expected in [(a,"aa",(10,50000,20,500000,60)),(b,"bb",(20,100000,40,1000000,84))]:
-        m=MAX_EXPR.fullmatch(cs[j]);require(m is not None and m["label"]==label,"customs expression grammar")
+        m=MAX_EXPR.fullmatch(cs[j]);require(m is not None and m["label"]==label and m["tier"]==("the first offence" if label=="aa" else "a second offence or any subsequent offence"),"customs expression grammar")
         lm,lf,um,uf,months=(*(fine_value(m[k]) for k in ("lm","lf","um","uf")),12*fine_value(m["term"]))
         require((lm,lf,um,uf,months)==expected and lm<=um and lf<=uf,"customs expression control")
         result.append(finish({"source_path":A235_135,"source_blob":blob,"source_sha256":digest,
-            "source_address":"135(1)(i)("+label+")","condition_scope_anchor":whole(cs,i),"source_anchor":whole(cs,j),
+            "source_address":"135(1)(i)("+label+")","condition_scope_anchor":whole(cs,i),"source_anchor":whole(cs,j),"tier_anchor":anchor(cs,j,0,m.span("tier")),
             "tier":"first" if label=="aa" else "second_or_subsequent","unit":"customs_duty_ringgit",
             "lower":{"op":"max","multiplier":lm,"fixed_floor":lf},"upper":{"op":"max","multiplier":um,"fixed_floor":uf},
             "imprisonment_max_months":months,"amount_parts":{k:anchor(cs,j,0,m.span(k)) for k in ("lm","lf","um","uf","term")},
@@ -256,19 +256,22 @@ def exact_value(src):
         r["unmodeled_proviso_anchor"]=whole(cs,j);r["id"]=exact_id(r)
     return history,result
 
-def lean_text(counts):
-    return """import Init.Omega
+def lean_text(counts,rows):
+    base="""import Init.Omega
 namespace CompoundSanctionsV105V106
 inductive Scope where | fallback | independentContinuing deriving DecidableEq
 inductive ValueUnit where | goodsValue | customsDuty | fixedRinggit deriving DecidableEq
 inductive Tri where | unknown | yes | no deriving DecidableEq
-def mayConsiderFallback (noSpecific actor offence history : Tri) : Bool :=
-  noSpecific == .yes && actor == .yes && offence == .yes && history == .yes
-def mayConsiderAdditional (actor offence continuing : Tri) : Bool :=
-  actor == .yes && offence == .yes && continuing == .yes
-theorem unknown_specific_blocks (a o h : Tri) : mayConsiderFallback .unknown a o h = false := by cases a <;> cases o <;> cases h <;> decide
-theorem unknown_history_blocks (a o n : Tri) : mayConsiderFallback n a o .unknown = false := by cases a <;> cases o <;> cases n <;> decide
-theorem unknown_continuing_blocks (a o : Tri) : mayConsiderAdditional a o .unknown = false := by cases a <;> cases o <;> decide
+def mayConsiderFallback (noSpecific actor offence history : Tri) (sameInstrument uniqueRule : Bool) : Bool :=
+  noSpecific == .yes && actor == .yes && offence == .yes && history == .yes && sameInstrument && uniqueRule
+def mayConsiderAdditional (actor offence continuing : Tri) (sameInstrument uniqueRule : Bool) : Bool :=
+  actor == .yes && offence == .yes && continuing == .yes && sameInstrument && uniqueRule
+theorem unknown_specific_blocks (a o h : Tri) (s u : Bool) : mayConsiderFallback .unknown a o h s u = false := by cases a <;> cases o <;> cases h <;> cases s <;> cases u <;> decide
+theorem specific_blocks (a o h : Tri) (s u : Bool) : mayConsiderFallback .no a o h s u = false := by cases a <;> cases o <;> cases h <;> cases s <;> cases u <;> decide
+theorem unknown_history_blocks (a o n : Tri) (s u : Bool) : mayConsiderFallback n a o .unknown s u = false := by cases a <;> cases o <;> cases n <;> cases s <;> cases u <;> decide
+theorem unknown_continuing_blocks (a o : Tri) (s u : Bool) : mayConsiderAdditional a o .unknown s u = false := by cases a <;> cases o <;> cases s <;> cases u <;> decide
+theorem different_instrument_blocks : mayConsiderFallback .yes .yes .yes .yes false true = false := by decide
+theorem nonunique_rule_blocks : mayConsiderFallback .yes .yes .yes .yes true false = false := by decide
 theorem additive_scope_distinct : Scope.fallback ≠ Scope.independentContinuing := by decide
 theorem duty_not_goods : ValueUnit.customsDuty ≠ ValueUnit.goodsValue := by decide
 theorem historical_value_interval (v : Nat) : 2*v ≤ 10*v := by omega
@@ -281,8 +284,40 @@ theorem first_duty_interval (v : Nat) : greater (10*v) 50000 ≤ greater (20*v) 
 theorem repeat_duty_interval (v : Nat) : greater (20*v) 100000 ≤ greater (40*v) 1000000 := by
   apply greater_monotone <;> omega
 theorem bound_inventory_unchanged : (441 : Nat) + 842 = 1283 := by decide
-end CompoundSanctionsV105V106
+structure BranchObservation where
+  branchId : String
+  conditionScope : Scope
+  fineLower : Option Nat
+  fineUpper : Option Nat
+  custodyMax : Option Nat
+  dailyCap : Option Nat
+  noExpressCondition : Bool
+def positiveOpt : Option Nat → Bool
+  | none => true
+  | some n => decide (0 < n)
+def ordered (b : BranchObservation) : Bool :=
+  match b.fineLower, b.fineUpper with
+  | none, _ => true
+  | some lo, some hi => decide (lo ≤ hi)
+  | some _, none => false
+def wellFormed (b : BranchObservation) : Bool :=
+  positiveOpt b.fineLower && positiveOpt b.fineUpper && positiveOpt b.custodyMax && positiveOpt b.dailyCap && ordered b &&
+  (match b.conditionScope with | .fallback => b.noExpressCondition | .independentContinuing => !b.noExpressCondition && b.dailyCap.isSome) &&
+  (match b.dailyCap with | none => b.fineUpper.isSome | some _ => b.fineUpper.isNone && b.fineLower.isNone && b.custodyMax.isNone)
 """
+    lines=[base]
+    items=[(r["id"]+"_"+str(i),b) for r in rows for i,b in enumerate(r.get("observation",{}).get("branches",[]))]
+    def opt(n):return "none" if n is None else "(some "+str(n)+")"
+    for i in range(0,len(items),24):
+        chunk=items[i:i+24];name="branchChunk_"+str(i//24)
+        lines.append(f"def {name} : List BranchObservation := [")
+        for j,(key,b) in enumerate(chunk):
+            scope=".fallback" if b["condition_scope"]==FALLBACK else ".independentContinuing"
+            g="true" if b["no_express_penalty_anchor"] is not None else "false"
+            lines.append("  ⟨"+json.dumps(key)+", "+scope+", "+", ".join(opt(b[k]) for k in ("fine_lower_ringgit","fine_upper_ringgit","imprisonment_max_months","daily_cap"))+", "+g+"⟩"+("," if j+1<len(chunk) else ""))
+        lines.extend(["]",f"theorem {name}_well_formed : {name}.all wellFormed = true := by decide"])
+    lines.append("end CompoundSanctionsV105V106")
+    return "\n".join(lines)+"\n"
 
 class Tests(unittest.TestCase):
     def test_actor_pair(self):
@@ -317,7 +352,7 @@ def main():
     require(d["counts"]["prior_bound_cues_preserved"]==441 and d["counts"]["automatic_fallback_assignments"]==0,"baseline counts")
     rows,deps,guards,counts=overlay(src,d);history,expr=exact_value(src)
     counts.update(historical_value_expression_records=1,duty_expression_observations=len(expr),confirmed_legal_defects=0,legal_replay_eligible=0)
-    lean=lean_text(counts)
+    lean=lean_text(counts,rows)
     report={"version":"v0.106","research_revision":rev,"corpus_revision":PIN,"input_hashes":{"v104":sha256(raw)},"counts":counts,
         "catalogue_overlay":rows,"conditional_dependency_overlay":deps,"independent_additive_review_links":guards,
         "historical_value_expression":history,"duty_expression_observations":expr,"lean_sha256":sha256(lean.encode()),

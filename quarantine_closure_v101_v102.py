@@ -20,7 +20,6 @@ MARKED=re.compile(r"^\s*(?P<marks>\*{1,2})(?P<section>\d+[A-Za-z]*)\.\s+(?P<body
 ROOT_ANY=re.compile(r"^\s*\*{0,2}(?P<section>\d+[A-Za-z]*)\.\s+\S")
 PARENT=re.compile(r"^\s*\((?P<parent>[1-9]\d*[A-Za-z]*)\)\s+")
 FIRST_PARENT=re.compile(r"^\((?P<parent>[1-9]\d*[A-Za-z]*)\)\s+")
-LIST=r"(?P<targets>\([1-9]\d*[A-Za-z]*\)(?:,\s+\([1-9]\d*[A-Za-z]*\))* (?:or\s+\([1-9]\d*[A-Za-z]*\))?)"
 # No implicit conjunction: only a single target or an explicit final 'or'.
 LIST=r"(?P<targets>\([1-9]\d*[A-Za-z]*\)(?:,\s+\([1-9]\d*[A-Za-z]*\))*(?:\s+or\s+\([1-9]\d*[A-Za-z]*\))?)"
 CLAUSE=re.compile(

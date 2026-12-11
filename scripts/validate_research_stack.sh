@@ -131,6 +131,8 @@ run_gate independent_replay_v70_v71_tests "$PYTHON" independent_replay_v70_v71.p
 run_gate independent_replay_v70_v71_replay "$PYTHON" independent_replay_v70_v71.py "$CORPUS" --prior "$OUT/commencement-census-v69.json" --output "$OUT/independent-replay-v71.json" --lean "$OUT/IndependentReplayGenerated.lean"
 run_gate split_commencement_v72_tests "$PYTHON" split_commencement_v72.py --self-test
 run_gate split_commencement_v72_replay "$PYTHON" split_commencement_v72.py "$CORPUS" --prior "$OUT/commencement-census-v69.json" --output "$OUT/split-commencement-v72.json" --lean "$OUT/SplitCommencementGenerated.lean"
+run_gate evidence_registry_v73_tests "$PYTHON" evidence_registry_v73.py --self-test
+run_gate evidence_registry_v73_replay "$PYTHON" evidence_registry_v73.py "$CORPUS" --v64 "$OUT/finite-exemption-v64.json" --v65 "$OUT/temporal-scope-v65.json" --v67 "$OUT/period-closure-v67.json" --v69 "$OUT/commencement-census-v69.json" --v71 "$OUT/independent-replay-v71.json" --v72 "$OUT/split-commencement-v72.json" --output "$OUT/evidence-registry-v73.json" --lean "$OUT/EvidenceRegistryGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -167,6 +169,7 @@ run_gate period_closure_v66_v67_lean_kernel "$LEAN" "$OUT/PeriodClosureGenerated
 run_gate commencement_census_v68_v69_lean_kernel "$LEAN" "$OUT/CommencementCensusGenerated.lean" || kernel_status=1
 run_gate independent_replay_v70_v71_lean_kernel "$LEAN" "$OUT/IndependentReplayGenerated.lean" || kernel_status=1
 run_gate split_commencement_v72_lean_kernel "$LEAN" "$OUT/SplitCommencementGenerated.lean" || kernel_status=1
+run_gate evidence_registry_v73_lean_kernel "$LEAN" "$OUT/EvidenceRegistryGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -176,4 +179,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.72 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.73 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

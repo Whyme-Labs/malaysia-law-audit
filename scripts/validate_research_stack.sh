@@ -137,6 +137,8 @@ run_gate structural_lineage_v74_v75_tests "$PYTHON" structural_lineage_v74_v75.p
 run_gate structural_lineage_v74_v75_replay "$PYTHON" structural_lineage_v74_v75.py "$CORPUS" --registry "$OUT/evidence-registry-v73.json" --output "$OUT/structural-lineage-v75.json" --lean "$OUT/StructuralLineageGenerated.lean"
 run_gate schedule_reference_census_v76_tests "$PYTHON" schedule_reference_census_v76.py --self-test
 run_gate schedule_reference_census_v76_replay "$PYTHON" schedule_reference_census_v76.py "$CORPUS" --prior "$OUT/structural-lineage-v75.json" --output "$OUT/schedule-reference-v76.json" --lean "$OUT/ScheduleReferenceGenerated.lean"
+run_gate duplicate_review_v77_v78_tests "$PYTHON" duplicate_review_v77_v78.py --self-test
+run_gate duplicate_review_v77_v78_replay "$PYTHON" duplicate_review_v77_v78.py "$CORPUS" --v75 "$OUT/structural-lineage-v75.json" --v76 "$OUT/schedule-reference-v76.json" --output "$OUT/duplicate-review-v78.json" --lean "$OUT/DuplicateReviewGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -176,6 +178,7 @@ run_gate split_commencement_v72_lean_kernel "$LEAN" "$OUT/SplitCommencementGener
 run_gate evidence_registry_v73_lean_kernel "$LEAN" "$OUT/EvidenceRegistryGenerated.lean" || kernel_status=1
 run_gate structural_lineage_v74_v75_lean_kernel "$LEAN" "$OUT/StructuralLineageGenerated.lean" || kernel_status=1
 run_gate schedule_reference_census_v76_lean_kernel "$LEAN" "$OUT/ScheduleReferenceGenerated.lean" || kernel_status=1
+run_gate duplicate_review_v77_v78_lean_kernel "$LEAN" "$OUT/DuplicateReviewGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -185,4 +188,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.76 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.78 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

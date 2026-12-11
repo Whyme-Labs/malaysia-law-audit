@@ -2,7 +2,7 @@ name: Pinned research validation (home-ci-01)
 on:
   push:
     branches:
-      - research/v52-companies-correspondence
+      - research/v54-multi-successor
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v52-companies-correspondence'
+    if: github.repository == 'Whyme-Labs/malaysia-law-audit' && github.ref == 'refs/heads/research/v54-multi-successor'
     # The runner name is checked at runtime; custom labels have not been confirmed.
     runs-on: self-hosted
     timeout-minutes: 30
@@ -108,7 +108,7 @@ jobs:
             } >> "$GITHUB_STEP_SUMMARY"
           fi
           # Surface compiler diagnostics before the job-local directory is removed.
-          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log" "$work/validation/reprint_checkpoint_lean_kernel.log" "$work/validation/residual_closure_lean_kernel.log" "$work/validation/scoped_content_lean_kernel.log" "$work/validation/nested_amendment_impact_lean_kernel.log" "$work/validation/discrepancy_certificates_lean_kernel.log" "$work/validation/dvns_v47_lean_kernel.log" "$work/validation/dated_repeal_v48_lean_kernel.log" "$work/validation/multi_repeal_v50_lean_kernel.log" "$work/validation/companies_correspondence_v52_lean_kernel.log"; do
+          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log" "$work/validation/reprint_checkpoint_lean_kernel.log" "$work/validation/residual_closure_lean_kernel.log" "$work/validation/scoped_content_lean_kernel.log" "$work/validation/nested_amendment_impact_lean_kernel.log" "$work/validation/discrepancy_certificates_lean_kernel.log" "$work/validation/dvns_v47_lean_kernel.log" "$work/validation/dated_repeal_v48_lean_kernel.log" "$work/validation/multi_repeal_v50_lean_kernel.log" "$work/validation/companies_correspondence_v52_lean_kernel.log" "$work/validation/companies_successor_v54_lean_kernel.log"; do
             if [[ -f "$log" ]]; then
               echo "Kernel diagnostics: $(basename "$log")"
               cat "$log"
@@ -179,7 +179,7 @@ jobs:
             if [[ -f "$work/validation/discrepancy_v44_replay.log" ]]; then
               cat "$work/validation/discrepancy_v44_replay.log"
             fi
-            for name in dvns-audit-v47.json dvns-blind-sample-v47.json DVNSAuditGenerated.lean dated-repeal-v48.json DatedRepealGenerated.lean multi-repeal-v50.json MultiRepealGenerated.lean companies-correspondence-v52.json CompaniesCorrespondenceGenerated.lean; do
+            for name in dvns-audit-v47.json dvns-blind-sample-v47.json DVNSAuditGenerated.lean dated-repeal-v48.json DatedRepealGenerated.lean multi-repeal-v50.json MultiRepealGenerated.lean companies-correspondence-v52.json CompaniesCorrespondenceGenerated.lean companies-successor-v54.json MultiSuccessorGenerated.lean; do
               if [[ -f "$work/validation/$name" ]]; then
                 cp "$work/validation/$name" "$artifact_dir/"
               fi
@@ -195,6 +195,9 @@ jobs:
             fi
             if [[ -f "$work/validation/companies_correspondence_v52_replay.log" ]]; then
               cat "$work/validation/companies_correspondence_v52_replay.log"
+            fi
+            if [[ -f "$work/validation/companies_successor_v54_replay.log" ]]; then
+              cat "$work/validation/companies_successor_v54_replay.log"
             fi
             if [[ -f "$work/validation/status.tsv" ]]; then
               cp "$work/validation/status.tsv" "$artifact_dir/"
@@ -219,5 +222,5 @@ jobs:
           set -euo pipefail
           expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
-          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/reprint-checkpoints-v34.json" "$expected/ReprintGenerated.lean" "$expected/residual-closure-v35.json" "$expected/ResidualGenerated.lean" "$expected/scoped-content-v36.json" "$expected/amendment-triage-v40.json" "$expected/discrepancy-certificates-v44.json" "$expected/dvns-audit-v47.json" "$expected/dvns-blind-sample-v47.json" "$expected/DVNSAuditGenerated.lean" "$expected/dated-repeal-v48.json" "$expected/DatedRepealGenerated.lean" "$expected/multi-repeal-v50.json" "$expected/MultiRepealGenerated.lean" "$expected/companies-correspondence-v52.json" "$expected/CompaniesCorrespondenceGenerated.lean" "$expected/status.tsv"
+          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/reprint-checkpoints-v34.json" "$expected/ReprintGenerated.lean" "$expected/residual-closure-v35.json" "$expected/ResidualGenerated.lean" "$expected/scoped-content-v36.json" "$expected/amendment-triage-v40.json" "$expected/discrepancy-certificates-v44.json" "$expected/dvns-audit-v47.json" "$expected/dvns-blind-sample-v47.json" "$expected/DVNSAuditGenerated.lean" "$expected/dated-repeal-v48.json" "$expected/DatedRepealGenerated.lean" "$expected/multi-repeal-v50.json" "$expected/MultiRepealGenerated.lean" "$expected/companies-correspondence-v52.json" "$expected/CompaniesCorrespondenceGenerated.lean" "$expected/companies-successor-v54.json" "$expected/MultiSuccessorGenerated.lean" "$expected/status.tsv"
           rmdir -- "$expected"

@@ -105,6 +105,8 @@ run_gate multi_repeal_v50_tests "$PYTHON" multi_repeal_v50.py --self-test
 run_gate multi_repeal_v50_replay "$PYTHON" multi_repeal_v50.py "$CORPUS" --dated "$OUT/dated-repeal-v48.json" --output "$OUT/multi-repeal-v50.json" --lean "$OUT/MultiRepealGenerated.lean"
 run_gate companies_correspondence_v52_tests "$PYTHON" companies_correspondence_v52.py --self-test
 run_gate companies_correspondence_v52_replay "$PYTHON" companies_correspondence_v52.py "$CORPUS" --repeals "$OUT/multi-repeal-v50.json" --output "$OUT/companies-correspondence-v52.json" --lean "$OUT/CompaniesCorrespondenceGenerated.lean"
+run_gate companies_successor_v54_tests "$PYTHON" companies_successor_v54.py --self-test
+run_gate companies_successor_v54_replay "$PYTHON" companies_successor_v54.py "$CORPUS" --correspondence "$OUT/companies-correspondence-v52.json" --repeals "$OUT/multi-repeal-v50.json" --output "$OUT/companies-successor-v54.json" --lean "$OUT/MultiSuccessorGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -128,6 +130,7 @@ run_gate dvns_v47_lean_kernel "$LEAN" "$OUT/DVNSAuditGenerated.lean" || kernel_s
 run_gate dated_repeal_v48_lean_kernel "$LEAN" "$OUT/DatedRepealGenerated.lean" || kernel_status=1
 run_gate multi_repeal_v50_lean_kernel "$LEAN" "$OUT/MultiRepealGenerated.lean" || kernel_status=1
 run_gate companies_correspondence_v52_lean_kernel "$LEAN" "$OUT/CompaniesCorrespondenceGenerated.lean" || kernel_status=1
+run_gate companies_successor_v54_lean_kernel "$LEAN" "$OUT/MultiSuccessorGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -137,4 +140,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.52 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.54 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

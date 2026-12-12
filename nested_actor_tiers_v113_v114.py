@@ -240,7 +240,7 @@ def lean_text(c,rows):
          "inductive Actor where | noncorporate | corporate | unqualified deriving DecidableEq",
          "inductive Repeat where | first | subsequent | unstated deriving DecidableEq",
          "inductive Alternative where | fineCustodyBoth | fineCommunity deriving DecidableEq",
-         "structure Tier where","  actor : Actor","  repeat : Repeat","  lower : Option Nat","  upper : Nat","  custodyMonths : Option Nat","  alternative : Alternative",
+         "structure Tier where","  actor : Actor","  repeatScope : Repeat","  lower : Option Nat","  upper : Nat","  custodyMonths : Option Nat","  alternative : Alternative",
          "def valid (t : Tier) : Bool := decide (0 < t.upper) && (match t.lower with | none => true | some x => decide (0 < x ∧ x ≤ t.upper)) && (match t.alternative, t.custodyMonths with | .fineCustodyBoth, some n => decide (0 < n) | .fineCommunity, none => true | _, _ => false)",
          "def corporateCustody (t : Tier) : Bool := t.actor == .corporate && t.custodyMonths.isSome",
          "def mayAssign (_ : Tier) : Bool := false",

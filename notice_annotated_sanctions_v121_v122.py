@@ -218,7 +218,7 @@ def lean_text(rows):
       "def valid (b : Bounds) : Bool := (match b.lower with | none => true | some n => decide (0 < n)) && (match b.upper with | none => true | some n => decide (0 < n)) && (match b.lower, b.upper with | some l, some h => decide (l ≤ h) | _, _ => true)",
       "structure NoticeRate where","  amount : Nat","  kind : RateKind","  clock : DailyClock",
       "def mayStartAtConviction (r : NoticeRate) : Bool := r.clock == DailyClock.conviction",
-      "theorem no_notice_conviction (n : Nat) (k : RateKind) : mayStartAtConviction (NoticeRate.mk n k DailyClock.noticeService) = false := by cases k <;> decide",
+      "theorem no_notice_conviction (n : Nat) (k : RateKind) : mayStartAtConviction (NoticeRate.mk n k DailyClock.noticeService) = false := by rfl",
       "theorem fixed_not_ceiling : RateKind.fixed ≠ RateKind.ceiling := by decide",
       "theorem distinct_connectives : Choice.alternative ≠ Choice.conjunction := by decide",
       "def targetCaps : List (Nat × Nat) := [(1, 50000), (2, 10000)]",

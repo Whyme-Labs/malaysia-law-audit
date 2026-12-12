@@ -267,11 +267,11 @@ def run(src,d):
     return counts,out,overlay
 def lean(c,rows):
     L=["namespace RootCrossSectionV139V140",
-       "inductive State where | explicit | partial | bare | derivative | application | administrative | refusal deriving DecidableEq",
+       "inductive State where | explicit | partialScope | bare | derivative | application | administrative | refusal deriving DecidableEq",
        "def mayBind (s : State) : Bool := s == State.explicit",
        "theorem derivative_not_bound : mayBind State.derivative = false := by decide",
        "theorem administration_not_bound : mayBind State.administrative = false := by decide",
-       "theorem partial_not_bound : mayBind State.partial = false := by decide",
+       "theorem partial_not_bound : mayBind State.partialScope = false := by decide",
        "structure Bounds where","  lo : Option Nat","  hi : Option Nat",
        "def valid (b : Bounds) : Bool := (match b.lo with | none => true | some n => decide (0 < n)) && (match b.hi with | none => true | some n => decide (0 < n)) && (match b.lo, b.hi with | some l, some h => decide (l ≤ h) | _, _ => true)",
        "theorem floor_not_cap : (Bounds.mk (some 1000000) none).hi = none := rfl",
@@ -280,7 +280,7 @@ def lean(c,rows):
        "theorem fixed_inventory : (762 : Nat) + 521 = 1283 := by decide"]
     def opt(x):return "none" if x is None else f"(some {x})"
     bs=[f"Bounds.mk {opt(t['fine_lower_ringgit'])} {opt(t['fine_upper_ringgit'])}" for r in rows for t in r["observation"]["tiers"]]
-    states=["State."+{"cross_section_explicit":"explicit","cross_section_partial_repeat":"partial","cross_section_bare":"bare","cross_section_derivative":"derivative","cross_section_application":"application","cross_section_administrative_daily":"administrative","cross_section_refusal":"refusal"}[r["disposition"]] for r in rows]
+    states=["State."+{"cross_section_explicit":"explicit","cross_section_partial_repeat":"partialScope","cross_section_bare":"bare","cross_section_derivative":"derivative","cross_section_application":"application","cross_section_administrative_daily":"administrative","cross_section_refusal":"refusal"}[r["disposition"]] for r in rows]
     L+=["def bounds : List Bounds := ["+", ".join(bs)+"]","def states : List State := ["+", ".join(states)+"]",
         "theorem all_valid : bounds.all valid = true := by decide",
         "theorem reviewed : states.length = 17 := by decide",

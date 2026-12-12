@@ -187,6 +187,8 @@ run_gate actor_duty_versioned_v117_v118_tests "$PYTHON" actor_duty_versioned_v11
 run_gate actor_duty_versioned_v117_v118_replay "$PYTHON" actor_duty_versioned_v117_v118.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v116 "$OUT/typed-trigger-predicates-v116.json" --output "$OUT/actor-duty-versioned-v118.json" --lean "$OUT/ActorDutyVersionedGenerated.lean"
 run_gate continuing_only_census_v119_v120_tests "$PYTHON" continuing_only_census_v119_v120.py --self-test
 run_gate continuing_only_census_v119_v120_replay "$PYTHON" continuing_only_census_v119_v120.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v104 "$OUT/conditional-penalty-v104.json" --v116 "$OUT/typed-trigger-predicates-v116.json" --v118 "$OUT/actor-duty-versioned-v118.json" --output "$OUT/continuing-only-census-v120.json" --lean "$OUT/ContinuingOnlyCensusGenerated.lean"
+run_gate notice_annotated_sanctions_v121_v122_tests "$PYTHON" notice_annotated_sanctions_v121_v122.py --self-test
+run_gate notice_annotated_sanctions_v121_v122_replay "$PYTHON" notice_annotated_sanctions_v121_v122.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v118 "$OUT/actor-duty-versioned-v118.json" --v120 "$OUT/continuing-only-census-v120.json" --output "$OUT/notice-annotated-sanctions-v122.json" --lean "$OUT/NoticeAnnotatedSanctionsGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -251,6 +253,7 @@ run_gate nested_actor_tiers_v113_v114_lean_kernel "$LEAN" "$OUT/NestedActorTiers
 run_gate typed_trigger_predicates_v115_v116_lean_kernel "$LEAN" "$OUT/TypedTriggerPredicatesGenerated.lean" || kernel_status=1
 run_gate actor_duty_versioned_v117_v118_lean_kernel "$LEAN" "$OUT/ActorDutyVersionedGenerated.lean" || kernel_status=1
 run_gate continuing_only_census_v119_v120_lean_kernel "$LEAN" "$OUT/ContinuingOnlyCensusGenerated.lean" || kernel_status=1
+run_gate notice_annotated_sanctions_v121_v122_lean_kernel "$LEAN" "$OUT/NoticeAnnotatedSanctionsGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -260,4 +263,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.120 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.122 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

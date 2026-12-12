@@ -253,7 +253,8 @@ class Tests(unittest.TestCase):
     def test_range(self):
         s="a fine not exceeding *five hundred thousand ringgit and to imprisonment for a term which shall not be less than one year but shall not exceed twenty years"
         self.assertEqual(signature(forest_tier([s],0,0,s)),F[("313","15")][4][0])
-        self.assertIsNone(forest_tier([s],0,0,s.replace("one year","thirty years")))
+        invalid=s.replace("one year","thirty years")
+        self.assertIsNone(forest_tier([invalid],0,0,invalid))
     def test_notice(self):
         s="be liable to a fine of not less than twenty-five thousand ringgit and not exceeding two hundred and fifty thousand ringgit or to imprisonment for a term not exceeding five years or to both, and shall also be liable to a further fine of one thousand ringgit for every day during which the offence continues after a notice by the Director General requiring him to cease the act specified therein has been served on him."
         m=ENV_NOTICE.fullmatch(s);self.assertIsNotNone(m);b=tier([s],0,0,m,"fine_or_custody_or_both")

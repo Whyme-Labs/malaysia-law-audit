@@ -25,7 +25,7 @@ F0=[
 ("710","12",5,"f0f060daf4b6131ca29ab8b8a26e75e524f92177","2",["1"],200000,24),
 ("710","19",25,"a0e35ef3785859e560a2b737cbcbb6e9f6045688","6",["1"],200000,24),
 ("710","21",9,"6775bb62a98e0f9167bf716d1c5e344a5d310d1c","4",["1","2"],200000,None),
-("710","22",11,"5cad0fbf7e5cf2c18c1383a3219b5e1e8c0915","2",["1"],500000,24),
+("710","22",11,"5cad0fbf7e5cf2c18c1383a3219b5e1e1e8c0915","2",["1"],500000,24),
 ("710","25",15,"fa46597182dfff5979c004a2863da289068f9417","2",["1"],500000,24),
 ("710","27",21,"4a7d17d88fbd3ba9b5f21b60b225cbf5990b6f6e","2",["1"],200000,24),
 ("710","61",43,"d805ffea73edb9a9e3052e60d3eba4ec60c9fc64","5",["1"],200000,24),
@@ -190,7 +190,7 @@ def run(src,d):
         q=cues[r["prior_v86_id"]];sec=q["source_section"];n=q["cue_anchor"]["line"];key=(act,sec,n)
         require(key in F and key not in seen and r["id"]==exact_id(r) and q["id"]==exact_id(q),"fixture identity")
         f=F[key];ls,b,h,inv=pinned(src,p,roots)
-        require(b==f[0]==q["blob"]==r["source_blob"] and q["path"]==p,"pinned source")
+        require(b==f[0]==q["blob"]==r["source_blob"] and q["path"]==p,"pinned source "+p)
         read(ls,q["cue_anchor"]);read(ls,q["target_anchor"])
         profile=r["profile"];require(sha256("\n".join(ls[j-1] for j in profile["context_lines"]).encode())==profile["context_sha256"],"profile hash")
         kind,o=clause(ls,inv,act,sec,n,q,f)

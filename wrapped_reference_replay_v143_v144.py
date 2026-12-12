@@ -66,7 +66,7 @@ DECL731=" commits an offence and shall, on conviction, be liable to "
 RATIO="a fine not exceeding one per centum of the shortfall for the day or each of the days to which the charge relates."
 CAP=re.compile(r"a fine not exceeding (?P<fine>"+W+r") ringgit"
     r"(?: (?P<choice>or to imprisonment for a term not exceeding (?P<custody>"+W+r") (?P<unit>years?|months?) or to both))?"
-    r"(?:,? and, in the case of a continuing offence, to a (?P<additional>further )?fine not exceeding (?P<daily>"+W+r") ringgit for each day during which the offence continues (?P<clock>after conviction))?\.")
+    r"(?:(?: and,|, and) in the case of a continuing offence, to a (?P<additional>further )?fine not exceeding (?P<daily>"+W+r") ringgit for each day during which the offence continues (?P<clock>after conviction))?\.")
 def finish(r):r["id"]=exact_id(r);return r
 def recover_parents(ls,sec,blob,wrap_spec):
     first=next((i for i in range(1,len(ls)) if ls[i].strip()),None)
@@ -163,7 +163,7 @@ def clause(ls,inv,wraps,act,sec,n,q,f):
     else:
         p=DECL571 if act=="571" else DECL731;require(tail.startswith(p),"explicit declaration")
         z=len(prefix)+len(p);m=CAP.fullmatch(t,z)
-        require(m is not None,"closed sanction grammar")
+        require(m is not None,"closed sanction grammar "+act+"/"+sec+"/"+str(n))
         fine=value(m["fine"]);cust=value(m["custody"]) if m["custody"] else None;daily=value(m["daily"]) if m["daily"] else None
         if cust is not None:
             unit=m["unit"];require(unit.endswith("s")==(cust!=1),"custody number")
@@ -273,6 +273,8 @@ class Tests(unittest.TestCase):
         m=CAP.fullmatch(s);self.assertIsNotNone(m);self.assertEqual(value(m["daily"]),1000)
         self.assertIsNone(CAP.fullmatch(s.replace("after conviction","after notice")))
         self.assertIsNone(CAP.fullmatch(RATIO))
+        t="a fine not exceeding three million ringgit or to imprisonment for a term not exceeding three years or to both, and in the case of a continuing offence, to a further fine not exceeding three thousand ringgit for each day during which the offence continues after conviction."
+        self.assertEqual(value(CAP.fullmatch(t)["daily"]),3000)
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("corpus",nargs="?",type=Path)
     names=("v86","v93","v112","v140","v142")

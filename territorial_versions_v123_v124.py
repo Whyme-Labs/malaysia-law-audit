@@ -191,7 +191,8 @@ class Tests(unittest.TestCase):
     def test_range(self):
         s="imprisonment for a term of not less than five years but not more than twenty years and to a fine of not less than one hundred thousand ringgit but not more than five million ringgit"
         self.assertEqual(signature(sanction([s],0,0,s)),F["15"][3][1])
-        self.assertIsNone(sanction([s],0,0,s.replace("five years","thirty years")))
+        invalid=s.replace("five years","thirty years")
+        self.assertIsNone(sanction([invalid],0,0,invalid))
     def test_gate_exhaustive(self):
         for d in ("unknown","supported","excluded"):
             for g in ("unknown","supported","excluded"):

@@ -219,6 +219,8 @@ run_gate cross_instrument_duplicates_v149_v150_tests "$PYTHON" cross_instrument_
 run_gate cross_instrument_duplicates_v149_v150_replay "$PYTHON" cross_instrument_duplicates_v149_v150.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v146 "$OUT/instrument-identity-census-v146.json" --v148 "$OUT/physical-label-census-v148.json" --output "$OUT/cross-instrument-duplicates-v150.json" --lean "$OUT/CrossInstrumentDuplicatesGenerated.lean"
 run_gate scope_recovery_v151_v152_tests "$PYTHON" scope_recovery_v151_v152.py --self-test
 run_gate scope_recovery_v151_v152_replay "$PYTHON" scope_recovery_v151_v152.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v112 "$OUT/trigger-purpose-v112.json" --v120 "$OUT/continuing-only-census-v120.json" --v144 "$OUT/wrapped-reference-replay-v144.json" --v146 "$OUT/instrument-identity-census-v146.json" --v148 "$OUT/physical-label-census-v148.json" --v150 "$OUT/cross-instrument-duplicates-v150.json" --output "$OUT/scope-recovery-v152.json" --lean "$OUT/ScopeRecoveryGenerated.lean"
+run_gate title_lineage_v153_v154_tests "$PYTHON" title_lineage_v153_v154.py --self-test
+run_gate title_lineage_v153_v154_replay "$PYTHON" title_lineage_v153_v154.py "$CORPUS" --v146 "$OUT/instrument-identity-census-v146.json" --v150 "$OUT/cross-instrument-duplicates-v150.json" --v152 "$OUT/scope-recovery-v152.json" --output "$OUT/title-lineage-v154.json" --lean "$OUT/TitleLineageGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -299,6 +301,7 @@ run_gate instrument_identity_census_v145_v146_lean_kernel "$LEAN" "$OUT/Instrume
 run_gate physical_label_census_v147_v148_lean_kernel "$LEAN" "$OUT/PhysicalLabelCensusGenerated.lean" || kernel_status=1
 run_gate cross_instrument_duplicates_v149_v150_lean_kernel "$LEAN" "$OUT/CrossInstrumentDuplicatesGenerated.lean" || kernel_status=1
 run_gate scope_recovery_v151_v152_lean_kernel "$LEAN" "$OUT/ScopeRecoveryGenerated.lean" || kernel_status=1
+run_gate title_lineage_v153_v154_lean_kernel "$LEAN" "$OUT/TitleLineageGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

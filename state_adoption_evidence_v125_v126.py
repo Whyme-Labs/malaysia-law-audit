@@ -160,7 +160,7 @@ def matrix(v124):
     require(c=={"bill_full_reported":1,"bill_partial_reported":6,"bill_excluded_reported":3},"Selangor scope partition")
     return events,rows
 def lean(rows):
-    out=["namespace StateAdoptionV125V126",
+    out=["set_option maxRecDepth 4096","namespace StateAdoptionV125V126",
       "inductive Stage where | gazetted | reported | withdrawn | unknown deriving DecidableEq",
       "structure Evidence where","  stage : Stage","  wholeScope : Bool","  effectiveDate : Nat","  publicationDate : Nat",
       "def candidate (e : Evidence) (eventOn knownOn : Nat) : Bool := (e.stage == Stage.gazetted) && e.wholeScope && decide (e.effectiveDate ≤ eventOn) && decide (e.publicationDate ≤ knownOn)",

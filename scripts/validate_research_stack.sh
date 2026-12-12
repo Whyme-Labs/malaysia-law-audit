@@ -195,6 +195,8 @@ run_gate state_adoption_evidence_v125_v126_tests "$PYTHON" state_adoption_eviden
 run_gate state_adoption_evidence_v125_v126_replay "$PYTHON" state_adoption_evidence_v125_v126.py "$CORPUS" --v122 "$OUT/notice-annotated-sanctions-v122.json" --v124 "$OUT/territorial-versions-v124.json" --output "$OUT/state-adoption-evidence-v126.json" --lean "$OUT/StateAdoptionEvidenceGenerated.lean"
 run_gate actor_nested_commencement_v127_v128_tests "$PYTHON" actor_nested_commencement_v127_v128.py --self-test
 run_gate actor_nested_commencement_v127_v128_replay "$PYTHON" actor_nested_commencement_v127_v128.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v122 "$OUT/notice-annotated-sanctions-v122.json" --v126 "$OUT/state-adoption-evidence-v126.json" --output "$OUT/actor-nested-commencement-v128.json" --lean "$OUT/ActorNestedCommencementGenerated.lean"
+run_gate financial_predicate_parity_v129_v130_tests "$PYTHON" financial_predicate_parity_v129_v130.py --self-test
+run_gate financial_predicate_parity_v129_v130_replay "$PYTHON" financial_predicate_parity_v129_v130.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v128 "$OUT/actor-nested-commencement-v128.json" --output "$OUT/financial-predicate-parity-v130.json" --lean "$OUT/FinancialPredicateParityGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -263,6 +265,7 @@ run_gate notice_annotated_sanctions_v121_v122_lean_kernel "$LEAN" "$OUT/NoticeAn
 run_gate territorial_versions_v123_v124_lean_kernel "$LEAN" "$OUT/TerritorialVersionsGenerated.lean" || kernel_status=1
 run_gate state_adoption_evidence_v125_v126_lean_kernel "$LEAN" "$OUT/StateAdoptionEvidenceGenerated.lean" || kernel_status=1
 run_gate actor_nested_commencement_v127_v128_lean_kernel "$LEAN" "$OUT/ActorNestedCommencementGenerated.lean" || kernel_status=1
+run_gate financial_predicate_parity_v129_v130_lean_kernel "$LEAN" "$OUT/FinancialPredicateParityGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

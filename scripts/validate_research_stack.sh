@@ -215,6 +215,8 @@ run_gate instrument_identity_census_v145_v146_tests "$PYTHON" instrument_identit
 run_gate instrument_identity_census_v145_v146_replay "$PYTHON" instrument_identity_census_v145_v146.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v136 "$OUT/principal-metadata-provenance-v136.json" --v144 "$OUT/wrapped-reference-replay-v144.json" --output "$OUT/instrument-identity-census-v146.json" --lean "$OUT/InstrumentIdentityCensusGenerated.lean"
 run_gate physical_label_census_v147_v148_tests "$PYTHON" physical_label_census_v147_v148.py --self-test
 run_gate physical_label_census_v147_v148_replay "$PYTHON" physical_label_census_v147_v148.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v120 "$OUT/continuing-only-census-v120.json" --v144 "$OUT/wrapped-reference-replay-v144.json" --v146 "$OUT/instrument-identity-census-v146.json" --output "$OUT/physical-label-census-v148.json" --lean "$OUT/PhysicalLabelCensusGenerated.lean"
+run_gate cross_instrument_duplicates_v149_v150_tests "$PYTHON" cross_instrument_duplicates_v149_v150.py --self-test
+run_gate cross_instrument_duplicates_v149_v150_replay "$PYTHON" cross_instrument_duplicates_v149_v150.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v146 "$OUT/instrument-identity-census-v146.json" --v148 "$OUT/physical-label-census-v148.json" --output "$OUT/cross-instrument-duplicates-v150.json" --lean "$OUT/CrossInstrumentDuplicatesGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -293,6 +295,7 @@ run_gate status_conflict_review_v141_v142_lean_kernel "$LEAN" "$OUT/StatusConfli
 run_gate wrapped_reference_replay_v143_v144_lean_kernel "$LEAN" "$OUT/WrappedReferenceReplayGenerated.lean" || kernel_status=1
 run_gate instrument_identity_census_v145_v146_lean_kernel "$LEAN" "$OUT/InstrumentIdentityCensusGenerated.lean" || kernel_status=1
 run_gate physical_label_census_v147_v148_lean_kernel "$LEAN" "$OUT/PhysicalLabelCensusGenerated.lean" || kernel_status=1
+run_gate cross_instrument_duplicates_v149_v150_lean_kernel "$LEAN" "$OUT/CrossInstrumentDuplicatesGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

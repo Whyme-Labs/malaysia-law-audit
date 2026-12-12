@@ -179,6 +179,8 @@ run_gate root_replay_v109_v110_tests "$PYTHON" root_replay_v109_v110.py --self-t
 run_gate root_replay_v109_v110_replay "$PYTHON" root_replay_v109_v110.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v102 "$OUT/quarantine-closure-v102.json" --v104 "$OUT/conditional-penalty-v104.json" --v108 "$OUT/compound-offence-v108.json" --output "$OUT/root-replay-v110.json" --lean "$OUT/RootReplayGenerated.lean"
 run_gate trigger_purpose_v111_v112_tests "$PYTHON" trigger_purpose_v111_v112.py --self-test
 run_gate trigger_purpose_v111_v112_replay "$PYTHON" trigger_purpose_v111_v112.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v102 "$OUT/quarantine-closure-v102.json" --v104 "$OUT/conditional-penalty-v104.json" --v108 "$OUT/compound-offence-v108.json" --v110 "$OUT/root-replay-v110.json" --output "$OUT/trigger-purpose-v112.json" --lean "$OUT/TriggerPurposeGenerated.lean"
+run_gate nested_actor_tiers_v113_v114_tests "$PYTHON" nested_actor_tiers_v113_v114.py --self-test
+run_gate nested_actor_tiers_v113_v114_replay "$PYTHON" nested_actor_tiers_v113_v114.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --output "$OUT/nested-actor-tiers-v114.json" --lean "$OUT/NestedActorTiersGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -239,6 +241,7 @@ run_gate compound_sanctions_v105_v106_lean_kernel "$LEAN" "$OUT/CompoundSanction
 run_gate compound_offence_v107_v108_lean_kernel "$LEAN" "$OUT/CompoundOffenceGenerated.lean" || kernel_status=1
 run_gate root_replay_v109_v110_lean_kernel "$LEAN" "$OUT/RootReplayGenerated.lean" || kernel_status=1
 run_gate trigger_purpose_v111_v112_lean_kernel "$LEAN" "$OUT/TriggerPurposeGenerated.lean" || kernel_status=1
+run_gate nested_actor_tiers_v113_v114_lean_kernel "$LEAN" "$OUT/NestedActorTiersGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -248,4 +251,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.112 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.114 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

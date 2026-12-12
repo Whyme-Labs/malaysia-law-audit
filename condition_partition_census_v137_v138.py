@@ -55,6 +55,11 @@ def threshold_parse(ls,i):
        "quantity_anchor":at(ls,i,0,m.span("quantity")),"amount_anchor":at(ls,i,0,m.span("amount")),
        "unit_anchor":at(ls,i,0,m.span("unit")),"comparison_anchor":at(ls,i,0,m.span("rel" if m["rel"] else "suffix")),
        "quantity":m["quantity"],"unit":m["unit"],"threshold":n,"comparison":OPS[m["rel"] or m["suffix"]]}
+def category_boundary(line):
+    # (i) is both an alphabetic and a Roman label. Only the exact
+    # supported Roman-condition cue disambiguates it here; other (i)
+    # lines remain conservative boundaries.
+    return ALPHA.match(line) is not None and not (MENTAL_CUE.match(line) or THRESHOLD_CUE.match(line))
 def scope_of(ls,i,inv):
     if inv is None:return None
     before=[(k,a) for k,a in inv.items() if a["line"]<=i+1]
@@ -62,11 +67,11 @@ def scope_of(ls,i,inv):
     p,pa=max(before,key=lambda x:x[1]["line"])
     stop=min([a["line"]-1 for a in inv.values() if a["line"]>i+1]+[len(ls)])
     # Search within this subsection only, nearest alphabetic marker wins.
-    aa=[j for j in range(pa["line"],i) if ALPHA.match(ls[j])]
+    aa=[j for j in range(pa["line"],i) if category_boundary(ls[j])]
     if not aa:return None
     j=aa[-1];m=CAT.fullmatch(ls[j])
     if m is None:return None
-    end=min([k for k in range(j+1,stop) if ALPHA.match(ls[k])]+[stop])
+    end=min([k for k in range(j+1,stop) if category_boundary(ls[k])]+[stop])
     # Require closed literal sibling grammar, not a category inferred from indentation.
     return {"parent":p,"parent_anchor":pa,"category":m["label"],"category_anchor":whole(ls,j),
             "category_line_index":j,"end_index":end}
@@ -254,6 +259,17 @@ class Tests(unittest.TestCase):
         ls=["(i) where the volume is less than five cubic metres, be liable",
             "(ii) where the volume is five cubic centimetres or more, be liable"]
         a=threshold_parse(ls,0);b=threshold_parse(ls,1);self.assertIsNone(pair_model(ls,a,b))
+    def test_roman_i_not_category(self):
+        ls=["1. (1) Example.","(a) Category—",
+            "(i) where the act is done with the intent to test the item or with knowledge that the act is unlawful—",
+            "(A) Nested",
+            "(ii) where the act is done without the intent to test the item or without knowledge that the act is unlawful, be punished",
+            "(b) Other—"]
+        inv={"1":at(ls,0,0,(4,5))}
+        a=scope_of(ls,2,inv);b=scope_of(ls,4,inv)
+        self.assertEqual(a,b);self.assertEqual(a["category"],"a")
+        self.assertTrue(adjacency(ls,2,4,a))
+        self.assertTrue(category_boundary("(i) ordinary alphabetic branch—"))
     def test_scope_boundary(self):
         ls=["1. (1) Example.","(a) Category—","(i) Example","(A) Nested","(ii) Example","(b) Other—"]
         self.assertTrue(adjacency(ls,2,4,{"category_line_index":1,"end_index":5}))

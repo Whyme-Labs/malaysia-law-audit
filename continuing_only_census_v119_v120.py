@@ -17,6 +17,8 @@ from nested_actor_tiers_v113_v114 import iter_anchors
 from actor_duty_versioned_v117_v118 import SSM,CO,CAP,block
 
 CONTROLS={
+ "379":(13,"affd42e6a06d2a74938fd64ca4b8cb03e83fcf9e",500,[408],0),
+ "388":(25,"c986be09d73a1a73a5a4cca6ac96166a2bad9669",500,[413],0),
  "390":(27,"d02c446fe8ce6698560d13113c4e5fd05882914f",500,[415],0),
  "391":(23,"e376efac204b4cec1fe6ff096da14756023565b7",500,[417],0),
  "412":(5,"90551c827daec9f5d949a30d15acdb0df84dc8ef",1000,[436],0),
@@ -27,9 +29,9 @@ CONTROLS={
  "425":(31,"8241f489e527fc66ef559b0c0c63b35ed2897000",500,[453],1),
  "427":(23,"9eb795e76baf0c09c6610e2a7ea744b148d50a74",1000,[455],0),
  "428":(17,"ec46b553e4ce925d93117f257e6f15f150e07e88",1000,[455,456],0)}
-CUE=re.compile(r"\b(?P<decl>commits? an offence|shall be guilty of an offence|is guilty of an offence)(?P<join> and,? )(?P<condition>in the case of (?:a )?continuing offence)\b",re.I)
+CUE=re.compile(r"\b(?P<decl>commits? an offence|shall be guilty of an offence|is guilty of an offence)(?P<join>,? and,? )(?P<condition>in the case of (?:a )?continuing offence)\b",re.I)
 RATE=re.compile(r", to a further fine (?P<kind>not exceeding|of) (?P<amount>[a-z0-9 ,\-]+?) ringgit (?P<unit>for each day|for every day) (?:during which )?the offence continues after conviction\.",re.I)
-LOCAL=re.compile(r"(?P<actor>A judicial manager|Any person|Every receiver or receiver and manager|The company, the judicial manager and every officer) who(?P<guard>, without reasonable excuse,)? contravenes? (?P<target>subsections? \([1-9]\d*[A-Za-z]*\)(?: (?:or|and) \([1-9]\d*[A-Za-z]*\))?|this section|any obligation imposed by this section) ")
+LOCAL=re.compile(r"(?P<actor>A judicial manager|Any person|Every receiver or receiver and manager|The receiver or receiver and manager|The company, the judicial manager and every officer) who(?P<guard>, without reasonable excuse,)? contravenes? (?P<target>subsections? \([1-9]\d*[A-Za-z]*\)(?: (?:or|and) \([1-9]\d*[A-Za-z]*\))?|this section|any obligation imposed by this section) ")
 SMALL=dict(zip("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(),range(1,20)))
 TENS=dict(zip("twenty thirty forty fifty sixty seventy eighty ninety".split(),range(20,100,10)))
 def numeric(s):
@@ -191,8 +193,8 @@ def census(src,d):
                     row["prior_partial_id"]=r["id"];linked.add(r["id"])
                 sec=root["file_section"];c=CONTROLS.get(sec) if p.startswith(CO) else None
                 if c and i+1==c[0]:
-                    require(sec not in controls and b==c[1] and o["disposition"]=="closed_scoped_daily_only_clause" and o["daily_rate_ringgit"]==c[2] and o["rate_kind"]=="ceiling" and len(q)==c[4],"image control "+sec)
-                    controls.add(sec);row.update(page_image_evidence={"url":SSM,"edition":"2025-01-31 updated text","printed_pages":c[3]},
+                    require(sec not in controls and b==c[1] and o["disposition"]==("daily_rate_observed_scope_unresolved" if sec=="388" else "closed_scoped_daily_only_clause") and o["daily_rate_ringgit"]==c[2] and o["rate_kind"]=="ceiling" and len(q)==c[4],"image control "+sec)
+                    controls.add(sec);row.update(page_image_evidence={"url":SSM,"edition":"2025-01-31 updated text","printed_pages":c[3],"printed_subsection":"5" if sec=="388" else read(ls,o["parent_anchor"]),"scope_note":"physical continuation repeats (2); do not override strict parent inventory" if sec=="388" else None},
                                                    v118_general_penalty_dependency_id=general["id"],fallback_status="unresolved_when_daily_rate_express")
                 for a in iter_anchors(o):read(ls,a)
                 rows.append(finish(row))
@@ -216,11 +218,11 @@ def lean_text(rows):
          "theorem fixed_inventory : (682 : Nat) + 601 = 1283 := by decide",
          "def legalReplayEligible (_ : Disposition) : Bool := false",
          "theorem no_promotion (d : Disposition) : legalReplayEligible d = false := rfl"]
-    controls=[r for r in rows if "page_image_evidence" in r];require(len(controls)==10,"control count")
-    nums=[r["observation"]["daily_rate_ringgit"] for r in controls];require(Counter(nums)=={500:7,1000:3},"rate controls")
+    controls=[r for r in rows if "page_image_evidence" in r];require(len(controls)==12,"control count")
+    nums=[r["observation"]["daily_rate_ringgit"] for r in controls];require(Counter(nums)=={500:9,1000:3},"rate controls")
     out+=["def imageVerifiedRates : List Nat := ["+", ".join(map(str,nums))+"]",
-          "theorem ten_controls : imageVerifiedRates.length = 10 := by decide",
-          "theorem seven_500 : (imageVerifiedRates.filter (fun n => n == 500)).length = 7 := by decide",
+          "theorem twelve_controls : imageVerifiedRates.length = 12 := by decide",
+          "theorem nine_500 : (imageVerifiedRates.filter (fun n => n == 500)).length = 9 := by decide",
           "theorem three_1000 : (imageVerifiedRates.filter (fun n => n == 1000)).length = 3 := by decide",
           "end ContinuingOnlyV119V120",""]
     return "\n".join(out)
@@ -232,6 +234,7 @@ class Tests(unittest.TestCase):
     def test_immediate(self):
         a="Any person who contravenes this section commits an offence and, in the case of a continuing offence, to a further fine not exceeding five hundred ringgit for each day during which the offence continues after conviction."
         m=CUE.search(a);self.assertIsNotNone(m);self.assertIsNotNone(RATE.fullmatch(a,m.end()))
+        b=a.replace("offence and, in","offence, and in");n=CUE.search(b);self.assertIsNotNone(n);self.assertIsNotNone(RATE.fullmatch(b,n.end()))
         self.assertIsNone(CUE.search(a.replace("and, in the case","and shall be liable to a fine of one hundred ringgit and, in the case")))
         self.assertIsNone(RATE.fullmatch(a.replace("after conviction","before conviction"),m.end()))
     def test_guard(self):
@@ -249,7 +252,7 @@ def main():
     require(d["v118"]["counts"]["total_bound_cues"]==682 and d["v118"]["counts"]["remaining_unbound_cues"]==601,"v118 fixed baseline")
     stats=replay(src,d);rows,dispositions=census(src,d);lean=lean_text(rows)
     counts={**stats,"principal_files_screened":31457,"physical_line_occurrences":len(rows),"occurrence_dispositions":dispositions,
-            "image_verified_controls":10,"fixed_cue_linked_controls":3,"outside_fixed_cue_controls":7,
+            "image_verified_controls":12,"fixed_cue_linked_controls":3,"outside_fixed_cue_controls":9,
             "original_cues_preserved":1283,"total_bound_cues_preserved":682,"remaining_unbound_cues_preserved":601,
             "new_bound_cues":0,"automatic_fallback_assignments":0,"confirmed_legal_defects":0,"legal_replay_eligible":0}
     report={"version":"v0.120","research_revision":rev,"corpus_revision":PIN,"input_hashes":{k:sha256(v) for k,v in raw.items()},

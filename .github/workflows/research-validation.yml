@@ -343,13 +343,35 @@ jobs:
             printf 'REFERENCE_ARTIFACT_DIR=%s\n' "$artifact_dir" >> "$GITHUB_ENV"
           fi
           [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]
-      - name: Upload metadata-only reference index
-        if: ${{ always() && env.REFERENCE_ARTIFACT_DIR != '' }}
+      - name: Upload validated metadata-only reference index
+        if: ${{ success() && env.REFERENCE_ARTIFACT_DIR != '' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: reference-spans-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ env.REFERENCE_ARTIFACT_DIR }}/
           if-no-files-found: error
+          retention-days: 14
+      # Failed validation is not an accepted evidence release. Preserve the
+      # gate ledger and latest research certificates without uploading every
+      # predecessor report again. The full successful artifact is unchanged.
+      - name: Upload compact failed-run diagnostics
+        if: ${{ failure() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: research-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/status.tsv
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/notice-annotated-sanctions-v122.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/NoticeAnnotatedSanctionsGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/territorial-versions-v124.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/TerritorialVersionsGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/state-adoption-evidence-v126.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/StateAdoptionEvidenceGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/actor-nested-commencement-v128.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/ActorNestedCommencementGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/financial-predicate-parity-v130.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/FinancialPredicateParityGenerated.lean
+          if-no-files-found: warn
           retention-days: 14
       - name: Clean temporary reference index
         if: ${{ always() && env.REFERENCE_ARTIFACT_DIR != '' }}

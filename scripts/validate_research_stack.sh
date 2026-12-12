@@ -189,6 +189,8 @@ run_gate continuing_only_census_v119_v120_tests "$PYTHON" continuing_only_census
 run_gate continuing_only_census_v119_v120_replay "$PYTHON" continuing_only_census_v119_v120.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v104 "$OUT/conditional-penalty-v104.json" --v116 "$OUT/typed-trigger-predicates-v116.json" --v118 "$OUT/actor-duty-versioned-v118.json" --output "$OUT/continuing-only-census-v120.json" --lean "$OUT/ContinuingOnlyCensusGenerated.lean"
 run_gate notice_annotated_sanctions_v121_v122_tests "$PYTHON" notice_annotated_sanctions_v121_v122.py --self-test
 run_gate notice_annotated_sanctions_v121_v122_replay "$PYTHON" notice_annotated_sanctions_v121_v122.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v118 "$OUT/actor-duty-versioned-v118.json" --v120 "$OUT/continuing-only-census-v120.json" --output "$OUT/notice-annotated-sanctions-v122.json" --lean "$OUT/NoticeAnnotatedSanctionsGenerated.lean"
+run_gate territorial_versions_v123_v124_tests "$PYTHON" territorial_versions_v123_v124.py --self-test
+run_gate territorial_versions_v123_v124_replay "$PYTHON" territorial_versions_v123_v124.py "$CORPUS" --v122 "$OUT/notice-annotated-sanctions-v122.json" --output "$OUT/territorial-versions-v124.json" --lean "$OUT/TerritorialVersionsGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -254,6 +256,7 @@ run_gate typed_trigger_predicates_v115_v116_lean_kernel "$LEAN" "$OUT/TypedTrigg
 run_gate actor_duty_versioned_v117_v118_lean_kernel "$LEAN" "$OUT/ActorDutyVersionedGenerated.lean" || kernel_status=1
 run_gate continuing_only_census_v119_v120_lean_kernel "$LEAN" "$OUT/ContinuingOnlyCensusGenerated.lean" || kernel_status=1
 run_gate notice_annotated_sanctions_v121_v122_lean_kernel "$LEAN" "$OUT/NoticeAnnotatedSanctionsGenerated.lean" || kernel_status=1
+run_gate territorial_versions_v123_v124_lean_kernel "$LEAN" "$OUT/TerritorialVersionsGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

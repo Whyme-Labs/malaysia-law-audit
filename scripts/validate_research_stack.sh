@@ -191,6 +191,8 @@ run_gate notice_annotated_sanctions_v121_v122_tests "$PYTHON" notice_annotated_s
 run_gate notice_annotated_sanctions_v121_v122_replay "$PYTHON" notice_annotated_sanctions_v121_v122.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v118 "$OUT/actor-duty-versioned-v118.json" --v120 "$OUT/continuing-only-census-v120.json" --output "$OUT/notice-annotated-sanctions-v122.json" --lean "$OUT/NoticeAnnotatedSanctionsGenerated.lean"
 run_gate territorial_versions_v123_v124_tests "$PYTHON" territorial_versions_v123_v124.py --self-test
 run_gate territorial_versions_v123_v124_replay "$PYTHON" territorial_versions_v123_v124.py "$CORPUS" --v122 "$OUT/notice-annotated-sanctions-v122.json" --output "$OUT/territorial-versions-v124.json" --lean "$OUT/TerritorialVersionsGenerated.lean"
+run_gate state_adoption_evidence_v125_v126_tests "$PYTHON" state_adoption_evidence_v125_v126.py --self-test
+run_gate state_adoption_evidence_v125_v126_replay "$PYTHON" state_adoption_evidence_v125_v126.py "$CORPUS" --v122 "$OUT/notice-annotated-sanctions-v122.json" --v124 "$OUT/territorial-versions-v124.json" --output "$OUT/state-adoption-evidence-v126.json" --lean "$OUT/StateAdoptionEvidenceGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -257,6 +259,7 @@ run_gate actor_duty_versioned_v117_v118_lean_kernel "$LEAN" "$OUT/ActorDutyVersi
 run_gate continuing_only_census_v119_v120_lean_kernel "$LEAN" "$OUT/ContinuingOnlyCensusGenerated.lean" || kernel_status=1
 run_gate notice_annotated_sanctions_v121_v122_lean_kernel "$LEAN" "$OUT/NoticeAnnotatedSanctionsGenerated.lean" || kernel_status=1
 run_gate territorial_versions_v123_v124_lean_kernel "$LEAN" "$OUT/TerritorialVersionsGenerated.lean" || kernel_status=1
+run_gate state_adoption_evidence_v125_v126_lean_kernel "$LEAN" "$OUT/StateAdoptionEvidenceGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys
@@ -266,4 +269,4 @@ files={f.relative_to(p).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() fo
 (p/"manifest.json").write_text(json.dumps(files,indent=2)+"\n")
 PY
 echo "All gates passed. Results: $OUT"
-echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.122 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."
+echo "Scope: pinned research benchmarks and v0.9, v0.16, v0.27, v0.31, v0.32, v0.33, v0.34, v0.35, v0.36 and v0.37-v0.48 and v0.50-v0.126 Lean compilation (v0.49 separately tracked) (v0.43 separately tracked); not proof of legal correctness."

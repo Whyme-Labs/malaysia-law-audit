@@ -211,6 +211,8 @@ run_gate status_conflict_review_v141_v142_tests "$PYTHON" status_conflict_review
 run_gate status_conflict_review_v141_v142_replay "$PYTHON" status_conflict_review_v141_v142.py "$CORPUS" --v136 "$OUT/principal-metadata-provenance-v136.json" --v140 "$OUT/root-cross-section-v140.json" --output "$OUT/status-conflict-review-v142.json" --lean "$OUT/StatusConflictReviewGenerated.lean"
 run_gate wrapped_reference_replay_v143_v144_tests "$PYTHON" wrapped_reference_replay_v143_v144.py --self-test
 run_gate wrapped_reference_replay_v143_v144_replay "$PYTHON" wrapped_reference_replay_v143_v144.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v140 "$OUT/root-cross-section-v140.json" --v142 "$OUT/status-conflict-review-v142.json" --output "$OUT/wrapped-reference-replay-v144.json" --lean "$OUT/WrappedReferenceReplayGenerated.lean"
+run_gate instrument_identity_census_v145_v146_tests "$PYTHON" instrument_identity_census_v145_v146.py --self-test
+run_gate instrument_identity_census_v145_v146_replay "$PYTHON" instrument_identity_census_v145_v146.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v136 "$OUT/principal-metadata-provenance-v136.json" --v144 "$OUT/wrapped-reference-replay-v144.json" --output "$OUT/instrument-identity-census-v146.json" --lean "$OUT/InstrumentIdentityCensusGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -287,6 +289,7 @@ run_gate condition_partition_census_v137_v138_lean_kernel "$LEAN" "$OUT/Conditio
 run_gate root_cross_section_v139_v140_lean_kernel "$LEAN" "$OUT/RootCrossSectionGenerated.lean" || kernel_status=1
 run_gate status_conflict_review_v141_v142_lean_kernel "$LEAN" "$OUT/StatusConflictReviewGenerated.lean" || kernel_status=1
 run_gate wrapped_reference_replay_v143_v144_lean_kernel "$LEAN" "$OUT/WrappedReferenceReplayGenerated.lean" || kernel_status=1
+run_gate instrument_identity_census_v145_v146_lean_kernel "$LEAN" "$OUT/InstrumentIdentityCensusGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

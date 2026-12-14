@@ -207,6 +207,8 @@ run_gate condition_partition_census_v137_v138_tests "$PYTHON" condition_partitio
 run_gate condition_partition_census_v137_v138_replay "$PYTHON" condition_partition_census_v137_v138.py "$CORPUS" --v93 "$OUT/embedded-address-actors-v93.json" --v124 "$OUT/territorial-versions-v124.json" --v134 "$OUT/branch-overlap-v134.json" --v136 "$OUT/principal-metadata-provenance-v136.json" --output "$OUT/condition-partition-census-v138.json" --lean "$OUT/ConditionPartitionCensusGenerated.lean"
 run_gate root_cross_section_v139_v140_tests "$PYTHON" root_cross_section_v139_v140.py --self-test
 run_gate root_cross_section_v139_v140_replay "$PYTHON" root_cross_section_v139_v140.py "$CORPUS" --v86 "$OUT/direct-offence-coverage-v86.json" --v93 "$OUT/embedded-address-actors-v93.json" --v112 "$OUT/trigger-purpose-v112.json" --v136 "$OUT/principal-metadata-provenance-v136.json" --v138 "$OUT/condition-partition-census-v138.json" --output "$OUT/root-cross-section-v140.json" --lean "$OUT/RootCrossSectionGenerated.lean"
+run_gate status_conflict_review_v141_v142_tests "$PYTHON" status_conflict_review_v141_v142.py --self-test
+run_gate status_conflict_review_v141_v142_replay "$PYTHON" status_conflict_review_v141_v142.py "$CORPUS" --v136 "$OUT/principal-metadata-provenance-v136.json" --v140 "$OUT/root-cross-section-v140.json" --output "$OUT/status-conflict-review-v142.json" --lean "$OUT/StatusConflictReviewGenerated.lean"
 # This gate verifies the existing v0.9 generated finite Boolean claims, the separate relational gate checks the v0.16 finite symbolic fixtures.
 if ! command -v "$LEAN" >/dev/null; then
   printf 'lean_kernel\tmissing_compiler\n' >> "$STATUS"
@@ -281,6 +283,7 @@ run_gate branch_overlap_v133_v134_lean_kernel "$LEAN" "$OUT/BranchOverlapGenerat
 run_gate principal_metadata_provenance_v135_v136_lean_kernel "$LEAN" "$OUT/PrincipalMetadataProvenanceGenerated.lean" || kernel_status=1
 run_gate condition_partition_census_v137_v138_lean_kernel "$LEAN" "$OUT/ConditionPartitionCensusGenerated.lean" || kernel_status=1
 run_gate root_cross_section_v139_v140_lean_kernel "$LEAN" "$OUT/RootCrossSectionGenerated.lean" || kernel_status=1
+run_gate status_conflict_review_v141_v142_lean_kernel "$LEAN" "$OUT/StatusConflictReviewGenerated.lean" || kernel_status=1
 [[ "$kernel_status" -eq 0 ]] || exit 1
 "$PYTHON" - "$OUT" <<'PY'
 import hashlib, json, sys

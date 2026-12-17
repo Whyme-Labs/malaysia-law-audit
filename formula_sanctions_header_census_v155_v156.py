@@ -209,8 +209,75 @@ def run(src,d):
        "original_cues_preserved":1283,"identity_quarantined_cues_preserved":5,"title_reviewed_cues_preserved":35,
        "automatic_header_deletions":0,"automatic_penalty_assignments":0,"confirmed_statutory_defects":0,"legal_replay_eligible":0}
     return counts,headers,out,overlay
-def lean(c):
+# Keep the historical meaning of a "raw textual bound" (issue #190).
+# A held overlap, dangling condition, or formula-only observation is unbound.
+BOUND_DISPOSITIONS=frozenset("""
+    prior_bound_preserved new_explicit_observation new_explicit_sanction
+    new_literal_sanction_observation explicit actor_duty_explicit
+    notice_annotated_explicit nested_actor_explicit financial_predicate_explicit
+    licensed_actor_explicit hierarchical_explicit cross_section_explicit
+    wrapped_financial_explicit scope_recovered_explicit act613_fixed_explicit
+""".split())
+UNBOUND_DISPOSITIONS=frozenset("""
+    conditional_dependency_preserved deferred_lexical_profile
+    additional_bare_offence_declaration explicit_negative_offence_wording
+    administrative_remedy_review civil_remedy_review derivative_penalty_review
+    bare negative civil wording cross actor_duty_partial actor_duty_civil
+    notice_annotated_partial nested_actor_bare licensed_actor_partial
+    licensed_actor_malformed hierarchical_overlap_review cross_section_partial_repeat
+    cross_section_derivative cross_section_bare cross_section_application
+    cross_section_administrative_daily cross_section_refusal wrapped_financial_proportional
+    wrapped_financial_bare scope_recovered_bare act613_formula_ceiling
+""".split())
+
+def cue_partition(cue_ledger,overlay):
+    frozen=[];bound=[];unbound=[]
+    for q in cue_ledger:
+        require(q["id"]==exact_id(q),"invalid frozen cue ID")
+        frozen.append(q["id"])
+    for row in overlay:
+        require(row["id"]==exact_id(row),"invalid overlay row ID")
+        kind=row["disposition"]
+        require(kind in BOUND_DISPOSITIONS or kind in UNBOUND_DISPOSITIONS,"unknown disposition "+kind)
+        (bound if kind in BOUND_DISPOSITIONS else unbound).append(row["prior_v86_id"])
+    require(BOUND_DISPOSITIONS.isdisjoint(UNBOUND_DISPOSITIONS),"overlapping disposition classes")
+    expected=Counter(frozen);observed=Counter(bound+unbound)
+    require(all(v==1 for v in expected.values()),"duplicate frozen cue ID")
+    require(expected==observed,"cue partition has duplicate, omitted, unknown, or overlapping IDs")
+    return tuple(sorted(ids) for ids in (frozen,bound,unbound))
+
+def lean_ids(name,ids):
+    # exact_id returns canonical 64-digit SHA-256 hex; emit all bits, no truncation.
+    require(all(re.fullmatch(r"[0-9a-f]{64}",i) for i in ids),"invalid proof cue ID")
+    lines=[", ".join("0x"+i for i in ids[j:j+6]) for j in range(0,len(ids),6)]
+    return f"def {name} : List Nat := ["+",\n".join(lines)+"]"
+
+def lean_partition(partition):
+    frozen,bound,unbound=partition
+    return [
+       "def strictlyIncreasing : List Nat → Bool",
+       "  | [] | [_] => true",
+       "  | a :: b :: t => Nat.blt a b && strictlyIncreasing (b :: t)",
+       "def matchesInventory : List Nat → List Nat → List Nat → Bool",
+       "  | [], a, b => a.isEmpty && b.isEmpty",
+       "  | _ :: _, [], [] => false",
+       "  | h :: t, x :: xs, [] => (h == x) && matchesInventory t xs []",
+       "  | h :: t, [], y :: ys => (h == y) && matchesInventory t [] ys",
+       "  | h :: t, x :: xs, y :: ys =>",
+       "    if Nat.blt x y then (h == x) && matchesInventory t xs (y :: ys)",
+       "    else (h == y) && matchesInventory t (x :: xs) ys",
+       lean_ids("frozenCueIds",frozen),
+       lean_ids("rawBoundCueIds",bound),
+       lean_ids("rawUnboundCueIds",unbound),
+       "theorem frozen_ids_unique : strictlyIncreasing frozenCueIds = true := by decide",
+       "theorem exact_cue_partition : matchesInventory frozenCueIds rawBoundCueIds rawUnboundCueIds = true := by decide",
+       "theorem inventory : frozenCueIds.length = 1283 ∧ rawBoundCueIds.length = 783 ∧ rawUnboundCueIds.length = 500 := by decide",
+    ]
+
+def lean(c,partition):
     return "\n".join(["namespace FormulaSanctionsV155V156",
+       "set_option maxRecDepth 20000",
+       "set_option maxHeartbeats 1600000",
        "inductive Ceiling where | fixed (amount : Nat) | multiplier (factor : Nat) | higher (factor comparison : Nat)",
        "def fixedCap (c : Ceiling) : Option Nat := match c with | Ceiling.fixed n => some n | _ => none",
        "def eval (c : Ceiling) (v : Nat) : Nat := match c with | Ceiling.fixed n => n | Ceiling.multiplier k => k*v | Ceiling.higher k n => max (k*v) n",
@@ -224,9 +291,34 @@ def lean(c):
        "def mayExcludeFromView (e : HeaderEvidence) : Bool := e == HeaderEvidence.pageImage",
        "theorem lexical_not_excluded : mayExcludeFromView HeaderEvidence.lexical = false := by decide",
        f"theorem header_partition : (2 : Nat) + {c['unreviewed_header_candidates']} = {c['header_literal_candidates']} := by decide",
-       "theorem inventory : (783 : Nat) + 500 = 1283 := by decide",
+       *lean_partition(partition),
        "end FormulaSanctionsV155V156",""])
 class Tests(unittest.TestCase):
+    def test_cue_identity_partition(self):
+        frozen=[finish({"fixture":i}) for i in range(4)]
+        ids=[x["id"] for x in frozen]
+        def row(i,kind):
+            return finish({"prior_v86_id":i,"disposition":kind})
+        valid=[row(ids[0],"prior_bound_preserved"),row(ids[1],"act613_fixed_explicit"),
+               row(ids[2],"act613_formula_ceiling"),row(ids[3],"conditional_dependency_preserved")]
+        expected=tuple(map(sorted,(ids,ids[:2],ids[2:])))
+        self.assertEqual(cue_partition(frozen,valid),expected)
+        self.assertEqual(cue_partition(frozen[::-1],valid[::-1]),expected)
+        # A duplicate replacing a different cue leaves both aggregate counts intact.
+        duplicates=[valid[0],valid[0],*valid[2:]]
+        overlap=[valid[0],row(ids[2],"act613_fixed_explicit"),*valid[2:]]
+        outside=[valid[0],row("0"*64,"act613_fixed_explicit"),*valid[2:]]
+        for malformed in (duplicates,valid[:-1],overlap,outside):
+            with self.subTest(malformed=malformed), self.assertRaisesRegex(ValueError,"cue partition"):
+                cue_partition(frozen,malformed)
+        with self.assertRaisesRegex(ValueError,"duplicate frozen"):
+            cue_partition([frozen[0],*frozen[:-1]],valid)
+        with self.assertRaisesRegex(ValueError,"unknown disposition"):
+            cue_partition(frozen,[row(ids[0],"future_unreviewed"),*valid[1:]])
+        with self.assertRaisesRegex(ValueError,"invalid frozen cue ID"):
+            cue_partition([dict(frozen[0],fixture=47),*frozen[1:]],valid)
+        with self.assertRaisesRegex(ValueError,"invalid overlay row ID"):
+            cue_partition(frozen,[dict(valid[0],disposition="act613_formula_ceiling"),*valid[1:]])
     def test_value_ceiling(self):
         for k in ("transaction_formula","cash_formula"):
             s="a fine of not more than five times "+BASIS[k]+" or to imprisonment for a term not exceeding seven years or to both."
@@ -253,7 +345,11 @@ def main():
     for k,v in d.items():require(v["version"]=="v0."+k[1:] and v["corpus_revision"]==PIN and v["research_revision"]==rev,"revision "+k)
     require(d["v154"]["input_hashes"]["v152"]==sha256(raw["v152"]),"v154 chain")
     for k in ("v86","v112"):require(d["v152"]["input_hashes"][k]==sha256(raw[k]),"v152 chain")
-    c,headers,rows,ov=run(src,d);proof=lean(c)
+    c,headers,rows,ov=run(src,d)
+    partition=cue_partition(d["v86"]["cue_ledger"],ov)
+    names=("original_cues_preserved","raw_textual_bound_cues","raw_unbound_cues")
+    require(tuple(map(len,partition))==tuple(c[k] for k in names),"published cue counts")
+    proof=lean(c,partition)
     report={"version":"v0.156","research_revision":rev,"corpus_revision":PIN,"input_hashes":{k:sha256(v) for k,v in raw.items()},
       "counts":c,"header_candidates":headers,"observations":rows,"cue_overlay":ov,"lean_sha256":sha256(proof.encode()),
       "limits":"Literal text and manually image-reviewed virtual header exclusions only. Formula ceiling not fixed or minimum fine; no case value, start clock, current law, or penalty assignment. No source mutation."}

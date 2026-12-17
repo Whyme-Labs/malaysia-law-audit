@@ -1,0 +1,458 @@
+name: Pinned research validation (home-ci-01)
+on:
+  push:
+    branches:
+      - research/v155-v156-formula-sanctions-header-census
+      - integration/v156-baseline-20261217
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: malaysia-law-audit-home-ci
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    # Trusted repository branches only. Never execute a pull request on this runner.
+    if: >-
+      github.repository == 'Whyme-Labs/malaysia-law-audit' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+      (github.ref == 'refs/heads/main' ||
+       github.ref == 'refs/heads/integration/v156-baseline-20261217' ||
+       github.ref == 'refs/heads/research/v155-v156-formula-sanctions-header-census')
+    # The runner name is checked at runtime; custom labels have not been confirmed.
+    runs-on: self-hosted
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Validate pinned research and corpus on home-ci-01
+        env:
+          AUDIT_REVISION: ${{ github.sha }}
+          CORPUS_REVISION: e2e0370cae38ddf8a944581bbabdbce4c56377a6
+          GIT_TERMINAL_PROMPT: '0'
+          GIT_CONFIG_GLOBAL: /dev/null
+          GIT_CONFIG_NOSYSTEM: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          printf 'Runner: %s\n' "$RUNNER_NAME"
+          [[ "$RUNNER_NAME" == home-ci-01 ]] || { echo 'Wrong runner; no code executed.' >&2; exit 2; }
+          command -v git
+          command -v python3
+          command -v node
+          python3 --version
+          node --version
+          if ! command -v lean >/dev/null && [[ -x "$HOME/.elan/bin/lean" ]]; then
+            export PATH="$HOME/.elan/bin:$PATH"
+          fi
+          if command -v lean >/dev/null; then
+            lean --version || echo 'Lean executable found but toolchain is not ready'
+          else
+            echo 'Lean not installed; non-Lean gates will run and kernel gate will remain pending'
+          fi
+          work="$(mktemp -d "$RUNNER_TEMP/law-audit.XXXXXXXX")"
+          # Export only a metadata report into a separate temporary output path.
+          # The work directory and temporary compiler are still removed by the trap.
+          trap 'rm -rf -- "$work"' EXIT
+          fetch_pin() {
+            local url="$1" pin="$2" dst="$3"
+            git init -q "$dst"
+            git -C "$dst" -c credential.helper= fetch --depth=1 --no-tags "$url" "$pin"
+            git -C "$dst" -c core.hooksPath=/dev/null checkout --detach -q FETCH_HEAD
+            [[ "$(git -C "$dst" rev-parse HEAD)" == "$pin" ]]
+            [[ -z "$(git -C "$dst" status --porcelain)" ]]
+          }
+          fetch_pin https://github.com/Whyme-Labs/malaysia-law-audit.git "$AUDIT_REVISION" "$work/audit"
+          fetch_pin https://github.com/lexifina/malaysia-law.git "$CORPUS_REVISION" "$work/corpus"
+          cd "$work/audit"
+          printf 'Audit revision: %s\nCorpus revision: %s\n' "$AUDIT_REVISION" "$CORPUS_REVISION"
+          # Independently exercise v0.28 even if an earlier consolidated gate fails.
+          set +e
+          node scripts/validate_finance_683.mjs "$work/corpus"
+          finance_status=$?
+          set -e
+          # No host installation. Use the official Linux x86_64 asset in job temp,
+          # verifying the release's SHA-256 before extraction or execution.
+          if ! command -v lean >/dev/null || ! lean --version >/dev/null 2>&1; then
+            if [[ "$(uname -s)" == Linux && "$(uname -m)" == x86_64 ]] &&
+               command -v curl >/dev/null && command -v zstd >/dev/null &&
+               command -v sha256sum >/dev/null; then
+              asset="$work/lean-4.24.0-linux.tar.zst"
+              if curl --fail --location --retry 2 --max-time 300 --silent --show-error \
+                   'https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst' -o "$asset" &&
+                 printf '%s  %s\n' 'b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec' "$asset" | sha256sum -c - &&
+                 tar --zstd -xf "$asset" -C "$work" &&
+                 "$work/lean-4.24.0-linux/bin/lean" --version; then
+                export LEAN="$work/lean-4.24.0-linux/bin/lean"
+                echo "Using verified job-local Lean 4.24.0"
+              else
+                echo 'Temporary Lean provisioning failed; kernel gate remains pending' >&2
+              fi
+            else
+              echo 'Job-local Lean provisioning prerequisites unavailable; kernel gate remains pending' >&2
+            fi
+          fi
+          set +e
+          bash scripts/validate_research_stack.sh "$work/corpus" "$work/validation"
+          stack_status=$?
+          set -e
+          if [[ -f "$work/validation/status.tsv" ]]; then
+            echo 'Consolidated gate status:'
+            cat "$work/validation/status.tsv"
+            {
+              echo '### Pinned validation'
+              echo 'Runner: home-ci-01'
+              printf 'Audit revision: %s\n\n' "$AUDIT_REVISION"
+              printf 'Corpus revision: %s\n\n' "$CORPUS_REVISION"
+              echo '~~~'
+              cat "$work/validation/status.tsv"
+              echo '~~~'
+              printf '\nIndependent v0.28 exit: %s; consolidated stack exit: %s\n' "$finance_status" "$stack_status"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # Surface compiler diagnostics before the job-local directory is removed.
+          for log in "$work/validation/formal-kernel/lean.log" "$work/validation/relational-kernel/kernel.log" "$work/validation/finance_commencement_lean_kernel.log" "$work/validation/amendment_replay_lean_kernel.log" "$work/validation/commencement_evidence_lean_kernel.log" "$work/validation/amendment_interaction_lean_kernel.log" "$work/validation/reprint_checkpoint_lean_kernel.log" "$work/validation/residual_closure_lean_kernel.log" "$work/validation/scoped_content_lean_kernel.log" "$work/validation/nested_amendment_impact_lean_kernel.log" "$work/validation/discrepancy_certificates_lean_kernel.log" "$work/validation/dvns_v47_lean_kernel.log" "$work/validation/dated_repeal_v48_lean_kernel.log" "$work/validation/multi_repeal_v50_lean_kernel.log" "$work/validation/companies_correspondence_v52_lean_kernel.log" "$work/validation/companies_successor_v54_lean_kernel.log" "$work/validation/title_number_v55_lean_kernel.log" "$work/validation/temporal_identity_v57_lean_kernel.log" "$work/validation/residual_identity_scope_v59_lean_kernel.log" "$work/validation/catalogue_schedule_v61_lean_kernel.log" "$work/validation/aviation_continuity_v62_lean_kernel.log" "$work/validation/aviation_schedule_closure_v63_lean_kernel.log" "$work/validation/finite_exemption_v64_lean_kernel.log" "$work/validation/temporal_scope_v65_lean_kernel.log" "$work/validation/period_closure_v66_v67_lean_kernel.log" "$work/validation/commencement_census_v68_v69_lean_kernel.log" "$work/validation/independent_replay_v70_v71_lean_kernel.log" "$work/validation/split_commencement_v72_lean_kernel.log" "$work/validation/evidence_registry_v73_lean_kernel.log" "$work/validation/structural_lineage_v74_v75_lean_kernel.log" "$work/validation/schedule_reference_census_v76_lean_kernel.log" "$work/validation/duplicate_review_v77_v78_lean_kernel.log" "$work/validation/suffix_inventory_v79_lean_kernel.log" "$work/validation/offence_gap_review_v80_v81_lean_kernel.log" "$work/validation/inserted_gap_penalty_v82_v83_lean_kernel.log" "$work/validation/gap_penalty_replay_v84_v85_lean_kernel.log" "$work/validation/direct_offence_coverage_v86_lean_kernel.log" "$work/validation/tiered_sanctions_v87_v88_lean_kernel.log" "$work/validation/sanction_bounds_v89_v90_lean_kernel.log" "$work/validation/offence_graph_v91_lean_kernel.log" "$work/validation/embedded_address_actors_v92_v93_lean_kernel.log" "$work/validation/virtual_sections_act246_v94_lean_kernel.log" "$work/validation/root_context_virtual_v95_v96_lean_kernel.log" "$work/validation/part_qualified_address_v97_lean_kernel.log" "$work/validation/marker_closure_v98_v99_lean_kernel.log" "$work/validation/scoped_reference_census_v100_lean_kernel.log" "$work/validation/quarantine_closure_v101_v102_lean_kernel.log" "$work/validation/conditional_penalty_v103_v104_lean_kernel.log" "$work/validation/compound_sanctions_v105_v106_lean_kernel.log" "$work/validation/compound_offence_v107_v108_lean_kernel.log" "$work/validation/root_replay_v109_v110_lean_kernel.log" "$work/validation/trigger_purpose_v111_v112_lean_kernel.log" "$work/validation/nested_actor_tiers_v113_v114_lean_kernel.log" "$work/validation/typed_trigger_predicates_v115_v116_lean_kernel.log" "$work/validation/actor_duty_versioned_v117_v118_lean_kernel.log" "$work/validation/continuing_only_census_v119_v120_lean_kernel.log" "$work/validation/notice_annotated_sanctions_v121_v122_lean_kernel.log" "$work/validation/territorial_versions_v123_v124_lean_kernel.log" "$work/validation/state_adoption_evidence_v125_v126_lean_kernel.log" "$work/validation/actor_nested_commencement_v127_v128_lean_kernel.log" "$work/validation/financial_predicate_parity_v129_v130_lean_kernel.log" "$work/validation/licensed_actors_linked_rates_v131_v132_lean_kernel.log" "$work/validation/branch_overlap_v133_v134_lean_kernel.log" "$work/validation/principal_metadata_provenance_v135_v136_lean_kernel.log" "$work/validation/condition_partition_census_v137_v138_lean_kernel.log" "$work/validation/root_cross_section_v139_v140_lean_kernel.log" "$work/validation/status_conflict_review_v141_v142_lean_kernel.log" "$work/validation/wrapped_reference_replay_v143_v144_lean_kernel.log" "$work/validation/instrument_identity_census_v145_v146_lean_kernel.log" "$work/validation/physical_label_census_v147_v148_lean_kernel.log" "$work/validation/cross_instrument_duplicates_v149_v150_lean_kernel.log" "$work/validation/scope_recovery_v151_v152_lean_kernel.log" "$work/validation/title_lineage_v153_v154_lean_kernel.log" "$work/validation/formula_sanctions_header_census_v155_v156_lean_kernel.log"; do
+            if [[ -f "$log" ]]; then
+              echo "Kernel diagnostics: $(basename "$log")"
+              cat "$log"
+            fi
+          done
+          printf 'Independent v0.28 exit: %s; stack exit: %s\n' "$finance_status" "$stack_status"
+          # Publish the existing evidence bundle only on its legacy research ref.
+          # Promoted refs expose gate status in the summary, not extra corpus-derived artifacts.
+          if [[ "$GITHUB_REF" == refs/heads/research/v155-v156-formula-sanctions-header-census && -f "$work/validation/reference-spans.json" ]]; then
+            artifact_dir="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            mkdir -m 700 "$artifact_dir"
+            cp "$work/validation/reference-spans.json" "$artifact_dir/"
+            if [[ -f "$work/validation/reference-context-v30.json" ]]; then
+              cp "$work/validation/reference-context-v30.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/amendment-replay-v31.json" ]]; then
+              cp "$work/validation/amendment-replay-v31.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/amendment_replay_v31_replay.log" ]]; then
+              cat "$work/validation/amendment_replay_v31_replay.log"
+            fi
+            if [[ -f "$work/validation/commencement-v32.json" ]]; then
+              cp "$work/validation/commencement-v32.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/commencement_v32_replay.log" ]]; then
+              cat "$work/validation/commencement_v32_replay.log"
+            fi
+            if [[ -f "$work/validation/amendment-interactions-v33.json" ]]; then
+              cp "$work/validation/amendment-interactions-v33.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/InteractionGenerated.lean" ]]; then
+              cp "$work/validation/InteractionGenerated.lean" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/interaction_v33_replay.log" ]]; then
+              cat "$work/validation/interaction_v33_replay.log"
+            fi
+            if [[ -f "$work/validation/reprint-checkpoints-v34.json" ]]; then
+              cp "$work/validation/reprint-checkpoints-v34.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/ReprintGenerated.lean" ]]; then
+              cp "$work/validation/ReprintGenerated.lean" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/reprint_v34_replay.log" ]]; then
+              cat "$work/validation/reprint_v34_replay.log"
+            fi
+            if [[ -f "$work/validation/residual-closure-v35.json" ]]; then
+              cp "$work/validation/residual-closure-v35.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/ResidualGenerated.lean" ]]; then
+              cp "$work/validation/ResidualGenerated.lean" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/residual_v35_replay.log" ]]; then
+              cat "$work/validation/residual_v35_replay.log"
+            fi
+            if [[ -f "$work/validation/scoped-content-v36.json" ]]; then
+              cp "$work/validation/scoped-content-v36.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/scoped_v36_replay.log" ]]; then
+              cat "$work/validation/scoped_v36_replay.log"
+            fi
+            if [[ -f "$work/validation/amendment-triage-v40.json" ]]; then
+              cp "$work/validation/amendment-triage-v40.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/amendment_triage_v40_replay.log" ]]; then
+              cat "$work/validation/amendment_triage_v40_replay.log"
+            fi
+            if [[ -f "$work/validation/discrepancy-certificates-v44.json" ]]; then
+              cp "$work/validation/discrepancy-certificates-v44.json" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/discrepancy_v44_replay.log" ]]; then
+              cat "$work/validation/discrepancy_v44_replay.log"
+            fi
+            for name in dvns-audit-v47.json dvns-blind-sample-v47.json DVNSAuditGenerated.lean dated-repeal-v48.json DatedRepealGenerated.lean multi-repeal-v50.json MultiRepealGenerated.lean companies-correspondence-v52.json CompaniesCorrespondenceGenerated.lean companies-successor-v54.json MultiSuccessorGenerated.lean title-number-v55.json TitleNumberGenerated.lean temporal-identity-v57.json TemporalIdentityGenerated.lean residual-identity-scope-v59.json ResidualIdentityScopeGenerated.lean catalogue-schedule-v61.json CatalogueScheduleGenerated.lean aviation-continuity-v62.json AviationContinuityGenerated.lean aviation-schedule-closure-v63.json AviationScheduleClosureGenerated.lean finite-exemption-v64.json FiniteExemptionsGenerated.lean temporal-scope-v65.json TemporalScopeGenerated.lean period-closure-v67.json PeriodClosureGenerated.lean commencement-census-v69.json CommencementCensusGenerated.lean independent-replay-v71.json IndependentReplayGenerated.lean split-commencement-v72.json SplitCommencementGenerated.lean evidence-registry-v73.json EvidenceRegistryGenerated.lean structural-lineage-v75.json StructuralLineageGenerated.lean schedule-reference-v76.json ScheduleReferenceGenerated.lean duplicate-review-v78.json DuplicateReviewGenerated.lean suffix-inventory-v79.json SuffixInventoryGenerated.lean offence-gap-review-v81.json OffenceGapReviewGenerated.lean inserted-gap-penalty-v83.json InsertedGapPenaltyGenerated.lean gap-penalty-replay-v85.json GapPenaltyReplayGenerated.lean direct-offence-coverage-v86.json DirectOffenceCoverageGenerated.lean tiered-sanctions-v88.json TieredSanctionsGenerated.lean sanction-bounds-v90.json SanctionBoundsGenerated.lean offence-graph-v91.json OffenceGraphGenerated.lean embedded-address-actors-v93.json EmbeddedAddressActorsGenerated.lean virtual-sections-act246-v94.json VirtualAct246Generated.lean root-context-virtual-v96.json RootContextVirtualGenerated.lean part-qualified-address-v97.json PartQualifiedGenerated.lean marker-closure-v99.json MarkerClosureGenerated.lean scoped-reference-census-v100.json ScopedReferenceGenerated.lean quarantine-closure-v102.json QuarantineClosureGenerated.lean conditional-penalty-v104.json ConditionalPenaltyGenerated.lean compound-sanctions-v106.json CompoundSanctionsGenerated.lean compound-offence-v108.json CompoundOffenceGenerated.lean root-replay-v110.json RootReplayGenerated.lean trigger-purpose-v112.json TriggerPurposeGenerated.lean nested-actor-tiers-v114.json NestedActorTiersGenerated.lean typed-trigger-predicates-v116.json TypedTriggerPredicatesGenerated.lean actor-duty-versioned-v118.json ActorDutyVersionedGenerated.lean continuing-only-census-v120.json ContinuingOnlyCensusGenerated.lean notice-annotated-sanctions-v122.json NoticeAnnotatedSanctionsGenerated.lean territorial-versions-v124.json TerritorialVersionsGenerated.lean state-adoption-evidence-v126.json StateAdoptionEvidenceGenerated.lean actor-nested-commencement-v128.json ActorNestedCommencementGenerated.lean financial-predicate-parity-v130.json FinancialPredicateParityGenerated.lean licensed-actors-linked-rates-v132.json LicensedActorsLinkedRatesGenerated.lean branch-overlap-v134.json BranchOverlapGenerated.lean principal-metadata-provenance-v136.json PrincipalMetadataProvenanceGenerated.lean condition-partition-census-v138.json ConditionPartitionCensusGenerated.lean root-cross-section-v140.json RootCrossSectionGenerated.lean status-conflict-review-v142.json StatusConflictReviewGenerated.lean wrapped-reference-replay-v144.json WrappedReferenceReplayGenerated.lean instrument-identity-census-v146.json InstrumentIdentityCensusGenerated.lean physical-label-census-v148.json PhysicalLabelCensusGenerated.lean cross-instrument-duplicates-v150.json CrossInstrumentDuplicatesGenerated.lean scope-recovery-v152.json ScopeRecoveryGenerated.lean title-lineage-v154.json TitleLineageGenerated.lean formula-sanctions-header-census-v156.json FormulaSanctionsHeaderCensusGenerated.lean; do
+              if [[ -f "$work/validation/$name" ]]; then
+                cp "$work/validation/$name" "$artifact_dir/"
+              fi
+            done
+            if [[ -f "$work/validation/dvns_v47_replay.log" ]]; then
+              cat "$work/validation/dvns_v47_replay.log"
+            fi
+            if [[ -f "$work/validation/dated_repeal_v48_replay.log" ]]; then
+              cat "$work/validation/dated_repeal_v48_replay.log"
+            fi
+            if [[ -f "$work/validation/multi_repeal_v50_replay.log" ]]; then
+              cat "$work/validation/multi_repeal_v50_replay.log"
+            fi
+            if [[ -f "$work/validation/companies_correspondence_v52_replay.log" ]]; then
+              cat "$work/validation/companies_correspondence_v52_replay.log"
+            fi
+            if [[ -f "$work/validation/companies_successor_v54_replay.log" ]]; then
+              cat "$work/validation/companies_successor_v54_replay.log"
+            fi
+            if [[ -f "$work/validation/title_number_v55_replay.log" ]]; then
+              cat "$work/validation/title_number_v55_replay.log"
+            fi
+            if [[ -f "$work/validation/temporal_identity_v57_replay.log" ]]; then
+              cat "$work/validation/temporal_identity_v57_replay.log"
+            fi
+            if [[ -f "$work/validation/residual_identity_scope_v59_replay.log" ]]; then
+              cat "$work/validation/residual_identity_scope_v59_replay.log"
+            fi
+            if [[ -f "$work/validation/catalogue_schedule_v61_replay.log" ]]; then
+              cat "$work/validation/catalogue_schedule_v61_replay.log"
+            fi
+            if [[ -f "$work/validation/aviation_continuity_v62_replay.log" ]]; then
+              cat "$work/validation/aviation_continuity_v62_replay.log"
+            fi
+            if [[ -f "$work/validation/aviation_schedule_closure_v63_replay.log" ]]; then
+              cat "$work/validation/aviation_schedule_closure_v63_replay.log"
+            fi
+            if [[ -f "$work/validation/finite_exemption_v64_replay.log" ]]; then
+              cat "$work/validation/finite_exemption_v64_replay.log"
+            fi
+            if [[ -f "$work/validation/temporal_scope_v65_replay.log" ]]; then
+              cat "$work/validation/temporal_scope_v65_replay.log"
+            fi
+            if [[ -f "$work/validation/period_closure_v66_v67_replay.log" ]]; then
+              cat "$work/validation/period_closure_v66_v67_replay.log"
+            fi
+            if [[ -f "$work/validation/commencement_census_v68_v69_replay.log" ]]; then
+              cat "$work/validation/commencement_census_v68_v69_replay.log"
+            fi
+            if [[ -f "$work/validation/independent_replay_v70_v71_replay.log" ]]; then
+              cat "$work/validation/independent_replay_v70_v71_replay.log"
+            fi
+            if [[ -f "$work/validation/split_commencement_v72_replay.log" ]]; then
+              cat "$work/validation/split_commencement_v72_replay.log"
+            fi
+            if [[ -f "$work/validation/evidence_registry_v73_replay.log" ]]; then
+              cat "$work/validation/evidence_registry_v73_replay.log"
+            fi
+            if [[ -f "$work/validation/structural_lineage_v74_v75_replay.log" ]]; then
+              cat "$work/validation/structural_lineage_v74_v75_replay.log"
+            fi
+            if [[ -f "$work/validation/schedule_reference_census_v76_replay.log" ]]; then
+              cat "$work/validation/schedule_reference_census_v76_replay.log"
+            fi
+            if [[ -f "$work/validation/duplicate_review_v77_v78_replay.log" ]]; then
+              cat "$work/validation/duplicate_review_v77_v78_replay.log"
+            fi
+            if [[ -f "$work/validation/suffix_inventory_v79_replay.log" ]]; then
+              cat "$work/validation/suffix_inventory_v79_replay.log"
+            fi
+            if [[ -f "$work/validation/offence_gap_review_v80_v81_replay.log" ]]; then
+              cat "$work/validation/offence_gap_review_v80_v81_replay.log"
+            fi
+            if [[ -f "$work/validation/inserted_gap_penalty_v82_v83_replay.log" ]]; then
+              cat "$work/validation/inserted_gap_penalty_v82_v83_replay.log"
+            fi
+            if [[ -f "$work/validation/gap_penalty_replay_v84_v85_replay.log" ]]; then
+              cat "$work/validation/gap_penalty_replay_v84_v85_replay.log"
+            fi
+            if [[ -f "$work/validation/direct_offence_coverage_v86_replay.log" ]]; then
+              cat "$work/validation/direct_offence_coverage_v86_replay.log"
+            fi
+            if [[ -f "$work/validation/tiered_sanctions_v87_v88_replay.log" ]]; then
+              cat "$work/validation/tiered_sanctions_v87_v88_replay.log"
+            fi
+            if [[ -f "$work/validation/sanction_bounds_v89_v90_replay.log" ]]; then
+              cat "$work/validation/sanction_bounds_v89_v90_replay.log"
+            fi
+            if [[ -f "$work/validation/offence_graph_v91_replay.log" ]]; then
+              cat "$work/validation/offence_graph_v91_replay.log"
+            fi
+            if [[ -f "$work/validation/embedded_address_actors_v92_v93_replay.log" ]]; then
+              cat "$work/validation/embedded_address_actors_v92_v93_replay.log"
+            fi
+            if [[ -f "$work/validation/virtual_sections_act246_v94_replay.log" ]]; then
+              cat "$work/validation/virtual_sections_act246_v94_replay.log"
+            fi
+            if [[ -f "$work/validation/root_context_virtual_v95_v96_replay.log" ]]; then
+              cat "$work/validation/root_context_virtual_v95_v96_replay.log"
+            fi
+            if [[ -f "$work/validation/part_qualified_address_v97_replay.log" ]]; then
+              cat "$work/validation/part_qualified_address_v97_replay.log"
+            fi
+            if [[ -f "$work/validation/marker_closure_v98_v99_replay.log" ]]; then
+              cat "$work/validation/marker_closure_v98_v99_replay.log"
+            fi
+            if [[ -f "$work/validation/scoped_reference_census_v100_replay.log" ]]; then
+              cat "$work/validation/scoped_reference_census_v100_replay.log"
+            fi
+            if [[ -f "$work/validation/quarantine_closure_v101_v102_replay.log" ]]; then
+              cat "$work/validation/quarantine_closure_v101_v102_replay.log"
+            fi
+            if [[ -f "$work/validation/conditional_penalty_v103_v104_replay.log" ]]; then
+              cat "$work/validation/conditional_penalty_v103_v104_replay.log"
+            fi
+            if [[ -f "$work/validation/compound_sanctions_v105_v106_replay.log" ]]; then
+              cat "$work/validation/compound_sanctions_v105_v106_replay.log"
+            fi
+            if [[ -f "$work/validation/compound_offence_v107_v108_replay.log" ]]; then
+              cat "$work/validation/compound_offence_v107_v108_replay.log"
+            fi
+            if [[ -f "$work/validation/root_replay_v109_v110_replay.log" ]]; then
+              cat "$work/validation/root_replay_v109_v110_replay.log"
+            fi
+            if [[ -f "$work/validation/trigger_purpose_v111_v112_replay.log" ]]; then
+              cat "$work/validation/trigger_purpose_v111_v112_replay.log"
+            fi
+            if [[ -f "$work/validation/nested_actor_tiers_v113_v114_replay.log" ]]; then
+              cat "$work/validation/nested_actor_tiers_v113_v114_replay.log"
+            fi
+            if [[ -f "$work/validation/typed_trigger_predicates_v115_v116_replay.log" ]]; then
+              cat "$work/validation/typed_trigger_predicates_v115_v116_replay.log"
+            fi
+            if [[ -f "$work/validation/actor_duty_versioned_v117_v118_replay.log" ]]; then
+              cat "$work/validation/actor_duty_versioned_v117_v118_replay.log"
+            fi
+            if [[ -f "$work/validation/continuing_only_census_v119_v120_replay.log" ]]; then
+              cat "$work/validation/continuing_only_census_v119_v120_replay.log"
+            fi
+            if [[ -f "$work/validation/notice_annotated_sanctions_v121_v122_replay.log" ]]; then
+              cat "$work/validation/notice_annotated_sanctions_v121_v122_replay.log"
+            fi
+            if [[ -f "$work/validation/territorial_versions_v123_v124_replay.log" ]]; then
+              cat "$work/validation/territorial_versions_v123_v124_replay.log"
+            fi
+            if [[ -f "$work/validation/state_adoption_evidence_v125_v126_replay.log" ]]; then
+              cat "$work/validation/state_adoption_evidence_v125_v126_replay.log"
+            fi
+            if [[ -f "$work/validation/actor_nested_commencement_v127_v128_replay.log" ]]; then
+              cat "$work/validation/actor_nested_commencement_v127_v128_replay.log"
+            fi
+            if [[ -f "$work/validation/financial_predicate_parity_v129_v130_replay.log" ]]; then
+              cat "$work/validation/financial_predicate_parity_v129_v130_replay.log"
+            fi
+            if [[ -f "$work/validation/licensed_actors_linked_rates_v131_v132_replay.log" ]]; then
+              cat "$work/validation/licensed_actors_linked_rates_v131_v132_replay.log"
+            fi
+            if [[ -f "$work/validation/branch_overlap_v133_v134_replay.log" ]]; then
+              cat "$work/validation/branch_overlap_v133_v134_replay.log"
+            fi
+            if [[ -f "$work/validation/principal_metadata_provenance_v135_v136_replay.log" ]]; then
+              cat "$work/validation/principal_metadata_provenance_v135_v136_replay.log"
+            fi
+            if [[ -f "$work/validation/condition_partition_census_v137_v138_replay.log" ]]; then
+              cat "$work/validation/condition_partition_census_v137_v138_replay.log"
+            fi
+            if [[ -f "$work/validation/root_cross_section_v139_v140_replay.log" ]]; then
+              cat "$work/validation/root_cross_section_v139_v140_replay.log"
+            fi
+            if [[ -f "$work/validation/status_conflict_review_v141_v142_replay.log" ]]; then
+              cat "$work/validation/status_conflict_review_v141_v142_replay.log"
+            fi
+            if [[ -f "$work/validation/wrapped_reference_replay_v143_v144_replay.log" ]]; then
+              cat "$work/validation/wrapped_reference_replay_v143_v144_replay.log"
+            fi
+            if [[ -f "$work/validation/instrument_identity_census_v145_v146_replay.log" ]]; then
+              cat "$work/validation/instrument_identity_census_v145_v146_replay.log"
+            fi
+            if [[ -f "$work/validation/physical_label_census_v147_v148_replay.log" ]]; then
+              cat "$work/validation/physical_label_census_v147_v148_replay.log"
+            fi
+            if [[ -f "$work/validation/cross_instrument_duplicates_v149_v150_replay.log" ]]; then
+              cat "$work/validation/cross_instrument_duplicates_v149_v150_replay.log"
+            fi
+            if [[ -f "$work/validation/scope_recovery_v151_v152_replay.log" ]]; then
+              cat "$work/validation/scope_recovery_v151_v152_replay.log"
+            fi
+            if [[ -f "$work/validation/title_lineage_v153_v154_replay.log" ]]; then
+              cat "$work/validation/title_lineage_v153_v154_replay.log"
+            fi
+            if [[ -f "$work/validation/formula_sanctions_header_census_v155_v156_replay.log" ]]; then
+              cat "$work/validation/formula_sanctions_header_census_v155_v156_replay.log"
+            fi
+            if [[ -f "$work/validation/status.tsv" ]]; then
+              cp "$work/validation/status.tsv" "$artifact_dir/"
+            fi
+            if [[ -f "$work/validation/reference_context_v30_replay.log" ]]; then
+              cat "$work/validation/reference_context_v30_replay.log"
+            fi
+            printf 'REFERENCE_ARTIFACT_DIR=%s\n' "$artifact_dir" >> "$GITHUB_ENV"
+          fi
+          [[ "$finance_status" -eq 0 && "$stack_status" -eq 0 ]]
+      - name: Upload validated metadata-only reference index
+        if: ${{ success() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reference-spans-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.REFERENCE_ARTIFACT_DIR }}/
+          if-no-files-found: error
+          retention-days: 14
+      # Failed validation is not an accepted evidence release. Preserve the
+      # gate ledger and latest research certificates without uploading every
+      # predecessor report again. The full successful artifact is unchanged.
+      - name: Upload compact failed-run diagnostics
+        if: ${{ failure() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: research-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/status.tsv
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/notice-annotated-sanctions-v122.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/NoticeAnnotatedSanctionsGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/territorial-versions-v124.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/TerritorialVersionsGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/state-adoption-evidence-v126.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/StateAdoptionEvidenceGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/actor-nested-commencement-v128.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/ActorNestedCommencementGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/financial-predicate-parity-v130.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/FinancialPredicateParityGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/licensed-actors-linked-rates-v132.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/LicensedActorsLinkedRatesGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/branch-overlap-v134.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/BranchOverlapGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/principal-metadata-provenance-v136.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/PrincipalMetadataProvenanceGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/condition-partition-census-v138.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/ConditionPartitionCensusGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/root-cross-section-v140.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/RootCrossSectionGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/status-conflict-review-v142.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/StatusConflictReviewGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/wrapped-reference-replay-v144.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/WrappedReferenceReplayGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/instrument-identity-census-v146.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/InstrumentIdentityCensusGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/physical-label-census-v148.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/PhysicalLabelCensusGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/cross-instrument-duplicates-v150.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/CrossInstrumentDuplicatesGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/scope-recovery-v152.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/ScopeRecoveryGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/title-lineage-v154.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/TitleLineageGenerated.lean
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/formula-sanctions-header-census-v156.json
+            ${{ env.REFERENCE_ARTIFACT_DIR }}/FormulaSanctionsHeaderCensusGenerated.lean
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Clean temporary reference index
+        if: ${{ always() && env.REFERENCE_ARTIFACT_DIR != '' }}
+        run: |
+          set -euo pipefail
+          expected="$RUNNER_TEMP/malaysia-law-audit-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          [[ "$REFERENCE_ARTIFACT_DIR" == "$expected" ]]
+          rm -f -- "$expected/reference-spans.json" "$expected/reference-context-v30.json" "$expected/amendment-replay-v31.json" "$expected/commencement-v32.json" "$expected/amendment-interactions-v33.json" "$expected/InteractionGenerated.lean" "$expected/reprint-checkpoints-v34.json" "$expected/ReprintGenerated.lean" "$expected/residual-closure-v35.json" "$expected/ResidualGenerated.lean" "$expected/scoped-content-v36.json" "$expected/amendment-triage-v40.json" "$expected/discrepancy-certificates-v44.json" "$expected/dvns-audit-v47.json" "$expected/dvns-blind-sample-v47.json" "$expected/DVNSAuditGenerated.lean" "$expected/dated-repeal-v48.json" "$expected/DatedRepealGenerated.lean" "$expected/multi-repeal-v50.json" "$expected/MultiRepealGenerated.lean" "$expected/companies-correspondence-v52.json" "$expected/CompaniesCorrespondenceGenerated.lean" "$expected/companies-successor-v54.json" "$expected/MultiSuccessorGenerated.lean" "$expected/title-number-v55.json" "$expected/TitleNumberGenerated.lean" "$expected/temporal-identity-v57.json" "$expected/TemporalIdentityGenerated.lean" "$expected/residual-identity-scope-v59.json" "$expected/ResidualIdentityScopeGenerated.lean" "$expected/catalogue-schedule-v61.json" "$expected/CatalogueScheduleGenerated.lean" "$expected/aviation-continuity-v62.json" "$expected/AviationContinuityGenerated.lean" "$expected/aviation-schedule-closure-v63.json" "$expected/AviationScheduleClosureGenerated.lean" "$expected/finite-exemption-v64.json" "$expected/FiniteExemptionsGenerated.lean" "$expected/temporal-scope-v65.json" "$expected/TemporalScopeGenerated.lean" "$expected/period-closure-v67.json" "$expected/PeriodClosureGenerated.lean" "$expected/commencement-census-v69.json" "$expected/CommencementCensusGenerated.lean" "$expected/independent-replay-v71.json" "$expected/IndependentReplayGenerated.lean" "$expected/split-commencement-v72.json" "$expected/SplitCommencementGenerated.lean" "$expected/evidence-registry-v73.json" "$expected/EvidenceRegistryGenerated.lean" "$expected/structural-lineage-v75.json" "$expected/StructuralLineageGenerated.lean" "$expected/schedule-reference-v76.json" "$expected/ScheduleReferenceGenerated.lean" "$expected/duplicate-review-v78.json" "$expected/DuplicateReviewGenerated.lean" "$expected/suffix-inventory-v79.json" "$expected/SuffixInventoryGenerated.lean" "$expected/offence-gap-review-v81.json" "$expected/OffenceGapReviewGenerated.lean" "$expected/inserted-gap-penalty-v83.json" "$expected/InsertedGapPenaltyGenerated.lean" "$expected/gap-penalty-replay-v85.json" "$expected/GapPenaltyReplayGenerated.lean" "$expected/direct-offence-coverage-v86.json" "$expected/DirectOffenceCoverageGenerated.lean" "$expected/tiered-sanctions-v88.json" "$expected/TieredSanctionsGenerated.lean" "$expected/sanction-bounds-v90.json" "$expected/SanctionBoundsGenerated.lean" "$expected/offence-graph-v91.json" "$expected/OffenceGraphGenerated.lean" "$expected/embedded-address-actors-v93.json" "$expected/EmbeddedAddressActorsGenerated.lean" "$expected/virtual-sections-act246-v94.json" "$expected/VirtualAct246Generated.lean" "$expected/root-context-virtual-v96.json" "$expected/RootContextVirtualGenerated.lean" "$expected/part-qualified-address-v97.json" "$expected/PartQualifiedGenerated.lean" "$expected/marker-closure-v99.json" "$expected/MarkerClosureGenerated.lean" "$expected/scoped-reference-census-v100.json" "$expected/ScopedReferenceGenerated.lean" "$expected/quarantine-closure-v102.json" "$expected/QuarantineClosureGenerated.lean" "$expected/conditional-penalty-v104.json" "$expected/ConditionalPenaltyGenerated.lean" "$expected/compound-sanctions-v106.json" "$expected/CompoundSanctionsGenerated.lean" "$expected/compound-offence-v108.json" "$expected/CompoundOffenceGenerated.lean" "$expected/root-replay-v110.json" "$expected/RootReplayGenerated.lean" "$expected/trigger-purpose-v112.json" "$expected/TriggerPurposeGenerated.lean" "$expected/nested-actor-tiers-v114.json" "$expected/NestedActorTiersGenerated.lean" "$expected/typed-trigger-predicates-v116.json" "$expected/TypedTriggerPredicatesGenerated.lean" "$expected/actor-duty-versioned-v118.json" "$expected/ActorDutyVersionedGenerated.lean" "$expected/continuing-only-census-v120.json" "$expected/ContinuingOnlyCensusGenerated.lean" "$expected/notice-annotated-sanctions-v122.json" "$expected/NoticeAnnotatedSanctionsGenerated.lean" "$expected/territorial-versions-v124.json" "$expected/TerritorialVersionsGenerated.lean" "$expected/state-adoption-evidence-v126.json" "$expected/StateAdoptionEvidenceGenerated.lean" "$expected/actor-nested-commencement-v128.json" "$expected/ActorNestedCommencementGenerated.lean" "$expected/financial-predicate-parity-v130.json" "$expected/FinancialPredicateParityGenerated.lean" "$expected/licensed-actors-linked-rates-v132.json" "$expected/LicensedActorsLinkedRatesGenerated.lean" "$expected/branch-overlap-v134.json" "$expected/BranchOverlapGenerated.lean" "$expected/principal-metadata-provenance-v136.json" "$expected/PrincipalMetadataProvenanceGenerated.lean" "$expected/condition-partition-census-v138.json" "$expected/ConditionPartitionCensusGenerated.lean" "$expected/root-cross-section-v140.json" "$expected/RootCrossSectionGenerated.lean" "$expected/status-conflict-review-v142.json" "$expected/StatusConflictReviewGenerated.lean" "$expected/wrapped-reference-replay-v144.json" "$expected/WrappedReferenceReplayGenerated.lean" "$expected/instrument-identity-census-v146.json" "$expected/InstrumentIdentityCensusGenerated.lean" "$expected/physical-label-census-v148.json" "$expected/PhysicalLabelCensusGenerated.lean" "$expected/cross-instrument-duplicates-v150.json" "$expected/CrossInstrumentDuplicatesGenerated.lean" "$expected/scope-recovery-v152.json" "$expected/ScopeRecoveryGenerated.lean" "$expected/title-lineage-v154.json" "$expected/TitleLineageGenerated.lean" "$expected/formula-sanctions-header-census-v156.json" "$expected/FormulaSanctionsHeaderCensusGenerated.lean" "$expected/status.tsv"
+          rmdir -- "$expected"

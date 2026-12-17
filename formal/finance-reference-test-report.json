@@ -1,0 +1,26 @@
+{
+  "report_blob": "95e626bc93013bfa9cfd5ee20a709618991e8fe8",
+  "core_blob": "6b4aa5558c5b0cb074b88d285ad3bd7dbd0ec0d8",
+  "execution": "V8 on retrieved baseline reports",
+  "result": {
+    "reviewed": 48,
+    "headings": 23,
+    "cross_instrument": 25,
+    "target_occurrences_present": 8,
+    "target_files_present": 7,
+    "unindexed_occurrences": 17,
+    "unclassified": 0
+  },
+  "negative_controls": [
+    "missing occurrence",
+    "duplicate occurrence",
+    "identity drift",
+    "wrong following heading",
+    "target tombstone",
+    "target blob drift",
+    "unsupported promotion",
+    "count drift",
+    "scope count drift",
+    "unverified legal confirmation"
+  ]
+}

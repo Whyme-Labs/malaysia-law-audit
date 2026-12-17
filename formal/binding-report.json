@@ -1,0 +1,3132 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+  "manifest_blob": "23e7f6648d66591b3cfb5588752fc5eeec6950f0",
+  "synthetic_assertions": 29,
+  "totals": {
+    "cases": 20,
+    "matches": 20,
+    "candidates": 12,
+    "deferred": 8,
+    "events": 13,
+    "unresolved_candidates": 12
+  },
+  "results": [
+    {
+      "id": "b:2",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+          "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+          "line": 2,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "trigger": {
+            "start": 15,
+            "end": 95
+          },
+          "intro": {
+            "start": 15,
+            "end": 32
+          },
+          "breach": {
+            "start": 60,
+            "end": 82
+          },
+          "actor": {
+            "start": 97,
+            "end": 116
+          },
+          "modal": {
+            "start": 117,
+            "end": 122
+          },
+          "timing": {
+            "start": 122,
+            "end": 147
+          },
+          "action": {
+            "start": 148,
+            "end": 154
+          },
+          "recipient": {
+            "start": 155,
+            "end": 171
+          },
+          "form": {
+            "start": 171,
+            "end": 228
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "intro",
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "mentions": [
+              "breach"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "recipient",
+              "breach"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ],
+          "evidence": [
+            "trigger"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "notice_form_and_timing"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "b:3",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+          "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+          "line": 3,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "trigger": {
+            "start": 10,
+            "end": 122
+          },
+          "breach": {
+            "start": 10,
+            "end": 34
+          },
+          "reference": {
+            "start": 35,
+            "end": 55
+          },
+          "harm": {
+            "start": 82,
+            "end": 102
+          },
+          "subject": {
+            "start": 106,
+            "end": 122
+          },
+          "actor": {
+            "start": 124,
+            "end": 143
+          },
+          "modal": {
+            "start": 144,
+            "end": 149
+          },
+          "action": {
+            "start": 150,
+            "end": 156
+          },
+          "object": {
+            "start": 157,
+            "end": 181
+          },
+          "recipient": {
+            "start": 185,
+            "end": 201
+          },
+          "form": {
+            "start": 201,
+            "end": 258
+          },
+          "timing": {
+            "start": 258,
+            "end": 284
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "mentions": [
+              "breach",
+              "object"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [
+              "subject",
+              "recipient"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "object",
+              "recipient"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ],
+          "evidence": [
+            "trigger",
+            "harm",
+            "subject"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "cross_reference_trigger_semantics",
+          "notice_form_and_timing"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "p:2",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+          "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+          "line": 2,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "reference": {
+            "start": 9,
+            "end": 34
+          },
+          "actor": {
+            "start": 36,
+            "end": 50
+          },
+          "modal": {
+            "start": 51,
+            "end": 54
+          },
+          "action": {
+            "start": 55,
+            "end": 62
+          },
+          "controller": {
+            "start": 63,
+            "end": 82
+          },
+          "transfer": {
+            "start": 86,
+            "end": 94
+          },
+          "data": {
+            "start": 95,
+            "end": 112
+          },
+          "destination": {
+            "start": 116,
+            "end": 139
+          },
+          "notice": {
+            "start": 173,
+            "end": 219
+          },
+          "recipient": {
+            "start": 223,
+            "end": 242
+          }
+        },
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [
+              "actor",
+              "data"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "controller",
+              "recipient"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "mentions": [
+              "destination"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "action",
+              "notice"
+            ],
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "mode": "may",
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "controller",
+              "destination",
+              "notice"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ],
+              "evidence": [
+                "actor",
+                "action",
+                "transfer",
+                "data",
+                "controller",
+                "destination"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ],
+                "evidence": [
+                  "destination"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "notice"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "cross_reference_conditions",
+          "representative_route_not_modeled"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "p:3",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "source": {
+          "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+          "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+          "line": 3,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "request": {
+            "start": 4,
+            "end": 36
+          },
+          "reference": {
+            "start": 52,
+            "end": 66
+          },
+          "feasible": {
+            "start": 81,
+            "end": 102
+          },
+          "connector": {
+            "start": 103,
+            "end": 106
+          },
+          "compatible": {
+            "start": 107,
+            "end": 139
+          }
+        },
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "request"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": null,
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "feasible"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "compatible"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "condition_attachment"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "p:4",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+          "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+          "line": 4,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "receipt": {
+            "start": 9,
+            "end": 72
+          },
+          "request": {
+            "start": 19,
+            "end": 51
+          },
+          "reference": {
+            "start": 52,
+            "end": 72
+          },
+          "actor": {
+            "start": 74,
+            "end": 93
+          },
+          "modal": {
+            "start": 94,
+            "end": 99
+          },
+          "action": {
+            "start": 100,
+            "end": 128
+          },
+          "data": {
+            "start": 129,
+            "end": 142
+          },
+          "timing": {
+            "start": 143,
+            "end": 181
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "request"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [],
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "mentions": [],
+            "origin": "unresolved_reference"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "data",
+              "request"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ],
+          "evidence": [
+            "receipt",
+            "actor"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "request_subject_and_destination_binding",
+          "cross_reference_conditions",
+          "prescribed_period"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "o:35",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "plant_operation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "operate_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "permit_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "installed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "exists",
+          "var": {
+            "id": "q",
+            "sort": "certificate"
+          },
+          "body": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "certificate_for",
+                "args": [
+                  "q",
+                  "p"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "eligible_issuer",
+                "args": [
+                  "q"
+                ]
+              }
+            ]
+          }
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "plant_operation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "operate_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "permit_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "installed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "exists",
+          "var": {
+            "id": "q",
+            "sort": "certificate"
+          },
+          "body": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "certificate_for",
+                "args": [
+                  "q",
+                  "p"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "eligible_issuer",
+                "args": [
+                  "q"
+                ]
+              }
+            ]
+          }
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "plant_operation",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+          "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+          "line": 35,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "actor": {
+            "start": 9,
+            "end": 18
+          },
+          "modal": {
+            "start": 19,
+            "end": 24
+          },
+          "action": {
+            "start": 25,
+            "end": 32
+          },
+          "coord": {
+            "start": 32,
+            "end": 66
+          },
+          "plant": {
+            "start": 67,
+            "end": 76
+          },
+          "installed": {
+            "start": 77,
+            "end": 118
+          },
+          "reference": {
+            "start": 107,
+            "end": 118
+          },
+          "unless": {
+            "start": 119,
+            "end": 125
+          },
+          "certificate": {
+            "start": 126,
+            "end": 164
+          },
+          "issuer": {
+            "start": 165,
+            "end": 206
+          }
+        },
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "mentions": [
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "mentions": [
+              "plant",
+              "installed",
+              "certificate"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must_not",
+        "events": [
+          {
+            "id": "operate_plant",
+            "args": [
+              "o",
+              "p"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "plant"
+            ]
+          },
+          {
+            "id": "cause_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ],
+            "evidence": [
+              "actor",
+              "coord",
+              "plant"
+            ]
+          },
+          {
+            "id": "permit_plant_operation",
+            "args": [
+              "o",
+              "p"
+            ],
+            "evidence": [
+              "actor",
+              "coord",
+              "plant"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "installed_under_section",
+          "args": [
+            "p"
+          ],
+          "evidence": [
+            "installed",
+            "reference"
+          ]
+        },
+        "exception": {
+          "op": "exists",
+          "var": {
+            "id": "q",
+            "sort": "certificate",
+            "mentions": [
+              "certificate"
+            ],
+            "origin": "text"
+          },
+          "body": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "pred": "certificate_for",
+                "args": [
+                  "q",
+                  "p"
+                ],
+                "evidence": [
+                  "certificate",
+                  "plant"
+                ]
+              },
+              {
+                "op": "atom",
+                "pred": "eligible_issuer",
+                "args": [
+                  "q"
+                ],
+                "evidence": [
+                  "issuer"
+                ]
+              }
+            ]
+          }
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "certificate_validity_and_termination",
+          "eligible_issuer_definition"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "o:25",
+      "split": "development",
+      "expected": {
+        "status": "candidate",
+        "family": "plant_installation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "install_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_installation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "prescribed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "ensures_plant_requirements",
+              "args": [
+                "o",
+                "p"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "obtains_written_approval",
+              "args": [
+                "o",
+                "p"
+              ]
+            }
+          ]
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "plant_installation",
+        "kind": "rule_candidate",
+        "mode": "must_not",
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "install_plant",
+            "args": [
+              "o",
+              "p"
+            ]
+          },
+          {
+            "id": "cause_plant_installation",
+            "args": [
+              "o",
+              "p"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "prescribed_under_section",
+          "args": [
+            "p"
+          ]
+        },
+        "exception": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "ensures_plant_requirements",
+              "args": [
+                "o",
+                "p"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "obtains_written_approval",
+              "args": [
+                "o",
+                "p"
+              ]
+            }
+          ]
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "plant_installation",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+          "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+          "line": 25,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "actor": {
+            "start": 9,
+            "end": 18
+          },
+          "modal": {
+            "start": 19,
+            "end": 24
+          },
+          "action": {
+            "start": 25,
+            "end": 32
+          },
+          "coord": {
+            "start": 32,
+            "end": 57
+          },
+          "plant": {
+            "start": 58,
+            "end": 78
+          },
+          "reference": {
+            "start": 79,
+            "end": 96
+          },
+          "unless": {
+            "start": 97,
+            "end": 103
+          },
+          "requirements": {
+            "start": 104,
+            "end": 199
+          },
+          "connector": {
+            "start": 200,
+            "end": 203
+          },
+          "approval": {
+            "start": 204,
+            "end": 263
+          }
+        },
+        "vars": [
+          {
+            "id": "o",
+            "sort": "person",
+            "mentions": [
+              "actor",
+              "requirements"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "p",
+            "sort": "plant",
+            "mentions": [
+              "plant",
+              "requirements"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must_not",
+        "events": [
+          {
+            "id": "install_plant",
+            "args": [
+              "o",
+              "p"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "plant"
+            ]
+          },
+          {
+            "id": "cause_plant_installation",
+            "args": [
+              "o",
+              "p"
+            ],
+            "evidence": [
+              "actor",
+              "coord",
+              "plant"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "prescribed_under_section",
+          "args": [
+            "p"
+          ],
+          "evidence": [
+            "plant",
+            "reference"
+          ]
+        },
+        "exception": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "ensures_plant_requirements",
+              "args": [
+                "o",
+                "p"
+              ],
+              "evidence": [
+                "requirements"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "obtains_written_approval",
+              "args": [
+                "o",
+                "p"
+              ],
+              "evidence": [
+                "approval"
+              ]
+            }
+          ]
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "prescribed_requirements_and_approval_semantics",
+          "quantification_of_all_requirements"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ab:21",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 0
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "breach_commissioner",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+          "blob": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+          "line": 21,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "trigger": {
+            "start": 15,
+            "end": 95
+          },
+          "intro": {
+            "start": 15,
+            "end": 32
+          },
+          "breach": {
+            "start": 60,
+            "end": 82
+          },
+          "actor": {
+            "start": 97,
+            "end": 116
+          },
+          "modal": {
+            "start": 117,
+            "end": 122
+          },
+          "timing": {
+            "start": 122,
+            "end": 147
+          },
+          "action": {
+            "start": 148,
+            "end": 154
+          },
+          "recipient": {
+            "start": 155,
+            "end": 171
+          },
+          "form": {
+            "start": 171,
+            "end": 228
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "intro",
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "mentions": [
+              "breach"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "notify_commissioner",
+            "args": [
+              "c",
+              "b"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "recipient",
+              "breach"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "reason_believe",
+          "args": [
+            "c",
+            "b"
+          ],
+          "evidence": [
+            "trigger"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "notice_form_and_timing"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ab:23",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          }
+        ],
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "breach_subject",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2024/a1727-personal-data-protection-amendment/s-006.md",
+          "blob": "ea7cacf1c819b922aa154ecfe43745dc09a67307",
+          "line": 23,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "trigger": {
+            "start": 10,
+            "end": 122
+          },
+          "breach": {
+            "start": 10,
+            "end": 34
+          },
+          "reference": {
+            "start": 35,
+            "end": 55
+          },
+          "harm": {
+            "start": 82,
+            "end": 102
+          },
+          "subject": {
+            "start": 106,
+            "end": 122
+          },
+          "actor": {
+            "start": 124,
+            "end": 143
+          },
+          "modal": {
+            "start": 144,
+            "end": 149
+          },
+          "action": {
+            "start": 150,
+            "end": 156
+          },
+          "object": {
+            "start": 157,
+            "end": 181
+          },
+          "recipient": {
+            "start": 185,
+            "end": 201
+          },
+          "form": {
+            "start": 201,
+            "end": 258
+          },
+          "timing": {
+            "start": 258,
+            "end": 284
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "b",
+            "sort": "breach",
+            "mentions": [
+              "breach",
+              "object"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [
+              "subject",
+              "recipient"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "notify_subject",
+            "args": [
+              "c",
+              "b",
+              "s"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "object",
+              "recipient"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "significant_harm",
+          "args": [
+            "b",
+            "s"
+          ],
+          "evidence": [
+            "trigger",
+            "harm",
+            "subject"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "cross_reference_trigger_semantics",
+          "notice_form_and_timing"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ap:7",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "mode": "may",
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_request",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+          "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+          "line": 7,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "reference": {
+            "start": 9,
+            "end": 34
+          },
+          "actor": {
+            "start": 36,
+            "end": 50
+          },
+          "modal": {
+            "start": 51,
+            "end": 54
+          },
+          "action": {
+            "start": 55,
+            "end": 62
+          },
+          "controller": {
+            "start": 63,
+            "end": 82
+          },
+          "transfer": {
+            "start": 86,
+            "end": 94
+          },
+          "data": {
+            "start": 95,
+            "end": 112
+          },
+          "destination": {
+            "start": 116,
+            "end": 139
+          },
+          "notice": {
+            "start": 173,
+            "end": 219
+          },
+          "recipient": {
+            "start": 223,
+            "end": 242
+          }
+        },
+        "vars": [
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [
+              "actor",
+              "data"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "controller",
+              "recipient"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "mentions": [
+              "destination"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "action",
+              "notice"
+            ],
+            "origin": "introduced_event_identity"
+          }
+        ],
+        "mode": "may",
+        "events": [
+          {
+            "id": "request_portability",
+            "args": [
+              "s",
+              "c",
+              "d",
+              "r"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "controller",
+              "destination",
+              "notice"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "direct_request",
+              "args": [
+                "r",
+                "s",
+                "c",
+                "d"
+              ],
+              "evidence": [
+                "actor",
+                "action",
+                "transfer",
+                "data",
+                "controller",
+                "destination"
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "eq",
+                "args": [
+                  "c",
+                  "d"
+                ],
+                "evidence": [
+                  "destination"
+                ]
+              }
+            },
+            {
+              "op": "atom",
+              "pred": "written_electronic",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "notice"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "cross_reference_conditions",
+          "representative_route_not_modeled"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ap:9",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "mode": null,
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          }
+        ],
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_conditions",
+        "kind": "condition_candidate",
+        "source": {
+          "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+          "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+          "line": 9,
+          "context": "reviewed_operative_anchor",
+          "boundary": "plain"
+        },
+        "spans": {
+          "request": {
+            "start": 4,
+            "end": 36
+          },
+          "reference": {
+            "start": 52,
+            "end": 66
+          },
+          "feasible": {
+            "start": 81,
+            "end": 102
+          },
+          "connector": {
+            "start": 103,
+            "end": 106
+          },
+          "compatible": {
+            "start": 107,
+            "end": 139
+          }
+        },
+        "vars": [
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "request"
+            ],
+            "origin": "text"
+          }
+        ],
+        "mode": null,
+        "events": [],
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "atom",
+              "pred": "feasible",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "feasible"
+              ]
+            },
+            {
+              "op": "atom",
+              "pred": "compatible",
+              "args": [
+                "r"
+              ],
+              "evidence": [
+                "compatible"
+              ]
+            }
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "condition_attachment"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ap:11",
+      "split": "duplicate_source",
+      "expected": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "actual": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "mode": "must",
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "origin": "unresolved_reference"
+          }
+        ],
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": 1
+      },
+      "match": true,
+      "candidate": {
+        "status": "candidate",
+        "family": "portability_transmit",
+        "kind": "rule_candidate",
+        "source": {
+          "path": "acts/2024/a1727-personal-data-protection-amendment/s-009.md",
+          "blob": "208c9297adbf77696de3ecf114ef35de3ff3115b",
+          "line": 11,
+          "context": "reviewed_operative_anchor",
+          "boundary": "amendment_quote_end"
+        },
+        "spans": {
+          "receipt": {
+            "start": 9,
+            "end": 72
+          },
+          "request": {
+            "start": 19,
+            "end": 51
+          },
+          "reference": {
+            "start": 52,
+            "end": 72
+          },
+          "actor": {
+            "start": 74,
+            "end": 93
+          },
+          "modal": {
+            "start": 94,
+            "end": 99
+          },
+          "action": {
+            "start": 100,
+            "end": 128
+          },
+          "data": {
+            "start": 129,
+            "end": 142
+          },
+          "timing": {
+            "start": 143,
+            "end": 181
+          },
+          "container_closure": {
+            "start": 182,
+            "end": 184
+          }
+        },
+        "vars": [
+          {
+            "id": "c",
+            "sort": "controller",
+            "mentions": [
+              "actor"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "r",
+            "sort": "request",
+            "mentions": [
+              "request"
+            ],
+            "origin": "text"
+          },
+          {
+            "id": "s",
+            "sort": "subject",
+            "mentions": [],
+            "origin": "unresolved_reference"
+          },
+          {
+            "id": "d",
+            "sort": "controller",
+            "mentions": [],
+            "origin": "unresolved_reference"
+          }
+        ],
+        "mode": "must",
+        "events": [
+          {
+            "id": "transmit_portability",
+            "args": [
+              "c",
+              "d",
+              "s",
+              "r"
+            ],
+            "evidence": [
+              "actor",
+              "action",
+              "data",
+              "request"
+            ]
+          }
+        ],
+        "condition": {
+          "op": "atom",
+          "pred": "received",
+          "args": [
+            "c",
+            "r"
+          ],
+          "evidence": [
+            "receipt",
+            "actor"
+          ]
+        },
+        "exception": {
+          "op": "literal",
+          "value": false
+        },
+        "dependencies": [
+          {
+            "kind": "cross_provision_dependency",
+            "span": "reference",
+            "resolution": "pending"
+          }
+        ],
+        "unresolved": [
+          "applicability_and_commencement",
+          "independent_semantic_review",
+          "request_subject_and_destination_binding",
+          "cross_reference_conditions",
+          "prescribed_period"
+        ],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "b:4",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "o:37",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "o:41",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "o:53",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "n:2",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "r:2",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "c:3",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    },
+    {
+      "id": "ab:15",
+      "split": "negative_control",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true,
+      "candidate": {
+        "status": "deferred",
+        "reason": "unsupported_grammar",
+        "detail": [],
+        "review_required": true,
+        "ir_eligible": false
+      }
+    }
+  ],
+  "scope": "Narrow grammar development and duplicate-source transfer, with manually selected operative anchors and expected candidate signatures. Duplicate amendment passages are not independent cases. Negative controls are outside the declared grammar. Reference signatures are developer-authored, not independently reviewed legal translations."
+}

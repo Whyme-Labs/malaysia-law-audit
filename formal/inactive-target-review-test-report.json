@@ -1,0 +1,31 @@
+{
+  "version": "v0.25",
+  "register_blob": "433be1f2608f8ce24358bdad3dfa2209de0fa294",
+  "core_blob": "f8aac604f397bffcf2f28a29915b367f0843e0eb",
+  "execution": "V8; live retrieved baseline candidate reports, not a complete local checkout",
+  "result": {
+    "reports_pinned": 88,
+    "missing_occurrences": 440,
+    "inactive_occurrences": 19,
+    "buckets": {
+      "context_exclusion": 2,
+      "context_review": 13,
+      "residual_reference": 4
+    },
+    "legal_defects_confirmed": 0
+  },
+  "negative_controls": [
+    "missing count drift",
+    "inactive count drift",
+    "wrong occurrence identity",
+    "changed baseline report",
+    "duplicate review occurrence",
+    "premature IR eligibility",
+    "premature legal confirmation",
+    "unrecognised bucket",
+    "bucket count drift",
+    "invalid source pin",
+    "duplicate registered report",
+    "unsupported conclusion"
+  ]
+}

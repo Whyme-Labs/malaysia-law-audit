@@ -1,0 +1,109 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+  "manifest_blob": "a0e4efb711f8a3fa46b48d6e0b57a4094b376e02",
+  "totals": {
+    "cases": 8,
+    "matches": 8,
+    "deferred": 8
+  },
+  "results": [
+    {
+      "id": "sec-012a.md:2",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "sec-012a.md:4",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "sec-033.md:2",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "sec-038.md:2",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "sec-038.md:3",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "s-029.md:7",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "s-029.md:11",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    },
+    {
+      "id": "s-058.md:3",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      },
+      "match": true
+    }
+  ],
+  "scope": "Post-freeze, deliberately out-of-grammar coverage probe. All selected provisions contain different constructions from the seven supported families. Correct deferral is a safety result, not extraction accuracy or a representative coverage estimate."
+}

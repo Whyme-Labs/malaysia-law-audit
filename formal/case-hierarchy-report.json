@@ -1,0 +1,90 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "1b94015aad95306094c9023f481f7166c7e4d53e",
+  "source": {
+    "path": "acts/2010/709-personal-data-protection/sec-040.md",
+    "sha": "f180e36a0a66b7d9e8ab0c94659d39ea0bb3ae6b"
+  },
+  "synthetic_assertions": 16,
+  "checks": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 7,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:A"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:A"
+      ],
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 8,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:B"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:B"
+      ],
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 11,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:A"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:A"
+      ],
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 12,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:B"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:B"
+      ],
+      "match": true
+    }
+  ],
+  "issues": [],
+  "all_match": true,
+  "scope": "Regression on known failing ancestry paths, not independent accuracy or semantic verification"
+}

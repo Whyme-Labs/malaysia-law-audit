@@ -1,0 +1,74 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "model_blob": "9358f2ed787ce01c993f2c51a231201736604cc9",
+  "files": 3,
+  "anchors": [
+    {
+      "id": "breach1",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "lines": [
+        2,
+        2
+      ],
+      "hash_matches": true,
+      "range_present": true
+    },
+    {
+      "id": "breach2",
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "blob": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065",
+      "lines": [
+        3,
+        3
+      ],
+      "hash_matches": true,
+      "range_present": true
+    },
+    {
+      "id": "portability1",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        2,
+        2
+      ],
+      "hash_matches": true,
+      "range_present": true
+    },
+    {
+      "id": "portability2",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        3,
+        3
+      ],
+      "hash_matches": true,
+      "range_present": true
+    },
+    {
+      "id": "portability3",
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "blob": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6",
+      "lines": [
+        4,
+        4
+      ],
+      "hash_matches": true,
+      "range_present": true
+    },
+    {
+      "id": "plant1",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-025.md",
+      "blob": "1f81289e2391a5db91c356c01ac81fcdbabf9386",
+      "lines": [
+        35,
+        35
+      ],
+      "hash_matches": true,
+      "range_present": true
+    }
+  ],
+  "scope": "Connector blob IDs and nonempty line ranges checked. Manual semantic bindings, dates and assumptions not independently legally validated."
+}

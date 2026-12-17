@@ -1,0 +1,447 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_report_blob": "c8769af95a840f0018ae3e129c462f5b077138f0",
+  "baseline_path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2024/860-malaysia-border-control-and-protection-agency.json",
+  "baseline_commit": "cc9c6003edaab46ffa45c980b43f3d017c9fd74a",
+  "target_states": [
+    {
+      "path": "acts/1990/438-free-zones/s-008-b.md",
+      "blob": "592eed3b08ac9da4778720031de2df7a15bd04eb",
+      "heading": "# Section 8B. Goods unaccounted for",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1971/49-lembaga-kemajuan-ikan-malaysia/s-011-a.md",
+      "blob": "b250834b3ba2b37c163aaea89da2be73507af0f0",
+      "heading": "# Section 11A. Enforcement at entry points, quarantine stations and quarantine",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-048.md",
+      "blob": "5ab0dde53abef71311ebf554fb852757aa73a9cd",
+      "heading": "# Section 48. Obstruction by vehicle on road",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-055.md",
+      "blob": "1b871d246c51ec832d929039fd4aa3e27a605c0f",
+      "heading": "# Section 55. Duty to stop vehicles on demand",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-058.md",
+      "blob": "bdba83a153571f113bcbd1a0b9f2f22732490c20",
+      "heading": "# Section 58. Duty to produce driving licence and certificate of insurance",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-059.md",
+      "blob": "989966aead58c7bfe15b01735cc3da506980165e",
+      "heading": "# Section 59. Power to test and prohibit use of vehicles",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-060.md",
+      "blob": "16eecf1541ab16a4741b1d2684f9b84fb31719aa",
+      "heading": "# Section 60. Power to detain vehicles for inspection",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/333-road-transport/s-062.md",
+      "blob": "42fb5c1243862bae276d5efc342af0dd17181eb1",
+      "heading": "# Section 62. Power to enter and search premises",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-029.md",
+      "blob": "04f30092fb856ae565c872ed06f71c52b8c8d4c8",
+      "heading": "# Section 29. Control of import manufacture and sale of lead tetra ethyl",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-030.md",
+      "blob": "0d1af12a850bf557287743927f936aaac666386f",
+      "heading": "# Section 30. Control of import, export, manufacture, sale, etc., of psychotropic substances",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031.md",
+      "blob": "ef62a8d35ae68501b9e5f9210db99fa02dc4b375",
+      "heading": "# Section 31. Powers of investigation, examination and entry into premises",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-a.md",
+      "blob": "7e96465e5f01c79e604e71907b421df34e3b7dea",
+      "heading": "# Section 31A. Powers of enforcement, inspection and investigation",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-b.md",
+      "blob": "723e1e19c3fcb6f02bd7a89639b7bbb168bccf47",
+      "heading": "# Section 31B. Search and seizure",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-c.md",
+      "blob": "87093388601a92d911557e03b4d8339aac24c553",
+      "heading": "# Section 31C. Power to access premises and land",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-d.md",
+      "blob": "1c937eff52a0bb5ca01348aad9eead0fa8c296a2",
+      "heading": "# Section 31D. Power to require information and documents",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-e.md",
+      "blob": "50c43467f316e72e18be6c8d14f354bcbcc31627",
+      "heading": "# Section 31E. Access to recorded information, computerized data, etc.",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-031-f.md",
+      "blob": "0eb2dbf0b63912b999bda0f1a129862cea508956",
+      "heading": "# Section 31F. No cost or damages arising from entry, search or seizure to be recoverable",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-032.md",
+      "blob": "684aa673d828602dfa80a1ef6e71c52f8212a824",
+      "heading": "# Section 32. Penalties",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-032-a.md",
+      "blob": "b69328719d1f0bd494cce6ee636b5c9ac69371a9",
+      "heading": "# Section 32A. Compounding of offences",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-033.md",
+      "blob": "88673f8c9f8b17a4ffd1c4e1b6bbd5e5ed878bc0",
+      "heading": "# Section 33. Sessions or Magistrate’s Court to have full jurisdiction over offences against",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-034.md",
+      "blob": "61c2f4bc0788ccca636b08851ad48b4118c6ff1f",
+      "heading": "# Section 34. Sanction to prosecute and conduct of prosecutions",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-034-b.md",
+      "blob": "51bec586770b9091340110081aabdc72f4886393",
+      "heading": "# Section 34B. Evidence of agent provocateur is admissible",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/366-poisons/s-034-c.md",
+      "blob": "46059b1db82b2c02d40a417cc23bd276699a7c8d",
+      "heading": "# Section 34C. Electronic transaction",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1952/368-sale-of-drugs/s-027.md",
+      "blob": "d46880207dbb7a698ccf36c866f13876594a15a6",
+      "heading": "# Section 27. Extended application of Act",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2010/716-wildlife-conservation/s-029.md",
+      "blob": "fb5755892c5404e6fea0dabaadeb8ecd1a0cf65e",
+      "heading": "# Section 29. Prohibition of possessing, etc., snares",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2010/716-wildlife-conservation/s-045.md",
+      "blob": "36a346535b45378270282d1fe6884ceb3776a7af",
+      "heading": "# Section 45. Wildlife tagging",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2010/716-wildlife-conservation/s-060.md",
+      "blob": "ce042f4dce1ef906fae49f8c56f66738f6df1087",
+      "heading": "# Section 60. Hunting, etc., protected wildlife without licence",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2010/716-wildlife-conservation/s-061.md",
+      "blob": "3ada0605728c69e34ea6bf1bee8378b711304e26",
+      "heading": "# Section 61. Hunting, etc., immature protected wildlife without licence",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1960/206-arms/s-053.md",
+      "blob": "6326b3be1bb60aea62ba7bf8cd3048f09170ae0e",
+      "heading": "# Section 53. Seizures and forfeitures",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1987/332-copyright/s-039.md",
+      "blob": "2cfb1cb9ba5520933a46355b238de49e34f5b702",
+      "heading": "# Section 39. Restriction on importation of infringing copies",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-030.md",
+      "blob": "e7d69619cf1336bb66f6ddc6b0e2569385d0abfd",
+      "heading": "# Section 30. Maintenance of documents and register",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-035.md",
+      "blob": "5bebfc303389fed4d12851fed2b56d957cdaec81",
+      "heading": "# Section 35. Maintenance of documents and register",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-037.md",
+      "blob": "5f5c81c19aa6531c0ff3f3d9a287abe1dcaa591b",
+      "heading": "# Section 37. Maintenance of documents and register",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-043.md",
+      "blob": "801fa4ba8ee3ab2fe71432017a6c18a87d9c49b8",
+      "heading": "# Section 43. Power of enforcement",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-044.md",
+      "blob": "5c45c6b143b6eff5a0ec2fc37f3ae21360110d14",
+      "heading": "# Section 44. Power of investigation",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/641-chemical-weapons-convention/s-045.md",
+      "blob": "71412322afd316ad0cf1269a1d7c7dbaa129f5d5",
+      "heading": "# Section 45. Search and seizure without warrant",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2005/645-national-heritage/s-083.md",
+      "blob": "57c5148e5a50ad66116f9e3de39076f4591e0313",
+      "heading": "# Section 83. Licence to export",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1996/551-malaysian-rubber-board-incorporation/s-037.md",
+      "blob": "94f317ae9c443d88652e96271d06ed5d69e53504",
+      "heading": "# Section 37. Cess on rubber and rubber products",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/2009/692-national-kenaf-and-tobacco-board/s-027.md",
+      "blob": "a3ba3d157b843bffdf1e564d48f9294de4eb4523",
+      "heading": "# Section 27. Cess on tobacco and tobacco products",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1998/582-malaysian-palm-oil-board/s-035.md",
+      "blob": "603f0af5e2d8dda147a04e811675ad03a7eb6a36",
+      "heading": "# Section 35. Cess on oil palm product",
+      "state": "body_present"
+    }
+  ],
+  "official_schedule": {
+    "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2430998_BI/Act%20860.pdf",
+    "pages": [
+      34,
+      35
+    ],
+    "verification": "page images visually inspected; only flagged section identifiers annotated, not complete schedule transcription",
+    "rows": [
+      {
+        "row": 5,
+        "act": "438",
+        "page": 34,
+        "targets": [
+          "8B"
+        ]
+      },
+      {
+        "row": 9,
+        "act": "317",
+        "page": 34,
+        "targets": [
+          "40"
+        ]
+      },
+      {
+        "row": 11,
+        "act": "49",
+        "page": 34,
+        "targets": [
+          "11A"
+        ]
+      },
+      {
+        "row": 12,
+        "act": "333",
+        "page": 34,
+        "targets": [
+          "48",
+          "55",
+          "58",
+          "59",
+          "60",
+          "62"
+        ]
+      },
+      {
+        "row": 16,
+        "act": "366",
+        "page": 34,
+        "targets": [
+          "29",
+          "30",
+          "31",
+          "31A",
+          "31B",
+          "31C",
+          "31D",
+          "31E",
+          "31F",
+          "32",
+          "32A",
+          "33",
+          "34",
+          "34B",
+          "34C"
+        ]
+      },
+      {
+        "row": 18,
+        "act": "368",
+        "page": 34,
+        "targets": [
+          "27"
+        ]
+      },
+      {
+        "row": 20,
+        "act": "716",
+        "page": 34,
+        "targets": [
+          "25A",
+          "29",
+          "45",
+          "60",
+          "61"
+        ]
+      },
+      {
+        "row": 24,
+        "act": "206",
+        "page": 35,
+        "targets": [
+          "53"
+        ]
+      },
+      {
+        "row": 26,
+        "act": "332",
+        "page": 35,
+        "targets": [
+          "39"
+        ]
+      },
+      {
+        "row": 29,
+        "act": "641",
+        "page": 35,
+        "targets": [
+          "30",
+          "35",
+          "37",
+          "43",
+          "44",
+          "45"
+        ]
+      },
+      {
+        "row": 30,
+        "act": "645",
+        "page": 35,
+        "targets": [
+          "83"
+        ]
+      },
+      {
+        "row": 31,
+        "act": "551",
+        "page": 35,
+        "targets": [
+          "37"
+        ]
+      },
+      {
+        "row": 32,
+        "act": "692",
+        "page": 35,
+        "targets": [
+          "27"
+        ]
+      },
+      {
+        "row": 34,
+        "act": "582",
+        "page": 35,
+        "targets": [
+          "35"
+        ]
+      }
+    ],
+    "title_year_artifact": {
+      "row": 20,
+      "act": "716",
+      "target": "2010",
+      "page": 34
+    }
+  },
+  "additional_evidence": [
+    {
+      "row": 20,
+      "act": "716",
+      "target": "25A",
+      "classification": "stale_consolidation",
+      "principal_snapshot": "2014-10-01",
+      "insertion": {
+        "instrument": "A1646",
+        "section": "9",
+        "url": "https://faolex.fao.org/docs/pdf/mal217997.pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "verification": "page 9 visually inspected; section 9 insertion and new section 25A visible; page 10 text consulted"
+      },
+      "commencement": {
+        "instrument": "P.U. (B) 32/2023",
+        "date": "2023-02-01",
+        "url": "https://files.wildlife.gov.my/wildlife-wp-media/2025/09/12061249/PUB-32_Penetapan-Kuatkuasa-Akta-A1646.pdf",
+        "page": 2,
+        "verification": "page image inspected; amending section 9 is not among exclusions"
+      },
+      "limitations": "No current consolidated version or subsequent changes verified. The pinned corpus 2022 tree did not expose A1646; external evidence is recorded rather than raw text."
+    },
+    {
+      "row": 9,
+      "act": "317",
+      "target": "40",
+      "classification": "instrument_coverage_gap",
+      "reprint": {
+        "as_at": "2006-01-01",
+        "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20317.pdf",
+        "page": 35,
+        "verification": "page image inspected; section 40 heading and opening visible"
+      },
+      "limitations": "Historical reprint establishes that section 40 exists in that version, not its latest operative text."
+    }
+  ],
+  "scope": "Document-structure and corpus-coverage reconciliation only. No conclusion about current legal applicability or completeness of schedule extraction.",
+  "legal_status": "independent_review_pending",
+  "ir_eligible": false
+}

@@ -1,0 +1,180 @@
+{
+  "version": "v0.64",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "transition": "2025-08-01",
+  "query_date": "2026-12-11",
+  "orders": [
+    {
+      "key": "A:187/2018",
+      "folder": "subsidiary/2018/pua-0187-malaysian-aviation-commission-individual-exemption-transpaci",
+      "readme_blob": "b5afb32910ea08da01b4e93d335375c50c614932",
+      "clause_blob": "b53262b092ff4a1fdb08574be100b74d5de7cbde",
+      "clause": "1(2)",
+      "start": "2017-05-11",
+      "end": "2022-05-10",
+      "publication": "2018-08-07",
+      "metadata_start": "2017-05-11",
+      "family": "ana-ua",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Transpacific-Joint-Venture-Agreement-Between-All-Nippon-Airways-Co.-Ltd.-And-United-Airlines-Ltd.-Order-2018-P.U.-A-1872018.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    },
+    {
+      "key": "A:62/2020",
+      "folder": "subsidiary/2020/pua-0062-malaysian-aviation-commission-individual-exemption-joint-ven",
+      "readme_blob": "f8a67c6f7c1f1ddfc9e66fa81262276b9094c772",
+      "clause_blob": "7d3680eaea98401e6500f2d69a593b07bcebe83f",
+      "clause": "1(2)",
+      "start": "2019-09-03",
+      "end": "2022-09-02",
+      "publication": "2020-02-17",
+      "metadata_start": "2019-09-03",
+      "family": "sq-lh",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Joint-Venture-Agreement-Between-Singapore-Airlines-Limited-And-Deutsche-Lufthansa-AG-Order-2020-P.U.-A-622020.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    },
+    {
+      "key": "A:302/2020",
+      "folder": "subsidiary/2020/pua-0302-malaysian-aviation-commission-individual-exemption-definitiv",
+      "readme_blob": "ec4697986957c40d01c3b540e9c0d8e187c622a6",
+      "clause_blob": "c76713ce147907bcab335ed99196b0a4d952132d",
+      "clause": "1(2)",
+      "start": "2019-12-09",
+      "end": "2022-12-08",
+      "publication": "2020-10-14",
+      "metadata_start": "2020-10-15",
+      "family": "mh-jl",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Definitive-Agreements-Between-Malaysia-Airlines-Berhad-And-Japan-Airlines-Co.-Ltd.-Order-2020-P.U.-A-3022020.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    },
+    {
+      "key": "A:181/2023",
+      "folder": "subsidiary/2023/pua-0181-malaysian-aviation-commission-individual-exemption-joint-ven",
+      "readme_blob": "787b1886e7137fcb6973a9f2dcb0727eddd1705d",
+      "clause_blob": "d69b0a232314480a07bb8e0a5d30b52afec8bd47",
+      "clause": "1(2)",
+      "start": "2022-12-05",
+      "end": "2025-12-04",
+      "publication": "2023-06-13",
+      "metadata_start": "2022-12-05",
+      "family": "sq-lh",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Joint-Venture-Agreement-Between-Singapore-Airlines-Limited-And-Deutsche-Lufthansa-AG-Order-2023-P.U.-A-1812023.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    },
+    {
+      "key": "A:182/2023",
+      "folder": "subsidiary/2023/pua-0182-malaysian-aviation-commission-individual-exemption-transpaci",
+      "readme_blob": "84ca4b82d5f1546b60108678781db5c07c137e48",
+      "clause_blob": "682d3c66b9bfac01882b951736d7582ff1798bc8",
+      "clause": "1(2)",
+      "start": "2022-10-19",
+      "end": "2027-10-18",
+      "publication": "2023-06-13",
+      "metadata_start": "2022-10-19",
+      "family": "ana-ua",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Transpacific-Joint-Venture-Agreement-Between-All-Nippon-Airways-Co.-Ltd.-And-United-Airlines-Inc.-Order-2023-P.U.-A-1822023.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    },
+    {
+      "key": "A:5/2024",
+      "folder": "subsidiary/2024/pua-0005-malaysian-aviation-commission-individual-exemption-definitiv",
+      "readme_blob": "f82e458ada1196a3631c18c73eae91c5a3ed4dbd",
+      "clause_blob": "44a208a43891e9599bf45686cc8f3fa6e6a4e453",
+      "clause": "1(2)",
+      "start": "2023-05-02",
+      "end": "2028-05-01",
+      "publication": "2024-01-11",
+      "metadata_start": "2024-01-12",
+      "family": "mh-jl",
+      "source": {
+        "url": "https://www.caam.gov.my/wp-content/uploads/2025/07/MH-JL-Joint-Business-Individual-Exemption-Order-Renewal-2024.pdf",
+        "english_pdf_page": 4,
+        "malay_pdf_page": 2,
+        "verification": "both_language_page_images_reviewed",
+        "identity_checked_from_page": true
+      },
+      "legal_effect": "unresolved"
+    }
+  ],
+  "source_link_discrepancy": {
+    "page": "https://www.caam.gov.my/resources/publications/",
+    "label_key": "A:182/2023",
+    "actual_pdf_key": "A:181/2023",
+    "actual_pdf_url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Joint-Venture-Agreement-Between-Singapore-Airlines-Limited-And-Deutsche-Lufthansa-AG-Order-2023-P.U.-A-1812023.pdf",
+    "correct_listing_page": "https://www.caam.gov.my/bm/sumber/penerbitan/",
+    "correct_pdf_url": "https://www.caam.gov.my/wp-content/uploads/2025/07/Malaysian-Aviation-Commission-Individual-Exemption-Transpacific-Joint-Venture-Agreement-Between-All-Nippon-Airways-Co.-Ltd.-And-United-Airlines-Inc.-Order-2023-P.U.-A-1822023.pdf",
+    "verification": "both_actual_document_identity_and_correct_alternative_page_images_reviewed",
+    "classification": "publication_link_metadata_not_legislative_defect"
+  },
+  "renewal_pairs": [
+    {
+      "family": "ana-ua",
+      "earlier": "A:187/2018",
+      "later": "A:182/2023",
+      "expected_uncovered_calendar_days": 161
+    },
+    {
+      "family": "sq-lh",
+      "earlier": "A:62/2020",
+      "later": "A:181/2023",
+      "expected_uncovered_calendar_days": 93
+    },
+    {
+      "family": "mh-jl",
+      "earlier": "A:302/2020",
+      "later": "A:5/2024",
+      "expected_uncovered_calendar_days": 144
+    }
+  ],
+  "later_decision": {
+    "family": "sq-lh",
+    "application_receipt_field": "2025-06-23",
+    "timeline_application_made": "2025-06-04",
+    "final_decision": "2026-04-27",
+    "forwarded_for_publication": "2026-05-22",
+    "register_status": "Exemption granted",
+    "register_url": "https://www.caam.gov.my/industry/competition/cases/",
+    "summary_url": "https://www.caam.gov.my/wp-content/uploads/2026/07/SQ-LH-Individual-Exemption-Application-summary.pdf",
+    "summary_pdf_page": 4,
+    "verification": "register_text_and_summary_page_image_reviewed",
+    "new_period": null,
+    "new_gazette_verified": false
+  },
+  "limits": [
+    "Dates are inclusive calendar endpoints as printed; not a judgment about the precise time of legal expiry.",
+    "Intervals refer only to these six orders; renewal applications and subsequent decisions may change legal coverage.",
+    "Do not infer validity, operative status or anticompetitive conduct from a gap between two stated periods.",
+    "External observations manually verified; no Gazette byte authentication in CI.",
+    "The corpus metadata field is compared to explicit text; no upstream edits."
+  ]
+}

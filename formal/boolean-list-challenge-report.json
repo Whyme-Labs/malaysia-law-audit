@@ -1,0 +1,243 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "2b76aee935c3e6e7a088f52d0a4e6169d8792c1c",
+  "manifest_blob": "148aa5f446722f33d04cb38b4f838ca8fb4d3a1c",
+  "totals": {
+    "cases": 11,
+    "matches": 11,
+    "reconstructed": 7,
+    "deferred": 4
+  },
+  "results": [
+    {
+      "id": "sec-006.md:2",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-006.md:5",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "or"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "or"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-006.md:12",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 12,
+            "operator": "and"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 12,
+            "operator": "and"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-007.md:2",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "and"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "and"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-007.md:11",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 11,
+            "operator": "or"
+          },
+          {
+            "line": 14,
+            "operator": "or"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 11,
+            "operator": "or"
+          },
+          {
+            "line": 14,
+            "operator": "or"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-007.md:17",
+      "expected": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "sec-008.md:2",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          },
+          {
+            "line": 3,
+            "operator": "or"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 2,
+            "operator": "or"
+          },
+          {
+            "line": 3,
+            "operator": "or"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "s-213.md:3",
+      "expected": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "anchor_not_list"
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "s-213.md:5",
+      "expected": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "and"
+          }
+        ]
+      },
+      "actual": {
+        "status": "review_required",
+        "groups": [
+          {
+            "line": 5,
+            "operator": "and"
+          }
+        ]
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "art-010.md:2",
+      "expected": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      },
+      "match": true,
+      "ir_eligible": false
+    },
+    {
+      "id": "art-010.md:6",
+      "expected": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "missing_terminal_connector"
+      },
+      "match": true,
+      "ir_eligible": false
+    }
+  ],
+  "scope": "Convenience-selected structural challenge after freezing the Boolean skeleton implementation. These are punctuation-grouping targets or conservative deferrals, not semantic formula labels. Some underlying documents may have been viewed in earlier research. None is authorized for automatic Boolean binding."
+}

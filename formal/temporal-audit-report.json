@@ -1,0 +1,150 @@
+{
+  "scope": "Pinned source review and bounded synthetic scenarios; no legal determination",
+  "verification": {
+    "sources": 17,
+    "quantities": 9,
+    "links": 4
+  },
+  "tests": [
+    "cross-Act sweep",
+    "timely special route witness",
+    "inclusive upper bound",
+    "late special route remains unresolved",
+    "PDPA conditional extension",
+    "threshold and deemed satisfaction",
+    "distinct entity/action identities",
+    "incomplete facts and calendar deferrals",
+    "all seven formula mutations exposed; no hard conflict promoted",
+    "quantity mutation rejected",
+    "reference target mutation rejected",
+    "source substitution rejected"
+  ],
+  "totals": {
+    "retirement_worlds": 2432,
+    "raw_window_tensions": 246,
+    "residual_window_tensions": 0,
+    "hard_conflicts": 0,
+    "pdpa_worlds": 92,
+    "osha_worlds": 44,
+    "entity_worlds": 98,
+    "deferred_controls": 9,
+    "mutation_disagreements": {
+      "ignore_override": 246,
+      "wrong_special_anchor": 308,
+      "ignore_pending": 1074,
+      "extension_anchor": 21,
+      "exclusive_threshold": 1,
+      "ignore_deeming": 6,
+      "conflate_entity_deadlines": 42
+    }
+  },
+  "review_packets": [
+    {
+      "id": "MY-XACT-PILOT-001",
+      "classification": "apparent_cross_act_window_tension_resolved_under_stated_hypothesis",
+      "source_ids": [
+        "ira_right",
+        "ira_limit",
+        "ira_notice",
+        "mra_pending",
+        "mra_special"
+      ],
+      "link_ids": [
+        "special_override",
+        "pending_restriction"
+      ],
+      "witness": {
+        "input": {
+          "applicability": "assumed_selected_provisions",
+          "notice": false,
+          "route": "dismissed",
+          "communication": 75,
+          "filing": 76
+        },
+        "result": {
+          "status": "evaluated",
+          "ordinary_limit": 60,
+          "special_limit": 105,
+          "ordinary_trigger": true,
+          "ordinary_bar": false,
+          "special_permission": true,
+          "pending_bar": false,
+          "apparent_window_tension": true,
+          "residual_window_tension": false,
+          "other_admissibility_unresolved": true,
+          "outside_special_window_unresolved": false,
+          "distinct_events": true,
+          "conflicts": []
+        }
+      },
+      "remaining": [
+        "independent legal review",
+        "current authoritative text and commencement",
+        "day counting and notice",
+        "other admissibility and claimant identity"
+      ],
+      "ir_eligible": false
+    },
+    {
+      "id": "MY-TIME-PILOT-002",
+      "classification": "conditional_extension_control",
+      "source_ids": [
+        "pdpa_base",
+        "pdpa_trigger",
+        "pdpa_notice",
+        "pdpa_partial",
+        "pdpa_extend"
+      ],
+      "link_ids": [
+        "access_extension"
+      ],
+      "result": {
+        "status": "evaluated",
+        "deadline": 35,
+        "ordinary_reached": false,
+        "extended_reached": true
+      },
+      "ir_eligible": false
+    },
+    {
+      "id": "MY-COUNT-PILOT-003",
+      "classification": "threshold_and_deeming_control",
+      "source_ids": [
+        "osha_count",
+        "osha_deeming"
+      ],
+      "link_ids": [
+        "deemed_compliance"
+      ],
+      "result": {
+        "status": "evaluated",
+        "threshold": 5,
+        "underlying_duty": true,
+        "deemed_satisfied": true,
+        "outstanding_appointment": false
+      },
+      "ir_eligible": false
+    },
+    {
+      "id": "MY-IDENTITY-PILOT-004",
+      "classification": "distinct_event_negative_control",
+      "source_ids": [
+        "company_return",
+        "company_exception",
+        "llp_annual",
+        "llp_first",
+        "llp_extension"
+      ],
+      "result": {
+        "status": "evaluated",
+        "company_limit": 30,
+        "llp_limit": 90,
+        "company_reached": true,
+        "llp_reached": false,
+        "distinct_events": true,
+        "conflicts": []
+      },
+      "ir_eligible": false
+    }
+  ]
+}

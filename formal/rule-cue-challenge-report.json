@@ -1,0 +1,167 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "classifier_blob": "bbb1c496cee36aedbdc8feeb812ffe9b0196ca5b",
+  "manifest_blob": "26ddadfb805f89574a88ab6256ef8b0199593276",
+  "sources": [
+    {
+      "path": "acts/1950/136-contracts/s-021.md",
+      "sha": "ec858cdf2c900237c05d951248be90f7c69f1aed"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-023.md",
+      "sha": "e289c70e11c567a186479b943641f53c6453e547"
+    },
+    {
+      "path": "acts/2016/777-companies/s-009.md",
+      "sha": "4a9f9c641ec7ba9899160ca988fe1bf81d2edff3"
+    },
+    {
+      "path": "acts/2016/777-companies/s-012.md",
+      "sha": "e3ec538df9af8c9e35a67f2b4789a5c610e4d585"
+    },
+    {
+      "path": "constitution/art-054.md",
+      "sha": "08fc46cc16948a247a24cc1d3812b501e195d5b3"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-046.md",
+      "sha": "5a8a8c0ea853e8f4507bcb67539471e867ea3308"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-093.md",
+      "sha": "1e68a5ef94f473ed91532289378438818f7f2524"
+    },
+    {
+      "path": "acts/1994/514-occupational-safety-and-health/s-024.md",
+      "sha": "9b8f66edc58f2d6f9b8fe8b802a4539afc2cb325"
+    }
+  ],
+  "groups": {
+    "all": {
+      "lines": 37,
+      "positive": 17,
+      "tp": 15,
+      "fp": 0,
+      "fn": 2,
+      "exact": 31,
+      "baseline_exact": 25,
+      "baseline_tp": 14,
+      "baseline_fp": 0,
+      "baseline_fn": 3,
+      "confusion": {
+        "legal_effect -> none": 2,
+        "illustration -> illustration": 3,
+        "legal_effect -> legal_effect": 1,
+        "duty -> duty": 4,
+        "none -> none": 17,
+        "prohibition -> prohibition": 1,
+        "mixed -> duty": 2,
+        "exemption -> duty": 1,
+        "permission -> permission": 4,
+        "embedded -> permission": 1,
+        "sanction -> sanction": 1
+      },
+      "precision": 1,
+      "recall": 0.8823529411764706,
+      "accuracy": 0.8378378378378378,
+      "baseline_accuracy": 0.6756756756756757,
+      "baseline_precision": 1,
+      "baseline_recall": 0.8235294117647058
+    },
+    "challenge": {
+      "lines": 37,
+      "positive": 17,
+      "tp": 15,
+      "fp": 0,
+      "fn": 2,
+      "exact": 31,
+      "baseline_exact": 25,
+      "baseline_tp": 14,
+      "baseline_fp": 0,
+      "baseline_fn": 3,
+      "confusion": {
+        "legal_effect -> none": 2,
+        "illustration -> illustration": 3,
+        "legal_effect -> legal_effect": 1,
+        "duty -> duty": 4,
+        "none -> none": 17,
+        "prohibition -> prohibition": 1,
+        "mixed -> duty": 2,
+        "exemption -> duty": 1,
+        "permission -> permission": 4,
+        "embedded -> permission": 1,
+        "sanction -> sanction": 1
+      },
+      "precision": 1,
+      "recall": 0.8823529411764706,
+      "accuracy": 0.8378378378378378,
+      "baseline_accuracy": 0.6756756756756757,
+      "baseline_precision": 1,
+      "baseline_recall": 0.8235294117647058
+    }
+  },
+  "errors": [
+    {
+      "path": "acts/1950/136-contracts/s-021.md",
+      "line": 3,
+      "expected": "legal_effect",
+      "predicted": "none",
+      "flags": [
+        "condition_or_exception"
+      ]
+    },
+    {
+      "path": "acts/1950/136-contracts/s-021.md",
+      "line": 5,
+      "expected": "legal_effect",
+      "predicted": "none",
+      "flags": []
+    },
+    {
+      "path": "constitution/art-054.md",
+      "line": 2,
+      "expected": "mixed",
+      "predicted": "duty",
+      "flags": [
+        "condition_or_exception",
+        "cross_reference",
+        "list_continuation",
+        "multiple_modals",
+        "passive_or_legal_effect",
+        "time_or_numeric_bound"
+      ]
+    },
+    {
+      "path": "constitution/art-054.md",
+      "line": 3,
+      "expected": "mixed",
+      "predicted": "duty",
+      "flags": [
+        "condition_or_exception",
+        "cross_reference",
+        "multiple_modals",
+        "passive_or_legal_effect",
+        "time_or_numeric_bound"
+      ]
+    },
+    {
+      "path": "constitution/art-054.md",
+      "line": 5,
+      "expected": "exemption",
+      "predicted": "duty",
+      "flags": [
+        "condition_or_exception",
+        "cross_reference",
+        "multiple_modals",
+        "passive_or_legal_effect"
+      ]
+    },
+    {
+      "path": "acts/1994/514-occupational-safety-and-health/s-024.md",
+      "line": 5,
+      "expected": "embedded",
+      "predicted": "permission",
+      "flags": []
+    }
+  ]
+}

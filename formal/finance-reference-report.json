@@ -1,0 +1,2224 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "baseline_commit": "cc9c6003edaab46ffa45c980b43f3d017c9fd74a",
+  "parser_blob": "2e8d9dc48d4d0a70af5c789f8b12f595cf727f8f",
+  "chapter_manifest_blob": "048f767d5349d506f8a67d5fb1d6191eff70f0f6",
+  "target_index_blob": "db7b927c78e52862e5dfdad1f7172f80b336e018",
+  "scope": "All 48 baseline missing-target occurrences from Acts 513 and 293; known cluster triage, not generalisation or current-law resolution.",
+  "totals": {
+    "reviewed": 48,
+    "headings": 23,
+    "cross_instrument": 25,
+    "target_occurrences_present": 8,
+    "target_files_present": 7,
+    "unindexed_occurrences": 17,
+    "unclassified": 0
+  },
+  "scopedByAct": {
+    "Income Tax Act 1967": 15,
+    "Petroleum (Income Tax) Act 1967": 1,
+    "Stamp Ordinance (Sarawak)": 1,
+    "Sales Tax Act 1972": 1,
+    "Customs Act 1967": 7
+  },
+  "source_files": 39,
+  "next_headings": [
+    {
+      "path": "acts/1994/513-finance/s-005.md",
+      "heading": "# Section 5. Amendment of section 6A",
+      "blob": "8bc121a22a8e9de5981be57726b23fa1540ffd59"
+    },
+    {
+      "path": "acts/1994/513-finance/s-007.md",
+      "heading": "# Section 7. Amendment of section 34B",
+      "blob": "66cf21ac2fdb64771883c6dff98072b70389311e"
+    },
+    {
+      "path": "acts/1994/513-finance/s-008.md",
+      "heading": "# Section 8. Amendment of section 44",
+      "blob": "cc06860ea841a7f9f5be6a618b2b4b47871de7d1"
+    },
+    {
+      "path": "acts/1994/513-finance/s-009.md",
+      "heading": "# Section 9. Amendment of section 48",
+      "blob": "46e70300656f1311f3096084c5ac53016d762e98"
+    },
+    {
+      "path": "acts/1994/513-finance/s-010.md",
+      "heading": "# Section 10. Amendment of section 49",
+      "blob": "daad9557ef77459bf952980ac0f28655024c1730"
+    },
+    {
+      "path": "acts/1994/513-finance/s-011.md",
+      "heading": "# Section 11. Amendment of section 50",
+      "blob": "e8d9ab609eaa1c734bf6893c1e4c205c2132daf7"
+    },
+    {
+      "path": "acts/1994/513-finance/s-012.md",
+      "heading": "# Section 12. Amendment of section 60D",
+      "blob": "1adc26bd7fa2dd0ac235d464c00409d74204b5c0"
+    },
+    {
+      "path": "acts/1994/513-finance/s-013.md",
+      "heading": "# Section 13. Amendment of section 60E",
+      "blob": "5ff6d47e6c3fddb249c14f5a485d8f4b8adbb2d7"
+    },
+    {
+      "path": "acts/1994/513-finance/s-014.md",
+      "heading": "# Section 14. Amendment of section 76",
+      "blob": "a0feabd10b1f43486301bb1aa391c41c83bb9ef2"
+    },
+    {
+      "path": "acts/1994/513-finance/s-015.md",
+      "heading": "# Section 15. Amendment of section 108",
+      "blob": "b80cf85424492e66e53432a8704c48065e8b85cd"
+    },
+    {
+      "path": "acts/1994/513-finance/s-016.md",
+      "heading": "# Section 16. Amendment of section 110",
+      "blob": "d070b4de08378167d24a88d6f8542752a231c481"
+    },
+    {
+      "path": "acts/1994/513-finance/s-017.md",
+      "heading": "# Section 17. Amendment of section 112",
+      "blob": "f1c6b4fd45f37494cffa7f7dbaa1e3084550cf72"
+    },
+    {
+      "path": "acts/1994/513-finance/s-018.md",
+      "heading": "# Section 18. Amendment of section 113",
+      "blob": "1125c865ef80e84bc567b1f36935488f346d1b04"
+    },
+    {
+      "path": "acts/1994/513-finance/s-019.md",
+      "heading": "# Section 19. Amendment of section 114",
+      "blob": "56e4afcef846ff771b1cb5437db56685421dfcfc"
+    },
+    {
+      "path": "acts/1994/513-finance/s-020.md",
+      "heading": "# Section 20. Amendment of section 115",
+      "blob": "a6e6f13b71d70a788ce1485d355e5b667b51c422"
+    },
+    {
+      "path": "acts/1994/513-finance/s-021.md",
+      "heading": "# Section 21. Amendment of section 116",
+      "blob": "b94fd1f46cd39719e09157a6cf83e601170c7eeb"
+    },
+    {
+      "path": "acts/1994/513-finance/s-022.md",
+      "heading": "# Section 22. Amendment of section 117",
+      "blob": "edeff9f7b5963d0c09d76da1914552acca58800d"
+    },
+    {
+      "path": "acts/1994/513-finance/s-023.md",
+      "heading": "# Section 23. Amendment of section 118",
+      "blob": "ff53a724c7f9e7b0d1e1e04d92f06d26aa4a0453"
+    },
+    {
+      "path": "acts/1994/513-finance/s-024.md",
+      "heading": "# Section 24. Amendment of section 119",
+      "blob": "1697e60c18bc5843f42c355cc86ad09cf0714ff1"
+    },
+    {
+      "path": "acts/1994/513-finance/s-025.md",
+      "heading": "# Section 25. Amendment of section 120",
+      "blob": "01641d396bd8e422be0aee58a068a7cec0ceb5ab"
+    },
+    {
+      "path": "acts/1994/513-finance/s-033.md",
+      "heading": "# Section 33. Amendment of section 13A",
+      "blob": "98e9f8aa2de4951e6dd5f7c46979846f5bb785f2"
+    },
+    {
+      "path": "acts/1994/513-finance/s-035.md",
+      "heading": "# Section 35. New section 65B",
+      "blob": "77235acc2318d023e22c2c408e230a05ea8f7f7a"
+    },
+    {
+      "path": "acts/1994/513-finance/s-040.md",
+      "heading": "# Section 40. Amendment of section 80",
+      "blob": "2a8fb052056c5189cfc322cb0fc7e89a852e14dd"
+    }
+  ],
+  "target_states": [
+    {
+      "path": "acts/1967/543-petroleum-income-tax/s-065-a.md",
+      "blob": "338ba7e1b6820c5f86354dfeb962ea46f3d4b9fe",
+      "heading": "# Section 65A. Double taxation arrangements",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-014-a.md",
+      "blob": "38fd722c99f09d2ce102c6c2dbd9bab0ce56f7de",
+      "heading": "# Section 14A. Minister may remit customs duty, etc.",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-029-a.md",
+      "blob": "a8b3ae6b17a41a6ff43b922ab1936c772892d124",
+      "heading": "# Section 29A. Importation or exportation by pipeline",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-096.md",
+      "blob": "d9572f4ee3d710231606813f40bab04578e68393",
+      "heading": "# Section 96. Refund to visitors and owners of samples",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-122.md",
+      "blob": "4d4c8bd10c7d07e00826714227017e6deb3e1333",
+      "heading": "# Section 122. Proof as to registration or licensing of conveyances in Malaysia or",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-122-a.md",
+      "blob": "f52e5d55851ab12dad92cee50fe479028239e48f",
+      "heading": "# Section 122A. Proof as to tonnage or build of a craft",
+      "state": "body_present"
+    },
+    {
+      "path": "acts/1967/235-customs/s-122-b.md",
+      "blob": "e1bf42bc8146aba7ebb84f347698fe411d1cb7ff",
+      "heading": "# Section 122B. Proof as to accuracy of a compass radar, etc.",
+      "state": "body_present"
+    }
+  ],
+  "results": [
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-004.md",
+        "line": 5,
+        "source_sha256": "6776202d8b07c5059379ac0ad22020885beb8e7449b3b7da79dc4580578f8422",
+        "target": "6A",
+        "target_paths": [],
+        "source_blob": "4fe8efd0c9dfee012a2bef726219df8ee7f5d270"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-004.md",
+        "source_blob": "4fe8efd0c9dfee012a2bef726219df8ee7f5d270",
+        "baseline_source_sha256": "6776202d8b07c5059379ac0ad22020885beb8e7449b3b7da79dc4580578f8422",
+        "line": 5,
+        "target": "6A",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-005.md",
+          "n": 5,
+          "toc_line": 13,
+          "heading": "Amendment of section 6A"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-006.md",
+        "line": 19,
+        "source_sha256": "f3e0aaeb391b7c53c1bbff5a99ab46406db92589204a0860b10d014bbeb8e358",
+        "target": "34B",
+        "target_paths": [],
+        "source_blob": "0a585dd68a3354f067dacd1324a38baf8bae5997"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-006.md",
+        "source_blob": "0a585dd68a3354f067dacd1324a38baf8bae5997",
+        "baseline_source_sha256": "f3e0aaeb391b7c53c1bbff5a99ab46406db92589204a0860b10d014bbeb8e358",
+        "line": 19,
+        "target": "34B",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-007.md",
+          "n": 7,
+          "toc_line": 15,
+          "heading": "Amendment of section 34B"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-007.md",
+        "line": 5,
+        "source_sha256": "138a3ab3a03624167b7e31449ee85104706776dca52ecc9635c50b949bc2393d",
+        "target": "44",
+        "target_paths": [],
+        "source_blob": "66cf21ac2fdb64771883c6dff98072b70389311e"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-007.md",
+        "source_blob": "66cf21ac2fdb64771883c6dff98072b70389311e",
+        "baseline_source_sha256": "138a3ab3a03624167b7e31449ee85104706776dca52ecc9635c50b949bc2393d",
+        "line": 5,
+        "target": "44",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-008.md",
+          "n": 8,
+          "toc_line": 16,
+          "heading": "Amendment of section 44"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-008.md",
+        "line": 15,
+        "source_sha256": "46d8c71a25d5059e6709e9d5a7a859d49b26bc0474bccdfdb0cccedcd2907692",
+        "target": "48",
+        "target_paths": [],
+        "source_blob": "cc06860ea841a7f9f5be6a618b2b4b47871de7d1"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-008.md",
+        "source_blob": "cc06860ea841a7f9f5be6a618b2b4b47871de7d1",
+        "baseline_source_sha256": "46d8c71a25d5059e6709e9d5a7a859d49b26bc0474bccdfdb0cccedcd2907692",
+        "line": 15,
+        "target": "48",
+        "span": {
+          "start": 123,
+          "end": 125,
+          "reference_start": 115,
+          "reference_end": 125
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 102,
+          "end": 125
+        },
+        "next": {
+          "file": "s-009.md",
+          "n": 9,
+          "toc_line": 17,
+          "heading": "Amendment of section 48"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-009.md",
+        "line": 19,
+        "source_sha256": "51a92ddbe3222e5aab44f7e386597e0046bbd95bc7525be9a42bb57cbff5c30e",
+        "target": "49",
+        "target_paths": [],
+        "source_blob": "46e70300656f1311f3096084c5ac53016d762e98"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-009.md",
+        "source_blob": "46e70300656f1311f3096084c5ac53016d762e98",
+        "baseline_source_sha256": "51a92ddbe3222e5aab44f7e386597e0046bbd95bc7525be9a42bb57cbff5c30e",
+        "line": 19,
+        "target": "49",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-010.md",
+          "n": 10,
+          "toc_line": 18,
+          "heading": "Amendment of section 49"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-010.md",
+        "line": 13,
+        "source_sha256": "b0457e72fa7f989f46a2b15a5332c5445e7779e4373be87d09dbbf75012d255e",
+        "target": "50",
+        "target_paths": [],
+        "source_blob": "daad9557ef77459bf952980ac0f28655024c1730"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-010.md",
+        "source_blob": "daad9557ef77459bf952980ac0f28655024c1730",
+        "baseline_source_sha256": "b0457e72fa7f989f46a2b15a5332c5445e7779e4373be87d09dbbf75012d255e",
+        "line": 13,
+        "target": "50",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-011.md",
+          "n": 11,
+          "toc_line": 19,
+          "heading": "Amendment of section 50"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-011.md",
+        "line": 9,
+        "source_sha256": "2c52caabbfd18ba0fa6f3b3109461887fcd594d8d04e8e9c26a7e757a944c406",
+        "target": "60D",
+        "target_paths": [],
+        "source_blob": "e8d9ab609eaa1c734bf6893c1e4c205c2132daf7"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-011.md",
+        "source_blob": "e8d9ab609eaa1c734bf6893c1e4c205c2132daf7",
+        "baseline_source_sha256": "2c52caabbfd18ba0fa6f3b3109461887fcd594d8d04e8e9c26a7e757a944c406",
+        "line": 9,
+        "target": "60D",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-012.md",
+          "n": 12,
+          "toc_line": 20,
+          "heading": "Amendment of section 60D"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-012.md",
+        "line": 7,
+        "source_sha256": "7876941039634dfa14568aaae4b883cebe996d87d5141d1a893d482d831080c9",
+        "target": "60E",
+        "target_paths": [],
+        "source_blob": "1adc26bd7fa2dd0ac235d464c00409d74204b5c0"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-012.md",
+        "source_blob": "1adc26bd7fa2dd0ac235d464c00409d74204b5c0",
+        "baseline_source_sha256": "7876941039634dfa14568aaae4b883cebe996d87d5141d1a893d482d831080c9",
+        "line": 7,
+        "target": "60E",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-013.md",
+          "n": 13,
+          "toc_line": 21,
+          "heading": "Amendment of section 60E"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-013.md",
+        "line": 15,
+        "source_sha256": "538cd9e008a28e87aabb615ef0b3300f2b4f350ea5f5e9f1b45a1043af773a9b",
+        "target": "76",
+        "target_paths": [],
+        "source_blob": "5ff6d47e6c3fddb249c14f5a485d8f4b8adbb2d7"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-013.md",
+        "source_blob": "5ff6d47e6c3fddb249c14f5a485d8f4b8adbb2d7",
+        "baseline_source_sha256": "538cd9e008a28e87aabb615ef0b3300f2b4f350ea5f5e9f1b45a1043af773a9b",
+        "line": 15,
+        "target": "76",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-014.md",
+          "n": 14,
+          "toc_line": 22,
+          "heading": "Amendment of section 76"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-014.md",
+        "line": 11,
+        "source_sha256": "f6a3fc0f26349d8b8765337e9e91204f2c560e08f8f02af5f467389559cc4646",
+        "target": "66",
+        "target_paths": [],
+        "source_blob": "a0feabd10b1f43486301bb1aa391c41c83bb9ef2"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-014.md",
+        "source_blob": "a0feabd10b1f43486301bb1aa391c41c83bb9ef2",
+        "baseline_source_sha256": "f6a3fc0f26349d8b8765337e9e91204f2c560e08f8f02af5f467389559cc4646",
+        "line": 11,
+        "target": "66",
+        "span": {
+          "start": 90,
+          "end": 92,
+          "reference_start": 82,
+          "reference_end": 92
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 29,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "4fe8efd0c9dfee012a2bef726219df8ee7f5d270"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-014.md",
+        "line": 13,
+        "source_sha256": "f6a3fc0f26349d8b8765337e9e91204f2c560e08f8f02af5f467389559cc4646",
+        "target": "108",
+        "target_paths": [],
+        "source_blob": "a0feabd10b1f43486301bb1aa391c41c83bb9ef2"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-014.md",
+        "source_blob": "a0feabd10b1f43486301bb1aa391c41c83bb9ef2",
+        "baseline_source_sha256": "f6a3fc0f26349d8b8765337e9e91204f2c560e08f8f02af5f467389559cc4646",
+        "line": 13,
+        "target": "108",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-015.md",
+          "n": 15,
+          "toc_line": 23,
+          "heading": "Amendment of section 108"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-015.md",
+        "line": 19,
+        "source_sha256": "5d694da9edf8325498cef6203dda92ec9cf55ece3b3b2d072f0fc2ca308a79fd",
+        "target": "110",
+        "target_paths": [],
+        "source_blob": "b80cf85424492e66e53432a8704c48065e8b85cd"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-015.md",
+        "source_blob": "b80cf85424492e66e53432a8704c48065e8b85cd",
+        "baseline_source_sha256": "5d694da9edf8325498cef6203dda92ec9cf55ece3b3b2d072f0fc2ca308a79fd",
+        "line": 19,
+        "target": "110",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-016.md",
+          "n": 16,
+          "toc_line": 24,
+          "heading": "Amendment of section 110"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-016.md",
+        "line": 5,
+        "source_sha256": "34ef444b7d348bf7879975ac973018740ce6512adbaf8cc490b007b44cc0124e",
+        "target": "112",
+        "target_paths": [],
+        "source_blob": "d070b4de08378167d24a88d6f8542752a231c481"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-016.md",
+        "source_blob": "d070b4de08378167d24a88d6f8542752a231c481",
+        "baseline_source_sha256": "34ef444b7d348bf7879975ac973018740ce6512adbaf8cc490b007b44cc0124e",
+        "line": 5,
+        "target": "112",
+        "span": {
+          "start": 361,
+          "end": 364,
+          "reference_start": 353,
+          "reference_end": 364
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 340,
+          "end": 364
+        },
+        "next": {
+          "file": "s-017.md",
+          "n": 17,
+          "toc_line": 25,
+          "heading": "Amendment of section 112"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-017.md",
+        "line": 5,
+        "source_sha256": "e6307d5d5361b0ca6667e3702ec0485d990d210e964544115d3e84853b530484",
+        "target": "113",
+        "target_paths": [],
+        "source_blob": "f1c6b4fd45f37494cffa7f7dbaa1e3084550cf72"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-017.md",
+        "source_blob": "f1c6b4fd45f37494cffa7f7dbaa1e3084550cf72",
+        "baseline_source_sha256": "e6307d5d5361b0ca6667e3702ec0485d990d210e964544115d3e84853b530484",
+        "line": 5,
+        "target": "113",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-018.md",
+          "n": 18,
+          "toc_line": 26,
+          "heading": "Amendment of section 113"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-018.md",
+        "line": 5,
+        "source_sha256": "8ad4b137165b2f919c1e60331f79d614444a8804aab7209a8bf30274021c10a4",
+        "target": "114",
+        "target_paths": [],
+        "source_blob": "1125c865ef80e84bc567b1f36935488f346d1b04"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-018.md",
+        "source_blob": "1125c865ef80e84bc567b1f36935488f346d1b04",
+        "baseline_source_sha256": "8ad4b137165b2f919c1e60331f79d614444a8804aab7209a8bf30274021c10a4",
+        "line": 5,
+        "target": "114",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-019.md",
+          "n": 19,
+          "toc_line": 27,
+          "heading": "Amendment of section 114"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-019.md",
+        "line": 5,
+        "source_sha256": "516089680335cb6c5f5e653dfcf307ab3b313fdf96864f40eb46515509c54dfd",
+        "target": "115",
+        "target_paths": [],
+        "source_blob": "56e4afcef846ff771b1cb5437db56685421dfcfc"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-019.md",
+        "source_blob": "56e4afcef846ff771b1cb5437db56685421dfcfc",
+        "baseline_source_sha256": "516089680335cb6c5f5e653dfcf307ab3b313fdf96864f40eb46515509c54dfd",
+        "line": 5,
+        "target": "115",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-020.md",
+          "n": 20,
+          "toc_line": 28,
+          "heading": "Amendment of section 115"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-020.md",
+        "line": 5,
+        "source_sha256": "fe06de168b222482c7f1442392bec26f70db609a57102c706272be26712dfb0d",
+        "target": "116",
+        "target_paths": [],
+        "source_blob": "a6e6f13b71d70a788ce1485d355e5b667b51c422"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-020.md",
+        "source_blob": "a6e6f13b71d70a788ce1485d355e5b667b51c422",
+        "baseline_source_sha256": "fe06de168b222482c7f1442392bec26f70db609a57102c706272be26712dfb0d",
+        "line": 5,
+        "target": "116",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-021.md",
+          "n": 21,
+          "toc_line": 29,
+          "heading": "Amendment of section 116"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-021.md",
+        "line": 5,
+        "source_sha256": "a871c7aea4973a6ffafbf6c570f263b40b5ec5616358bcf86c010bf17680c3d9",
+        "target": "117",
+        "target_paths": [],
+        "source_blob": "b94fd1f46cd39719e09157a6cf83e601170c7eeb"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-021.md",
+        "source_blob": "b94fd1f46cd39719e09157a6cf83e601170c7eeb",
+        "baseline_source_sha256": "a871c7aea4973a6ffafbf6c570f263b40b5ec5616358bcf86c010bf17680c3d9",
+        "line": 5,
+        "target": "117",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-022.md",
+          "n": 22,
+          "toc_line": 30,
+          "heading": "Amendment of section 117"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-022.md",
+        "line": 5,
+        "source_sha256": "4b7e7ee3b9bc19cd5e2b93ac44c5ee42fc64a3a18ebbb64559044a4113d6f8cd",
+        "target": "118",
+        "target_paths": [],
+        "source_blob": "edeff9f7b5963d0c09d76da1914552acca58800d"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-022.md",
+        "source_blob": "edeff9f7b5963d0c09d76da1914552acca58800d",
+        "baseline_source_sha256": "4b7e7ee3b9bc19cd5e2b93ac44c5ee42fc64a3a18ebbb64559044a4113d6f8cd",
+        "line": 5,
+        "target": "118",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-023.md",
+          "n": 23,
+          "toc_line": 31,
+          "heading": "Amendment of section 118"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-023.md",
+        "line": 5,
+        "source_sha256": "fd6b268a5b5805eef437a46f7ab80b2e01697acf8f8de21a4e8a71a754176ef4",
+        "target": "119",
+        "target_paths": [],
+        "source_blob": "ff53a724c7f9e7b0d1e1e04d92f06d26aa4a0453"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-023.md",
+        "source_blob": "ff53a724c7f9e7b0d1e1e04d92f06d26aa4a0453",
+        "baseline_source_sha256": "fd6b268a5b5805eef437a46f7ab80b2e01697acf8f8de21a4e8a71a754176ef4",
+        "line": 5,
+        "target": "119",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-024.md",
+          "n": 24,
+          "toc_line": 32,
+          "heading": "Amendment of section 119"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-024.md",
+        "line": 5,
+        "source_sha256": "2c5a3e1181b9287473a5595c1d20894d45552884e7a21ee72f13880d5f64d9ad",
+        "target": "120",
+        "target_paths": [],
+        "source_blob": "1697e60c18bc5843f42c355cc86ad09cf0714ff1"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-024.md",
+        "source_blob": "1697e60c18bc5843f42c355cc86ad09cf0714ff1",
+        "baseline_source_sha256": "2c5a3e1181b9287473a5595c1d20894d45552884e7a21ee72f13880d5f64d9ad",
+        "line": 5,
+        "target": "120",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-025.md",
+          "n": 25,
+          "toc_line": 33,
+          "heading": "Amendment of section 120"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-032.md",
+        "line": 5,
+        "source_sha256": "0cff3bf36ce8f900b4b3642b634c3ae33a4d8b2cf22c0a20ca323f0ea2daf04d",
+        "target": "13A",
+        "target_paths": [],
+        "source_blob": "f382cb568d0c56f48f380229a2cce3b85ed6e783"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-032.md",
+        "source_blob": "f382cb568d0c56f48f380229a2cce3b85ed6e783",
+        "baseline_source_sha256": "0cff3bf36ce8f900b4b3642b634c3ae33a4d8b2cf22c0a20ca323f0ea2daf04d",
+        "line": 5,
+        "target": "13A",
+        "span": {
+          "start": 21,
+          "end": 24,
+          "reference_start": 13,
+          "reference_end": 24
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 24
+        },
+        "next": {
+          "file": "s-033.md",
+          "n": 33,
+          "toc_line": 41,
+          "heading": "Amendment of section 13A"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-034.md",
+        "line": 23,
+        "source_sha256": "875cffcdf342e65efb3d9da9c3d1f87cc25a1ad0a3105cb4667128de812c656f",
+        "target": "65B",
+        "target_paths": [],
+        "source_blob": "f298ae3b8a64172f888a710c41252243b040e8b3"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-034.md",
+        "source_blob": "f298ae3b8a64172f888a710c41252243b040e8b3",
+        "baseline_source_sha256": "875cffcdf342e65efb3d9da9c3d1f87cc25a1ad0a3105cb4667128de812c656f",
+        "line": 23,
+        "target": "65B",
+        "span": {
+          "start": 12,
+          "end": 15,
+          "reference_start": 4,
+          "reference_end": 15
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 15
+        },
+        "next": {
+          "file": "s-035.md",
+          "n": 35,
+          "toc_line": 43,
+          "heading": "New section 65B"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-035.md",
+        "line": 3,
+        "source_sha256": "9463e245e2f64876609bba31046e99a92cc1759a7ee4953d849f78766cd0cf12",
+        "target": "65A",
+        "target_paths": [],
+        "source_blob": "77235acc2318d023e22c2c408e230a05ea8f7f7a"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-035.md",
+        "source_blob": "77235acc2318d023e22c2c408e230a05ea8f7f7a",
+        "baseline_source_sha256": "9463e245e2f64876609bba31046e99a92cc1759a7ee4953d849f78766cd0cf12",
+        "line": 3,
+        "target": "65A",
+        "span": {
+          "start": 60,
+          "end": 63,
+          "reference_start": 52,
+          "reference_end": 63
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Petroleum (Income Tax) Act 1967",
+          "act": "543",
+          "start": 30,
+          "end": 36,
+          "declaration": {
+            "file": "s-031.md",
+            "line": 3,
+            "blob": "5af49a87cdfb55e00a54a0828eb557a9bfe53db7"
+          },
+          "toc_line": 38
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/543-petroleum-income-tax/s-065-a.md",
+            "blob": "338ba7e1b6820c5f86354dfeb962ea46f3d4b9fe"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1994/513-finance/s-039.md",
+        "line": 13,
+        "source_sha256": "f017d10aa19622b709e0ec8a2563d7e1de4c13c880e76fdaf7c106bfd6c2c05d",
+        "target": "80",
+        "target_paths": [],
+        "source_blob": "c9befef56eccaf3902b8b3d54b0e3f17d0197a69"
+      },
+      "result": {
+        "source": "acts/1994/513-finance/s-039.md",
+        "source_blob": "c9befef56eccaf3902b8b3d54b0e3f17d0197a69",
+        "baseline_source_sha256": "f017d10aa19622b709e0ec8a2563d7e1de4c13c880e76fdaf7c106bfd6c2c05d",
+        "line": 13,
+        "target": "80",
+        "span": {
+          "start": 21,
+          "end": 23,
+          "reference_start": 13,
+          "reference_end": 23
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "next_heading_artifact",
+        "heading_span": {
+          "start": 0,
+          "end": 23
+        },
+        "next": {
+          "file": "s-040.md",
+          "n": 40,
+          "toc_line": 48,
+          "heading": "Amendment of section 80"
+        }
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-003.md",
+        "line": 11,
+        "source_sha256": "4e379e166d7054b9b8ec5cb9ab13ea78e01bbdaf1a7c0cf25f83aa635a753566",
+        "target": "54A",
+        "target_paths": [],
+        "source_blob": "d654b9effc2e4c329e711dc413fb0b44c032ff24"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-003.md",
+        "source_blob": "d654b9effc2e4c329e711dc413fb0b44c032ff24",
+        "baseline_source_sha256": "4e379e166d7054b9b8ec5cb9ab13ea78e01bbdaf1a7c0cf25f83aa635a753566",
+        "line": 11,
+        "target": "54A",
+        "span": {
+          "start": 89,
+          "end": 92,
+          "reference_start": 81,
+          "reference_end": 99
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "explicit_named_historical_reference",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-003.md",
+        "line": 11,
+        "source_sha256": "4e379e166d7054b9b8ec5cb9ab13ea78e01bbdaf1a7c0cf25f83aa635a753566",
+        "target": "54B",
+        "target_paths": [],
+        "source_blob": "d654b9effc2e4c329e711dc413fb0b44c032ff24"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-003.md",
+        "source_blob": "d654b9effc2e4c329e711dc413fb0b44c032ff24",
+        "baseline_source_sha256": "4e379e166d7054b9b8ec5cb9ab13ea78e01bbdaf1a7c0cf25f83aa635a753566",
+        "line": 11,
+        "target": "54B",
+        "span": {
+          "start": 96,
+          "end": 99,
+          "reference_start": 81,
+          "reference_end": 99
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "explicit_named_historical_reference",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-005.md",
+        "line": 3,
+        "source_sha256": "2cf49e126b2d55ca1e20ce60977a2a9299df5bcd34fce4864026c2ade7b9ae5d",
+        "target": "4A",
+        "target_paths": [],
+        "source_blob": "783b4870eb72eb9ab42358c29ba53a8a7079d313"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-005.md",
+        "source_blob": "783b4870eb72eb9ab42358c29ba53a8a7079d313",
+        "baseline_source_sha256": "2cf49e126b2d55ca1e20ce60977a2a9299df5bcd34fce4864026c2ade7b9ae5d",
+        "line": 3,
+        "target": "4A",
+        "span": {
+          "start": 99,
+          "end": 101,
+          "reference_start": 91,
+          "reference_end": 101
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-006.md",
+        "line": 9,
+        "source_sha256": "12d1c9f6bb53a1bd0a32488db3e72f64c47186e28aa3d87fc5034ca1166f79d9",
+        "target": "109B",
+        "target_paths": [],
+        "source_blob": "170b3190a8ebf5a952ae67c9fb37ce2f00981e08"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-006.md",
+        "source_blob": "170b3190a8ebf5a952ae67c9fb37ce2f00981e08",
+        "baseline_source_sha256": "12d1c9f6bb53a1bd0a32488db3e72f64c47186e28aa3d87fc5034ca1166f79d9",
+        "line": 9,
+        "target": "109B",
+        "span": {
+          "start": 124,
+          "end": 128,
+          "reference_start": 116,
+          "reference_end": 128
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-006.md",
+        "line": 9,
+        "source_sha256": "12d1c9f6bb53a1bd0a32488db3e72f64c47186e28aa3d87fc5034ca1166f79d9",
+        "target": "4A",
+        "target_paths": [],
+        "source_blob": "170b3190a8ebf5a952ae67c9fb37ce2f00981e08"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-006.md",
+        "source_blob": "170b3190a8ebf5a952ae67c9fb37ce2f00981e08",
+        "baseline_source_sha256": "12d1c9f6bb53a1bd0a32488db3e72f64c47186e28aa3d87fc5034ca1166f79d9",
+        "line": 9,
+        "target": "4A",
+        "span": {
+          "start": 289,
+          "end": 291,
+          "reference_start": 281,
+          "reference_end": 291
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-008.md",
+        "line": 3,
+        "source_sha256": "86d818ccf3a1a80d306a8864fc84bebcd9f752b79a46aed9791553bf9c9657cf",
+        "target": "13A",
+        "target_paths": [],
+        "source_blob": "0a1d8846c5a8e0f243e4d81f982258303e1411c5"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-008.md",
+        "source_blob": "0a1d8846c5a8e0f243e4d81f982258303e1411c5",
+        "baseline_source_sha256": "86d818ccf3a1a80d306a8864fc84bebcd9f752b79a46aed9791553bf9c9657cf",
+        "line": 3,
+        "target": "13A",
+        "span": {
+          "start": 65,
+          "end": 68,
+          "reference_start": 57,
+          "reference_end": 68
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-009.md",
+        "line": 3,
+        "source_sha256": "36e80270cd433fcc3673246a6d151d2a4e4c210270b68a599f9c51866bd123cc",
+        "target": "15A",
+        "target_paths": [],
+        "source_blob": "6a9906acce9f7e71fb2c5a52018908866c94a320"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-009.md",
+        "source_blob": "6a9906acce9f7e71fb2c5a52018908866c94a320",
+        "baseline_source_sha256": "36e80270cd433fcc3673246a6d151d2a4e4c210270b68a599f9c51866bd123cc",
+        "line": 3,
+        "target": "15A",
+        "span": {
+          "start": 100,
+          "end": 103,
+          "reference_start": 92,
+          "reference_end": 103
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-011.md",
+        "line": 13,
+        "source_sha256": "a0b87ea0da64f124c1e1f29781e926ab7f85e5a6d1f6b7b1cfd285867a23a6c4",
+        "target": "109B",
+        "target_paths": [],
+        "source_blob": "cddb20977e0a1d54c5c77925b73836f654e95899"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-011.md",
+        "source_blob": "cddb20977e0a1d54c5c77925b73836f654e95899",
+        "baseline_source_sha256": "a0b87ea0da64f124c1e1f29781e926ab7f85e5a6d1f6b7b1cfd285867a23a6c4",
+        "line": 13,
+        "target": "109B",
+        "span": {
+          "start": 61,
+          "end": 65,
+          "reference_start": 53,
+          "reference_end": 65
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-012.md",
+        "line": 3,
+        "source_sha256": "2ba22fce5fcc5cfbd09c39c4beca3ffbcd30c1163f15ebb884386cdc0c5133af",
+        "target": "54B",
+        "target_paths": [],
+        "source_blob": "f3c590016a7380e423d8050d69c23dc34f442e93"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-012.md",
+        "source_blob": "f3c590016a7380e423d8050d69c23dc34f442e93",
+        "baseline_source_sha256": "2ba22fce5fcc5cfbd09c39c4beca3ffbcd30c1163f15ebb884386cdc0c5133af",
+        "line": 3,
+        "target": "54B",
+        "span": {
+          "start": 81,
+          "end": 84,
+          "reference_start": 73,
+          "reference_end": 84
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-019.md",
+        "line": 3,
+        "source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "target": "109A",
+        "target_paths": [],
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-019.md",
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1",
+        "baseline_source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "line": 3,
+        "target": "109A",
+        "span": {
+          "start": 72,
+          "end": 76,
+          "reference_start": 64,
+          "reference_end": 76
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-019.md",
+        "line": 3,
+        "source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "target": "109B",
+        "target_paths": [],
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-019.md",
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1",
+        "baseline_source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "line": 3,
+        "target": "109B",
+        "span": {
+          "start": 103,
+          "end": 107,
+          "reference_start": 95,
+          "reference_end": 107
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-019.md",
+        "line": 27,
+        "source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "target": "110",
+        "target_paths": [],
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-019.md",
+        "source_blob": "ff2844af388561424aa2cb27ad53739273b90cc1",
+        "baseline_source_sha256": "690287afb55e7f3e95812dd67fd2af3daaae6fc194927b132ecc22f9a37e626a",
+        "line": 27,
+        "target": "110",
+        "span": {
+          "start": 66,
+          "end": 69,
+          "reference_start": 58,
+          "reference_end": 69
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-020.md",
+        "line": 5,
+        "source_sha256": "c67921aa6cc37736b7d5201ade7f19e6dee7f52794f75d032374a37800d34ee5",
+        "target": "109",
+        "target_paths": [],
+        "source_blob": "3f2a1a17060b7a80878ae0ee8c5a4490192fe281"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-020.md",
+        "source_blob": "3f2a1a17060b7a80878ae0ee8c5a4490192fe281",
+        "baseline_source_sha256": "c67921aa6cc37736b7d5201ade7f19e6dee7f52794f75d032374a37800d34ee5",
+        "line": 5,
+        "target": "109",
+        "span": {
+          "start": 60,
+          "end": 63,
+          "reference_start": 52,
+          "reference_end": 63
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-020.md",
+        "line": 5,
+        "source_sha256": "c67921aa6cc37736b7d5201ade7f19e6dee7f52794f75d032374a37800d34ee5",
+        "target": "109B",
+        "target_paths": [],
+        "source_blob": "3f2a1a17060b7a80878ae0ee8c5a4490192fe281"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-020.md",
+        "source_blob": "3f2a1a17060b7a80878ae0ee8c5a4490192fe281",
+        "baseline_source_sha256": "c67921aa6cc37736b7d5201ade7f19e6dee7f52794f75d032374a37800d34ee5",
+        "line": 5,
+        "target": "109B",
+        "span": {
+          "start": 174,
+          "end": 178,
+          "reference_start": 166,
+          "reference_end": 178
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Income Tax Act 1967",
+          "act": "53",
+          "start": 3,
+          "end": 25,
+          "declaration": {
+            "file": "s-004.md",
+            "line": 3,
+            "blob": "9dafa9da1f44993defb251685e1108440b326912"
+          },
+          "toc_line": 11
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-041.md",
+        "line": 5,
+        "source_sha256": "669ba06d76e04331ec09d816f95dd05c068588d42537250ee2cf443520368778",
+        "target": "3A",
+        "target_paths": [],
+        "source_blob": "691fff74cf37f58dc4e8c16d0a2873ab338c3614"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-041.md",
+        "source_blob": "691fff74cf37f58dc4e8c16d0a2873ab338c3614",
+        "baseline_source_sha256": "669ba06d76e04331ec09d816f95dd05c068588d42537250ee2cf443520368778",
+        "line": 5,
+        "target": "3A",
+        "span": {
+          "start": 18,
+          "end": 20,
+          "reference_start": 10,
+          "reference_end": 20
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Stamp Ordinance (Sarawak)",
+          "act": null,
+          "start": 39,
+          "end": 41,
+          "declaration": {
+            "file": "s-040.md",
+            "line": 3,
+            "blob": "415da6c1aefdc33ee12a1c90ddd87dfb501c6cd6"
+          },
+          "toc_line": 47
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-052.md",
+        "line": 3,
+        "source_sha256": "a7f848341e72a1c33a1a795bfa89ad45526b0f88425318a6fbb9a26d44ff2e7b",
+        "target": "60A",
+        "target_paths": [],
+        "source_blob": "6d935572c32dbe44ec1046487d0eaa28c81f03b8"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-052.md",
+        "source_blob": "6d935572c32dbe44ec1046487d0eaa28c81f03b8",
+        "baseline_source_sha256": "a7f848341e72a1c33a1a795bfa89ad45526b0f88425318a6fbb9a26d44ff2e7b",
+        "line": 3,
+        "target": "60A",
+        "span": {
+          "start": 101,
+          "end": 104,
+          "reference_start": 93,
+          "reference_end": 104
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Sales Tax Act 1972",
+          "act": "64",
+          "start": 45,
+          "end": 53,
+          "declaration": {
+            "file": "s-046.md",
+            "line": 3,
+            "blob": "a76757090c6e868c2bce4002186a94489a7a1f4f"
+          },
+          "toc_line": 53
+        },
+        "context": "principal_act_amendment",
+        "target_state": "instrument_not_in_selected_index",
+        "target_paths": [],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-070.md",
+        "line": 3,
+        "source_sha256": "976b15963e938fa6ad9d245e1793a799acd261e5c913649b377644faca752a8c",
+        "target": "14A",
+        "target_paths": [],
+        "source_blob": "e52a12fac28b9e4d5c52a06ead22928deb26645b"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-070.md",
+        "source_blob": "e52a12fac28b9e4d5c52a06ead22928deb26645b",
+        "baseline_source_sha256": "976b15963e938fa6ad9d245e1793a799acd261e5c913649b377644faca752a8c",
+        "line": 3,
+        "target": "14A",
+        "span": {
+          "start": 101,
+          "end": 104,
+          "reference_start": 93,
+          "reference_end": 104
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-014-a.md",
+            "blob": "38fd722c99f09d2ce102c6c2dbd9bab0ce56f7de"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-072.md",
+        "line": 3,
+        "source_sha256": "ba24cdaab384a503a65d73b084a6a9b35d06560a591ed1da300bb0ef1edfb1f6",
+        "target": "29A",
+        "target_paths": [],
+        "source_blob": "501c5c81de3db5977e3ca8999ae7aecb2c1981d4"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-072.md",
+        "source_blob": "501c5c81de3db5977e3ca8999ae7aecb2c1981d4",
+        "baseline_source_sha256": "ba24cdaab384a503a65d73b084a6a9b35d06560a591ed1da300bb0ef1edfb1f6",
+        "line": 3,
+        "target": "29A",
+        "span": {
+          "start": 101,
+          "end": 104,
+          "reference_start": 93,
+          "reference_end": 104
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-029-a.md",
+            "blob": "a8b3ae6b17a41a6ff43b922ab1936c772892d124"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-076.md",
+        "line": 5,
+        "source_sha256": "8ca234d206bc0f7d5d2c9e21bd59af668eb5511c80665b4aa191cee388d2af8e",
+        "target": "96",
+        "target_paths": [],
+        "source_blob": "d509315475eb554445f166b447f172fb65e68701"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-076.md",
+        "source_blob": "d509315475eb554445f166b447f172fb65e68701",
+        "baseline_source_sha256": "8ca234d206bc0f7d5d2c9e21bd59af668eb5511c80665b4aa191cee388d2af8e",
+        "line": 5,
+        "target": "96",
+        "span": {
+          "start": 75,
+          "end": 77,
+          "reference_start": 67,
+          "reference_end": 77
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-096.md",
+            "blob": "d9572f4ee3d710231606813f40bab04578e68393"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-076.md",
+        "line": 11,
+        "source_sha256": "8ca234d206bc0f7d5d2c9e21bd59af668eb5511c80665b4aa191cee388d2af8e",
+        "target": "96",
+        "target_paths": [],
+        "source_blob": "d509315475eb554445f166b447f172fb65e68701"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-076.md",
+        "source_blob": "d509315475eb554445f166b447f172fb65e68701",
+        "baseline_source_sha256": "8ca234d206bc0f7d5d2c9e21bd59af668eb5511c80665b4aa191cee388d2af8e",
+        "line": 11,
+        "target": "96",
+        "span": {
+          "start": 57,
+          "end": 59,
+          "reference_start": 49,
+          "reference_end": 59
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-096.md",
+            "blob": "d9572f4ee3d710231606813f40bab04578e68393"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-079.md",
+        "line": 3,
+        "source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "target": "122",
+        "target_paths": [],
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-079.md",
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7",
+        "baseline_source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "line": 3,
+        "target": "122",
+        "span": {
+          "start": 72,
+          "end": 75,
+          "reference_start": 64,
+          "reference_end": 75
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-122.md",
+            "blob": "4d4c8bd10c7d07e00826714227017e6deb3e1333"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-079.md",
+        "line": 3,
+        "source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "target": "122A",
+        "target_paths": [],
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-079.md",
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7",
+        "baseline_source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "line": 3,
+        "target": "122A",
+        "span": {
+          "start": 103,
+          "end": 107,
+          "reference_start": 94,
+          "reference_end": 116
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-122-a.md",
+            "blob": "f52e5d55851ab12dad92cee50fe479028239e48f"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    },
+    {
+      "anchor": {
+        "kind": "missing_from_snapshot",
+        "scope": "unqualified",
+        "source": "acts/1983/293-finance/s-079.md",
+        "line": 3,
+        "source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "target": "122B",
+        "target_paths": [],
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7"
+      },
+      "result": {
+        "source": "acts/1983/293-finance/s-079.md",
+        "source_blob": "6ee477a72689bc2b076e2d74f1edc8b22c71cea7",
+        "baseline_source_sha256": "3aa022baab6bdcd9c6008dcb911c9e871499dec6a467443e42f06cbd1ac435f5",
+        "line": 3,
+        "target": "122B",
+        "span": {
+          "start": 112,
+          "end": 116,
+          "reference_start": 94,
+          "reference_end": 116
+        },
+        "review_required": true,
+        "ir_eligible": false,
+        "status": "cross_instrument_amendment_context",
+        "principal": {
+          "title": "Customs Act 1967",
+          "act": "235",
+          "start": 67,
+          "end": 84,
+          "declaration": {
+            "file": "s-068.md",
+            "line": 3,
+            "blob": "ebe4dd57502b748eb3a6fe0dc7db3ea5f87b5547"
+          },
+          "toc_line": 75
+        },
+        "context": "principal_act_amendment",
+        "target_state": "target_file_present",
+        "target_paths": [
+          {
+            "path": "acts/1967/235-customs/s-122-b.md",
+            "blob": "e1bf42bc8146aba7ebb84f347698fe411d1cb7ff"
+          }
+        ],
+        "scope": "Historical amendment context only; legal effect and version alignment unverified"
+      }
+    }
+  ],
+  "visual_evidence": {
+    "finance513": {
+      "url": "https://resourcegovernance.org/sites/default/files/Finance%20Act%201994.pdf",
+      "pages": [
+        6,
+        7
+      ],
+      "verification": "Sample printed headings and following numbered provisions visually inspected; not all 23 checked against PDF individually."
+    },
+    "finance293": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20293%20REPRINT%202006.pdf",
+      "page": 10,
+      "verification": "Chapter II and explicit principal Act designation, historical references and new section instruction visually inspected."
+    }
+  },
+  "unindexed_review": [
+    "Income Tax Act 1967 (Act 53), absent from the frozen 671-instrument inventory; current official text is listed by LHDN, but historical version alignment not established.",
+    "Sales Tax Act 1972 (Act 64) not in selected index; historical enactment status and version require review.",
+    "Stamp Ordinance (Sarawak) not in selected index; the chapter uses Ordinance, not a federal Act number."
+  ],
+  "legal_status": "independent_review_pending",
+  "ir_eligible": false
+}

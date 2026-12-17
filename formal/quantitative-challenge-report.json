@@ -1,0 +1,434 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "07777343d6d5a1567da46faca802100e10eb09eb",
+  "freeze_commit": "16fa7ef06b2f256a85b77f4a494ad84054f050b4",
+  "totals": {
+    "anchors": 19,
+    "matched": 18,
+    "candidates": 8,
+    "deferred": 11,
+    "tp": 8,
+    "fp": 0,
+    "fn": 1,
+    "wrong_candidate_signatures": 0
+  },
+  "results": [
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 3,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 60,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": false
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 5,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 19,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-008.md",
+      "line": 21,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/753-minimum-retirement-age/s-004.md",
+      "line": 3,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "line": 3,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": null,
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": null,
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "line": 7,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-017.md",
+      "line": 11,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 9,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 90,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 90,
+            "unit": "day",
+            "cue": "within",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 11,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 18,
+            "unit": "month",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 18,
+            "unit": "month",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 13,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 15,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2012/743-limited-liability-partnerships/s-068.md",
+      "line": 19,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "line": 3,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 30,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "line": 5,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 2,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 3,
+      "expected": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "actual": {
+        "status": "deferred",
+        "reason": "no_supported_quantity"
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-031.md",
+      "line": 6,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 14,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "after",
+            "attachment": "pending_rule_binding"
+          }
+        ]
+      },
+      "match": true
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-037.md",
+      "line": 2,
+      "expected": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      },
+      "actual": {
+        "status": "candidate",
+        "candidates": [
+          {
+            "kind": "deadline",
+            "operator": "upper_bound_surface",
+            "amount": 21,
+            "unit": "day",
+            "cue": "not later than",
+            "anchor_cue": "from",
+            "attachment": "pending_list"
+          }
+        ]
+      },
+      "match": true
+    }
+  ]
+}

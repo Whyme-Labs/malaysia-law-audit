@@ -1,0 +1,47 @@
+{
+  "manifest_blob": "0785dfc46ac6f10a2c6265c2a3eb624abdf61917",
+  "core_blob": "1ba0af8979e6c9060a9a2e1f2e3f024b975618a9",
+  "scope_index_blob": "5121d21b2cc096bfe1e0f713dcba1943d2bac0b7",
+  "execution": "V8 against retrieved pinned GitHub blobs and frozen baseline; exact-byte checkout validator pending",
+  "source_classifications_passed": 22,
+  "scope_chapters": 4,
+  "operation_evidence_passed": 5,
+  "operation_mutation_checks": [
+    "deletion text changed",
+    "insertion anchor changed",
+    "inserted label changed",
+    "interaction reversed"
+  ],
+  "result": {
+    "reviewed": 22,
+    "roles": {
+      "amendment_target": 1,
+      "embedded_reference": 10,
+      "insertion_anchor": 5,
+      "deletion_target": 3,
+      "replacement_target": 2,
+      "prior_version_reference": 1
+    },
+    "principal_acts": {
+      "53": 20,
+      "378": 1,
+      "445": 1
+    },
+    "same_act_operation_evidence": 10,
+    "current_targets_verified": 0
+  },
+  "negative_controls": [
+    "missing row",
+    "duplicate row",
+    "source line drift",
+    "source pin drift",
+    "wrong scope",
+    "unknown role",
+    "target promotion",
+    "legal promotion",
+    "IR promotion",
+    "operation evidence mismatch",
+    "total drift",
+    "duplicate baseline row"
+  ]
+}

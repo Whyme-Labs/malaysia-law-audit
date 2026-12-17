@@ -1,0 +1,1640 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "manifest_blob": "ce0620654541feed44315c347ec0016c0b7e2be9",
+  "parser_blob": "2b76aee935c3e6e7a088f52d0a4e6169d8792c1c",
+  "integrated_proposition_blob": "62e6af8607ede27c26b84428ee06b6a9edc6f776",
+  "synthetic_assertions": 18,
+  "totals": {
+    "cases": 6,
+    "group_matches": 6,
+    "formula_cases": 5,
+    "worlds": 135196,
+    "disagreements": 0,
+    "mutations": 17,
+    "detected": 17,
+    "mutation_worlds": 938044
+  },
+  "results": [
+    {
+      "id": "pdpa40-1",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 2,
+          "operator": "or",
+          "connector_lines": [
+            18
+          ]
+        },
+        {
+          "line": 4,
+          "operator": "or",
+          "connector_lines": [
+            17
+          ]
+        },
+        {
+          "line": 6,
+          "operator": "or",
+          "connector_lines": [
+            7
+          ]
+        },
+        {
+          "line": 10,
+          "operator": "or",
+          "connector_lines": [
+            11
+          ]
+        }
+      ],
+      "omitted": [],
+      "skeleton": {
+        "type": "group",
+        "line": 2,
+        "node": "n1",
+        "operator": "or",
+        "connector_evidence": [
+          {
+            "operator": "or",
+            "line": 18,
+            "start": 53,
+            "end": 57
+          }
+        ],
+        "children": [
+          {
+            "type": "atom",
+            "line": 3,
+            "node": "n2"
+          },
+          {
+            "type": "group",
+            "line": 4,
+            "node": "n3",
+            "operator": "or",
+            "connector_evidence": [
+              {
+                "operator": "or",
+                "line": 17,
+                "start": 90,
+                "end": 94
+              }
+            ],
+            "children": [
+              {
+                "type": "atom",
+                "line": 5,
+                "node": "n4"
+              },
+              {
+                "type": "group",
+                "line": 6,
+                "node": "n5",
+                "operator": "or",
+                "connector_evidence": [
+                  {
+                    "operator": "or",
+                    "line": 7,
+                    "start": 63,
+                    "end": 67
+                  }
+                ],
+                "children": [
+                  {
+                    "type": "atom",
+                    "line": 7,
+                    "node": "n6"
+                  },
+                  {
+                    "type": "atom",
+                    "line": 8,
+                    "node": "n7"
+                  }
+                ]
+              },
+              {
+                "type": "atom",
+                "line": 9,
+                "node": "n8"
+              },
+              {
+                "type": "group",
+                "line": 10,
+                "node": "n9",
+                "operator": "or",
+                "connector_evidence": [
+                  {
+                    "operator": "or",
+                    "line": 11,
+                    "start": 29,
+                    "end": 33
+                  }
+                ],
+                "children": [
+                  {
+                    "type": "atom",
+                    "line": 11,
+                    "node": "n10"
+                  },
+                  {
+                    "type": "atom",
+                    "line": 12,
+                    "node": "n11"
+                  }
+                ]
+              },
+              {
+                "type": "atom",
+                "line": 13,
+                "node": "n12"
+              },
+              {
+                "type": "atom",
+                "line": 14,
+                "node": "n13"
+              },
+              {
+                "type": "atom",
+                "line": 15,
+                "node": "n14"
+              },
+              {
+                "type": "atom",
+                "line": 16,
+                "node": "n15"
+              },
+              {
+                "type": "atom",
+                "line": 17,
+                "node": "n16"
+              },
+              {
+                "type": "atom",
+                "line": 18,
+                "node": "n17"
+              }
+            ]
+          },
+          {
+            "type": "atom",
+            "line": 19,
+            "node": "n18"
+          }
+        ]
+      },
+      "bound": {
+        "formula": {
+          "op": "or",
+          "args": [
+            {
+              "op": "atom",
+              "id": "L3"
+            },
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "atom",
+                  "id": "L4"
+                },
+                {
+                  "op": "or",
+                  "args": [
+                    {
+                      "op": "atom",
+                      "id": "L5"
+                    },
+                    {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "atom",
+                          "id": "L6"
+                        },
+                        {
+                          "op": "or",
+                          "args": [
+                            {
+                              "op": "atom",
+                              "id": "L7"
+                            },
+                            {
+                              "op": "atom",
+                              "id": "L8"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L9"
+                    },
+                    {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "atom",
+                          "id": "L10"
+                        },
+                        {
+                          "op": "or",
+                          "args": [
+                            {
+                              "op": "atom",
+                              "id": "L11"
+                            },
+                            {
+                              "op": "atom",
+                              "id": "L12"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L13"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L14"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L15"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L16"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L17"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "atom",
+              "id": "L19"
+            }
+          ]
+        },
+        "qualifiers": {
+          "4": "and",
+          "6": "and",
+          "10": "and"
+        },
+        "review_required": true,
+        "ir_eligible": false
+      },
+      "comparison": {
+        "atoms": [
+          "L3",
+          "L4",
+          "L5",
+          "L6",
+          "L7",
+          "L8",
+          "L9",
+          "L10",
+          "L11",
+          "L12",
+          "L13",
+          "L14",
+          "L15",
+          "L16",
+          "L17",
+          "L18",
+          "L19"
+        ],
+        "worlds": 131072,
+        "disagreements": 0,
+        "first_witness": null
+      },
+      "mutations": [
+        {
+          "path": [],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 98304,
+          "first_witness": {
+            "assignment": {
+              "L3": true,
+              "L4": false,
+              "L5": false,
+              "L6": false,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            1
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 16384,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": false,
+              "L6": false,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            1,
+            1
+          ],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 16350,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": true,
+              "L6": false,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 20,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": false,
+              "L6": true,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 10,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": false,
+              "L6": true,
+              "L7": true,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            1,
+            1,
+            3
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 20,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": false,
+              "L6": false,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": true,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            1,
+            1,
+            3,
+            1
+          ],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6",
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18",
+            "L19"
+          ],
+          "worlds": 131072,
+          "disagreements": 10,
+          "first_witness": {
+            "assignment": {
+              "L3": false,
+              "L4": true,
+              "L5": false,
+              "L6": false,
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": true,
+              "L11": true,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false,
+              "L19": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "pdpa129-2",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 3,
+          "operator": "or",
+          "connector_lines": [
+            4
+          ]
+        }
+      ],
+      "omitted": [],
+      "skeleton": {
+        "type": "group",
+        "line": 3,
+        "node": "n2",
+        "operator": "or",
+        "connector_evidence": [
+          {
+            "operator": "or",
+            "line": 4,
+            "start": 86,
+            "end": 90
+          }
+        ],
+        "children": [
+          {
+            "type": "atom",
+            "line": 4,
+            "node": "n3"
+          },
+          {
+            "type": "atom",
+            "line": 5,
+            "node": "n4"
+          }
+        ]
+      },
+      "bound": {
+        "formula": {
+          "op": "or",
+          "args": [
+            {
+              "op": "atom",
+              "id": "L4"
+            },
+            {
+              "op": "atom",
+              "id": "L5"
+            }
+          ]
+        },
+        "qualifiers": {},
+        "review_required": true,
+        "ir_eligible": false
+      },
+      "comparison": {
+        "atoms": [
+          "L4",
+          "L5"
+        ],
+        "worlds": 4,
+        "disagreements": 0,
+        "first_witness": null
+      },
+      "mutations": [
+        {
+          "path": [],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L4",
+            "L5"
+          ],
+          "worlds": 4,
+          "disagreements": 2,
+          "first_witness": {
+            "assignment": {
+              "L4": true,
+              "L5": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "pdpa129-3",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 6,
+          "operator": "or",
+          "connector_lines": [
+            17
+          ]
+        },
+        {
+          "line": 9,
+          "operator": "or",
+          "connector_lines": [
+            10
+          ]
+        },
+        {
+          "line": 13,
+          "operator": "and",
+          "connector_lines": [
+            15
+          ]
+        }
+      ],
+      "omitted": [
+        {
+          "line": 19,
+          "reason": "explicit_deleted_tombstone"
+        }
+      ],
+      "skeleton": {
+        "type": "group",
+        "line": 6,
+        "node": "n5",
+        "operator": "or",
+        "connector_evidence": [
+          {
+            "operator": "or",
+            "line": 17,
+            "start": 246,
+            "end": 250
+          }
+        ],
+        "children": [
+          {
+            "type": "atom",
+            "line": 7,
+            "node": "n6"
+          },
+          {
+            "type": "atom",
+            "line": 8,
+            "node": "n7"
+          },
+          {
+            "type": "group",
+            "line": 9,
+            "node": "n8",
+            "operator": "or",
+            "connector_evidence": [
+              {
+                "operator": "or",
+                "line": 10,
+                "start": 54,
+                "end": 58
+              }
+            ],
+            "children": [
+              {
+                "type": "atom",
+                "line": 10,
+                "node": "n9"
+              },
+              {
+                "type": "atom",
+                "line": 11,
+                "node": "n10"
+              }
+            ]
+          },
+          {
+            "type": "atom",
+            "line": 12,
+            "node": "n11"
+          },
+          {
+            "type": "group",
+            "line": 13,
+            "node": "n12",
+            "operator": "and",
+            "connector_evidence": [
+              {
+                "operator": "and",
+                "line": 15,
+                "start": 96,
+                "end": 101
+              }
+            ],
+            "children": [
+              {
+                "type": "atom",
+                "line": 14,
+                "node": "n13"
+              },
+              {
+                "type": "atom",
+                "line": 15,
+                "node": "n14"
+              },
+              {
+                "type": "atom",
+                "line": 16,
+                "node": "n15"
+              }
+            ]
+          },
+          {
+            "type": "atom",
+            "line": 17,
+            "node": "n16"
+          },
+          {
+            "type": "atom",
+            "line": 18,
+            "node": "n17"
+          }
+        ]
+      },
+      "bound": {
+        "formula": {
+          "op": "or",
+          "args": [
+            {
+              "op": "atom",
+              "id": "L7"
+            },
+            {
+              "op": "atom",
+              "id": "L8"
+            },
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "atom",
+                  "id": "L9"
+                },
+                {
+                  "op": "or",
+                  "args": [
+                    {
+                      "op": "atom",
+                      "id": "L10"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "atom",
+              "id": "L12"
+            },
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "atom",
+                  "id": "L13"
+                },
+                {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "atom",
+                      "id": "L14"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L15"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "atom",
+              "id": "L17"
+            },
+            {
+              "op": "atom",
+              "id": "L18"
+            }
+          ]
+        },
+        "qualifiers": {
+          "9": "and",
+          "13": "and"
+        },
+        "review_required": true,
+        "ir_eligible": false
+      },
+      "comparison": {
+        "atoms": [
+          "L7",
+          "L8",
+          "L9",
+          "L10",
+          "L11",
+          "L12",
+          "L13",
+          "L14",
+          "L15",
+          "L16",
+          "L17",
+          "L18"
+        ],
+        "worlds": 4096,
+        "disagreements": 0,
+        "first_witness": null
+      },
+      "mutations": [
+        {
+          "path": [],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18"
+          ],
+          "worlds": 4096,
+          "disagreements": 4018,
+          "first_witness": {
+            "assignment": {
+              "L7": true,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            2
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18"
+          ],
+          "worlds": 4096,
+          "disagreements": 60,
+          "first_witness": {
+            "assignment": {
+              "L7": false,
+              "L8": false,
+              "L9": true,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            2,
+            1
+          ],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18"
+          ],
+          "worlds": 4096,
+          "disagreements": 30,
+          "first_witness": {
+            "assignment": {
+              "L7": false,
+              "L8": false,
+              "L9": true,
+              "L10": true,
+              "L11": false,
+              "L12": false,
+              "L13": false,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            4
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18"
+          ],
+          "worlds": 4096,
+          "disagreements": 40,
+          "first_witness": {
+            "assignment": {
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": true,
+              "L14": false,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            4,
+            1
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L7",
+            "L8",
+            "L9",
+            "L10",
+            "L11",
+            "L12",
+            "L13",
+            "L14",
+            "L15",
+            "L16",
+            "L17",
+            "L18"
+          ],
+          "worlds": 4096,
+          "disagreements": 30,
+          "first_witness": {
+            "assignment": {
+              "L7": false,
+              "L8": false,
+              "L9": false,
+              "L10": false,
+              "L11": false,
+              "L12": false,
+              "L13": true,
+              "L14": true,
+              "L15": false,
+              "L16": false,
+              "L17": false,
+              "L18": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitution49a-1",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 2,
+          "operator": "or",
+          "connector_lines": [
+            5
+          ]
+        },
+        {
+          "line": 3,
+          "operator": "or",
+          "connector_lines": [
+            4
+          ]
+        }
+      ],
+      "omitted": [],
+      "skeleton": {
+        "type": "group",
+        "line": 2,
+        "node": "n1",
+        "operator": "or",
+        "connector_evidence": [
+          {
+            "operator": "or",
+            "line": 5,
+            "start": 52,
+            "end": 56
+          }
+        ],
+        "children": [
+          {
+            "type": "group",
+            "line": 3,
+            "node": "n2",
+            "operator": "or",
+            "connector_evidence": [
+              {
+                "operator": "or",
+                "line": 4,
+                "start": 49,
+                "end": 53
+              }
+            ],
+            "children": [
+              {
+                "type": "atom",
+                "line": 4,
+                "node": "n3"
+              },
+              {
+                "type": "atom",
+                "line": 5,
+                "node": "n4"
+              }
+            ]
+          },
+          {
+            "type": "atom",
+            "line": 6,
+            "node": "n5"
+          }
+        ]
+      },
+      "bound": {
+        "formula": {
+          "op": "or",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "atom",
+                  "id": "L3"
+                },
+                {
+                  "op": "or",
+                  "args": [
+                    {
+                      "op": "atom",
+                      "id": "L4"
+                    },
+                    {
+                      "op": "atom",
+                      "id": "L5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "atom",
+              "id": "L6"
+            }
+          ]
+        },
+        "qualifiers": {
+          "3": "and"
+        },
+        "review_required": true,
+        "ir_eligible": false
+      },
+      "comparison": {
+        "atoms": [
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ],
+        "worlds": 16,
+        "disagreements": 0,
+        "first_witness": null
+      },
+      "mutations": [
+        {
+          "path": [],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6"
+          ],
+          "worlds": 16,
+          "disagreements": 8,
+          "first_witness": {
+            "assignment": {
+              "L3": true,
+              "L4": true,
+              "L5": false,
+              "L6": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        },
+        {
+          "path": [
+            0
+          ],
+          "before": "and",
+          "after": "or",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6"
+          ],
+          "worlds": 16,
+          "disagreements": 4,
+          "first_witness": {
+            "assignment": {
+              "L3": true,
+              "L4": false,
+              "L5": false,
+              "L6": false
+            },
+            "actual": true,
+            "expected": false
+          }
+        },
+        {
+          "path": [
+            0,
+            1
+          ],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L3",
+            "L4",
+            "L5",
+            "L6"
+          ],
+          "worlds": 16,
+          "disagreements": 2,
+          "first_witness": {
+            "assignment": {
+              "L3": true,
+              "L4": true,
+              "L5": false,
+              "L6": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitution49a-2",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 7,
+          "operator": "or",
+          "connector_lines": [
+            9
+          ]
+        }
+      ],
+      "omitted": [],
+      "skeleton": {
+        "type": "group",
+        "line": 7,
+        "node": "n6",
+        "operator": "or",
+        "connector_evidence": [
+          {
+            "operator": "or",
+            "line": 9,
+            "start": 89,
+            "end": 93
+          }
+        ],
+        "children": [
+          {
+            "type": "atom",
+            "line": 8,
+            "node": "n7"
+          },
+          {
+            "type": "atom",
+            "line": 9,
+            "node": "n8"
+          },
+          {
+            "type": "atom",
+            "line": 10,
+            "node": "n9"
+          }
+        ]
+      },
+      "bound": {
+        "formula": {
+          "op": "or",
+          "args": [
+            {
+              "op": "atom",
+              "id": "L8"
+            },
+            {
+              "op": "atom",
+              "id": "L9"
+            },
+            {
+              "op": "atom",
+              "id": "L10"
+            }
+          ]
+        },
+        "qualifiers": {},
+        "review_required": true,
+        "ir_eligible": false
+      },
+      "comparison": {
+        "atoms": [
+          "L8",
+          "L9",
+          "L10"
+        ],
+        "worlds": 8,
+        "disagreements": 0,
+        "first_witness": null
+      },
+      "mutations": [
+        {
+          "path": [],
+          "before": "or",
+          "after": "and",
+          "atoms": [
+            "L8",
+            "L9",
+            "L10"
+          ],
+          "worlds": 8,
+          "disagreements": 6,
+          "first_witness": {
+            "assignment": {
+              "L8": true,
+              "L9": false,
+              "L10": false
+            },
+            "actual": false,
+            "expected": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "companies9-structure",
+      "status": "review_required",
+      "group_match": true,
+      "omitted_match": true,
+      "groups": [
+        {
+          "line": 3,
+          "operator": "and",
+          "connector_lines": [
+            9
+          ]
+        }
+      ],
+      "omitted": [],
+      "skeleton": {
+        "type": "group",
+        "line": 3,
+        "node": "root",
+        "operator": "and",
+        "connector_evidence": [
+          {
+            "operator": "and",
+            "line": 9,
+            "start": 66,
+            "end": 71
+          }
+        ],
+        "children": [
+          {
+            "type": "atom",
+            "line": 5,
+            "node": "n1"
+          },
+          {
+            "type": "atom",
+            "line": 7,
+            "node": "n2"
+          },
+          {
+            "type": "atom",
+            "line": 9,
+            "node": "n3"
+          },
+          {
+            "type": "atom",
+            "line": 11,
+            "node": "n4"
+          }
+        ]
+      }
+    }
+  ],
+  "integrated_hierarchy_checks": [
+    {
+      "line": 7,
+      "chain": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:A"
+      ],
+      "inherited": [
+        2,
+        4,
+        6
+      ],
+      "eligible": false
+    },
+    {
+      "line": 8,
+      "chain": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:B"
+      ],
+      "inherited": [
+        2,
+        4,
+        6
+      ],
+      "eligible": false
+    },
+    {
+      "line": 11,
+      "chain": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:A"
+      ],
+      "inherited": [
+        2,
+        4,
+        10
+      ],
+      "eligible": false
+    },
+    {
+      "line": 12,
+      "chain": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:B"
+      ],
+      "inherited": [
+        2,
+        4,
+        10
+      ],
+      "eligible": false
+    }
+  ],
+  "scope": "Manually transcribed grouping reference and explicit qualifier assumptions, on source excerpts already seen during development. Not an independent legal gold standard. Line atoms are uninterpreted Boolean inputs."
+}

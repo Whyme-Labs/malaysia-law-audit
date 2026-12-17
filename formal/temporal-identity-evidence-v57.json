@@ -1,0 +1,351 @@
+{
+  "version": "v0.57",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "sources": {
+    "sd": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20783%20-%20Revised.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "verification": "page_images_reviewed"
+    },
+    "scout": {
+      "url": "https://www.scout.my/wp-content/uploads/ScoutsAssociationofMalaysiaIncorporationAct1968Act784.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "verification": "indexed_pdf_text_reviewed_image_blocked",
+      "secondary": "https://bulletin.cljprime.com/?CLJBulletin%3B2016%3B47%3Bb%3B"
+    },
+    "society": {
+      "url": "https://www.moha.gov.my/utama/images/akta-pekeliling-garispanduan/bhg-pendaftaran-negara-pertubuhan/akta/1.2_Act_832_-_Societies_Act_1966.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "verification": "indexed_pdf_text_reviewed_image_blocked",
+      "secondary": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTgzMiZsYW5nPUJJfDVmZGYyMmRjZjVlMGM2ZTNjMTE5OWE3MGIxZmUyYWMzNTZhNTI5N2E3Mzk5NDg1Y2JiMTVlNGUyMDk1YmM2ZmM%3D"
+    },
+    "credit": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Draft%20Act%20710%20-%20diluluskan%20Dato%2018_10_2016.pdf",
+      "pdf_pages": [
+        80
+      ],
+      "verification": "page_images_reviewed",
+      "scope": "cross-citation and editorial repeal notes; not a complete target text"
+    },
+    "labuan_en": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1734157_BI/100622_Act%20441_final.pdf",
+      "pdf_pages": [
+        1,
+        21
+      ],
+      "as_at": "2022-06-10",
+      "verification": "page_images_reviewed",
+      "authenticity_disclaimer": true
+    },
+    "labuan_bm": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1734157_BM/100622_Akta%20441_muktamad.pdf",
+      "pdf_pages": [
+        20
+      ],
+      "as_at": "2022-06-10",
+      "verification": "page_images_reviewed",
+      "authenticity_disclaimer": true
+    },
+    "labuan_later": {
+      "url": "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/regulations/legislation/2026/Act-441-LABUAN-COMPANIES-ACT-1990-as-at-24-April-2025.pdf",
+      "pdf_pages": [
+        1,
+        11
+      ],
+      "incorporates_through": "2025-04-23",
+      "verification": "page_images_reviewed",
+      "publisher_note": "regulator compilation, not Gazette authentication",
+      "insertion_annotation": "A1367:s.3",
+      "filename_date_not_used": "2025-04-24"
+    },
+    "legitimacy": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%2060.pdf",
+      "pdf_pages": [
+        2
+      ],
+      "verification": "page_images_reviewed",
+      "revised_number_effective": "1972-01-01"
+    },
+    "engineers": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20138%20(TP%20LULUS).pdf",
+      "pdf_pages": [
+        9
+      ],
+      "as_at": "2015-11-01",
+      "verification": "page_images_reviewed"
+    },
+    "bem": {
+      "url": "https://eiea.bem.org.my/uploads/Nomination/CP/20e09e8cf617cfd6de226a1d3d00556c.pdf",
+      "pdf_pages": [
+        7
+      ],
+      "verification": "page_images_reviewed",
+      "authenticity_disclaimer": true
+    },
+    "surveyors": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Final%20Copy%20Act%20487%20(10%205%202016).pdf",
+      "pdf_pages": [
+        2
+      ],
+      "verification": "page_images_reviewed",
+      "revised_number_effective": "1992-03-18"
+    },
+    "companies": {
+      "url": "https://www.ssm.com.my/acts/fscommand/CompaniesAct.htm",
+      "verification": "official_hosted_html_reviewed",
+      "archive_amendment": "A1299/2007",
+      "final_version_verified": false
+    },
+    "income": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%2053.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "verification": "page_images_reviewed",
+      "incorporates_through": "2006-01-01"
+    },
+    "society_old": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20335.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "verification": "page_images_reviewed",
+      "incorporates_through": "2006-01-01"
+    },
+    "profession": {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20166%20Reprint%20Online%202018.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "verification": "page_images_reviewed",
+      "as_at": "2018-08-01"
+    },
+    "courts": {
+      "url": "https://lom.agc.gov.my/act-detail.php?a=YWN0PTkyJmxhbmc9Qkl8NmE4MGRiNTk0MjU2OTJkZjM0NjNmM2JlMjk0ZThkNGMwZjcwOWY1YTc0NWI0MGEzOWI0MzM5NWFkMWY2N2NlZQ%3D%3D",
+      "verification": "official_catalogue_title_number_reviewed"
+    }
+  },
+  "aliases": [
+    {
+      "title": "Statutory Declarations Act 1960",
+      "old": "13",
+      "new": "783",
+      "old_from": "1970-04-14",
+      "new_from": "2016-11-17",
+      "evidence": "sd",
+      "new_pin": {
+        "path": "acts/1960/783-statutory-declarations/README.md",
+        "blob": "19c627be341fed95dd2aaba52a2a32f81dac993f"
+      }
+    },
+    {
+      "title": "Scouts Association of Malaysia (Incorporation) Act 1968",
+      "old": "409",
+      "new": "784",
+      "old_from": "1989-12-14",
+      "new_from": "2016-11-17",
+      "evidence": "scout",
+      "new_pin": {
+        "path": "acts/1968/784-scouts-association-of-malaysia-incorporation/README.md",
+        "blob": "884464d174e775760eeb9783ca3e184de5fe3364"
+      }
+    },
+    {
+      "title": "Societies Act 1966",
+      "old": "335",
+      "new": "832",
+      "old_from": "1987-10-19",
+      "new_from": "2021-12-01",
+      "evidence": "society",
+      "new_pin": null
+    }
+  ],
+  "raw_alias_ids": [
+    "6782a0cc64be139669c809b49a5cb8b057a0038f8bebee9ae9cc07113bda9620",
+    "261394f79b05fbe78e042c2f39d77673c9d9435b031c12b79af308d040e6a23f",
+    "3230ebd3ad0a5ee01e32bd22481cbf72e10584b8d57d5574b7b1d0939cd64707",
+    "1809a1f7a8ec2f417b910825027b081e083b9f1c28f0e959eeb8f6dd03b08d4e",
+    "699b353f3a7c45abf36f2461eedcea0ac0647c7c02765d70ab3c5bd15bce7661"
+  ],
+  "families": [
+    {
+      "id": "labuan-441-s2-solvency-declaration",
+      "observation_ids": [
+        "df132c38f4f61e5b43ddb0dc280a7e977744ba7665f168cf93e0d089db3db2d6"
+      ],
+      "status": "bilingual_cross_version_discrepancy",
+      "old": "60",
+      "expected": "783",
+      "title": "Statutory Declarations Act 1960",
+      "evidence": [
+        "labuan_en",
+        "labuan_bm",
+        "labuan_later",
+        "legitimacy",
+        "sd"
+      ],
+      "note_number_repeated": true,
+      "origin_annotation": "A1367 s3",
+      "original_insertion_verified": false,
+      "authenticity": "unresolved"
+    },
+    {
+      "id": "engineers-a1479-s3h-act138-s2",
+      "observation_ids": [
+        "e7995bd791020358e8b906eb60926d9f191230ecb97acf9edbf91cb4dc501cca",
+        "2a091290c43952f5d64c067ef87aa33a91f4d06201999993a61a17242b9fef54"
+      ],
+      "status": "same_inserted_definition_lineage",
+      "old": "438",
+      "expected": "487",
+      "title": "Quantity Surveyors Act 1967",
+      "evidence": [
+        "engineers",
+        "bem",
+        "surveyors"
+      ],
+      "principal_declaration": {
+        "path": "acts/2015/a1479-registration-of-engineers-amendment/s-002.md",
+        "blob": "cde261b4e3707fa368d433197d8e052f0443c0d0",
+        "line": 3
+      },
+      "insertion_source": {
+        "path": "acts/2015/a1479-registration-of-engineers-amendment/s-003.md",
+        "blob": "8bf588cf96456f4b64fb357fbfd277f767332038",
+        "line": 33
+      },
+      "principal_source": {
+        "path": "acts/1967/138-registration-of-engineers/s-002.md",
+        "blob": "d94865df3d65d365f2f1931b68f0670fb2bb46f8",
+        "line": 33
+      },
+      "target_identity": {
+        "path": "acts/1967/487-quantity-surveyors/README.md",
+        "blob": "538d8e6078c3e4e5c270fe1c5e7048fabef633e9",
+        "line": 1
+      },
+      "original_pdf_verified": false
+    },
+    {
+      "id": "finance-578-s54-customs",
+      "observation_ids": [
+        "37bbfe779644ebafbd46951b04f06f838f556fded8994d9e100b556f93a11295"
+      ],
+      "status": "v55_source_reviewed_historical_discrepancy",
+      "old": "438",
+      "expected": "235",
+      "title": "Customs Act 1967",
+      "evidence": [
+        "v55_reviewed_control"
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "number": "125",
+      "title": "Companies Act 1965",
+      "evidence": "companies",
+      "status": "repealed_identity_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "53",
+      "title": "Income Tax Act 1967",
+      "evidence": "income",
+      "status": "external_identity_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "372",
+      "title": "Banking and Financial Institutions Act 1989",
+      "evidence": "credit",
+      "status": "historical_cross_citation_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "335",
+      "title": "Societies Act 1966",
+      "evidence": "society_old",
+      "status": "superseded_identity_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "166",
+      "title": "Legal Profession Act 1976",
+      "evidence": "profession",
+      "status": "external_identity_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "92",
+      "title": "Subordinate Courts Act 1948",
+      "evidence": "courts",
+      "status": "external_identity_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "276",
+      "title": "Islamic Banking Act 1983",
+      "evidence": "credit",
+      "status": "historical_cross_citation_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "312",
+      "title": "Takaful Act 1984",
+      "evidence": "credit",
+      "status": "historical_cross_citation_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "553",
+      "title": "Insurance Act 1996",
+      "evidence": "credit",
+      "status": "historical_cross_citation_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "627",
+      "title": "Payment Systems Act 2003",
+      "evidence": "credit",
+      "status": "historical_cross_citation_only",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    }
+  ],
+  "identity_pins": {
+    "act60": {
+      "path": "acts/1961/60-legitimacy/README.md",
+      "blob": "9ce94e1548ff4c18e090c2e1e3a0d2b0d0176a5a",
+      "line": 1
+    },
+    "act1": {
+      "path": "acts/1968/1-revision-of-laws/s-006.md",
+      "blob": "549353194251311d623961325c604bc34f90cb72"
+    }
+  },
+  "limits": [
+    "A historical alias establishes documented number succession, not a legal interpretation or automatic rewrite.",
+    "Metadata dates do not establish the actual date on which a citing provision was enacted.",
+    "External identity evidence does not supply complete target provisions or current-law coverage.",
+    "Some page images were blocked; preserve indexed-text evidence separately.",
+    "Lineage grouping preserves every occurrence, not a count of legally confirmed defects.",
+    "No authentic Gazette byte authentication."
+  ]
+}

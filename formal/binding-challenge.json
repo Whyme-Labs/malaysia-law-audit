@@ -1,0 +1,111 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "parser_blob": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+  "scope": "Post-freeze, deliberately out-of-grammar coverage probe. All selected provisions contain different constructions from the seven supported families. Correct deferral is a safety result, not extraction accuracy or a representative coverage estimate.",
+  "cases": [
+    {
+      "id": "sec-012a.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-012a.md",
+      "blob": "d938343dc129f03c2a15bf40b625ade5aca0f137",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "appointment and notification",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "sec-012a.md:4",
+      "path": "acts/2010/709-personal-data-protection/sec-012a.md",
+      "blob": "d938343dc129f03c2a15bf40b625ade5aca0f137",
+      "line": 4,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "appointment and notification",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "sec-033.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-033.md",
+      "blob": "d00d9e0627fa9678f87838517f01529619acea8b",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "refusal notification with pronoun and deadline",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "sec-038.md:2",
+      "path": "acts/2010/709-personal-data-protection/sec-038.md",
+      "blob": "51d5b69c3951abee5d457f00ff3b34d7777ddec3",
+      "line": 2,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "withdrawal and cessation",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "sec-038.md:3",
+      "path": "acts/2010/709-personal-data-protection/sec-038.md",
+      "blob": "51d5b69c3951abee5d457f00ff3b34d7777ddec3",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "withdrawal and cessation",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "s-029.md:7",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "line": 7,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "employee threshold and deeming",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "s-029.md:11",
+      "path": "acts/2022/a1648-occupational-safety-and-health-amendment/s-029.md",
+      "blob": "f078b7e284730f69d014cc36335938275bb9aa30",
+      "line": 11,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "employee threshold and deeming",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    },
+    {
+      "id": "s-058.md:3",
+      "path": "acts/2016/777-companies/s-058.md",
+      "blob": "51319dc67422f548dbc750afbcfb563b05503c47",
+      "line": 3,
+      "context": "reviewed_operative_anchor",
+      "boundary": "plain",
+      "topic": "notification with list and deadline",
+      "expected": {
+        "status": "deferred",
+        "reason": "unsupported_grammar"
+      }
+    }
+  ]
+}

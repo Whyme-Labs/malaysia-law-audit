@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "frozen_clause_tree_blob": "6ff9363be49ef7daa5fcf3b208fb9c215ebbc63f",
+  "task": "Primary rule-bearing function of each nonblank body line; independently significant instructions can occur even in illustration blocks. Illustrations are contextual examples, not automatic duties. Mixed indicates multiple rule types. Unlabelled continuation fragments default to none. Single-reviewer research annotations, not legal ground truth.",
+  "split_note": "Six documents selected after clause tree and regression tests were frozen; convenience challenge set, not random or blinded. Some sources were known to earlier project work.",
+  "default_label": "none",
+  "cases": [
+    {
+      "path": "acts/1950/56-evidence/s-101.md",
+      "sha": "2c89a0afdd79551cd6ccf55aa4e711ea89835d99",
+      "labels": {
+        "3": "duty",
+        "5": "definition",
+        "9": "illustration",
+        "11": "illustration",
+        "13": "illustration",
+        "15": "illustration"
+      },
+      "split": "challenge_v11"
+    },
+    {
+      "path": "acts/1950/56-evidence/s-114.md",
+      "sha": "5c29b58ecf48a4eab9f3e597cccc74417cc3a444",
+      "labels": {
+        "3": "permission",
+        "7": "illustration",
+        "9": "illustration",
+        "11": "illustration",
+        "13": "illustration",
+        "15": "illustration",
+        "17": "illustration",
+        "19": "illustration",
+        "21": "illustration",
+        "23": "illustration",
+        "25": "illustration",
+        "27": "duty",
+        "29": "illustration",
+        "31": "illustration",
+        "33": "illustration",
+        "35": "illustration",
+        "37": "illustration",
+        "39": "illustration",
+        "41": "illustration",
+        "43": "illustration",
+        "45": "illustration",
+        "47": "illustration"
+      },
+      "split": "challenge_v11"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-065.md",
+      "sha": "410c76d608283687e676a2aeb4096716ebcdee3b",
+      "labels": {
+        "3": "mixed"
+      },
+      "split": "challenge_v11"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-073.md",
+      "sha": "a0e608ccf84f890b813b6d2d5e0530e56ec35716",
+      "labels": {
+        "3": "duty",
+        "7": "illustration",
+        "9": "illustration"
+      },
+      "split": "challenge_v11"
+    },
+    {
+      "path": "acts/2016/777-companies/s-213.md",
+      "sha": "af2198a9115cdd6e192e789ee9921846919d31ce",
+      "labels": {
+        "3": "duty",
+        "5": "duty",
+        "7": "embedded",
+        "11": "sanction"
+      },
+      "split": "challenge_v11"
+    },
+    {
+      "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+      "sha": "6e3ae53641429a126d77aeeaf87f33f5ad1d5772",
+      "labels": {
+        "3": "legal_effect",
+        "5": "legal_effect",
+        "7": "legal_effect"
+      },
+      "split": "challenge_v11"
+    }
+  ]
+}

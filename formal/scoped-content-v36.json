@@ -1,0 +1,111 @@
+{
+  "version": "v0.36",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-10",
+  "scope": "Manual page-image observation of exact phrase counts; no full text, PDF authentication or legal effective-order inference.",
+  "target": {
+    "principal": "53",
+    "section": "110C",
+    "subsection": "1"
+  },
+  "insertion_id": "act764_s16",
+  "edit_id": "act785_s21",
+  "phrases": {
+    "old": "an operator",
+    "new": "a takaful operator"
+  },
+  "observations": [
+    {
+      "id": "inserted_text",
+      "source_kind": "enacting_text_not_historical_snapshot",
+      "act": "764",
+      "section": 16,
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/776_BI/ACT%20764.pdf",
+      "pages": [
+        13,
+        14
+      ],
+      "image_reviewed": true,
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "act53_2023",
+      "source_kind": "updated_text_not_authentic",
+      "as_at": "2023-11-01",
+      "url": "https://www.investmalaysia.gov.my/media/wg0bk4hy/income-tax-act-1967.pdf",
+      "pages": [
+        350
+      ],
+      "cover_page": 1,
+      "image_reviewed": true,
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "act53_2026",
+      "source_kind": "updated_text_not_authentic",
+      "as_at": "2026-01-01",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3345910_BI/Act%2053%20%28Online%202026%29.pdf",
+      "pages": [
+        374,
+        375
+      ],
+      "cover_page": 1,
+      "image_reviewed": true,
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "count_unit": "literal contiguous whole-word phrases; rows correspond to complete subsections 1, 2 (including a and b), 3, 4; columns old,new",
+  "legal_replay_eligible": false,
+  "pdf_bytes_verified": false
+}

@@ -1,0 +1,130 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "classifier_blob": "bbb1c496cee36aedbdc8feeb812ffe9b0196ca5b",
+  "manifest_blob": "92a9ae2f5d033f2ca05db27eb2e8ed8e84c1570a",
+  "sources": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-012b.md",
+      "sha": "43fdb9f810c6d4ebe59faeed9ff252fba99c9065"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-043a.md",
+      "sha": "5f10f7b06135ebcfed2daa57d6cc66c68b3876e6"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-030.md",
+      "sha": "e52ff1e688d6aceb0acbbb6582d58eea28758d3b"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-045.md",
+      "sha": "340c76cf1ad687955577046c265fde7fbb7f6061"
+    },
+    {
+      "path": "acts/2016/777-companies/s-068.md",
+      "sha": "d9ee1b751daf8cb6dd441a2136cb64af9921b24e"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-019.md",
+      "sha": "0e09946ae68f64e09e07d27d18bfb4033187bb16"
+    },
+    {
+      "path": "constitution/art-049a.md",
+      "sha": "4b2056a18d6e42ac2540dd3bb4c14f589754d4a1"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-129.md",
+      "sha": "15824e8d788333bef1d1a8c3db1342d7f7b10f22"
+    }
+  ],
+  "groups": {
+    "all": {
+      "lines": 91,
+      "positive": 40,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "exact": 91,
+      "baseline_exact": 62,
+      "baseline_tp": 33,
+      "baseline_fp": 0,
+      "baseline_fn": 7,
+      "confusion": {
+        "duty -> duty": 9,
+        "sanction -> sanction": 3,
+        "permission -> permission": 8,
+        "condition -> condition": 1,
+        "right -> right": 1,
+        "none -> none": 47,
+        "legal_effect -> legal_effect": 7,
+        "exemption -> exemption": 9,
+        "embedded -> embedded": 1,
+        "illustration -> illustration": 4,
+        "definition -> definition": 1
+      },
+      "precision": 1,
+      "recall": 1,
+      "accuracy": 1,
+      "baseline_accuracy": 0.6813186813186813,
+      "baseline_precision": 1,
+      "baseline_recall": 0.825
+    },
+    "development": {
+      "lines": 28,
+      "positive": 18,
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "exact": 28,
+      "baseline_exact": 16,
+      "baseline_tp": 16,
+      "baseline_fp": 0,
+      "baseline_fn": 2,
+      "confusion": {
+        "duty -> duty": 4,
+        "sanction -> sanction": 1,
+        "permission -> permission": 2,
+        "condition -> condition": 1,
+        "right -> right": 1,
+        "none -> none": 10,
+        "legal_effect -> legal_effect": 2,
+        "exemption -> exemption": 7
+      },
+      "precision": 1,
+      "recall": 1,
+      "accuracy": 1,
+      "baseline_accuracy": 0.5714285714285714,
+      "baseline_precision": 1,
+      "baseline_recall": 0.8888888888888888
+    },
+    "evaluation": {
+      "lines": 63,
+      "positive": 22,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "exact": 63,
+      "baseline_exact": 46,
+      "baseline_tp": 17,
+      "baseline_fp": 0,
+      "baseline_fn": 5,
+      "confusion": {
+        "duty -> duty": 5,
+        "exemption -> exemption": 2,
+        "none -> none": 37,
+        "embedded -> embedded": 1,
+        "permission -> permission": 6,
+        "sanction -> sanction": 2,
+        "legal_effect -> legal_effect": 5,
+        "illustration -> illustration": 4,
+        "definition -> definition": 1
+      },
+      "precision": 1,
+      "recall": 1,
+      "accuracy": 1,
+      "baseline_accuracy": 0.7301587301587301,
+      "baseline_precision": 1,
+      "baseline_recall": 0.7727272727272727
+    }
+  },
+  "errors": []
+}

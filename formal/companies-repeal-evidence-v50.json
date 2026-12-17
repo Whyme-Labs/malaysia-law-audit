@@ -1,0 +1,67 @@
+{
+  "version": "v0.50",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "target": {
+    "act": "125",
+    "title": "Companies Act 1965",
+    "alternate_title": "Akta Syarikat 1965",
+    "title_source": {
+      "url": "https://www.ssm.com.my/acts/fscommand/CompaniesAct.htm",
+      "verification": "official_page_text_reviewed"
+    }
+  },
+  "repeal": {
+    "act": "777",
+    "folder": "acts/2016/777-companies",
+    "section": "620(1)",
+    "effective": "2017-01-31",
+    "commencement_instrument": "P.U. (B) 50/2017",
+    "gazette_date": "2017-01-26",
+    "commencement_exceptions": [
+      "section 241",
+      "Division 8 of Part III"
+    ],
+    "repeal_location": "Part V, outside exceptions"
+  },
+  "source_observations": [
+    {
+      "role": "original_repeal_and_savings",
+      "url": "https://www.ssm.com.my/Pages/Legal_Framework/Companies%20-Act%20-1965-%28Repealed%29/aktabi_20160915_companiesact2016act777_0.pdf",
+      "pdf_page": 543,
+      "verification": "page_image_reviewed"
+    },
+    {
+      "role": "commencement_notification",
+      "url": "https://www.ssm.com.my/bm/Documents/3.%20pub_20170126_p.u._b_50.pdf",
+      "pdf_page": 2,
+      "verification": "page_image_reviewed"
+    }
+  ],
+  "pinned_files": {
+    "README.md": "271477d31eea17247b3fd0876d9c2324e05af67f",
+    "s-001.md": "33142b4edbb858b127329af531bcbca2e937007a",
+    "s-620.md": "7f9de687ef18af49c428a02329f730d228839d3f"
+  },
+  "savings": [
+    {
+      "section": "620(2)",
+      "subject": "fees, pending applications, executive approvals and corresponding provisions"
+    },
+    {
+      "section": "620(3)",
+      "subject": "earlier offences, proceedings and enforcement"
+    },
+    {
+      "section": "620(4)",
+      "subject": "accrued rights, obligations, liabilities, remedies and investigations"
+    }
+  ],
+  "general_interpretation_gate": "Act 388 sections 28–35, applicability and re-enactment review required",
+  "limits": [
+    "Source metadata date is not proof of individual provision currency.",
+    "Original Gazette and Act page images reviewed manually; PDF bytes not authenticated.",
+    "Specific and general savings and replacement mappings not adjudicated.",
+    "No reference to a repealed instrument is automatically a legal defect."
+  ]
+}

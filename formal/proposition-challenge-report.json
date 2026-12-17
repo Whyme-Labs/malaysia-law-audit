@@ -1,0 +1,214 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "proposition_blob": "4aca9d342bd1c7265307edeb79efad43cb66d084",
+  "manifest_blob": "4dbde93534a9f2494a2f1bee898d1b9828b9ac1c",
+  "evaluation": "fresh convenience challenge after implementation freeze",
+  "synthetic_assertions": 20,
+  "totals": {
+    "lines": 42,
+    "positive": 19,
+    "tp": 15,
+    "fp": 0,
+    "fn": 4,
+    "exact": 31,
+    "old_exact": 31,
+    "old_tp": 15,
+    "old_fp": 0,
+    "old_fn": 4,
+    "propositions": 42,
+    "multi_segment_lines": 0
+  },
+  "effect_counts": {
+    "permission": 2,
+    "obligation": 7,
+    "unclassified": 27,
+    "right": 1,
+    "deeming": 1,
+    "prohibition": 2,
+    "sanction": 1,
+    "definition": 1
+  },
+  "errors": [
+    {
+      "path": "acts/1950/56-evidence/s-004.md",
+      "line": 7,
+      "predicted": "duty",
+      "expected": "mixed"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-056.md",
+      "line": 3,
+      "predicted": "none",
+      "expected": "legal_effect"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-056.md",
+      "line": 7,
+      "predicted": "right",
+      "expected": "mixed"
+    },
+    {
+      "path": "acts/1950/136-contracts/s-056.md",
+      "line": 11,
+      "predicted": "none",
+      "expected": "legal_effect"
+    },
+    {
+      "path": "acts/2016/777-companies/s-196.md",
+      "line": 9,
+      "predicted": "duty",
+      "expected": "condition"
+    },
+    {
+      "path": "acts/2016/777-companies/s-196.md",
+      "line": 11,
+      "predicted": "legal_effect",
+      "expected": "mixed"
+    },
+    {
+      "path": "acts/2016/777-companies/s-196.md",
+      "line": 15,
+      "predicted": "duty",
+      "expected": "condition"
+    },
+    {
+      "path": "acts/2016/777-companies/s-196.md",
+      "line": 17,
+      "predicted": "prohibition",
+      "expected": "legal_effect"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 23,
+      "predicted": "none",
+      "expected": "definition"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 24,
+      "predicted": "none",
+      "expected": "definition"
+    },
+    {
+      "path": "acts/1950/56-evidence/s-112.md",
+      "line": 3,
+      "predicted": "duty",
+      "expected": "legal_effect"
+    }
+  ],
+  "changes": [],
+  "issues": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 7,
+      "kind": "duplicate_label",
+      "node": "n6"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 8,
+      "kind": "duplicate_label",
+      "node": "n7"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 9,
+      "kind": "label_requires_review",
+      "node": "n8",
+      "flags": [
+        "roman_sequence_unconfirmed"
+      ]
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 11,
+      "kind": "duplicate_label",
+      "node": "n10"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 12,
+      "kind": "duplicate_label",
+      "node": "n11"
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 13,
+      "kind": "label_requires_review",
+      "node": "n12",
+      "flags": [
+        "roman_sequence_unconfirmed"
+      ]
+    }
+  ],
+  "hierarchy_checks": [
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 7,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:A"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:a"
+      ],
+      "match": false
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 8,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:ii",
+        "subsubparagraph:B"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b"
+      ],
+      "match": false
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 11,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:A"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:a"
+      ],
+      "match": false
+    },
+    {
+      "path": "acts/2010/709-personal-data-protection/sec-040.md",
+      "line": 12,
+      "expected": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b",
+        "subparagraph:iv",
+        "subsubparagraph:B"
+      ],
+      "actual": [
+        "provision:40",
+        "subsection:1",
+        "paragraph:b"
+      ],
+      "match": false
+    }
+  ]
+}

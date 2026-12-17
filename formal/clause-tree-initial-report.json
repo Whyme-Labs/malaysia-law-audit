@@ -1,0 +1,22 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "clause_tree_blob": "6ff9363be49ef7daa5fcf3b208fb9c215ebbc63f",
+  "manifest_blob": "92a9ae2f5d033f2ca05db27eb2e8ed8e84c1570a",
+  "evaluation": "regression only; initial sample visible during classifier design",
+  "totals": {
+    "lines": 91,
+    "positive": 40,
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "exact": 91,
+    "old_exact": 91,
+    "old_tp": 40,
+    "old_fp": 0,
+    "old_fn": 0,
+    "baseline_exact": 62
+  },
+  "nodes": 95,
+  "structural_issues": [],
+  "errors": []
+}

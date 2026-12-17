@@ -1,0 +1,447 @@
+{
+  "version": "v0.61",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "reviewed_on": "2026-12-11",
+  "catalogue": {
+    "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+    "scope": "Historical title-number observations only. Catalogue status labels not used as a legal authority or current status. Not a full transcription."
+  },
+  "external": [
+    {
+      "number": "54",
+      "title": "Supplementary Income Tax Act 1967",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 104,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "47",
+      "title": "Lembaga Padi Dan Beras Negara Act 1971",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 97,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "465",
+      "title": "Postal Services Act 1991",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 515,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "252",
+      "title": "Social And Welfare Services Lotteries Board Act 1950-62",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 302,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "508",
+      "title": "Sewerage Services Act 1993",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 558,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "211",
+      "title": "Post Office Act 1947",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 261,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "9",
+      "title": "Bank Pertanian Malaysia Act 1969",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 59,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "116",
+      "title": "Electricity Act 1949",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 166,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "89",
+      "title": "Insurance Act 1963",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 139,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "518",
+      "title": "National Land Code (Penang And Malacca Titles) Act 1963",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 568,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "43",
+      "title": "Private Hospitals Act, 1971",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 93,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "287",
+      "title": "Co-Operative Societies Act 1948",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 337,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "310",
+      "title": "Share (Land Based Company) Transfer Tax Act 1984",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 360,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "443",
+      "title": "Offshore Banking Act 1990",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 493,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "175",
+      "title": "Trade Marks Act 1976",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 225,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "454",
+      "title": "Pensions Trust Fund Act 1991",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 504,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "46",
+      "title": "Perbadanan Pembangunan Bandar Act 1971",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 96,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "224",
+      "title": "Finance (Estate Duty) Act 1980",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 274,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "499",
+      "title": "Futures Industry Act 1993",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 549,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "444",
+      "title": "Offshore Insurance Act 1990",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 494,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "565",
+      "title": "Labuan Offshore Limited Partnerships Act 1997",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 615,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "272",
+      "title": "Employees Provident Fund Act 1951",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 322,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "247",
+      "title": "Public Trustee Act 1950",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 297,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "115",
+      "title": "Notaries Public Act 1959",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 165,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "157",
+      "title": "Standard And Industrial Research Institute Of Malaysia (Incorporation) Act 1975",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 207,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "119",
+      "title": "Commissions Of Enquiry Act 1950",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 169,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "76",
+      "title": "Protection Of Wild Life Act 1972",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 126,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "107",
+      "title": "City Of Kuala Lumpur (Planning) Act 1973",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 157,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "214",
+      "title": "United Kingdom Designs (Protection) Act 1949",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 264,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "463",
+      "title": "Railways Act 1991",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 513,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "407",
+      "title": "Rubber Research Institute Of Malaysia Act 1966",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 457,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "442",
+      "title": "Labuan Trust Companies Act 1990",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 492,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "434",
+      "title": "Cinematograph Filem-Hire Duty Act 1965",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 484,
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "771",
+      "title": "Malaysian Aviation Commission Act 2015",
+      "url": "https://www.caam.gov.my/legislation-regulations/general/primary-legislation/",
+      "verification": "official_regulator_catalogue",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "A585",
+      "title": "Constitution (Amendment) (No. 2) Act 1984",
+      "url": "https://www.dvs.gov.my/dvs/resources/auto%20download%20images/560df8e5cae6b.pdf",
+      "pdf_page": 2,
+      "verification": "official_hosted_title_page_image",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied",
+      "commencement_note": "Multiple commencement dates recorded; no uniform date inferred."
+    },
+    {
+      "number": "757",
+      "title": "Strata Management Act 2013",
+      "url": "https://www.dbkl.gov.my/en/corporate-info/legislation-list",
+      "verification": "official_catalogue_title_number_observed",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    }
+  ],
+  "title_variants": [
+    {
+      "number": "498",
+      "title": "Securities Commission Malaysia Act 1993",
+      "url": "https://www.sc.com.my/api/documentms/download.ashx?id=ba2ca284-7d00-4c06-a856-77e838f33b77",
+      "pdf_page": 1,
+      "verification": "regulator_title_page_image",
+      "note": "SC official chronology dates renaming to 2015-09-15 under A1489",
+      "chronology_url": "https://www.sc.com.my/regulation/acts/securities-commission-malaysia-act-1993",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "303",
+      "title": "Islamic Family Law (Federal Territories) Act 1984",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20303.pdf",
+      "pdf_page": 1,
+      "verification": "official_reprint_title_page_image",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "828",
+      "title": "National Land Code",
+      "url": "https://e-perundangan.pkns.gov.my/img/National%20Land%20Code%20Act%20828.pdf",
+      "pdf_page": 39,
+      "verification": "official_hosted_title_page_image",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "221",
+      "title": "Civil Defence Act 1951",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 271,
+      "verification": "official_historical_catalogue",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "441",
+      "title": "Offshore Companies Act 1990",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 491,
+      "verification": "official_historical_catalogue",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    },
+    {
+      "number": "554",
+      "title": "Labuan Offshore Trusts Act 1996",
+      "url": "https://sag.sarawak.gov.my/web/subpage/webpage_view/84",
+      "catalogue_line": 604,
+      "verification": "official_historical_catalogue",
+      "operative_status": "not_inferred",
+      "provision_inventory": "not_supplied"
+    }
+  ],
+  "scope_controls": {
+    "subsidiary/2013/pua-0076-labuan-companies-amendment-regulations": {
+      "anchor_blob": "3a89a040f6af1b8a61496164846d979691611a4b",
+      "terminal_blob": "88c9e2a342e323ce00200691b8406120feed9745",
+      "last_item": 67,
+      "evidence_level": "pinned_text_only_external_image_not_verified"
+    },
+    "subsidiary/2022/pua-0346-labuan-companies-amendment-regulations": {
+      "anchor_blob": "a9311c390389bbb99d83f62cf54394cfbe308515",
+      "terminal_blob": "1231addcacee93479c6a1c2cdbe7c58e103ac890",
+      "last_item": 67,
+      "evidence_level": "pinned_text_only_external_image_not_verified"
+    },
+    "subsidiary/2026/pua-0241-labuan-companies-amendment-regulations": {
+      "anchor_blob": "28b80b6b5ac421328900c74788a35e3454761ac6",
+      "terminal_blob": "046c78b8c2d6a6fd20bcd2604837c9d00d98100b",
+      "last_item": 67,
+      "evidence_level": "gazette_opening_selected_items_and_terminal_pages_reviewed",
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3583818/PUA%20241%20(2026).pdf",
+      "pdf_pages": [
+        10,
+        13,
+        18
+      ],
+      "malay_pdf_pages": [
+        5
+      ],
+      "item_control_blobs": {
+        "27": "df52ee91f99861e80cf810b794358a117773536c",
+        "28": "d853a93cfa3d71c8daf165b7b2c044164f9ceec1"
+      },
+      "effective": "2026-07-01",
+      "original_regulations": [
+        1,
+        2
+      ]
+    }
+  },
+  "negative_controls": {
+    "subsidiary/2014/pua-0309-labuan-companies-amendment-regulations": "62a2ca08cfe46d96be222dbde185fedf8e36b4e3",
+    "subsidiary/2022/pua-0401-labuan-companies-amendment-no-2-regulations": "c1066075ce96fd7dae0a0d47b25594d858bcadf7"
+  },
+  "deleted_schedule": {
+    "path": "acts/1990/441-labuan-companies/schedule-1.md",
+    "blob": "7cb2e026fd924334948b7ec54e9823d61474ee2b",
+    "status": "deleted_marker_observed_not_operative",
+    "deletion_authority": "A1367",
+    "authority_original_unverified": true
+  },
+  "limits": [
+    "No legal validity inferred from a catalogue title-number observation.",
+    "Compacted titles are review candidates only; preserve punctuation and independent identity ambiguity.",
+    "Schedule ranges derived from pinned extraction structure, not a complete legal hierarchy or a line-by-line independent PDF comparison.",
+    "No change to upstream extraction. No legal replay promotion."
+  ]
+}

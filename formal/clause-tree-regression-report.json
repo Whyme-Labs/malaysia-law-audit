@@ -1,0 +1,22 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "clause_tree_blob": "6ff9363be49ef7daa5fcf3b208fb9c215ebbc63f",
+  "manifest_blob": "26ddadfb805f89574a88ab6256ef8b0199593276",
+  "evaluation": "regression only; prior failures informed this implementation",
+  "totals": {
+    "lines": 37,
+    "positive": 17,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "exact": 37,
+    "old_exact": 31,
+    "old_tp": 15,
+    "old_fp": 0,
+    "old_fn": 2,
+    "baseline_exact": 25
+  },
+  "nodes": 39,
+  "structural_issues": [],
+  "errors": []
+}

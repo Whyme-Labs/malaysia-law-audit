@@ -1,0 +1,11 @@
+# v0.34: Reprint checkpoint reconstruction
+
+Refs #45, #43, #41. Base: successful v0.33 run 48557378375.
+
+Three dated editions of the Income Tax Act 1967 (Act 53) were inspected as page images on 2026-12-10. The manifest records the observed contiguous arrangement intervals and explicit deleted markers, source URLs, as-at dates and printed/PDF page numbers. The 2006 document is a Commissioner reprint on the AGC site. The 2023 and 2026 documents are AGC online updated texts that explicitly disclaim authenticity. The 2026 arrangement was also visible on the HASiL copy. These are manually reviewed textual observations, not independently authenticated legislation. The offline gate does not fetch, hash or re-extract external PDFs; their byte hashes are deliberately null. No raw provisions or PDF pages are redistributed.
+
+The six selected local windows test insertion of 15B and 15C, insertion of 109E/F after the already observed 109D, deletion of 110A and insertion of 110B, insertion of 111D, and deletion of 130. Earlier source operations are not reapplied merely because they are found in the audit inventory; their targets are already observed at the checkpoint. Every selected operation is re-extracted from the pinned corpus and matched to the v0.32 commencement evidence. The engine enumerates all orders, checks independent Python traces, and constrains only literal non-deemed calendar labels falling between the observed dates. Assessment-year labels do not become calendar dates or legal precedence.
+
+Full interval matches and restricted projected matches are separate. New observed slots outside the selected operation set (109DA, 109G, 109H, 110C) stay visible as unexplained residuals, not evidence of errors. The 2026 text of 15C(1) also differs from the original inserted wording: a slot match is not a content match. The selected cases are purposive development fixtures, not a representative precision/recall sample.
+
+A separate generated Lean model verifies all finite replay traces' success/final slot projections, positive matches and explicit residual nonmatches. It does not authenticate the PDF observations, certify effective dates, prove Python equivalence beyond the enumerated cases, or establish legal correctness. All authoritative replay remains blocked. Run the consolidated validation stack for observed counts and kernel results.

@@ -1,0 +1,87 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "clause_tree_blob": "6ff9363be49ef7daa5fcf3b208fb9c215ebbc63f",
+  "manifest_blob": "f59f1aaaa64855756e6e0cf04551b71df1527f32",
+  "evaluation": "new convenience challenge, frozen before source selection",
+  "totals": {
+    "lines": 42,
+    "positive": 13,
+    "tp": 11,
+    "fp": 0,
+    "fn": 2,
+    "exact": 35,
+    "old_exact": 35,
+    "old_tp": 11,
+    "old_fp": 0,
+    "old_fn": 2,
+    "baseline_exact": 9
+  },
+  "nodes": 21,
+  "structural_issues": [],
+  "errors": [
+    {
+      "path": "acts/1950/56-evidence/s-101.md",
+      "line": 5,
+      "expected": "definition",
+      "predicted": "none",
+      "flags": [
+        "condition_or_exception"
+      ]
+    },
+    {
+      "path": "acts/1950/56-evidence/s-114.md",
+      "line": 27,
+      "expected": "duty",
+      "predicted": "illustration",
+      "flags": [
+        "illustrative_context"
+      ]
+    },
+    {
+      "path": "acts/1950/136-contracts/s-065.md",
+      "line": 3,
+      "expected": "mixed",
+      "predicted": "legal_effect",
+      "flags": [
+        "condition_or_exception",
+        "multiple_modals"
+      ]
+    },
+    {
+      "path": "acts/2016/777-companies/s-213.md",
+      "line": 7,
+      "expected": "embedded",
+      "predicted": "permission",
+      "flags": []
+    },
+    {
+      "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+      "line": 3,
+      "expected": "legal_effect",
+      "predicted": "duty",
+      "flags": [
+        "condition_or_exception",
+        "cross_reference",
+        "passive_or_legal_effect"
+      ]
+    },
+    {
+      "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+      "line": 5,
+      "expected": "legal_effect",
+      "predicted": "duty",
+      "flags": []
+    },
+    {
+      "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-019.md",
+      "line": 7,
+      "expected": "legal_effect",
+      "predicted": "duty",
+      "flags": [
+        "condition_or_exception",
+        "cross_reference",
+        "list_continuation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "version": "v0.25",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "baseline_commit": "cc9c6003edaab46ffa45c980b43f3d017c9fd74a",
+  "baseline_path": "results/2026-12-09-e2e0370cae38-v06-v07/structural",
+  "scope": "Complete review of inactive-target occurrences from validated v0.7 structural output, not a full review of the 440 missing-target cases or current law.",
+  "inventory_method": "Retrieved all 88 reports >=400 bytes; counts reconcile to baseline 440 missing and 19 inactive. Offline validator reads all 671 instrument reports without a file-size filter.",
+  "report_inventory": [
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1927/593-criminal-procedure-code.json",
+      "sha": "6a48607f93a577540408e166bdf170ecd0d5ba41",
+      "count": 5
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1949/34-maintenance-orders-facilities-for-enforcement.json",
+      "sha": "056888f7264adbed405c8859d188f0fdb1fa59a8",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1950/268-bills-of-sale.json",
+      "sha": "9da1181ddbc5a7b5ffbe4e5053d9e10c495f06cf",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1950/527-carriage-of-goods-by-sea.json",
+      "sha": "9f1f237209e3613abd4e407b1b277479835e1550",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1950/56-evidence.json",
+      "sha": "72c3cd281a33c9c8f2aa64d45c6116124e1c4599",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1951/255-distress.json",
+      "sha": "096fb2a650c942d264374564db8e66b261ee3006",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1952/234-dangerous-drugs.json",
+      "sha": "4ca3ed06ba3afb806ecf96d69f83c9ca381712cd",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1952/273-workmens-compensation.json",
+      "sha": "462a57aad58bc6093d3ed927d2c7040d44c73972",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1952/425-national-service.json",
+      "sha": "9d8ba53b2d12468b6f2b1869b31a466792f8d0f9",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1955/140-penang-port-commission.json",
+      "sha": "afd9e13373c341e6b8811a62b2236e8074b3e3b4",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1956/197-registration-of-businesses.json",
+      "sha": "3c5751a7ff8f8f26ba87093ef5d4810dcf767395",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1956/474-land-development.json",
+      "sha": "b91b1a304ce233cbadf3649ae0400732864fa4e3",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1960/432-visiting-forces.json",
+      "sha": "79277989cfa9d9e793a3931dbb5d4aa7093e481c",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1960/530-land-group-settlement-areas.json",
+      "sha": "8f747fca046a0c8075049ca13828499d354916e9",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1961/365-kidnapping.json",
+      "sha": "3b82b72a8ec8bc8d6797139a670ed6f0b96a7fda",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1961/60-legitimacy.json",
+      "sha": "9e8202d6a7f895c46a6a09a0e46fd88951e84fae",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1963/412-loan-guarantee.json",
+      "sha": "91ad979e04137c27274b38e8ea923b8302ede28e",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1966/350-children-and-young-persons-employment.json",
+      "sha": "c6e2b88e53b2f81d15953d7669a10d5677c80ff4",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1967/235-customs.json",
+      "sha": "95dae573172df60df6c1b117a445375d368bf03d",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1968/1-revision-of-laws.json",
+      "sha": "fbdcf6bced3971d5a59c4480c379ac61b7b0169c",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1971/28-kootu-funds-prohibition.json",
+      "sha": "8227dba215fc9206187b2fc4fa778cf7a3b8306e",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1971/44-fishermens-associations.json",
+      "sha": "1a60fbf601e460debe79a5cbfabca88a1124aa23",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1971/50-medical.json",
+      "sha": "f7cc329296916660c6b10f9af00a0f711a838c15",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1971/51-dental.json",
+      "sha": "318645baee8cfd5a35cacb20b6be1cd3e4545b94",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1972/66-loan-guarantee.json",
+      "sha": "a8082612bf8061da207ea01db2ffd313e350fe0a",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1974/144-petroleum-development.json",
+      "sha": "f84400085c0105476cf761d4c70a57bec592600b",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1975/154-destruction-of-disease-bearing-insects.json",
+      "sha": "904c8744c783d49c522b433bb7b37e01a42d7978",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1975/160-malaysian-currency-ringgit.json",
+      "sha": "1a5b85b22d3266376e4e323cdf758e666a746342",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1976/169-real-property-gains-tax.json",
+      "sha": "1d36f89b0ed844e9724c4f40d9c2059463fb08db",
+      "count": 4
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1976/176-excise.json",
+      "sha": "fd1b21433c3f808ca64c838c689fdf6a253abfc9",
+      "count": 4
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1977/184-international-monetary-fund-ratification-of-second-amendment.json",
+      "sha": "fa928871f61a3c61b25deff85dd52d7e39c589ae",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1980/239-statutory-and-local-authorities-pensions.json",
+      "sha": "f1f12bad84d22c3a3a5af31ae064ca374120f3e4",
+      "count": 0
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1981/241-finance.json",
+      "sha": "bd3c0cf7646efd0e6e33b928e99359ab29a128ba",
+      "count": 12
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1981/246-private-employment-agencies.json",
+      "sha": "707ce991692a95167a8c3f4945cb532cfbc546eb",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1982/264-finance.json",
+      "sha": "6c860944e181a26e1247374e206688a22c7ef971",
+      "count": 11
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1982/274-finance-no-2.json",
+      "sha": "bc2acf9cb147c2b872b114d4f4e294eb62e99861",
+      "count": 15
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1983/283-drug-dependants-treatment-and-rehabilitation.json",
+      "sha": "bbb5a091ae99ac59ba424af4868102b42d219a0d",
+      "count": 6
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1983/291-patents.json",
+      "sha": "853587fbed0cc7652b1db278e00b9e016b4eb3d9",
+      "count": 0
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1983/293-finance.json",
+      "sha": "630ed2169bbe3595be17f04d2fe378967220541c",
+      "count": 23
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1984/303-islamic-family-law-federal-territory.json",
+      "sha": "dd0d95a945ed85f4e3e262f73f07cc172309c90e",
+      "count": 5
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1985/316-dangerous-drugs-special-preventive-measures.json",
+      "sha": "0173fb1282e780f22b4cf4c629c357208d86b8ea",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1985/318-strata-titles.json",
+      "sha": "78617ac25b6f8e915deb2763545ee51dd410d1f1",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1985/321-rubber-statutory-bodies.json",
+      "sha": "427d9deb4e59a337dfec04299119968b35a73b21",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1985/323-finance-no-2.json",
+      "sha": "b05cfbfa70faf398f327f98ee128d24c63375be4",
+      "count": 11
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1986/328-finance.json",
+      "sha": "16d6ceeccdcd4f1789988cee3ff52eb30ff226cc",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1986/330-finance-banking-and-financial-institutions.json",
+      "sha": "c0b4ca68f6f9ce23e62efdef50b2071d388b11b2",
+      "count": 5
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1987/334-commercial-vehicles-licensing-board.json",
+      "sha": "47f2a5ff10e433802c0128644fc857f17a871e6e",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1988/364-finance.json",
+      "sha": "2a84e5ddaf87b9496d02d08241f9564530d83e7c",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1990/420-finance.json",
+      "sha": "f2b1c5aa771c406ecb24cf3014f1c254509d347e",
+      "count": 4
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1990/421-finance-no-2.json",
+      "sha": "5c6a5101ea971a4ae8b8baaac900fe525421f8b7",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1991/451-finance.json",
+      "sha": "0515812b144aff8fac947ddc6361e5decb7fdab6",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1992/476-finance.json",
+      "sha": "51ec8077a3c2d58a9a828f62210625e21fcbee5d",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1993/497-finance.json",
+      "sha": "edcaa8fe1d5ddfa33f44856e8794e6144b5193ab",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1993/502-co-operative-societies.json",
+      "sha": "27a8455daa52a6b786c688b0ec9d395ea5d6d246",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1994/513-finance.json",
+      "sha": "0eaea8db595d4898dee7eb6607f28674376794ec",
+      "count": 25
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1995/531-finance.json",
+      "sha": "d4b80af52456c12ba91ec18edf90dfda23cc9305",
+      "count": 8
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1996/544-finance.json",
+      "sha": "ed647f8bad374c4c32ee13d3e78b8eceda59c589",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1996/549-standards-of-malaysia.json",
+      "sha": "5b4bdc5b77f1b666972dea31606f81a9b8eff123",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1997/557-finance.json",
+      "sha": "dc363d6750dc2f1dcb5c2fb4aea7f049707302cd",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1997/559-syariah-criminal-offences-federal-territories.json",
+      "sha": "3f97290e851a2843c975fa9a07ae42acd699f62e",
+      "count": 3
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1998/578-finance.json",
+      "sha": "7c1addb12d35900c4c0bca340836a1c0d803d3de",
+      "count": 15
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1998/591-finance-no-2.json",
+      "sha": "8d7bb771070b482fe1edb65a0e0d8103be9a178b",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/1999/594-tourism-vehicles-licensing.json",
+      "sha": "ca18095e31a7c742572f86435f4e66288920995e",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2000/600-finance.json",
+      "sha": "dc8a5a3e82597f3caa69f77cf22fe1da20923a77",
+      "count": 5
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2000/608-finance-no-2.json",
+      "sha": "0c18d179e882c3558e425e2088a7db0249ce74f2",
+      "count": 11
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2002/619-finance.json",
+      "sha": "8bae9b5ce711d05bf3b3ef2f852333ef9eef2f00",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2002/624-finance-no-2.json",
+      "sha": "6bcc3e5cf99804e66b04bd32a8177c898aec0ff1",
+      "count": 13
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2003/625-national-land-code-validation.json",
+      "sha": "160914a142beb8f4efb7fdffde7359e7cd2437ea",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2003/631-finance.json",
+      "sha": "0ba8ad4a02576dc2421e672a25759ce435137936",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2004/638-national-anti-drugs-agency.json",
+      "sha": "4abb109b1c398e35cc55c38fd11436a0261ab21e",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2004/639-finance.json",
+      "sha": "fe19f93bf943f3308d976bee2a0ede549fe59d81",
+      "count": 10
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2005/644-finance.json",
+      "sha": "c02dd5c5d1401eed93e133a466cf12115bba8f5c",
+      "count": 9
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2006/661-finance.json",
+      "sha": "f50ba143530c915fc4e1993054fd3b93b5212b0d",
+      "count": 11
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2007/671-capital-markets-and-services.json",
+      "sha": "842fd4b53901abb3df354d724bf6f22bb31d35d7",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2007/683-finance.json",
+      "sha": "8ae945efcb0613d49c4321f5dabc4b1393400a0d",
+      "count": 22
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2009/693-finance.json",
+      "sha": "c6ce2ce3d1b5d7a63a713b224e1323000471f1a9",
+      "count": 19
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2011/720-malaysia-deposit-insurance-corporation.json",
+      "sha": "4a1a9ebace37aee9924d18bd634cdb2674706ade",
+      "count": 15
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2012/742-finance.json",
+      "sha": "3b9cb33daef185bacccbb7ba68f6b89ccdef6a83",
+      "count": 4
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2017/791-tourism-tax.json",
+      "sha": "be2806a165d6e748d4dfbbdb6e48860f394b1bdc",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2017/792-sexual-offences-against-children.json",
+      "sha": "9c41e146907eec6780bf0f27c51d15e902237728",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2018/812-finance.json",
+      "sha": "efee78204f062d079482d783a71c38da1ec617b6",
+      "count": 13
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2019/823-finance.json",
+      "sha": "1083d75b2a2930676c368563e234157f7fe42336",
+      "count": 5
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2020/828-national-land-code-revised-2020.json",
+      "sha": "f4937ea8a98c25640eaad01b6524619dc1574c60",
+      "count": 1
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2020/829-temporary-measures-for-reducing-the-impact-of-coronavirus-di.json",
+      "sha": "f64e4b1891ca7c90188319ed7bb7057b0a9bd268",
+      "count": 2
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2023/846-abolition-of-mandatory-death-penalty.json",
+      "sha": "449b77404de38939562999d14e7e54b41ee10c53",
+      "count": 6
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2023/851-finance-no-2.json",
+      "sha": "ef98cc860ff15846224dbed83adad11c5d9bfe18",
+      "count": 18
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/acts/2024/860-malaysia-border-control-and-protection-agency.json",
+      "sha": "ee30fc09ae449854de4f1d59189126e9b0a729c9",
+      "count": 43
+    },
+    {
+      "path": "results/2026-12-09-e2e0370cae38-v06-v07/structural/instruments/constitution.json",
+      "sha": "2115b8f1a2632679a2142c9c7a16f19c80df14c3",
+      "count": 7
+    }
+  ],
+  "totals": {
+    "reports_retrieved": 88,
+    "missing_target_occurrences": 440,
+    "inactive_target_occurrences": 19,
+    "buckets": {
+      "context_exclusion": 2,
+      "context_review": 13,
+      "residual_reference": 4
+    },
+    "current_legal_defects_confirmed": 0
+  },
+  "general_saving_reference": {
+    "path": "acts/1967/388-interpretation-acts-1948-and-1967/s-030.md",
+    "blob": "7984743bd2fc2ea5bbed0c6a42352f190e0a4cd7",
+    "role": "general_repeal_savings_review"
+  },
+  "cases": [
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-159.md",
+      "line": 3,
+      "source_sha256": "2bb4a7c0f627d8ce86cda80523784d6bbc9f4dc2913055f5e970d4bc7efc0628",
+      "target": "157",
+      "target_paths": [
+        "acts/1927/593-criminal-procedure-code/s-157.md"
+      ],
+      "instrument": "acts/1927/593-criminal-procedure-code",
+      "review_id": "inactive-01",
+      "source_blob": "24097f467f1007a1be0364ffa2b34d91c92c3053",
+      "target_blob": "ee1a5f79a98d6312f15a138f86bfdd3af77cad27",
+      "bucket": "residual_reference",
+      "reason_code": "operative_trigger",
+      "note": "Section 159 retains the alternative trigger in deleted section 157; section 158 remains a separate trigger.",
+      "additional_pins": [],
+      "external_evidence": [
+        {
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1841142_BI/Act%20593%20-%20Muktamad%20as%20at%204.7.23%20%281.12.23%29%20%282%29.pdf",
+          "pages": [
+            106,
+            107
+          ],
+          "document_as_at": "2023-07-04",
+          "scope": "Both source and target visible in same AGC updated text.",
+          "verification": "page_images_inspected"
+        }
+      ],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1927/593-criminal-procedure-code/s-420.md",
+      "line": 3,
+      "source_sha256": "8b703f56ee44e35edebac59bad88f2437d45d008831316dcbbd82f454b8869d7",
+      "target": "115",
+      "target_paths": [
+        "acts/1927/593-criminal-procedure-code/s-115.md"
+      ],
+      "instrument": "acts/1927/593-criminal-procedure-code",
+      "review_id": "inactive-02",
+      "source_blob": "3da3243360308947af6a0637e989e0175aa9c3bc",
+      "target_blob": "040bc6ce88a6496b14e3cc0de7b8e42825882ada",
+      "bucket": "context_review",
+      "reason_code": "historical_event",
+      "note": "Section 420 concerns previously recorded statements. A historical section 115 event may retain significance; recording date and savings must be examined.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1955/140-penang-port-commission/s-081.md",
+      "line": 3,
+      "source_sha256": "5fbecf84fd939a6fd895dd7334243bb515854e255bf034f13732d1e7605c5ab4",
+      "target": "49",
+      "target_paths": [
+        "acts/1955/140-penang-port-commission/s-049.md"
+      ],
+      "instrument": "acts/1955/140-penang-port-commission",
+      "review_id": "inactive-03",
+      "source_blob": "54db65b6b3e98681bd733c715e862755dbe9bca1",
+      "target_blob": "c61dd131dfe37aa7e2b137e64ac6df796d5da01d",
+      "bucket": "residual_reference",
+      "reason_code": "offence_predicate",
+      "note": "Section 81 retains a branch referring to an auditor requirement under deleted section 49; other offence branches are distinct.",
+      "additional_pins": [],
+      "external_evidence": [
+        {
+          "url": "https://www.mot.gov.my/en/Documents/Penang%20Port%20Commission%20Act%201955%20%28act%20140%29.pdf",
+          "pages": [
+            38,
+            68
+          ],
+          "document_as_at": "2006-01-01",
+          "scope": "Both source and target visible in ministry-hosted reprint.",
+          "verification": "page_images_inspected"
+        }
+      ],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1956/197-registration-of-businesses/s-012.md",
+      "line": 9,
+      "source_sha256": "b70710d54902f641efccf51c1dfc36e41d98b5792c37801277ba4de7216b4b64",
+      "target": "10",
+      "target_paths": [
+        "acts/1956/197-registration-of-businesses/s-010.md"
+      ],
+      "instrument": "acts/1956/197-registration-of-businesses",
+      "review_id": "inactive-04",
+      "source_blob": "ce3c990d084cf54944e995cd86f827d0f58cdd9c",
+      "target_blob": "52d0da7db3c5848f1f961446af60aff0ad8281a8",
+      "bucket": "context_review",
+      "reason_code": "express_saving",
+      "note": "A1476 section 4 expressly continues specified pending or existing matters under deleted provisions. Do not treat section 12(1)(c) as automatically meaningless.",
+      "additional_pins": [
+        {
+          "path": "acts/2015/a1476-registration-of-businesses-amendment/s-004.md",
+          "blob": "ff16c90f839702fbfaf17c6afdeb18cadea3c176",
+          "role": "express_saving"
+        }
+      ],
+      "external_evidence": [
+        {
+          "url": "https://www.ssm.com.my/Pages/Legal_Framework/Document/ROBA%201956_Act%20197_as%20at%201%20June%202017.pdf",
+          "pages": [
+            14,
+            15
+          ],
+          "document_as_at": "2017-06-01",
+          "scope": "Source and deleted target visible in SSM-hosted updated text.",
+          "verification": "page_images_inspected"
+        },
+        {
+          "url": "https://www.ssm.com.my/Pages/Legal_Framework/Document/A1476_BI_Act%20A1476-ROBA.pdf",
+          "pages": [
+            4
+          ],
+          "document_as_at": "2015",
+          "scope": "Deletion in section 3 and saving in section 4 visible.",
+          "verification": "page_images_inspected"
+        }
+      ],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1960/530-land-group-settlement-areas/s-046.md",
+      "line": 21,
+      "source_sha256": "2bfa9ab34875acdbaf0d649c6d8db4c3a0d427d0759a05e7f8f3ab622ebe6c53",
+      "target": "16",
+      "target_paths": [
+        "acts/1960/530-land-group-settlement-areas/s-016.md"
+      ],
+      "instrument": "acts/1960/530-land-group-settlement-areas",
+      "review_id": "inactive-05",
+      "source_blob": "e4e4e8aae16b0adc8c56ab988a02a8cb621353d3",
+      "target_blob": "be91162adf2e962d7c17cdd2989607e4fa6cebf6",
+      "bucket": "context_review",
+      "reason_code": "transitional_continuation",
+      "note": "Section 46 concerns holdings formerly in group settlement areas and expressly uses continuation language; historical rights and A1176 require review.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1960/530-land-group-settlement-areas/s-048.md",
+      "line": 169,
+      "source_sha256": "2fd66f63e7e064f4b6c93c95f75ee80ccd6f1b8b032f944d7506cf1e26ea6e1b",
+      "target": "16",
+      "target_paths": [
+        "acts/1960/530-land-group-settlement-areas/s-016.md"
+      ],
+      "instrument": "acts/1960/530-land-group-settlement-areas",
+      "review_id": "inactive-06",
+      "source_blob": "295d562ccbe00b3717e7f10a4a843f3724da8a12",
+      "target_blob": "be91162adf2e962d7c17cdd2989607e4fa6cebf6",
+      "bucket": "context_review",
+      "reason_code": "schedule_context",
+      "note": "Source file contains schedule material modifying references to officers; identify applicable scheme and historical version before assessing section 16.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1966/350-children-and-young-persons-employment/s-018.md",
+      "line": 13,
+      "source_sha256": "88aed0f95b8d2b2305ef31d41841d7c3e4847e0d1c54a3ef530a5fea31807968",
+      "target": "17",
+      "target_paths": [
+        "acts/1966/350-children-and-young-persons-employment/s-017.md"
+      ],
+      "instrument": "acts/1966/350-children-and-young-persons-employment",
+      "review_id": "inactive-07",
+      "source_blob": "c3206425e9f59ce01030d6c7d6d40787672b7eae",
+      "target_blob": "fa493f2e50fbaa521e99b27cfc73b21ae5c1f49e",
+      "bucket": "context_exclusion",
+      "reason_code": "omitted_schedule",
+      "note": "Reference is the bracketed section label of an omitted Second Schedule; not an operative dependency in this snapshot.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "explicit_internal",
+      "source": "acts/1976/176-excise/s-002.md",
+      "line": 57,
+      "source_sha256": "9672ea2d92eee669d5e8ccd1db47832a84de087f550c22bbb7c8ebb2ef03576e",
+      "target": "24",
+      "target_paths": [
+        "acts/1976/176-excise/s-024.md"
+      ],
+      "instrument": "acts/1976/176-excise",
+      "review_id": "inactive-08",
+      "source_blob": "90e4dbc4bdf13982edfa884804daab5d59b7cd6a",
+      "target_blob": "1725c02e742c14d4af1b5edf27d93eac06094f40",
+      "bucket": "residual_reference",
+      "reason_code": "definition_dependency",
+      "note": "Licensed-premises definition retains section 24, deleted by A1594. Existing issue #5; do not double-count as new discovery.",
+      "additional_pins": [],
+      "external_evidence": [
+        {
+          "url": "https://www.investmalaysia.gov.my/media/1iuhkt1u/excise-act-1976.pdf",
+          "pages": [
+            18,
+            50
+          ],
+          "document_as_at": "2021-07-01",
+          "scope": "Prior audit corroboration recorded in issue #5; not independently rechecked in v0.25.",
+          "verification": "prior_project_evidence"
+        }
+      ],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/1993/502-co-operative-societies/s-095.md",
+      "line": 11,
+      "source_sha256": "4a787d0e84095a0cea8b2199e74b7f0792c5f97585a2882e9a4b10058106c316",
+      "target": "3",
+      "target_paths": [
+        "acts/1993/502-co-operative-societies/s-003.md"
+      ],
+      "instrument": "acts/1993/502-co-operative-societies",
+      "review_id": "inactive-09",
+      "source_blob": "a3d89d03f9b5884a184b30be7204bdc8bb21057d",
+      "target_blob": "f31b2bc0aa0b215ae49f7d61646f808622d164da",
+      "bucket": "context_review",
+      "reason_code": "transitional_continuation",
+      "note": "Section 95(2) continues a historically constituted body corporate. Review A1297 and transfer/savings legislation.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/2007/671-capital-markets-and-services/s-384.md",
+      "line": 59,
+      "source_sha256": "4e6cad48db3312d9b289754692e7266132f5ddc9c729f85ca6a60db8d6d42560",
+      "target": "68",
+      "target_paths": [
+        "acts/2007/671-capital-markets-and-services/s-068.md"
+      ],
+      "instrument": "acts/2007/671-capital-markets-and-services",
+      "review_id": "inactive-10",
+      "source_blob": "888f9fecebf222f0613cb0fde1efe31c0491822d",
+      "target_blob": "11262df27af417e9f1cf232d7fb93b334b3dd46a",
+      "bucket": "context_review",
+      "reason_code": "transitional_licence",
+      "note": "Section 384(6) concerns licences deemed held under transitional provisions; section 68 deletion alone cannot settle scope.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/2017/791-tourism-tax/s-003.md",
+      "line": 5,
+      "source_sha256": "3d58dd497379d5e25cd806de18a429e8f734294a5e49a7bb87303917cafde6c3",
+      "target": "66",
+      "target_paths": [
+        "acts/2017/791-tourism-tax/s-066.md"
+      ],
+      "instrument": "acts/2017/791-tourism-tax",
+      "review_id": "inactive-11",
+      "source_blob": "7b9dead2684d86f296bc138648fc7667be435e2a",
+      "target_blob": "6cb83447a2cae54b374e2f73c0e9dbf306ef4ed6",
+      "bucket": "residual_reference",
+      "reason_code": "delegation_exception",
+      "note": "Section 3(2) retains section 66 in an exception to delegated powers. Act 851 section 108 deletes section 66; section 97(2) specifies 1 January 2024. Pre-deletion text plus enacted amendment corroborated; latest consolidated text remains unverified.",
+      "additional_pins": [
+        {
+          "path": "acts/2023/851-finance-no-2/s-097.md",
+          "blob": "a8a951be7812f4c9478a87102abdd6c2c9dfa3c4",
+          "role": "commencement"
+        },
+        {
+          "path": "acts/2023/851-finance-no-2/s-108.md",
+          "blob": "75b09e62c46c26b0d5a4d54451f3746a67609abf",
+          "role": "deletion"
+        }
+      ],
+      "external_evidence": [
+        {
+          "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1760933_BI/Act%20791%20Final.pdf",
+          "pages": [
+            11
+          ],
+          "document_as_at": "2023-01-01",
+          "scope": "Original section 3(2) before deletion.",
+          "verification": "page_images_inspected"
+        },
+        {
+          "url": "https://www.myttx.customs.gov.my/wp-content/uploads/2024/02/WJW23%EF%80%A21341-BI.pdf",
+          "pages": [
+            199,
+            202
+          ],
+          "document_as_at": "2023-12-29",
+          "scope": "Sections 97(2), 108; exact commencement and deletion.",
+          "verification": "page_images_inspected"
+        }
+      ],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "acts/2018/812-finance/s-095.md",
+      "line": 3,
+      "source_sha256": "20b2918d77302971d255c15aa1797e0565842dd319df4b04a242439c6cb0596a",
+      "target": "41",
+      "target_paths": [
+        "acts/2018/812-finance/s-041.md"
+      ],
+      "instrument": "acts/2018/812-finance",
+      "review_id": "inactive-12",
+      "source_blob": "ed12120cab720dae0745bd0e9af259c8ec80dc7d",
+      "target_blob": "2796cfe2f7ede7d436fdf5d1804956039609f75e",
+      "bucket": "context_exclusion",
+      "reason_code": "wrong_instrument",
+      "note": "Finance Act 812 section 95 inserts section 41A into Sales Tax Act 806. Chapter scope established in section 92; correct section 41 exists in Act 806.",
+      "additional_pins": [
+        {
+          "path": "acts/2018/812-finance/s-092.md",
+          "blob": "56b3feaf1b7c6425dd694560f58859908919685b",
+          "role": "chapter_principal_act"
+        },
+        {
+          "path": "acts/2018/806-sales-tax/s-041.md",
+          "blob": "3b5ef7220636b9d10d1b1a5c9ed52488966f5cd2",
+          "role": "correct_target"
+        }
+      ],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 2,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-13",
+      "source_blob": "ed2764335338d49b7b7e4fa9541797b7892b0d67",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 25(1) concerns citizenship acquired under former registration routes, rather than a new application under Article 17.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 6,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-14",
+      "source_blob": "ed2764335338d49b7b7e4fa9541797b7892b0d67",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 25(1A) concerns citizenship by historic registration status; repealed route does not establish absence of persons with that status.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-025.md",
+      "line": 8,
+      "source_sha256": "dbe8a9142881130ee0a8d598a1d97085ff5421cc8ba9c7d3b1da5342b04e3cf4",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-15",
+      "source_blob": "ed2764335338d49b7b7e4fa9541797b7892b0d67",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 25(2) concerns citizenship by historic registration status; assess continuing effect, not current acquisition.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-028.md",
+      "line": 3,
+      "source_sha256": "ed3c4051aa55fce9db0ae3d4f6d4f4ff39cd9e66c4664a1ad653b7ea28fcbf12",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-16",
+      "source_blob": "1521812d6768d452053b4ed959c17fec9b916f6c",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 28(1)(a) expressly deems certain pre-Merdeka citizens registered under Article 17 for specified purposes.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-028a.md",
+      "line": 8,
+      "source_sha256": "a3e6160a2673fc2bcbfd5f56aa0d0cba336ea30f17cad6a24d7143264fbe298b",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-17",
+      "source_blob": "4e94553a2d4aac224f4bf8ee25e9b0635be82596",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 28A(4) expressly creates a deemed historic registration status in a transitional citizenship rule.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-043.md",
+      "line": 11,
+      "source_sha256": "8b41643dbd9e4dcd7db536016fa392427861390238afacf921a1c325b2a47bab",
+      "target": "17",
+      "target_paths": [
+        "constitution/art-017.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-18",
+      "source_blob": "1396d4b4452d1db161eccf8041950e746850fd8d",
+      "target_blob": "dfdc80d5271b86a65ca89844b1672490c8dafb75",
+      "bucket": "context_review",
+      "reason_code": "historical_status",
+      "note": "Article 43(7) refers to how citizenship was acquired, not a presently available route of registration.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    },
+    {
+      "kind": "inactive_or_empty_target",
+      "scope": "unqualified",
+      "source": "constitution/art-162.md",
+      "line": 2,
+      "source_sha256": "b426021fa9deefd6b20442dc0e40372419a2c7821e0df0206c51ea9e24be2e2b",
+      "target": "163",
+      "target_paths": [
+        "constitution/art-163.md"
+      ],
+      "instrument": "constitution",
+      "review_id": "inactive-19",
+      "source_blob": "ffe37f3a7c6d3107cf302efcc5ce0fc13cb49cfe",
+      "target_blob": "f1eb5a5cf0ff845c38bdb5177d7c74cbe577b42a",
+      "bucket": "context_review",
+      "reason_code": "transitional_continuation",
+      "note": "Article 162(1) concerns laws existing at Merdeka and references repealed Article 163. Constitutional transition and subsequent amendment history require review.",
+      "additional_pins": [],
+      "external_evidence": [],
+      "legal_status": "independent_review_pending",
+      "ir_eligible": false
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": "v0.63",
+  "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "principal_act": "712",
+  "schedule": 1,
+  "governing_section": "3",
+  "old": {
+    "snapshot_date": "2024-11-01",
+    "source_path": "acts/2010/712-competition/s-067.md",
+    "source_blob": "22f92adc1587b04984de24b45d8c0be8d2a0cc77",
+    "source_line": 15,
+    "readme_blob": "47ad855bbb146641cf0211e0c1eb9688afc33300",
+    "source_heading_section": "67",
+    "item": "4",
+    "act_ids": [
+      588,
+      610,
+      144,
+      771
+    ],
+    "pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1878737_BI/WJW24%EF%80%A20906%20Act%20712.pdf",
+    "reviewed_page": 49
+  },
+  "insertion": {
+    "instrument": "P.U. (A) 44/2016",
+    "published": "2016-02-29",
+    "effective_metadata": "2016-03-01",
+    "path": "subsidiary/2016/pua-0044-competition-amendment-of-first-schedule-order/para-002.md",
+    "blob": "ff63dd5be2204aeb95b47cc775980ff13d920c7e",
+    "readme_blob": "cc71af7b0742e0cdf55483f42ee340f357870de0",
+    "pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/5499/P.U.%20(A)%2044-2016.pdf",
+    "pdf_access": "unavailable",
+    "evidence": "pinned_extraction_and_metadata"
+  },
+  "repeal": {
+    "act": "856",
+    "target": "771",
+    "effective": "2025-08-01",
+    "source_manifest": "formal/aviation-continuity-v62.json"
+  },
+  "replacement": {
+    "amendment": "A1800",
+    "section": "33",
+    "operation": "replace_entire_first_schedule",
+    "new_application_section_amendment": "3",
+    "new_item": "d",
+    "act_ids": [
+      588,
+      610,
+      144,
+      788,
+      501,
+      741
+    ],
+    "pdf": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3774915_BI/Act%20A1800.pdf",
+    "reviewed_pages": [
+      3,
+      5,
+      29
+    ],
+    "effective": "2026-12-01",
+    "notification": "P.U. (B) 490/2026",
+    "notification_publication": "2026-11-30",
+    "effective_evidence": "official_catalogue_and_secondary_corroboration",
+    "notification_image_verified": false,
+    "catalogue": "https://lom.agc.gov.my/act-detail.php?a=bGFuZ3VhZ2U9QkkmdHlwZT1hbWVuZG1lbnQmYWN0PUExODAwfGE3YWNhZDE0YzMyYzViYmEwZWUyNDEzNjFlZDU2NzYwMjdhZTIxM2FhZTczYWI1NjZjNDJmMDI0ZmVmYTVkZDg%3D",
+    "corroboration": "https://www.cljlaw.com/?page=latestmyact",
+    "legal_analysis": "https://www.rdslawpartners.com/post/malaysia-s-amended-competition-law-when-business-as-usual-becomes-a-legal-risk",
+    "scope": "references regulated commercial or economic activity; no sector-wide inference"
+  },
+  "scope": "Observed textual replacement of the specific schedule reference. Elapsed calendar dates are not proof of continuous text, a legal gap, or individual applicability.",
+  "final_pre_replacement_text_verified": false,
+  "automatic_rewrite_allowed": false,
+  "legal_effect": "unresolved"
+}

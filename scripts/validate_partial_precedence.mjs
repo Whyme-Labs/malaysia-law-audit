@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {benchmark} from '../partial_precedence_benchmark.mjs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+const model=read('formal/relational-model.json');
+assert.equal(blob(model),'9358f2ed787ce01c993f2c51a231201736604cc9');
+assert.equal(blob(read('relational_ir.mjs')),'d3ad8272bb76f6dce773a514c901fc85f10e2944');
+const actual=benchmark(JSON.parse(model.toString('utf8')));
+assert.deepEqual(actual,JSON.parse(read('formal/partial-precedence-report.json')));
+console.log(JSON.stringify({tests:actual.tests.length,totals:actual.totals,scope:actual.scope},null,2));

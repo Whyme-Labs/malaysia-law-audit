@@ -1,0 +1,117 @@
+{
+  "model_blob": "9358f2ed787ce01c993f2c51a231201736604cc9",
+  "engine_blob": "d3ad8272bb76f6dce773a514c901fc85f10e2944",
+  "scope": "Synthetic finite instance experiments on manually bound statutory abstractions; not evidence of actual violations or independent legal interpretation",
+  "tests": [
+    "breach-specific harm and mutation",
+    "request-specific receipt and mutation",
+    "same certificate existential witness and mutation",
+    "certificate cannot authorize another plant",
+    "exact event identity in conflict",
+    "synthetic rules excluded by default",
+    "missing validity is unknown",
+    "possible joint conflict",
+    "two possible rules need not be jointly possible",
+    "forall exists: each plant needs a witness",
+    "forall exists: witnesses may differ",
+    "unknown quantified relation",
+    "shared unknown excluded middle",
+    "shared unknown contradiction",
+    "unknown cap fail closed",
+    "empty certificate universe only under explicit closed simulation",
+    "pre-commencement inactive",
+    "outside reviewed horizon rejected",
+    "unknown region rejected",
+    "open domain rejected",
+    "duplicate fact rejected",
+    "wrong fact sort rejected",
+    "wrong predicate sort rejected",
+    "wrong event sort rejected",
+    "shadowed variable rejected",
+    "unbound variable rejected",
+    "missing provenance rejected",
+    "automatic promotion rejected"
+  ],
+  "totals": {
+    "worlds": 96,
+    "ground_checks": 128,
+    "baseline_disagreements": 0,
+    "mutation_disagreements": 20,
+    "mutations_detected": 3
+  },
+  "cases": {
+    "breach": {
+      "worlds": 16,
+      "ground_checks": 32,
+      "baseline_disagreements": 0,
+      "mutation_disagreements": 4,
+      "first_witness": {
+        "belief": [
+          false,
+          true
+        ],
+        "harm": [
+          true,
+          false
+        ],
+        "event": [
+          "C1",
+          "B2",
+          "S1"
+        ],
+        "expected": "none",
+        "mutant": "certain"
+      }
+    },
+    "portability": {
+      "worlds": 16,
+      "ground_checks": 32,
+      "baseline_disagreements": 0,
+      "mutation_disagreements": 4,
+      "first_witness": {
+        "feasible": [
+          false,
+          true
+        ],
+        "received": [
+          true,
+          false
+        ],
+        "event": [
+          "C1",
+          "C2",
+          "S1",
+          "R2"
+        ],
+        "expected": "none",
+        "mutant": "certain"
+      }
+    },
+    "certificate": {
+      "worlds": 64,
+      "ground_checks": 64,
+      "baseline_disagreements": 0,
+      "mutation_disagreements": 12,
+      "first_witness": {
+        "certificate_relations": [
+          [
+            false,
+            true,
+            true
+          ],
+          [
+            true,
+            false,
+            false
+          ]
+        ],
+        "event": [
+          "O1",
+          "P1"
+        ],
+        "expected": "certain",
+        "mutant": "none"
+      }
+    }
+  }
+}

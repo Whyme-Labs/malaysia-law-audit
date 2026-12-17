@@ -1,0 +1,236 @@
+{
+  "revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+  "blobs": {
+    "extractor": "57d4c987281d0cc3d8c88cdda62c02c3aa3919c5",
+    "engine": "d3ad8272bb76f6dce773a514c901fc85f10e2944",
+    "benchmark": "0abde3bfa226e6a43379e6f84d2adbe73f984230",
+    "model": "9358f2ed787ce01c993f2c51a231201736604cc9",
+    "plan": "6a4104bc1f570ed9fec8cf407ce7aea40526fe4e",
+    "composer": "6f7195925a752d74062afc04b06d01f4216fec0d",
+    "manifest": "23e7f6648d66591b3cfb5588752fc5eeec6950f0",
+    "referenceReport": "8bcff9474c1cc30c472bbf4ec1847f6dd2d1755a"
+  },
+  "core_comparisons": [
+    {
+      "rule": "breach_commissioner",
+      "exact": true
+    },
+    {
+      "rule": "breach_subject",
+      "exact": true
+    },
+    {
+      "rule": "portability_request",
+      "exact": true
+    },
+    {
+      "rule": "portability_transmit",
+      "exact": true
+    },
+    {
+      "rule": "plant_no_uncertified_operation",
+      "exact": true
+    }
+  ],
+  "exact_reference_benchmark": true,
+  "benchmark_totals": {
+    "worlds": 96,
+    "ground_checks": 128,
+    "baseline_disagreements": 0,
+    "mutation_disagreements": 20,
+    "mutations_detected": 3
+  },
+  "benchmark_tests": 28,
+  "plan_mutations": [
+    {
+      "name": "missing dependency",
+      "detected": true,
+      "reason": "Unreviewed cross-provision dependency b:3"
+    },
+    {
+      "name": "changed reference text",
+      "detected": true,
+      "reason": "Reference text mismatch"
+    },
+    {
+      "name": "wrong variable sort",
+      "detected": true,
+      "reason": "Binding sort mismatch b:2:c"
+    },
+    {
+      "name": "collapsed source and destination",
+      "detected": true,
+      "reason": "Missing or collapsed variable binding p:4"
+    },
+    {
+      "name": "unreviewed external fact",
+      "detected": true,
+      "reason": "Undeclared external predicate pdpa_breach_applies"
+    },
+    {
+      "name": "missing coordination disclosure",
+      "detected": true,
+      "reason": "Undeclared omitted coordinated actions"
+    },
+    {
+      "name": "wrong alias reference",
+      "detected": true,
+      "reason": "Invalid predicate alias"
+    },
+    {
+      "name": "wrong quantified witness",
+      "detected": true,
+      "reason": "Expected same existential witness"
+    }
+  ],
+  "audit": [
+    {
+      "rule": "breach_commissioner",
+      "candidates": [
+        "b:2"
+      ],
+      "external_predicates": [
+        "pdpa_breach_applies"
+      ],
+      "dependency_reviews": [],
+      "omitted_events": [],
+      "unresolved": [
+        "applicability_and_commencement",
+        "independent_semantic_review",
+        "notice_form_and_timing"
+      ],
+      "ir_eligible": false
+    },
+    {
+      "rule": "breach_subject",
+      "candidates": [
+        "b:2",
+        "b:3"
+      ],
+      "external_predicates": [
+        "pdpa_breach_applies"
+      ],
+      "dependency_reviews": [
+        {
+          "candidate": "b:3",
+          "reference": "under subsection (1)",
+          "target": "b:2",
+          "interpretation": "Same breach and trigger from subsection (1), not completion of prior notification."
+        }
+      ],
+      "omitted_events": [],
+      "unresolved": [
+        "applicability_and_commencement",
+        "cross_reference_trigger_semantics",
+        "independent_semantic_review",
+        "notice_form_and_timing"
+      ],
+      "ir_eligible": false
+    },
+    {
+      "rule": "portability_request",
+      "candidates": [
+        "p:2",
+        "p:3"
+      ],
+      "external_predicates": [
+        "pdpa_request_applies"
+      ],
+      "dependency_reviews": [
+        {
+          "candidate": "p:2",
+          "reference": "Subject to subsection (2)",
+          "target": "p:3",
+          "interpretation": "Attach both technical feasibility and compatibility to the same request."
+        },
+        {
+          "candidate": "p:3",
+          "reference": "subsection (1)",
+          "target": "p:2",
+          "interpretation": "The condition statement concerns the same request described in subsection (1)."
+        }
+      ],
+      "omitted_events": [],
+      "unresolved": [
+        "applicability_and_commencement",
+        "condition_attachment",
+        "cross_reference_conditions",
+        "independent_semantic_review",
+        "representative_route_not_modeled"
+      ],
+      "ir_eligible": false
+    },
+    {
+      "rule": "portability_transmit",
+      "candidates": [
+        "p:2",
+        "p:3",
+        "p:4"
+      ],
+      "external_predicates": [
+        "pdpa_request_applies"
+      ],
+      "dependency_reviews": [
+        {
+          "candidate": "p:2",
+          "reference": "Subject to subsection (2)",
+          "target": "p:3",
+          "interpretation": "Attach both technical feasibility and compatibility to the same request."
+        },
+        {
+          "candidate": "p:3",
+          "reference": "subsection (1)",
+          "target": "p:2",
+          "interpretation": "The condition statement concerns the same request described in subsection (1)."
+        },
+        {
+          "candidate": "p:4",
+          "reference": "under subsection (1)",
+          "target": "p:2",
+          "interpretation": "Use same request, subject, source and destination controller; add receipt as a separate fact."
+        }
+      ],
+      "omitted_events": [],
+      "unresolved": [
+        "applicability_and_commencement",
+        "condition_attachment",
+        "cross_reference_conditions",
+        "independent_semantic_review",
+        "prescribed_period",
+        "representative_route_not_modeled",
+        "request_subject_and_destination_binding"
+      ],
+      "ir_eligible": false
+    },
+    {
+      "rule": "plant_no_uncertified_operation",
+      "candidates": [
+        "o:35"
+      ],
+      "external_predicates": [
+        "certificate_valid",
+        "osha_applies"
+      ],
+      "dependency_reviews": [
+        {
+          "candidate": "o:35",
+          "reference": "section 27c",
+          "target": "o:25",
+          "interpretation": "Installation under section 27C is an externally assessed predicate, not inferred from the installation rule."
+        }
+      ],
+      "omitted_events": [
+        "cause_plant_operation",
+        "permit_plant_operation"
+      ],
+      "unresolved": [
+        "applicability_and_commencement",
+        "certificate_validity_and_termination",
+        "eligible_issuer_definition",
+        "independent_semantic_review"
+      ],
+      "ir_eligible": false
+    }
+  ],
+  "scope": "Reconstruction from restricted extracted frames plus developer-authored binding plan. Scope metadata and external facts inherited from v0.14; no independent legal semantic approval."
+}

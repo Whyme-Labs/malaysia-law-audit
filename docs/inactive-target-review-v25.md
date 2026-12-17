@@ -213,3 +213,28 @@ The scanned amendment is byte-verified before three page locators are
 read through OCR. The command emits metadata only. The historical
 `residual_reference` remains `independent_review_pending` and ineligible
 for IR. No determination of the effect on any proceedings is made.
+
+## Act 350: omitted schedule attachment marker (inactive-07)
+
+The exact [1 October 2019 AGC reprint cited by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20350-Reprint%202019.pdf#page=15)
+marks s17 omitted and prints s18's saving without an s17 citation (PDF p15).
+On [PDF p16](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20350-Reprint%202019.pdf#page=16)
+the standalone bracketed s17 marker belongs to the omitted Second Schedule,
+between its heading and omission label. The corpus places it on
+`s-018.md:13`, but it is not an operative dependency of s18. As a contrast,
+s15(3) refers to the Third Schedule in the Act's body (p15), and the Third
+Schedule contains regulations (p16); this check does not drop all schedule
+references.
+
+With Python 3.10+, pdftotext, that exact PDF, and the pinned local corpus
+(or its two byte-identical provision files in the same relative paths):
+
+    python3 scripts/inactive_evidence.py --case inactive-07 --replay \
+      --input corpus=/path/to/corpus --input reprint=/path/to/act350.pdf
+
+Focused boundary tests (no source document required):
+
+    python3 -m unittest test_act350_schedule_evidence
+
+The replay and tests leave the historical `context_exclusion` row pending
+and IR-ineligible. No scanner, aggregate count or legal conclusion changes.

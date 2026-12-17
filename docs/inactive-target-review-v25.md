@@ -162,3 +162,31 @@ The optional check verifies the scopes, exact bytes and edition change;
 it emits metadata without source text. It does not change the scanner
 or the frozen row (`context_exclusion`, `independent_review_pending`,
 IR-ineligible), assess current law, or interpret any deduction.
+
+## Optional Act 593 alternative-trigger replay (inactive-01)
+
+The exact [4 July 2023 AGC updated text used by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1841142_BI/Act%20593%20-%20Muktamad%20as%20at%204.7.23%20%281.12.23%29%20%282%29.pdf#page=106)
+shows deleted s157 alongside the distinct s158 alteration/addition
+provision (PDF p106). Section 159 names both alternatives (p107). The
+retained s157 reference does not make the s158 branch disappear.
+
+The [AGC's Malay A1132 publication](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/996_BM/Akta%20A1132.pdf#page=4)
+records publication on 27 September 2001 (PDF p2), provides for separate
+commencement dates (s1(2)–(3), p3), and deletes Act 593 s157 in s5 (p4).
+The Act 593 reprint assigns A1132 s5 to the 1 August 2002 group, not the
+15 September 2012 group (p350), and dates the s157 entry independently
+(p357). These are dates recorded in the reprint tables; this replay does
+not independently verify either appointment notice.
+
+With Python 3.10+, Poppler (`pdftotext`, `pdftoppm`), Tesseract with
+English trained data (tested with 5.x), the two PDFs and the pinned
+local corpus (or its three byte-identical provision files at the same paths):
+
+    python3 scripts/replay_act593_alternative_evidence.py \
+      --corpus /path/to/corpus --code /path/to/act593.pdf \
+      --amendment /path/to/a1132.pdf
+
+The scanned amendment is byte-verified before three page locators are
+read through OCR. The command emits metadata only. The historical
+`residual_reference` remains `independent_review_pending` and ineligible
+for IR. No determination of the effect on any proceedings is made.

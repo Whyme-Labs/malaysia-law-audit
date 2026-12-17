@@ -69,3 +69,36 @@ enacted A1406 Gazette or the [exact AGC reprint cited by the corpus](https://lom
 (cover dated 5 February 2024; PDF bytes not retrieved). Keep this occurrence
 in contextual review with no IR eligibility. The continued reference alone
 does not determine the effect of any particular historical licence or notice.
+
+## Optional Act 502 scoped vesting replay (inactive-09)
+
+The SKM-hosted [Act 502 text dated 1 October 2021](https://beta.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-502-final-1.10.2021.pdf#page=17)
+shows deletion of s3 by A1297 (PDF p17), the retained historical
+repeal/saving reference in s95(2) (pp94–95), and the amendment table (p99).
+This corroborates the pinned corpus occurrence; it is a different edition
+from the corpus's [AGC text dated 1 April 2015](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20502%20-%20Co-Operative%20Societies%20Act%201993.pdf),
+whose PDF bytes were unavailable for independent retrieval.
+
+[Act 665 dated 1 October 2023](https://beta.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-665-as-at-1-october-2023-reprint-online-version.pdf#page=11)
+establishes the Commission in its **own** s3 (p11). Its s5(1) concerns
+transfers specified in a vesting order, distinct from the transferor's
+powers, functions and duties in s5(2) (pp12–13). Do not retarget the
+unqualified Act 502 s3 reference to Act 665 s3.
+
+[The Federal Gazette, P.U. (A) 345/2017](https://gerbang.ppj.gov.my/storage/akta133/97/97.pdf#page=4)
+(published 14 November 2017, PDF pp4–5, printed pp6302–6303) specifies
+1 January 2008 but limits this order to government property, rights and
+liabilities in the land schedule. It is not evidence of a blanket transfer
+or the legal succession of the body named in Act 502 s95(2).
+
+With Python 3.10+, pdftotext, and local copies of the three linked PDFs:
+
+    python3 scripts/replay_act502_vesting_evidence.py \
+      --act502 /path/to/act502.pdf --act665 /path/to/act665.pdf \
+      --vesting-order /path/to/pu-a-345-2017.pdf
+
+This verifies exact PDF bytes and clause locators and emits metadata only.
+A1297's enacted Gazette and the original commencement notice are not
+verified by this replay. The frozen row stays `context_review`,
+`independent_review_pending`, and ineligible for IR; no universal succession
+or case-specific legal effect is inferred.

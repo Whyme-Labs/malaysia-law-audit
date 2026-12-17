@@ -50,3 +50,22 @@ It does not modify the v0.25 register or its classifications. The saving has
 a temporal condition; neither the retained reference nor the saving determines
 whether a particular matter is covered. No present-day applicability,
 prosecution outcome, or defect is inferred.
+
+## Act 671: separate principal and amending Act section numbers (inactive-10)
+
+The Securities Commission's [original Act 671](https://www.sc.com.my/api/documentms/download.ashx?id=d15d8121-57ce-44f9-a3e1-36da0191b965#page=86)
+has the original licence-duration rule at s68 (PDF p86, printed p69).
+Its [consolidated text](https://www.sc.com.my/api/documentms/download.ashx?id=ff8ed6d5-2071-4eda-a636-95a8efcabef9#page=116)
+marks Act 671 s68 deleted by A1406 on PDF p116 but retains the reference
+in s384(6)(a) on [PDF p566](https://www.sc.com.my/api/documentms/download.ashx?id=ff8ed6d5-2071-4eda-a636-95a8efcabef9#page=566).
+Sections 68 and 70 on [PDF pp624–625](https://www.sc.com.my/api/documentms/download.ashx?id=ff8ed6d5-2071-4eda-a636-95a8efcabef9#page=624)
+appear under the separate A1406 amendment notes and concern futures
+contracts. They are not replacement text for the deleted Act 671 s68.
+
+The [SC-hosted text of P.U. (B) 518/2011](https://www.sc.com.my/api/documentms/download.ashx?id=e4f2621a-2042-4356-aaab-57807995b8e3#page=1)
+records 3 October 2011 for A1406 except paragraph 25(a). This is
+corroboration from identified editions, not a fresh verification of the
+enacted A1406 Gazette or the [exact AGC reprint cited by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3252998_BI/Act%20671%20%28Online%202026%29.pdf)
+(cover dated 5 February 2024; PDF bytes not retrieved). Keep this occurrence
+in contextual review with no IR eligibility. The continued reference alone
+does not determine the effect of any particular historical licence or notice.

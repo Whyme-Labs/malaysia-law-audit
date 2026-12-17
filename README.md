@@ -24,6 +24,21 @@ node scripts/validate_finance_683.mjs "$work/corpus" &&
 
 Check the command exit status and `$work/validation/status.tsv`. The full stack must exit zero; a missing Lean compiler exits 3. For an exact replay of the recorded research run, check out the research SHA above; for promotion validation, run from the actual candidate or merged commit and record that SHA instead. The GitHub workflow runs only on trusted refs and reports the audit and corpus SHAs separately.
 
+### Optional Act 265 locator sidecar
+
+From the current main checkout, reuse the clean pinned corpus above
+(or replace `"$work/corpus"` with its path):
+
+```bash
+python3 scripts/act265_coverage_marker.py --self-test &&
+  python3 scripts/act265_coverage_marker.py "$work/corpus"
+```
+
+This separate, read-only command prints a JSON sidecar. It is not a
+validation-stack or CI gate. The [coverage marker](docs/act265-source-binding.md#coverage-marker)
+records source locators only for s60E(1)(a)–(c); the structural result
+remains page-only and unparsed.
+
 ## What a pass means
 
 Python and JavaScript verify selected evidence and extract and replay findings against the pinned snapshot. Lean checks encoded, finite model claims. Some checks prove fixed arithmetic or fixture results, not exhaustive agreement with the input rows or statute. Unreadable or unparsed sources, unresolved references, and unresolved commencement are not clean findings. This is not a proof of corpus completeness, legal interpretation, or operative law.

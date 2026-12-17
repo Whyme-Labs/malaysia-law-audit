@@ -266,3 +266,31 @@ The corpus-only check neither authenticates a source PDF nor infers a
 new route, any person's citizenship status, or the effect of a provision.
 All six rows remain `context_review`, `independent_review_pending`,
 and IR-ineligible. The frozen counts are unchanged.
+
+## Act 140: two section 81 phrases and a separate section 82 note (inactive-03)
+
+Use the cover, not a catalogue label or a running heading, to identify the
+[MOT-hosted 1 January 2006 reprint](https://www.mot.gov.my/en/Documents/Penang%20Port%20Commission%20Act%201955%20%28act%20140%29.pdf#page=1).
+Its cover says Act 140 / 1955; the [MOT catalogue](https://www.mot.gov.my/en/maritime/acts-and-policy)
+lists it as Act 138, and the section amendment table's heading has 1967
+(PDF p88). The body marks s49 deleted by A855 (p38); the table's s49 row
+records 30 September 1993 (p88). This does not independently verify the
+enacted amendment or a commencement instrument.
+
+[PDF p68](https://www.mot.gov.my/en/Documents/Penang%20Port%20Commission%20Act%201955%20%28act%20140%29.pdf#page=68)
+retains s49 in s81's auditor-demand language. It separately mentions
+production of a book of account to a Commission member or authorized
+person. The asterisk referring to an A855 penalty note attaches to the
+amount in s82, not to s81. Neither the deleted reference nor the
+neighbouring footnote establishes the effect of the rest of s81.
+
+With Python 3.10+, pdftotext, the linked MOT PDF and the pinned corpus
+(or the two byte-identical provision files at the same relative paths):
+
+    python3 scripts/inactive_evidence.py --case inactive-03 --replay \
+      --input corpus=/path/to/corpus --input reprint=/path/to/mot-act140.pdf
+    python3 -m unittest test_act140_branch_evidence
+
+The replay pins the MOT bytes, not the separately hosted AGC PDF cited by
+the corpus. It leaves the historical `residual_reference` pending and
+IR-ineligible. No operative effect, prosecution outcome or defect is inferred.

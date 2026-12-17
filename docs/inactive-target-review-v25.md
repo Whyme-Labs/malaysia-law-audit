@@ -238,3 +238,31 @@ Focused boundary tests (no source document required):
 
 The replay and tests leave the historical `context_exclusion` row pending
 and IR-ineligible. No scanner, aggregate count or legal conclusion changes.
+
+## Federal Constitution: retained Article 17 references (inactive-13–18)
+
+The [30 November 2025 AGC reprint](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2630992_BI/REPRINT%202025%20-%20BI%20WJW25%EF%80%A20908%20Teks%20B5.pdf#page=42)
+marks Article 17 repealed (PDF p41). Its editorial note (PDF p42) explains
+why the text still names that Article. The note identifies the six article
+references below as well as two Eighth Schedule references. The schedule
+references are outside this six-row replay, not classified by it.
+
+| Frozen records | Referencing text | PDF page(s) |
+| --- | --- | --- |
+| inactive-13, inactive-14, inactive-15 | Article 25(1), (1A), (2), referring to registration status | 50, 52 |
+| inactive-16 | Article 28(1)(a), a pre-Merdeka status clause scoped to the preceding chapter provisions | 57 |
+| inactive-17 | Article 28A(4), a separate pre-Malaysia-Day deeming clause explicitly scoped to Article 25 | 61 |
+| inactive-18 | Article 43(7), which refers to how citizenship was acquired | 85 |
+
+The published pages were inspected in the AGC PDF's web rendering, but the
+downloaded PDF bytes were unavailable. The inventory therefore marks these
+cases **documented only**, not source-replayable. To check the exact pinned
+corpus files, clause positions, and textual qualifiers separately:
+
+    python3 scripts/verify_art17_retained_references.py --corpus /path/to/corpus
+    python3 -m unittest test_art17_retained_references
+
+The corpus-only check neither authenticates a source PDF nor infers a
+new route, any person's citizenship status, or the effect of a provision.
+All six rows remain `context_review`, `independent_review_pending`,
+and IR-ineligible. The frozen counts are unchanged.

@@ -27,6 +27,29 @@ node scripts/validate_inactive_targets.mjs .cache/malaysia-law
 
 Requires Node 18+ and the pinned local corpus. No automatic classification by the validator. The manual classifications are review hypotheses, not independent legal labels; no current defect, unenforceability, legal conflict or proof is certified. Historical versions, subsequent amendments, Malay text and legal interpretation remain open. Do not treat this work as measuring scanner recall or concluding that the other 440 occurrences are defects.
 
+## Find a source replay by review ID
+
+`python3 scripts/inactive_evidence.py` lists the 19 frozen records, their
+historical review state and any source locators already in the register.
+Add `--case inactive-05` to show one record and its declared verifier inputs.
+`replay_available` is not a verification result. `documented_only` and
+`register_locators_only` do not claim verified file bytes in this invocation;
+`no_source_locator_listed` does not imply that a primary source is absent.
+
+To run an existing check using local inputs, add `--replay` and pass exactly
+its listed `ROLE=PATH` bindings. For example, use the Act 530 inputs linked
+below:
+
+    python3 scripts/inactive_evidence.py --case inactive-05 --replay \
+      --input corpus=/path/to/corpus --input reprint=/path/to/act530.pdf \
+      --input amendment=/path/to/a1176.pdf
+
+A successful replay includes the existing verifier's metadata and names
+the case IDs it actually checked. Choosing inactive-05 or inactive-06 runs
+the same paired check. The CLI fails closed with a nonzero exit and no
+JSON if a required input or source pin is wrong. No command downloads
+sources, changes classifications, or decides legal applicability.
+
 ## Optional Act 197 source replay (inactive-04)
 
 These three public SSM documents distinguish a literal reference from

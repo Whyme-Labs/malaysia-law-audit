@@ -132,3 +132,33 @@ The check emits only metadata. Both historical rows remain
 `context_review`, `independent_review_pending`, and IR-ineligible.
 The replay does not resolve the effect of a continuation clause after
 deletion, identify rights of a particular holder, or change the scanner.
+
+## Optional Finance Act 812 cross-instrument replay (inactive-12)
+
+In the [1 June 2023 Act 812 reprint](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3839494_BI/Act%20812%20-%20Reprint%20Online%202023.pdf#page=52),
+Chapter VIII s92 names the Sales Tax Act 2018 as that chapter's principal
+Act (PDF p52). Section 95 therefore inserts s41A **after Act 806 s41**
+(pp53–54), not after Act 812's deleted s41 (p34). The
+[1 January 2025 Act 806 updated text](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3439682_BI/Act%20806%20%28Online%202026%29.pdf#page=56)
+shows s41 on p56 and s41A on p57. This is a cross-instrument insertion
+locator, not a missing provision or an operative duty created by s41.
+
+The inserted text in Act 812 used an **amount** in paragraph 41A(1)(a);
+the later Act 806 edition uses a **percentage** (p57). Its table (p120)
+records both Act 812 and A1596 against s41A. The
+[Customs-published A1596 text, s7(b), PDF p6](https://mysst.customs.gov.my/wp-content/uploads/2025/03/Sales-Tax-Amendment-Act-2019.pdf#page=6)
+corroborates that substitution; this replay pins only the two AGC PDFs,
+not the A1596 PDF or an independent commencement notice. Matching the
+provision identity does not require the later wording to equal the original.
+
+With Python 3.10+, pdftotext, those two AGC PDFs and the pinned local
+corpus (or its five byte-identical provision files at the same paths):
+
+    python3 scripts/replay_act812_insertion_evidence.py \
+      --corpus /path/to/corpus --finance /path/to/act812.pdf \
+      --sales-tax /path/to/act806.pdf
+
+The optional check verifies the scopes, exact bytes and edition change;
+it emits metadata without source text. It does not change the scanner
+or the frozen row (`context_exclusion`, `independent_review_pending`,
+IR-ineligible), assess current law, or interpret any deduction.

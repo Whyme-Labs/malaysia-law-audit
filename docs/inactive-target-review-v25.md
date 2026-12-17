@@ -102,3 +102,33 @@ A1297's enacted Gazette and the original commencement notice are not
 verified by this replay. The frozen row stays `context_review`,
 `independent_review_pending`, and ineligible for IR; no universal succession
 or case-specific legal effect is inferred.
+
+## Optional Act 530 paired-reference replay (inactive-05 and inactive-06)
+
+These two hits share a deleted target but not a source provision. The exact
+[1 November 2018 AGC reprint cited by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20530%20-%20Nov%202018%20Reprint.pdf#page=14)
+marks s16 deleted (PDF p14) and attributes the change to A1176 in its table
+(p38, which records 27 December 2002). The [published A1176 text](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3440116_BI/007%20-%20ACT%20A1176.pdf#page=4)
+records Gazette publication on 26 December 2002 (p2), identifies Act 530 as
+the principal Act (p3), and deletes s16 in s6 (p4). The date in the reprint's
+amendment table is not a separately verified commencement instrument.
+
+- **inactive-05:** [Act 530 s46(6)(c)](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20530%20-%20Nov%202018%20Reprint.pdf#page=30)
+  continues a reference for a holding, within s46(6)'s condition about
+  outstanding determinations under National Land Code s79(2).
+- **inactive-06:** [Second Schedule para 4(1)](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20530%20-%20Nov%202018%20Reprint.pdf#page=36),
+  linked to s38(2), excepts ss16 and 18 from an officer-reference substitution.
+  The corpus groups this material in `s-048.md`; the Act's s48 itself
+  references **s18**, not s16 (p31). A file name is not the source provision.
+
+With Python 3.10+, pdftotext, the two exact PDFs above and the pinned local
+corpus (or its three byte-identical Act 530 provision files at the same paths):
+
+    python3 scripts/replay_act530_reference_evidence.py \
+      --corpus /path/to/corpus --reprint /path/to/act530.pdf \
+      --amendment /path/to/a1176.pdf
+
+The check emits only metadata. Both historical rows remain
+`context_review`, `independent_review_pending`, and IR-ineligible.
+The replay does not resolve the effect of a continuation clause after
+deletion, identify rights of a particular holder, or change the scanner.

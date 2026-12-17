@@ -26,3 +26,27 @@ node scripts/validate_inactive_targets.mjs .cache/malaysia-law
 ```
 
 Requires Node 18+ and the pinned local corpus. No automatic classification by the validator. The manual classifications are review hypotheses, not independent legal labels; no current defect, unenforceability, legal conflict or proof is certified. Historical versions, subsequent amendments, Malay text and legal interpretation remain open. Do not treat this work as measuring scanner recall or concluding that the other 440 occurrences are defects.
+
+## Optional Act 197 source replay (inactive-04)
+
+These three public SSM documents distinguish a literal reference from
+an express saving. The [updated text dated 1 June 2017](https://www.ssm.com.my/Pages/Legal_Framework/Document/ROBA%201956_Act%20197_as%20at%201%20June%202017.pdf#page=14)
+marks s10 deleted on p14; s12(1)(c) still refers to s10 on p15.
+[Act A1476](https://www.ssm.com.my/Pages/Legal_Framework/Document/A1476_BI_Act%20A1476-ROBA.pdf#page=4),
+gazetted on 5 January 2015, deletes s10 in s3 and saves specified matters
+pending or existing immediately before commencement in s4.
+[The original P.U. (B) 54/2017 notice](https://www.ssm.com.my/Pages/Legal_Framework/Document/pub_20170126_P.U.%20%28B%29%2054_ROBA%28A%292015%20enforcemt%20dt_.pdf#page=2),
+gazetted on 26 January 2017, appoints 31 January 2017 for A1476.
+
+With Python 3.10+, pdftotext and local copies of those exact PDFs:
+
+    python3 scripts/replay_act197_saving_evidence.py \
+      --reprint /path/to/Act197.pdf --amendment /path/to/A1476.pdf \
+      --notice /path/to/PUB54.pdf
+
+The optional command verifies all three PDF byte hashes, dated locators, and
+the retained historical review state. It prints only metadata, not excerpts.
+It does not modify the v0.25 register or its classifications. The saving has
+a temporal condition; neither the retained reference nor the saving determines
+whether a particular matter is covered. No present-day applicability,
+prosecution outcome, or defect is inferred.

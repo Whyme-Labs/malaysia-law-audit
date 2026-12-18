@@ -3,6 +3,7 @@
 import argparse
 import json
 from pathlib import Path
+import stat
 import subprocess
 import sys
 
@@ -160,6 +161,37 @@ def read_batch_manifest(path, revision, routes, *, require_all):
     return runs
 
 
+def check_batch_input_paths(runs, revision):
+    """Report path metadata only; a present path never verifies an input."""
+    reports = []
+    for canonical, (selected, route, bindings) in runs.items():
+        gaps = []
+        for binding in bindings:
+            role, _, path = binding.partition("=")
+            expected = "directory" if role == "corpus" else "file"
+            try:
+                mode = Path(path).stat().st_mode
+            except (FileNotFoundError, NotADirectoryError):
+                issue = "missing_path"
+            except OSError:
+                issue = "path_unavailable"
+            else:
+                right_kind = stat.S_ISDIR(mode) if expected == "directory" else stat.S_ISREG(mode)
+                if right_kind:
+                    continue
+                issue = "wrong_path_kind"
+            gaps.append({"role": role, "path": path, "expected_kind": expected, "issue": issue})
+        reports.append({"route_id": canonical, "selected_case_id": selected, "covers": route[0],
+                        "path_status": "input_path_gaps" if gaps else "paths_present",
+                        "input_path_gaps": gaps})
+    return {"corpus_revision": revision,
+            "mode": "path_metadata_only",
+            "routes": reports,
+            "verified_source_case_ids": [],
+            "scope": "No evidence input bytes read or pinned, no replay executed"}, any(
+                report["input_path_gaps"] for report in reports)
+
+
 def run_batch(runs, cases, routes, revision):
     rows = {i: inventory_row(case, routes.get(i)) for i, case in cases.items()}
     for i, row in rows.items():
@@ -204,17 +236,24 @@ def main():
     p.add_argument("--batch-manifest", type=Path, help="run listed local-input routes and report every case")
     p.add_argument("--require-all-runnable", action="store_true",
                    help="reject batch manifests that omit any runnable route")
+    p.add_argument("--check-input-paths", action="store_true",
+                   help="list all missing or wrong-kind batch inputs without running replays")
     args = p.parse_args()
     try:
         revision, cases, routes = load_registry()
         need(not args.require_all_runnable or args.batch_manifest is not None,
              "--require-all-runnable requires --batch-manifest")
+        need(not args.check_input_paths or args.batch_manifest is not None,
+             "--check-input-paths requires --batch-manifest")
         if args.batch_manifest is not None:
             need(args.case is None and not args.replay and not args.input,
                  "--batch-manifest cannot be combined with --case, --replay or --input")
             runs = read_batch_manifest(args.batch_manifest, revision, routes,
                                        require_all=args.require_all_runnable)
-            result, failed = run_batch(runs, cases, routes, revision)
+            if args.check_input_paths:
+                result, failed = check_batch_input_paths(runs, revision)
+            else:
+                result, failed = run_batch(runs, cases, routes, revision)
             print(json.dumps(result, indent=2))
             return int(failed)
         need(args.case is None or args.case in cases, "unknown review ID")

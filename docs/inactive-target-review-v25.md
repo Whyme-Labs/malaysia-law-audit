@@ -11,7 +11,7 @@ Refs #29, #2, #5, #4. Based on validated v0.7 corpus result cc9c600 and pinned s
 | Context exclusion | 2 | Omitted schedule or wrong instrument, excluded only from the operative dangling-reference queue |
 | Total | 19 | All retained in evidence register |
 
-Four priority candidates: Act 593 s159→s157; Act 140 s81→s49; Act 791 s3(2)→s66; Act 176 s2→s24 (already tracked in #5). The first two were visually corroborated on official-hosted text pages. The tourism-tax case is corroborated by its pre-deletion text, Act 851 s108 and its specific commencement date of 1 January 2024 under s97(2); no independently verified post-2024 consolidated text is claimed. The Excise Act corroboration is carried over from #5 rather than rechecked here. All current legal effects remain unverified.
+Four priority candidates: Act 593 s159→s157; Act 140 s81→s49; Act 791 s3(2)→s66; Act 176 s2→s24 (already tracked in #5). The first two were visually corroborated on official-hosted text pages. The tourism-tax case is corroborated by its pre-deletion text, Act 851 s108 and its specific commencement date of 1 January 2024 under s97(2); no independently verified post-2024 consolidated text is claimed. The frozen Excise Act row carries over corroboration from #5; the scoped replay below independently checks two named documents. All current legal effects remain unverified.
 
 Act A1476 s3 deletes Act 197 s10, while s4 expressly preserves specified existing/pending matters. The apparent residual offence reference in s12(1)(c) therefore needs a temporal/savings assessment, not automatic promotion. Act 388 s30 also warrants review as a general savings provision. Six Article 17 references concern historic citizenship status; they are not new grants of citizenship. The Finance Act 812 insertion points to Sales Tax Act 806 s41 rather than Act 812's deleted s41.
 
@@ -298,3 +298,43 @@ With Python 3.10+, pdftotext, the linked MOT PDF and the pinned corpus
 The replay pins the MOT bytes, not the separately hosted AGC PDF cited by
 the corpus. It leaves the historical `residual_reference` pending and
 IR-ineligible. No operative effect, prosecution outcome or defect is inferred.
+
+## Act 176: retained definition and separate bottling regulations (inactive-08)
+
+This is the existing #5 occurrence, not a new finding. In the
+[MIDA-hosted text dated 1 July 2021](https://www.investmalaysia.gov.my/media/1iuhkt1u/excise-act-1976.pdf#page=18),
+Act 176 s2's licensed-premises definition keeps its internal references to
+ss20, 24, 25 and 35 separate from Customs Act 1967 ss65 and 65A. The Act
+marks s24 deleted by A1594 on [PDF p50](https://www.investmalaysia.gov.my/media/1iuhkt1u/excise-act-1976.pdf#page=50)
+and assigns the deletion to 1 January 2020 in its
+[amendment table, PDF p147](https://www.investmalaysia.gov.my/media/1iuhkt1u/excise-act-1976.pdf#page=147).
+
+[Customs' copy of P.U. (A) 408/2019](https://www.customs.gov.my/images/06-prosedur/eksais/peraturan/P.U.A408-peraturan-eksais-membotol-dan-memindah-liquor-yang-memabukkanpindaan2019.pdf#page=6)
+amends the 1977 bottling regulations (P.U. (A) 158/1977). It removes the
+phrase from their regulation 2 definitions and inserts a definition for
+regulation 5 alone, referring to Act 176 ss20 or 25 (PDF p7).
+The regulation does not amend the text of Act 176 s2. The two instruments
+record the same operative date, but P.U. (A) 408 is not the separate A1594
+appointment notice, P.U. (B) 665/2019, named by the
+[AGC amendment index](https://lom.agc.gov.my/principal-act.php?type=amendment).
+
+Separate corroboration only: the [Customs web rendering of A1594](https://www.customs.gov.my/en/pg/Excise%20Act/EXCISE%20%28AMENDMENT%29%20ACT%202019.pdf#page=19)
+shows that **A1594 s25** deletes **Act 176 s24** (PDF p19). A1594 s24
+instead amends Act 176 s23B (pp18–19). The specific saving in A1594 s80
+addresses pending compounding under s69 (p49); it is not a saving
+specifically for s24. The [30 December 2023 AGC text cited by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2010390_BI/ACT%20176%20AS%20AT%2030.12.2023%20%28FINAL%29.pdf#page=18)
+also displays the retained s2 reference (p18) and s24 deletion (p49).
+Neither rendered PDF's bytes nor the separate appointment notice
+are verified by this replay.
+
+With Python 3.10+, pdftotext, the local pinned corpus (or the two byte-identical
+provision files at the same paths), and exact MIDA and Customs regulation PDFs:
+
+    python3 scripts/inactive_evidence.py --case inactive-08 --replay \
+      --input corpus=/path/to/corpus --input mida-reprint=/path/to/2021-act176.pdf \
+      --input bottling-regulations=/path/to/pu-a-408-2019.pdf
+    python3 -m unittest test_act176_definition_evidence
+
+The replay leaves the frozen `residual_reference` pending and IR-ineligible.
+It does not verify later amendments, the effect on existing licences, or
+whether any general savings apply.

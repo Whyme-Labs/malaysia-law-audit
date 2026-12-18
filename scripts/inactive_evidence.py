@@ -20,12 +20,13 @@ ROUTES = (
     (("inactive-07",), "act350_schedule", ("corpus", "reprint")),
     (("inactive-08",), "act176_definition", ("corpus", "mida-reprint", "bottling-regulations")),
     (("inactive-09",), "act502_vesting", ("act502", "act665", "vesting-order")),
+    (("inactive-10",), "act671_transition", ("corpus", "original", "updated", "notice")),
     (("inactive-12",), "act812_insertion", ("corpus", "finance", "sales-tax")),
     (("inactive-13", "inactive-14", "inactive-15", "inactive-16", "inactive-17", "inactive-18"),
      "art17_reprint", ("corpus", "reprint")),
     (("inactive-19",), "constitution163_reference", ("corpus", "reprint", "amendment")),
 )
-DOC_ONLY = {"inactive-10"}
+DOC_ONLY = set()
 
 
 def need(ok, message):

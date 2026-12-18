@@ -54,6 +54,44 @@ the same paired check. The CLI fails closed with a nonzero exit and no
 JSON if a required input or source pin is wrong. No command downloads
 sources, changes classifications, or decides legal applicability.
 
+### Batch source-evidence replay
+
+A batch runs named local verifiers rather than importing earlier receipts.
+Use a JSON manifest with the exact frozen `corpus_revision`. Each item
+selects a case and binds exactly its input roles. Paths may be absolute
+or relative to the manifest's directory:
+
+    {
+      "corpus_revision": "e2e0370cae38ddf8a944581bbabdbce4c56377a6",
+      "replays": [
+        {"case": "inactive-13", "inputs": {"corpus": "./corpus", "reprint": "./constitution-2020.pdf"}},
+        {"case": "inactive-10", "inputs": {"corpus": "./corpus", "original": "./act671-original.pdf",
+                                         "updated": "./act671-agc.pdf", "notice": "./pub518-2011.pdf"}}
+      ]
+    }
+
+    python3 scripts/inactive_evidence.py --batch-manifest manifest.json
+
+A grouped route needs just one selector. For example, selecting inactive-13
+checks thirteen through eighteen; listing inactive-18 too is rejected as
+duplicate coverage. `--require-all-runnable` rejects a manifest that omits
+any registered runnable route before making any checks. It does not create
+a route for inactive-11 or guarantee that the declared files will pass.
+
+Every frozen case appears exactly once. A case is
+`verified_this_run` only after its local verifier succeeds and the receipt
+matches the declared case identity, historical review state and corpus
+claim. `failed` means a selected route was attempted and did not pass.
+`not_run` means an available route was not selected. `replay_unavailable`
+means no runnable route is registered, not that a source was checked or
+could never be recovered. Verified PDF-only routes explicitly say they did
+not check corpus pins. An earlier receipt cannot mark a case verified.
+
+The batch exits 0 if all selected runs pass (which need not be all cases),
+1 if a selected run fails (JSON still reports all outcomes), or 2 without
+JSON if manifest preflight fails. No command reclassifies a case or
+determines legal effect.
+
 ## Optional Act 197 source replay (inactive-04)
 
 These three public SSM documents distinguish a literal reference from

@@ -34,6 +34,15 @@ def need(ok, message):
         raise ValueError(message)
 
 
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        need(key not in result, f"duplicate JSON key: {key}")
+        result[key] = value
+    return result
+
+
 def load_registry():
     r = json.loads((ROOT / REG).read_bytes())
     cases = {row["review_id"]: row for row in r["cases"]}
@@ -114,11 +123,77 @@ def run_replay(route, bindings, cases, revision):
     if completed.returncode:
         message = completed.stderr.strip() or f"verifier exited {completed.returncode}"
         raise ValueError(message.removeprefix("BLOCKED: "))
-    receipt = json.loads(completed.stdout)
+    receipt = json.loads(completed.stdout, object_pairs_hook=unique_object)
     need(isinstance(receipt, dict), "invalid replay receipt")
     checks_corpus = "corpus" in roles
     check_receipt(receipt, ids, cases, revision, checks_corpus=checks_corpus)
     return ids, receipt, checks_corpus
+
+
+
+def read_batch_manifest(path, revision, routes, *, require_all):
+    manifest = json.loads(path.read_bytes(), object_pairs_hook=unique_object)
+    need(isinstance(manifest, dict) and manifest.keys() == {"corpus_revision", "replays"},
+         "batch manifest must contain exactly corpus_revision and replays")
+    need(manifest["corpus_revision"] == revision, "batch manifest corpus revision mismatch")
+    need(isinstance(manifest["replays"], list), "batch replays must be a list")
+    runs = {}
+    for item in manifest["replays"]:
+        need(isinstance(item, dict) and item.keys() == {"case", "inputs"},
+             "each batch replay must contain exactly case and inputs")
+        selected = item["case"]
+        need(isinstance(selected, str) and selected in routes, "batch case has no runnable source verifier")
+        route = routes[selected]
+        canonical = route[0][0]
+        need(canonical not in runs, f"duplicate batch route: {canonical} (selected {selected})")
+        values = item["inputs"]
+        need(isinstance(values, dict) and values.keys() == set(route[2]),
+             f"{selected}: inputs must name exactly {', '.join(route[2])}")
+        need(all(isinstance(v, str) and v.strip() and "\0" not in v for v in values.values()),
+             f"{selected}: each input path must be a nonempty string")
+        bindings = [f"{role}={path.parent / values[role]}" for role in route[2]]
+        runs[canonical] = (selected, route, bindings)
+    if require_all:
+        required = {route[0][0] for route in routes.values()}
+        missing = sorted(required.difference(runs))
+        need(not missing, f"missing runnable batch route(s): {', '.join(missing)}")
+    return runs
+
+
+def run_batch(runs, cases, routes, revision):
+    rows = {i: inventory_row(case, routes.get(i)) for i, case in cases.items()}
+    for i, row in rows.items():
+        row["batch_status"] = "not_run" if i in routes else "replay_unavailable"
+
+    reports = []
+    for canonical, (selected, route, bindings) in runs.items():
+        ids = route[0]
+        outcome = {"route_id": canonical, "selected_case_id": selected, "covers": ids}
+        try:
+            checked, receipt, checks_corpus = run_replay(route, bindings, cases, revision)
+        except (OSError, ValueError, KeyError, RuntimeError) as exc:
+            outcome.update(status="failed", error=str(exc))
+            for i in ids:
+                rows[i]["batch_status"] = "failed"
+        else:
+            outcome.update(status="verified_this_run", verified_source_case_ids=checked,
+                           corpus_pins_checked_this_run=checks_corpus, source_replay_metadata=receipt)
+            for i in ids:
+                rows[i].update(batch_status="verified_this_run", replayed_this_run=True,
+                               corpus_pins_checked_this_run=checks_corpus)
+        reports.append(outcome)
+
+    counts = {status: 0 for status in ("verified_this_run", "failed", "not_run", "replay_unavailable")}
+    for row in rows.values():
+        counts[row["batch_status"]] += 1
+    return {
+        "corpus_revision": revision,
+        "case_counts": counts,
+        "cases": list(rows.values()),
+        "verified_source_case_ids": [i for i, row in rows.items() if row["replayed_this_run"]],
+        "batch_runs": reports,
+        "scope": "Textual source evidence only; no legal classification is changed",
+    }, bool(counts["failed"])
 
 
 def main():
@@ -126,9 +201,22 @@ def main():
     p.add_argument("--case", help="limit output to one review ID")
     p.add_argument("--replay", action="store_true", help="run the selected existing verifier")
     p.add_argument("--input", action="append", default=[], metavar="ROLE=PATH")
+    p.add_argument("--batch-manifest", type=Path, help="run listed local-input routes and report every case")
+    p.add_argument("--require-all-runnable", action="store_true",
+                   help="reject batch manifests that omit any runnable route")
     args = p.parse_args()
     try:
         revision, cases, routes = load_registry()
+        need(not args.require_all_runnable or args.batch_manifest is not None,
+             "--require-all-runnable requires --batch-manifest")
+        if args.batch_manifest is not None:
+            need(args.case is None and not args.replay and not args.input,
+                 "--batch-manifest cannot be combined with --case, --replay or --input")
+            runs = read_batch_manifest(args.batch_manifest, revision, routes,
+                                       require_all=args.require_all_runnable)
+            result, failed = run_batch(runs, cases, routes, revision)
+            print(json.dumps(result, indent=2))
+            return int(failed)
         need(args.case is None or args.case in cases, "unknown review ID")
         need(not args.input or args.replay, "--input requires --replay")
         ids = (args.case,) if args.case else tuple(cases)
@@ -148,4 +236,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

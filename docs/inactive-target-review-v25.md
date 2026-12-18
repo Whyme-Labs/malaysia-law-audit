@@ -258,10 +258,10 @@ references are outside this six-row replay, not classified by it.
 | inactive-17 | Article 28A(4), a separate pre-Malaysia-Day deeming clause explicitly scoped to Article 25 | 61 |
 | inactive-18 | Article 43(7), which refers to how citizenship was acquired | 85 |
 
-The published pages were inspected in the AGC PDF's web rendering, but the
-downloaded PDF bytes were unavailable. The inventory therefore marks these
-cases **documented only**, not source-replayable. To check the exact pinned
-corpus files, clause positions, and textual qualifiers separately:
+The 2025 pages were inspected in the AGC PDF's web rendering, but those
+PDF bytes are not replay-verified. The 2020 edition below is separate.
+To check the exact pinned corpus files, clause positions, and textual
+qualifiers without supplying any PDF:
 
     python3 scripts/verify_art17_retained_references.py --corpus /path/to/corpus
     python3 -m unittest test_art17_retained_references
@@ -397,3 +397,31 @@ The command checks the three frozen corpus provisions against their recorded
 pins and verifies PDF byte hashes before checking the dated page locators.
 The frozen `context_review`, `independent_review_pending`, and IR
 ineligibility remain unchanged.
+
+### Optional source replay using the 15 October 2020 English reprint
+
+The [AGC English 2020 reprint](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Federal%20Constitution%20%28Reprint%202020%29.pdf#page=40)
+is separately byte-pinned. It marks Article 17 repealed at PDF p40 and its
+editorial retention note identifies the same six clauses at p41. Each
+reference is checked in its own body, not just in the note. The physical page
+numbers differ from the 2025 rendering above:
+
+| Frozen records | Clause(s) | 2020 PDF page |
+| --- | --- | --- |
+| inactive-13 | 25(1) | 48 |
+| inactive-14, inactive-15 | 25(1A), 25(2), checked separately | 50 |
+| inactive-16 | 28(1)(a), with its chapter-scope parent | 54 |
+| inactive-17 | 28A(4), the separate Malaysia-Day clause | 58 |
+| inactive-18 | 43(7) | 82 |
+
+With Python 3.10+, Poppler, the exact 2020 PDF and pinned corpus:
+
+    python3 scripts/inactive_evidence.py --case inactive-13 --replay \
+      --input corpus=/path/to/frozen/corpus \
+      --input reprint=/path/to/federal-constitution-2020.pdf
+
+Selecting any of inactive-13 through inactive-18 runs the same six-case
+replay. It does not verify 2025 PDF bytes or the Eighth Schedule provisions.
+The earlier standalone corpus verifier still checks only corpus pins and
+2025 locator metadata. Neither replay determines anyone's citizenship
+status, legal effect, or IR eligibility.

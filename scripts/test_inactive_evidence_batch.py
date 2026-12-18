@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -92,6 +93,42 @@ class BatchEvidenceTests(unittest.TestCase):
         self.assertFalse(rows["inactive-04"]["corpus_pins_checked_this_run"])
         self.assertTrue(rows["inactive-18"]["corpus_pins_checked_this_run"])
         self.assertFalse(rows["inactive-11"]["replayed_this_run"])
+
+    def test_path_check_reports_every_gap_without_starting_any_verifier(self):
+        with tempfile.TemporaryDirectory() as root:
+            root = Path(root)
+            (root / "wrong.pdf").mkdir()
+            (root / "corpus-file").write_text("not a directory")
+            (root / "ok-corpus").mkdir()
+            (root / "not-a-pdf").write_text("this is an unchecked regular file")
+            manifest = root / "manifest.json"
+            manifest.write_text(json.dumps({"corpus_revision": self.revision, "replays": [
+                {"case": "inactive-06", "inputs": {"corpus": "./corpus-file", "reprint": "./wrong.pdf",
+                                                  "amendment": "./missing.pdf"}},
+                {"case": "inactive-07", "inputs": {"corpus": "./ok-corpus", "reprint": "./not-a-pdf"}},
+            ]}))
+            runs = audit.read_batch_manifest(manifest, self.revision, self.routes, require_all=False)
+            with patch.object(subprocess, "run") as child:
+                result, failed = audit.check_batch_input_paths(runs, self.revision)
+            child.assert_not_called()
+            self.assertTrue(failed)
+            self.assertEqual(result["verified_source_case_ids"], [])
+            self.assertEqual(result["mode"], "path_metadata_only")
+            route, present = result["routes"]
+            self.assertEqual(route["route_id"], "inactive-05")
+            self.assertEqual(route["covers"], ("inactive-05", "inactive-06"))
+            self.assertEqual(route["path_status"], "input_path_gaps")
+            self.assertEqual([(g["role"], g["issue"]) for g in route["input_path_gaps"]],
+                             [("corpus", "wrong_path_kind"), ("reprint", "wrong_path_kind"),
+                              ("amendment", "missing_path")])
+            self.assertEqual(present["path_status"], "paths_present")
+            self.assertEqual(present["input_path_gaps"], [])
+            with patch.object(subprocess, "run") as child:
+                result, failed = audit.check_batch_input_paths(
+                    {"inactive-07": runs["inactive-07"]}, self.revision)
+            child.assert_not_called()
+            self.assertFalse(failed)
+            self.assertEqual(result["verified_source_case_ids"], [])
 
     def test_malformed_and_incomplete_child_outputs_do_not_cover_any_rows(self):
         runs = self.manifest([self.entry(i) for i in ("inactive-13", "inactive-05", "inactive-10")])

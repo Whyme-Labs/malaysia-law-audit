@@ -45,7 +45,11 @@ below:
       --input amendment=/path/to/a1176.pdf
 
 A successful replay includes the existing verifier's metadata and names
-the case IDs it actually checked. Choosing inactive-05 or inactive-06 runs
+the case IDs it actually checked. The top-level `corpus_revision` identifies
+the frozen register, not what was replayed. On success,
+`corpus_pins_checked_this_run` is true only for a verifier that took corpus
+input and explicitly reported the same pinned revision, and false for a
+PDF-only check. Choosing inactive-05 or inactive-06 runs
 the same paired check. The CLI fails closed with a nonzero exit and no
 JSON if a required input or source pin is wrong. No command downloads
 sources, changes classifications, or decides legal applicability.

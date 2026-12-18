@@ -81,8 +81,12 @@ def parse_inputs(bindings, roles):
     return inputs
 
 
-def check_receipt(receipt, ids, cases, revision):
-    need(receipt.get("corpus_revision", revision) == revision, "replay receipt has wrong corpus revision")
+def check_receipt(receipt, ids, cases, revision, *, checks_corpus):
+    if checks_corpus:
+        need("corpus_revision" in receipt, "corpus-backed replay receipt omitted its corpus revision")
+        need(receipt["corpus_revision"] == revision, "replay receipt has wrong corpus revision")
+    else:
+        need("corpus_revision" not in receipt, "PDF-only replay receipt cannot claim corpus verification")
     if len(ids) == 1:
         need(receipt.get("review_id") == ids[0], "replay receipt has wrong case identity")
     else:
@@ -106,8 +110,9 @@ def run_replay(route, bindings, cases, revision):
         raise ValueError(message.removeprefix("BLOCKED: "))
     receipt = json.loads(completed.stdout)
     need(isinstance(receipt, dict), "invalid replay receipt")
-    check_receipt(receipt, ids, cases, revision)
-    return ids, receipt
+    checks_corpus = "corpus" in roles
+    check_receipt(receipt, ids, cases, revision, checks_corpus=checks_corpus)
+    return ids, receipt, checks_corpus
 
 
 def main():
@@ -126,10 +131,11 @@ def main():
         if args.replay:
             need(args.case is not None, "--replay requires --case")
             need(args.case in routes, "no runnable source verifier for that review ID")
-            checked, receipt = run_replay(routes[args.case], args.input, cases, revision)
+            checked, receipt, checks_corpus = run_replay(routes[args.case], args.input, cases, revision)
             result["cases"][0]["replayed_this_run"] = True
             result["verified_source_case_ids"] = checked
             result["source_replay_metadata"] = receipt
+            result["corpus_pins_checked_this_run"] = checks_corpus
     except (OSError, ValueError, KeyError) as exc:
         p.exit(2, f"BLOCKED: {exc}\n")
     print(json.dumps(result, indent=2))

@@ -92,10 +92,38 @@ contracts. They are not replacement text for the deleted Act 671 s68.
 The [SC-hosted text of P.U. (B) 518/2011](https://www.sc.com.my/api/documentms/download.ashx?id=e4f2621a-2042-4356-aaab-57807995b8e3#page=1)
 records 3 October 2011 for A1406 except paragraph 25(a). This is
 corroboration from identified editions, not a fresh verification of the
-enacted A1406 Gazette or the [exact AGC reprint cited by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3252998_BI/Act%20671%20%28Online%202026%29.pdf)
-(cover dated 5 February 2024; PDF bytes not retrieved). Keep this occurrence
+original A1406 Gazette. The optional replay below separately byte-checks
+the AGC edition cited by the corpus. Keep this occurrence
 in contextual review with no IR eligibility. The continued reference alone
 does not determine the effect of any particular historical licence or notice.
+
+### Optional Act 671 source replay
+
+The [original SC-hosted Act 671](https://www.sc.com.my/api/documentms/download.ashx?id=d15d8121-57ce-44f9-a3e1-36da0191b965#page=86)
+is dated 28 September 2007. It contains the former licence-duration
+section 68 (PDF p86) and the transitional section 384(1), (6)(a)
+(pp311, 313). The [AGC updated version cited by the frozen corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3252998_BI/Act%20671%20%28Online%202026%29.pdf#page=136)
+is dated 5 February 2024 on its cover despite the URL's 2026 filename.
+It disclaims authentic-text status, records the section 68 deletion on
+PDF p136, and retains section 384(1), (6)(a) at pp547, 550. The clause at
+p550 matches the frozen corpus line after normalizing PDF line wrapping
+and letter case. Its reference concerns specifying an expiry date by
+written notice to a holder of a licence deemed held under subsection (1),
+not a new licence grant. The [SC-hosted appointment notice](https://www.sc.com.my/api/documentms/download.ashx?id=e4f2621a-2042-4356-aaab-57807995b8e3#page=1)
+is checked separately and retains its express paragraph 25(a) exception.
+
+With Python 3.10+, Poppler, the exact frozen corpus files and three PDFs:
+
+    python3 scripts/inactive_evidence.py --case inactive-10 --replay \
+      --input corpus=/path/to/frozen/corpus \
+      --input original=/path/to/sc-act671-2007.pdf \
+      --input updated=/path/to/agc-act671-2024.pdf \
+      --input notice=/path/to/pub-518-2011.pdf
+
+This replay verifies byte pins for the named editions, not the latest law. It does not byte-check the later SC consolidation
+described above or independently inspect the original A1406 Gazette.
+No frozen classification, licence status, or the legal effect of any
+individual notice is decided by this replay.
 
 ## Optional Act 502 scoped vesting replay (inactive-09)
 

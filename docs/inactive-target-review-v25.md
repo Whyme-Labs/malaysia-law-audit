@@ -92,6 +92,17 @@ The batch exits 0 if all selected runs pass (which need not be all cases),
 JSON if manifest preflight fails. No command reclassifies a case or
 determines legal effect.
 
+To prepare a batch, check all selected input paths at once:
+
+    python3 scripts/inactive_evidence.py --batch-manifest manifest.json --check-input-paths
+
+This checks filesystem metadata only: the corpus role must point to a directory
+and document roles to regular files. It lists all absent, inaccessible, or
+wrong-kind paths together. A present file need not be a PDF, a matching edition
+or a valid corpus input. It never runs a verifier and always reports zero
+verified cases. Exit 0 means all selected paths have the expected kind, exit 1
+reports path gaps in JSON, and an invalid manifest still exits 2 without JSON.
+
 ## Optional Act 197 source replay (inactive-04)
 
 These three public SSM documents distinguish a literal reference from

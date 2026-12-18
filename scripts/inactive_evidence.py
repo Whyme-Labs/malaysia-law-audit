@@ -17,6 +17,7 @@ ROUTES = (
     (("inactive-04",), "act197_saving", ("reprint", "amendment", "notice")),
     (("inactive-05", "inactive-06"), "act530_reference", ("corpus", "reprint", "amendment")),
     (("inactive-07",), "act350_schedule", ("corpus", "reprint")),
+    (("inactive-08",), "act176_definition", ("corpus", "mida-reprint", "bottling-regulations")),
     (("inactive-09",), "act502_vesting", ("act502", "act665", "vesting-order")),
     (("inactive-12",), "act812_insertion", ("corpus", "finance", "sales-tax")),
 )

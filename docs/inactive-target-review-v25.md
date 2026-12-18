@@ -338,3 +338,33 @@ provision files at the same paths), and exact MIDA and Customs regulation PDFs:
 The replay leaves the frozen `residual_reference` pending and IR-ineligible.
 It does not verify later amendments, the effect on existing licences, or
 whether any general savings apply.
+
+## Federal Constitution: retained Article 163 and separate Article 162(4) saving (inactive-19)
+
+The [AGC English reprint as at 15 October 2020](https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Federal%20Constitution%20%28Reprint%202020%29.pdf#page=310)
+has the Article 163 cross-reference in Article 162(1) at PDF p310, the
+Article 163 repeal marker at p312, and an editorial note explaining why
+the reference was retained at p314. The note is not a new enactment.
+
+In the [original Constitution (Amendment) Act 1963](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/No.25%20of%201964%20BI.pdf#page=3),
+the document itself identifies Act No. 25 of 1963 despite the `1964` URL
+filename. Section 8 at PDF p3 (printed p241) invokes a Schedule. Its separate
+rows on PDF p4 (printed p242) repeal Articles 163–165 in full, but for
+Article 162 reach only clause (4) and preserve orders made under that
+clause. The Act's cover gives 29 August 1963 for provisions not subject
+to its separate dates. The saving in the Article 162(4) row is not attached
+to Article 163 and the Schedule does not name Article 162(1) for repeal.
+
+With Python 3.10+, Poppler, Tesseract's English model and exact copies
+of those two public PDFs:
+
+    python3 scripts/inactive_evidence.py --case inactive-19 --replay \
+      --input corpus=/path/to/frozen/corpus \
+      --input reprint=/path/to/federal-constitution-2020.pdf \
+      --input amendment=/path/to/act-25-of-1963.pdf
+
+The verifier binds both PDFs by SHA-256 before extraction and checks the
+two pinned corpus files. It prints page locators and leaves the frozen
+`context_review`, `independent_review_pending`, and IR ineligibility
+unchanged. It does not determine present constitutional effect or the
+status of a specific order or of any historical regulation.

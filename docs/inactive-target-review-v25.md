@@ -368,3 +368,32 @@ two pinned corpus files. It prints page locators and leaves the frozen
 `context_review`, `independent_review_pending`, and IR ineligibility
 unchanged. It does not determine present constitutional effect or the
 status of a specific order or of any historical regulation.
+
+## Act 593: irregular statements and the separate section 256 reference (inactive-02)
+
+Two *Laws of Malaysia* reprints published by the Commissioner of Law Revision,
+Malaysia, identify Act 593 and are reproduced as PDFs by independent archives.
+The [January 2006 reprint](https://www.vertic.org/media/National%20Legislation/Malaysia/MY_Criminal_Procedure_Code.pdf#page=175)
+includes the section 115 recording provision at PDF p72, section 256 at p108 and
+both alternatives in section 420 at p175. The [October 2018 reprint](https://cyrilla.org/api/files/1568727997327dm3cpb84eaw.pdf#page=216)
+marks section 115 deleted at PDF p81, still has a separate section 256 at p129,
+and still names both in section 420 at p216. The deletion does not erase the
+textual section 256 alternative.
+
+The 2018 reprint's editorial note attributes the section 115 deletion to s16
+of Act A1274 and gives 7 September 2007. The [AGC locator for A1274 s16](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3031032_BM/Akta%20A1274.pdf#page=12)
+is provided for follow-up. The replay checks the reprint note, **not** the
+original amendment or its appointment notice. It does not establish a saving
+rule, what happened to a particular statement, or its admissibility.
+
+With Python 3.10+, Poppler and both exact PDF copies described above:
+
+    python3 scripts/inactive_evidence.py --case inactive-02 --replay \
+      --input corpus=/path/to/frozen/corpus \
+      --input older-reprint=/path/to/cpc-january-2006.pdf \
+      --input later-reprint=/path/to/cpc-october-2018.pdf
+
+The command checks the three frozen corpus provisions against their recorded
+pins and verifies PDF byte hashes before checking the dated page locators.
+The frozen `context_review`, `independent_review_pending`, and IR
+ineligibility remain unchanged.

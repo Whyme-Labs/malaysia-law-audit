@@ -13,6 +13,7 @@ REG = "formal/inactive-target-review.json"
 # Routes record how to call existing verifiers, not duplicate source locators.
 ROUTES = (
     (("inactive-01",), "act593_alternative", ("corpus", "code", "amendment")),
+    (("inactive-02",), "act593_statement", ("corpus", "older-reprint", "later-reprint")),
     (("inactive-03",), "act140_branch", ("corpus", "reprint")),
     (("inactive-04",), "act197_saving", ("reprint", "amendment", "notice")),
     (("inactive-05", "inactive-06"), "act530_reference", ("corpus", "reprint", "amendment")),

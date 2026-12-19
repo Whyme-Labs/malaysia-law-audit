@@ -39,6 +39,15 @@ validation-stack or CI gate. The [coverage marker](docs/act265-source-binding.md
 records source locators only for s60E(1)(a)–(c); the structural result
 remains page-only and unparsed.
 
+### Optional checks for subsection labels in source PDFs
+
+These read-only checks use Python and Poppler's `pdftotext`:
+
+- [Act 415, section 3](docs/act415-s3-physical-label-evidence.md): distinguish opening labels from inline references on PDF page 5.
+- [Act 641, section 35](docs/act641-s35-physical-label-evidence.md): check opening labels and extracted spacing on PDF page 27.
+
+Each guide gives the pinned PDF, its hash and the replay command. These checks are not validation-stack or CI gates and do not establish corpus equivalence or legal effect.
+
 ## What a pass means
 
 Python and JavaScript verify selected evidence and extract and replay findings against the pinned snapshot. Lean checks encoded, finite model claims. Some checks prove fixed arithmetic or fixture results, not exhaustive agreement with the input rows or statute. Unreadable or unparsed sources, unresolved references, and unresolved commencement are not clean findings. This is not a proof of corpus completeness, legal interpretation, or operative law.

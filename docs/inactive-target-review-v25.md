@@ -255,6 +255,13 @@ corroborates that substitution; this replay pins only the two AGC PDFs,
 not the A1596 PDF or an independent commencement notice. Matching the
 provision identity does not require the later wording to equal the original.
 
+For the Sales Tax Act PDF, the [archived Act 806 copy](https://mylegal2u.com/law/act-806/2026-10-26-6431b678.pdf)
+matches the pinned AGC bytes: 121 PDF pages, SHA-256
+`6431b678a30025dc4a5f8777d42e91f8409df63e0592c2e63446bec004e19233`.
+This is a fallback download for **Act 806 only**. The replay also requires
+the exact pinned English Act 812 PDF. A same-edition copy with a different
+hash does not qualify. Recovering Act 806 alone does not complete the replay.
+
 With Python 3.10+, pdftotext, those two AGC PDFs and the pinned local
 corpus (or its five byte-identical provision files at the same paths):
 

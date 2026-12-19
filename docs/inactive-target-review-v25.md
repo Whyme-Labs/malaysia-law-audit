@@ -274,6 +274,14 @@ it emits metadata without source text. It does not change the scanner
 or the frozen row (`context_exclusion`, `independent_review_pending`,
 IR-ineligible), assess current law, or interpret any deduction.
 
+## Act 791: dated updated-text locators (inactive-11)
+
+The [1 January 2024 English Act 791 copy](https://mylegal2u.com/law/act-791/2026-10-26-6316ef37.pdf) is 543,534 bytes and 66 PDF pages, SHA-256 `6316ef373ddc5491f2e16d39c90e3b6183c6158bf723e4d5bad91e513ae2ac45`. Its cover identifies it as the Attorney General’s Chambers’ updated text; the bytes were obtained from the mirror, not compared with the [AGC-hosted file](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2039295_BI/ACT%20791%20as%20at%201%20January%202024%20%20%28Final%29.pdf).
+
+On PDF page 11, s3(2) names both sections 21 and 66. The body on PDF page 60 marks s66 deleted by Act 851; the contents entry on page 7 is not the body locator. With a local copy `act791.pdf`, check the hash and use `pdftotext -layout -f 11 -l 11 act791.pdf -` and `pdftotext -layout -f 60 -l 60 act791.pdf -` to inspect the two lines.
+
+This is separately dated source-location evidence. It does not replay the original Act 851 PDF, establish current text or legal effect, change the frozen review row, or add an inactive-target batch replay route.
+
 ## Optional Act 593 alternative-trigger replay (inactive-01)
 
 The exact [4 July 2023 AGC updated text used by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1841142_BI/Act%20593%20-%20Muktamad%20as%20at%204.7.23%20%281.12.23%29%20%282%29.pdf#page=106)

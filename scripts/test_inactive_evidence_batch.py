@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -67,6 +68,22 @@ class BatchEvidenceTests(unittest.TestCase):
         self.assertTrue(failed)
         self.assertEqual(result["case_counts"]["failed"], 1)
         self.assertIn("duplicate JSON key", result["batch_runs"][0]["error"])
+
+    def test_empty_manifest_is_refused_by_batch_and_path_check(self):
+        with tempfile.TemporaryDirectory() as root:
+            manifest = Path(root) / "manifest.json"
+            manifest.write_text(json.dumps({"corpus_revision": self.revision, "replays": []}),
+                                encoding="utf-8")
+            for flags in ([], ["--check-input-paths"], ["--require-all-runnable"]):
+                with self.subTest(flags=flags):
+                    result = subprocess.run(
+                        [sys.executable, str(Path(audit.__file__).resolve()), "--batch-manifest",
+                         str(manifest), *flags],
+                        capture_output=True, text=True, encoding="utf-8", check=False,
+                    )
+                    self.assertEqual(result.returncode, 2)
+                    self.assertEqual(result.stdout, "")
+                    self.assertIn("batch manifest must select at least one replay", result.stderr)
 
     def test_optional_completeness_rejects_omissions_before_pass(self):
         with self.assertRaisesRegex(ValueError, "missing runnable batch route"):

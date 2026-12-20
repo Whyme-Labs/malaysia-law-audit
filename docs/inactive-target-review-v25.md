@@ -87,6 +87,8 @@ means no runnable route is registered, not that a source was checked or
 could never be recovered. Verified PDF-only routes explicitly say they did
 not check corpus pins. An earlier receipt cannot mark a case verified.
 
+A batch manifest must select at least one route, including in path-check mode.
+Use the inventory command without a batch manifest to list cases without checks.
 The batch exits 0 if all selected runs pass (which need not be all cases),
 1 if a selected run fails (JSON still reports all outcomes), or 2 without
 JSON if manifest preflight fails. No command reclassifies a case or

@@ -1,0 +1,49 @@
+# Source-evidence index
+
+Choose a guide by the question you want to reproduce. These checks verify
+named local inputs, not current law or applicability. A published command
+does not mean its exact inputs are currently downloadable. Match the
+role-specific hashes in each guide before running it; a later edition or
+a similarly named mirror is not a substitute. Each guide identifies its
+source and distinguishes agency PDFs, archived copies, and corpus files.
+
+## Inactive-reference batch
+
+- [Inactive-target evidence register](inactive-target-review-v25.md): Which frozen cases can my local inputs replay? Use `verified_source_case_ids` for what the current run verified. A path check only checks that inputs are present; a partial batch and the historical 14/19 result are separate.
+
+## Standalone checks
+
+These guides do not add cases to the inactive-reference batch.
+
+### Page layout and reference boundaries
+
+- [Act 415 s3](act415-s3-physical-label-evidence.md): Which page-5 numerals open subsections, and which are inline references?
+- [Act 641 s35](act641-s35-physical-label-evidence.md): Which numerals open subsections, and what spacing does the dated PDF extract?
+- [Act 777 s266](act777-s266-physical-label-evidence.md): How do the first five markers differ between the enacted and updated SSM copies?
+- [Act 611 s35](act611-s35-label-evidence.md): How does the opening label differ between the archived 2018 copy and the 2023 AGC reprint?
+- [Act 613 running headers](act613-running-header-evidence.md): Where do two running headers interrupt provision text across physical pages?
+- [Act 171 s34](act171-s34-wrap-evidence.md): Which line-start `(7)` opens a subsection, and which continues a reference in the Putrajaya copy?
+- [Act 758 s226](act758-s226-marker-evidence.md): Which edition prints the opening `(1)`, and where does the later reference appear?
+- [Act 777 s388](act777-s388-physical-label-evidence.md): Which `(2)` is the actual subsection, and which completes a reference inside another subsection?
+- [Act 671 s298](act671-s298-physical-label-evidence.md): Where does the dated PDF keep the reference inline while the corpus wraps it?
+- [Act 758 s134](act758-s134-physical-label-evidence.md): Which numeral begins the continued reference line in each dated edition?
+- [Act 759 s146](act759-s146-physical-label-evidence.md): Where does the companion provision wrap, and what date is printed on its cover?
+- [Act 731 ss31 and 37](act731-reference-wraps.md): Which line-start numerals continue references, and how are they separated from neighboring provisions?
+
+### Title, wording, and publication dates
+
+- [Act 446 and A1604](act446-title-gazette-evidence.md): What do the separately pinned amendment, Gazette notice, and updated text print about the title and territorial wording?
+- [Act 498 and A1489](act498-a1489-title-lineage.md): Where does the enacted amendment change the title, and where does the dated SC consolidation print it?
+- [Act 717 archived title](act717-archived-title-evidence.md): Does the pinned archived English copy include “Act” in the cover title and short title?
+- [Act 397 and A1399](act397-exact-title-evidence.md): How do the title command, dated reprint, and MIDA copy’s cover and body differ?
+- [Act 242 and A1550](act242-a1550-title-lineage.md): How do the dated AGC edition and the two pinned amendment corpus provisions distinguish the long and short titles?
+- [Act 671 and A1437](act671-trustee-offence-source-replay.md): Which of the two checked publications prints the extra “of” in each of two clauses? The intermediate edition is not an input.
+- [Act 611 archived identity](act611-archived-identity.md): Does the archived 2018 copy identify itself as Act 611 and name Act 90 separately?
+- [Acts 568 and 571](act568-act571-edition-date-evidence.md): What do the two archived covers call their dates, and what wording appears separately in section 1?
+- [Act 674](act674-commencement-source-replay.md): How do the dated AGC cover, page note, and frozen corpus metadata label the date?
+- [Act 731 publication dates](act731-commencement-source.md): Which date appears on the cover, and which appears in the bracketed note in the AGC and BNM copies?
+- [Act 710 editions](act710-edition-source.md): How do the August updated text and November Commissioner reprint differ in cover date and role while citing the same earlier notice?
+
+## Locator only
+
+- [Act 714 and Act 811](act714-act811-source-identity.md): What does the file advertised under Act 811 actually identify itself as? The guide records exact bytes for two located documents, but not the original enacted Act 811 or an executable replay.

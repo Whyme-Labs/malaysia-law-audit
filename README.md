@@ -39,6 +39,8 @@ validation-stack or CI gate. The [coverage marker](docs/act265-source-binding.md
 records source locators only for s60E(1)(a)–(c); the structural result
 remains page-only and unparsed.
 
+See the [source-evidence index](docs/source-evidence-index.md) to choose a batch replay, a standalone check, or a source locator.
+
 ### Optional checks for subsection labels in source PDFs
 
 These read-only checks use Python and Poppler's `pdftotext`:

@@ -12,7 +12,13 @@ Page references below are 1-based physical PDF pages.
 
 The [regulator's legislation register](https://www.sc.com.my/regulation/acts/securities-commission-malaysia-act-1993)
 lists the commencement separately as 15 September 2015 and cites P.U.(B) 368/2015.
-The stand-alone Gazette notification was not replayed here. The two PDFs can be
-checked with `sha256sum`, `pdfinfo`, and `pdftotext -layout -f N -l N file.pdf -`.
+The stand-alone Gazette notification was not replayed here. With Poppler’s `pdftotext` available, replay the two PDFs:
+
+```sh
+python3 scripts/replay_act498_a1489_title_lineage.py \
+  --amendment /path/A1489.pdf --consolidation /path/Act498-2017.pdf
+```
+
+The command checks each PDF’s byte pin and page count, then replays the Gazette publication-date and short-title wording. It does not verify the standalone commencement notice.
 This is a dated source note, not a current consolidation, a legal-effect
 determination or a change to classification or replay coverage.

@@ -138,6 +138,7 @@ def read_batch_manifest(path, revision, routes, *, require_all):
          "batch manifest must contain exactly corpus_revision and replays")
     need(manifest["corpus_revision"] == revision, "batch manifest corpus revision mismatch")
     need(isinstance(manifest["replays"], list), "batch replays must be a list")
+    need(manifest["replays"], "batch manifest must select at least one replay")
     runs = {}
     for item in manifest["replays"]:
         need(isinstance(item, dict) and item.keys() == {"case", "inputs"},

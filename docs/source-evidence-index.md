@@ -44,6 +44,8 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 731 publication dates](act731-commencement-source.md): Which date appears on the cover, and which appears in the bracketed note in the AGC and BNM copies?
 - [Act 710 editions](act710-edition-source.md): How do the August updated text and November Commissioner reprint differ in cover date and role while citing the same earlier notice?
 
+- [Act 613 and A1761](act613-a1761-title-evidence.md): What title wording is printed in the original amendment and dated BNM cover, and what differs in the corpus metadata?
+
 ## Locator only
 
 - [Act 714 and Act 811](act714-act811-source-identity.md): What does the file advertised under Act 811 actually identify itself as? The guide records exact bytes for two located documents, but not the original enacted Act 811 or an executable replay.

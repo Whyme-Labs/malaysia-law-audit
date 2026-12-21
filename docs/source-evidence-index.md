@@ -49,4 +49,6 @@ These guides do not add cases to the inactive-reference batch.
 
 ## Locator only
 
+- [Act 437 and A1589](act437-a1589-gazette-locator.md): Which Gazette notice does the AGC register cite for Part IV, and what does the later revised edition separately report?
+
 - [Act 714 and Act 811](act714-act811-source-identity.md): What does the file advertised under Act 811 actually identify itself as? The guide records exact bytes for two located documents, but not the original enacted Act 811 or an executable replay.

@@ -9,3 +9,9 @@ python3 scripts/replay_act777_s388_label_evidence.py --pdf ACT777.pdf --corpus-s
 The PDF requires `pdftotext`. Physical page 412 includes the actual subsection (2). On physical page 413, the second line-start marker in `[3, 2, 4, 5]` completes a cross-reference from the preceding line within subsection (3), not a new subsection. Page 414 opens section 389. The pinned corpus retains the same wrap. The exact input pair passes; role substitution and single-byte changes to either input are refused.
 
 This is a publication/layout witness for #183, not a general parser change, legal conclusion, assessment of sanctions, or change to the source coverage register.
+
+To compare the whole terminal subsection (5), add `--whole-clause` to the
+command. The additional check compares the full paragraph on physical page
+413 with the terminal frozen corpus paragraph, folding only whitespace. The
+separate subsection (2) on physical page 414 is not part of the comparison.
+The default command and its JSON output are unchanged.

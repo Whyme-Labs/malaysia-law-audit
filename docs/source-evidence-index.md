@@ -25,7 +25,7 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 613 value-dependent clauses](act613-value-clause-evidence.md): Do the three selected clauses match the pinned corpus after layout whitespace normalization?
 - [Act 171 s34](act171-s34-wrap-evidence.md): Which line-start `(7)` opens a subsection, and which continues a reference in the Putrajaya copy?
 - [Act 758 s226](act758-s226-marker-evidence.md): Which edition prints the opening `(1)`, and where does the later reference appear?
-- [Act 777 s388](act777-s388-physical-label-evidence.md): Which `(2)` is the actual subsection, and which completes a reference inside another subsection?
+- [Act 777 s388](act777-s388-physical-label-evidence.md): Which `(2)` completes an earlier reference, and does the full terminal subsection (5) match the pinned corpus?
 - [Act 671 s298](act671-s298-physical-label-evidence.md): Where does the dated PDF keep the reference inline while the corpus wraps it?
 - [Act 758 s134](act758-s134-physical-label-evidence.md): Which numeral begins the continued reference line in each dated edition?
 - [Act 759 s146](act759-s146-physical-label-evidence.md): Where does the companion provision wrap, and what date is printed on its cover?

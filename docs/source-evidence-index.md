@@ -22,6 +22,7 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 777 s266](act777-s266-physical-label-evidence.md): How do the first five markers differ between the enacted and updated SSM copies?
 - [Act 611 s35](act611-s35-label-evidence.md): How does the opening label differ between the archived 2018 copy and the 2023 AGC reprint?
 - [Act 613 running headers](act613-running-header-evidence.md): Where do two running headers interrupt provision text across physical pages?
+- [Act 613 value-dependent clauses](act613-value-clause-evidence.md): Do the three selected clauses match the pinned corpus after layout whitespace normalization?
 - [Act 171 s34](act171-s34-wrap-evidence.md): Which line-start `(7)` opens a subsection, and which continues a reference in the Putrajaya copy?
 - [Act 758 s226](act758-s226-marker-evidence.md): Which edition prints the opening `(1)`, and where does the later reference appear?
 - [Act 777 s388](act777-s388-physical-label-evidence.md): Which `(2)` is the actual subsection, and which completes a reference inside another subsection?

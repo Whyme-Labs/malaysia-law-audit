@@ -17,7 +17,7 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
-- [Act 415 s3](act415-s3-physical-label-evidence.md): Which page-5 numerals open subsections, and which are inline references?
+- [Act 415 s3](act415-s3-physical-label-evidence.md): How do the DOSM p5 and AGC p6 separate opening numerals from the wrapped reference, and does the AGC text match the corpus?
 - [Act 641 s35](act641-s35-physical-label-evidence.md): Which numerals open subsections, and what spacing does the dated PDF extract?
 - [Act 777 s266](act777-s266-physical-label-evidence.md): How do the first five markers differ between the enacted and updated SSM copies?
 - [Act 611 s35](act611-s35-label-evidence.md): How does the opening label differ between the archived 2018 copy and the 2023 AGC reprint?

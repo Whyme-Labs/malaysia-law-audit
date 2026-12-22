@@ -158,6 +158,33 @@ the AGC edition cited by the corpus. Keep this occurrence
 in contextual review with no IR eligibility. The continued reference alone
 does not determine the effect of any particular historical licence or notice.
 
+### Separate verification of the SC-listed A1406 copy
+
+The Securities Commission's [amendment list](https://www.sc.com.my/regulation/acts/capital-markets-and-services-act-2007)
+links this [English A1406 copy](https://www.sc.com.my/api/documentms/download.ashx?id=c7ad7456-64a3-4666-9426-e66c8943518a) independently of the
+principal Act and the appointment notice. The exact copy is 579,822
+bytes and 91 pages (SHA-256
+`da3eb0a0c5bfb6631a3d7328d44fc93d87b057ab042cfe789a731e519e17f869`).
+Its PDF metadata title is `A BILL`, while the first page prints Act A1406,
+an editorial C.I.F. annotation and a separate empty date bracket. This
+pins the regulator-hosted copy only, not the authentic enacted Gazette.
+
+- Physical [p2](https://www.sc.com.my/api/documentms/download.ashx?id=c7ad7456-64a3-4666-9426-e66c8943518a#page=2) designates **Act 671** as the principal Act.
+- Physical [p15](https://www.sc.com.my/api/documentms/download.ashx?id=c7ad7456-64a3-4666-9426-e66c8943518a#page=15) prints **A1406 s14** deleting principal s68, separately from A1406 s15.
+- Physical [pp86–87](https://www.sc.com.my/api/documentms/download.ashx?id=c7ad7456-64a3-4666-9426-e66c8943518a#page=86) place the amending Act's own
+  **s68** under its futures-contract savings heading, and its **s70**
+  separately refers to s68. These are not principal-Act section labels.
+
+Run with Python 3.10+ and Poppler (`pdfinfo`, `pdftotext`):
+
+```sh
+python3 scripts/replay_a1406_sc_copy.py --sc-copy A1406-SC.pdf
+```
+
+This standalone check does not run the inactive-10 verifier, alter the
+14/19 coverage, supply a new Gazette appointment notice, or interpret
+the scope or current application of any section.
+
 ### Optional Act 671 source replay
 
 The [original SC-hosted Act 671](https://www.sc.com.my/api/documentms/download.ashx?id=d15d8121-57ce-44f9-a3e1-36da0191b965#page=86)

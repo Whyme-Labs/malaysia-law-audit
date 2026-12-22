@@ -39,6 +39,7 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 717 archived title](act717-archived-title-evidence.md): Does the pinned archived English copy include “Act” in the cover title and short title?
 - [Act 397 and A1399](act397-exact-title-evidence.md): How do the title command, dated reprint, and MIDA copy’s cover and body differ?
 - [Act 242 and A1550](act242-a1550-title-lineage.md): Do the original enacted A1550 and dated Act 242 reprint preserve separate long- and short-title source roles?
+- [Act 671 and A1406](inactive-target-review-v25.md#separate-verification-of-the-sc-listed-a1406-copy): How does the regulator's annotated amendment copy distinguish the principal Act's s68 from its own s68?
 - [Act 671 and A1437](act671-trustee-offence-source-replay.md): Which of the two checked publications prints the extra “of” in each of two clauses? The intermediate edition is not an input.
 - [Act 611 archived identity](act611-archived-identity.md): Does the archived 2018 copy identify itself as Act 611 and name Act 90 separately?
 - [Acts 568 and 571](act568-act571-edition-date-evidence.md): What do the two archived covers call their dates, and what wording appears separately in section 1?

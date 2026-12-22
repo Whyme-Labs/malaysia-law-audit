@@ -82,6 +82,7 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
+- [Act 720 deletion-marker depths](act720-deletion-label-depth.md#exact-inputs-and-replay): Which printed placeholders are paragraphs, a numbered subsection or whole sections, and what false gap appears if deletion lines are dropped?
 - [Act 415 s3](act415-s3-physical-label-evidence.md): How do the DOSM p5 and AGC p6 separate opening numerals from the wrapped reference, and does the AGC text match the corpus?
 - [Act 641 s35](act641-s35-physical-label-evidence.md): Which numerals open subsections, and what spacing does the dated PDF extract?
 - [Act 777 s266](act777-s266-physical-label-evidence.md): How do the first five markers differ between the enacted and updated SSM copies?
@@ -99,6 +100,7 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Title, wording, and publication dates
 
+- [Act 720 date roles](act720-date-role-evidence.md#exact-inputs-and-replay): Where do the edition date, the split A1647 note and the separate section 1(2) date appear, and what does the corpus README label?
 - [Act 446 and A1604](act446-title-gazette-evidence.md): What do the separately pinned amendment, Gazette notice, and updated text print about the title and territorial wording?
 - [Act 498 and A1489](act498-a1489-title-lineage.md): Where does the enacted amendment change the title, and where does the dated SC consolidation print it?
 - [Act 717 archived title](act717-archived-title-evidence.md): Does the pinned archived English copy include “Act” in the cover title and short title?

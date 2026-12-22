@@ -51,7 +51,10 @@ the frozen register, not what was replayed. On success,
 input and explicitly reported the same pinned revision, and false for a
 PDF-only check. Choosing inactive-05 or inactive-06 runs
 the same paired check. The CLI fails closed with a nonzero exit and no
-JSON if a required input or source pin is wrong. No command downloads
+JSON if a required input or source pin is wrong. Single and batch replay
+require corpus directories and regular document files before starting the
+verifier; the verifier still checks the content and exact byte pins.
+No command downloads
 sources, changes classifications, or decides legal applicability.
 
 ### Batch source-evidence replay
@@ -87,7 +90,10 @@ means no runnable route is registered, not that a source was checked or
 could never be recovered. Verified PDF-only routes explicitly say they did
 not check corpus pins. An earlier receipt cannot mark a case verified.
 
-A batch manifest must select at least one route, including in path-check mode.
+A batch manifest must be a regular file and select at least one route,
+including in path-check mode. A replay with a missing or wrong-kind input
+fails that route without starting its verifier; later selected routes still
+run.
 Use the inventory command without a batch manifest to list cases without checks.
 The batch exits 0 if all selected runs pass (which need not be all cases),
 1 if a selected run fails (JSON still reports all outcomes), or 2 without
@@ -104,6 +110,10 @@ wrong-kind paths together. A present file need not be a PDF, a matching edition
 or a valid corpus input. It never runs a verifier and always reports zero
 verified cases. Exit 0 means all selected paths have the expected kind, exit 1
 reports path gaps in JSON, and an invalid manifest still exits 2 without JSON.
+
+Run the local path-handling tests with
+`python3 -B scripts/test_inactive_evidence_paths.py`. These tests use scratch
+paths and deliberately unpinned bytes; they are not a source replay.
 
 ## Optional Act 197 source replay (inactive-04)
 

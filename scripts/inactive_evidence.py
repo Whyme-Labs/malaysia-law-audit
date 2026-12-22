@@ -114,9 +114,27 @@ def check_receipt(receipt, ids, cases, revision, *, checks_corpus):
              and receipt.get("ir_eligible") is False, "replay receipt does not preserve review state")
 
 
+def input_path_issue(path, expected):
+    """Check the same metadata in path reports and actual replay."""
+    try:
+        mode = Path(path).stat().st_mode
+    except (FileNotFoundError, NotADirectoryError):
+        return "missing_path"
+    except OSError:
+        return "path_unavailable"
+    right_kind = stat.S_ISDIR(mode) if expected == "directory" else stat.S_ISREG(mode)
+    return None if right_kind else "wrong_path_kind"
+
+
 def run_replay(route, bindings, cases, revision):
     ids, script, roles = route
     inputs = parse_inputs(bindings, roles)
+    for role in roles:
+        path = inputs[role]
+        expected = "directory" if role == "corpus" else "file"
+        issue = input_path_issue(path, expected)
+        kind = "regular file" if expected == "file" else expected
+        need(issue is None, f"{role}: {issue}; expected {kind}: {path}")
     cmd = [sys.executable, str(ROOT / script)]
     for role in roles:
         cmd.extend(("--" + role, str(inputs[role])))
@@ -133,6 +151,8 @@ def run_replay(route, bindings, cases, revision):
 
 
 def read_batch_manifest(path, revision, routes, *, require_all):
+    issue = input_path_issue(path, "file")
+    need(issue is None, f"manifest: {issue}; expected regular file: {path}")
     manifest = json.loads(path.read_bytes(), object_pairs_hook=unique_object)
     need(isinstance(manifest, dict) and manifest.keys() == {"corpus_revision", "replays"},
          "batch manifest must contain exactly corpus_revision and replays")
@@ -170,17 +190,9 @@ def check_batch_input_paths(runs, revision):
         for binding in bindings:
             role, _, path = binding.partition("=")
             expected = "directory" if role == "corpus" else "file"
-            try:
-                mode = Path(path).stat().st_mode
-            except (FileNotFoundError, NotADirectoryError):
-                issue = "missing_path"
-            except OSError:
-                issue = "path_unavailable"
-            else:
-                right_kind = stat.S_ISDIR(mode) if expected == "directory" else stat.S_ISREG(mode)
-                if right_kind:
-                    continue
-                issue = "wrong_path_kind"
+            issue = input_path_issue(path, expected)
+            if issue is None:
+                continue
             gaps.append({"role": role, "path": path, "expected_kind": expected, "issue": issue})
         reports.append({"route_id": canonical, "selected_case_id": selected, "covers": route[0],
                         "path_status": "input_path_gaps" if gaps else "paths_present",

@@ -49,9 +49,9 @@ def pinned(path, digest, label, blob=None):
     return data
 
 
-def pages_of(pdf):
+def pages_of(pdf, numbers=None):
     result = {}
-    for n in (1, 7, 21, 22, 24, 28, 29, 31, 32, 36):
+    for n in numbers or BASE_PAGES:
         data = subprocess.run(
             ["pdftotext", "-layout", "-f", str(n), "-l", str(n), "-", "-"],
             input=pdf, capture_output=True, check=True, timeout=15,
@@ -192,21 +192,205 @@ def replay(pages, corpus, spans, context):
     }
 
 
+
+EXTENDED_PINS = {
+    4: ("7502006c03fee78081851a9ff59e511f79c01db6a73c6435b7e692a755061642",
+        "d86d231134229fcf214142ae8767e189e9b331f1"),
+    5: ("c583c6f6289dd4683a0ec52c93bc9da06f43e97ebdbc0b30ef26ca9918354849",
+        "7075d106435d1867584cb0d0fdfc93e6acd724be"),
+    7: ("d1ded176741b82014f0931137126140403576afed56b5510eebb67e79ded6a34",
+        "76855a79dc9d8a008a19cc24801291cb6c23a0f2"),
+    11: ("ca0e3d43a75c393e0977afad00eb191af36e366f62ea12a527906416e232620a",
+         "bd0555f4425e4539d41b70c9117af0aabc63f81d"),
+    14: ("2b31072214f1f924a841adbf83c3163ead6a02a9e46b310b73c177439be9602c",
+         "9b8d899a22344d28f006e2a15349f36915d64f6c"),
+    21: ("0b28622b12afcb68a575bc413cb66eb80b7dda87ea198c637cd614e8cbf29acf",
+         "da35f7aa16ac22e6668a96c30a4d4567be110d15"),
+    22: ("95f7a7e24747db624f0e458f5a8a24ec7f34c25bc04d54a0a55468bd7bebfc6c",
+         "dadf99170256d554df5fdf1b314115e3f5a200d1"),
+    29: ("921cc2d23fab941177ad77b937336b09c5d218d3c77e6401758f9a691b0097aa",
+         "31002612c6f750c435c585602bd48a0248c33804"),
+    38: ("e8c69154eac38fe276f450e18a766c407c50902f8049c0f0cd2d72ba0904eb6e",
+         "6daa66247ddb91fdb926d95e145fc85dfb5f26c0"),
+    39: ("13af4678828df612e389ef2f3316de8cd7e6fffdfaa5d810b6374b2f8d8d0cb3",
+         "776521fd5b453bb80342ed06caabcf0c1fdad6d4"),
+}
+ALL_PINS = {**PINS, **EXTENDED_PINS}
+BASE_PAGES = (1, 7, 21, 22, 24, 28, 29, 31, 32, 36)
+MORE_PAGES = (8, 9, 10, 12, 13, 14, 15)
+# Selected chapter's opener and next opener, exact printed local designation and declaration.
+CHAPTERS = {
+    "II": ("Income Tax Act 1967", "the principal Act", 8, "III", 13, 4, 8),
+    "IV": ("Stamp Ordinance 1949", "the Ordinance", 14, "V", 21, 21, 14),
+    "V": ("Stamp Ordinance (Sabah)", "the Ordinance", 21, "VI", 28, 27, 21),
+    "VI": ("Stamp Ordinance (Sarawak)", "the Ordinance", 28, "VII", 36, 34, 29),
+    "VII": ("Sales Tax Act 1972", "the principal Act", 36, None, None, 38, 36),
+}
+INSERTIONS = {5: ("II", 8), 11: ("II", 10), 22: ("IV", 15),
+              27: ("V", 21), 29: ("V", 21), 34: ("VI", 29), 39: ("VII", 36)}
+INSERTION = re.compile(
+    r" is amended by inserting immediately after section (?P<after>\d+[A-Z]?) "
+    r"the following new sections? (?P<first>\d+[A-Z]?)(?: and (?P<second>\d+[A-Z]?))?:$"
+)
+
+
+def exact_through(lines, first, end_text):
+    end = next((i for i in range(first, len(lines)) if lines[i].strip().endswith(end_text)), None)
+    need(end is not None, "expected physical terminal boundary absent")
+    return normalize(lines[first:end + 1]), end
+
+
+def control(pages, corpus, chapter):
+    title, alias, opener, next_id, next_page, declare, dp = CHAPTERS[chapter]
+    a = anchor(pages[opener], rf"^CHAPTER {chapter}$")
+    h = anchor(pages[opener], rf"^AMENDMENTS TO THE {re.escape(title.upper())}$")
+    d = anchor(pages[dp], rf"^{declare}\. ")
+    need(a < h and opener <= dp and (dp != opener or h < d), "chapter/declaration boundary mismatch")
+    if next_id is not None:
+        anchor(pages[next_page], rf"^CHAPTER {next_id}$")
+    end_text = ":" if declare in {27, 34} else "."
+    command, end = exact_through(pages[dp], d, end_text)
+    need(command == normalize([corpus[declare][2]]) and title in command
+         and f"“{alias}”" in command and "in this Chapter" in command,
+         "chapter-local alias differs from its pinned declaration")
+    return {"chapter": chapter, "printed_title": title, "printed_alias": alias,
+            "chapter_open_page": opener, "next_chapter_open_page": next_page,
+            "declaration_section": declare, "declaration_page": dp,
+            "declaration_end_offset": end}
+
+
+def inside(chapter, section, page, root):
+    next_page = chapter["next_chapter_open_page"]
+    dp = chapter["declaration_page"]
+    need(page >= dp and (next_page is None or page < next_page)
+         and (page != dp or section == chapter["declaration_section"]
+              or root > chapter["declaration_end_offset"]), "source role outside declared chapter")
+
+
+def verify_token(frozen, by_id, section, line, token, raw):
+    path = f"{ROOT}/s-{section:03d}.md"
+    matches = [r for r in frozen if r["source"] == path and r["line"] == line and r["target"] == token]
+    need(len(matches) == 1, "frozen selected role missing or ambiguous")
+    r = matches[0]
+    old = by_id[r["occurrence_id"]]
+    lo, hi = r["token_span_codepoints"]
+    a, b = r["token_span_utf8_bytes"]
+    digest, blob = ALL_PINS[section]
+    need(r["source_blob"] == old["source_blob"] == blob and r["source_sha256"] == digest
+         and old["source"] == path and old["line"] == line and old["target"] == token
+         and old["token_span_codepoints"] == [lo, hi]
+         and r["kind"] == "missing_from_snapshot"
+         and old["automatic"] == {"status": "deferred", "reason": "principal_chapter_unconfirmed"}
+         and not old["ir_eligible"] and not r["ir_eligible"],
+         "frozen source and lexical role pins mismatch")
+    need(raw[lo:hi].upper() == raw.encode()[a:b].decode().upper() == token, "token span mismatch")
+    return {"occurrence_id": r["occurrence_id"], "literal": token, "corpus_line": line,
+            "corpus_path": path, "corpus_blob": blob, "span_codepoints": [lo, hi], "span_utf8_bytes": [a, b]}
+
+
+def inserted_tokens(pages, corpus, frozen, by_id, controls):
+    records = []
+    for section, (chapter, page) in INSERTIONS.items():
+        leaf = pages[page]
+        start = anchor(leaf, rf"^{section}\. ")
+        inside(controls[chapter], section, page, start)
+        command, end = exact_through(leaf, start, ":")
+        raw = corpus[section][2]
+        alias = controls[chapter]["printed_alias"]
+        need(command == normalize([raw]) and (section == controls[chapter]["declaration_section"]
+             or command.startswith(f"{section}. {alias[0].upper() + alias[1:]} ")), "wrong printed insertion command")
+        match = INSERTION.search(raw)
+        need(match is not None, "positional predecessor/new-label grammar mismatch")
+        names = {g: match[g] for g in ("first", "second") if match[g] is not None}
+        for label in names.values():
+            need(anchor(leaf, rf"^{re.escape(label)}\s*\.\s+") > end,
+                 "new-label root not printed inside insertion after command")
+        for word in (r for r in frozen if r["source"] == f"{ROOT}/s-{section:03d}.md"):
+            role = {
+                match.span(group): "new_section_label_operand" for group in names
+            }
+            role[match.span("after")] = "positional_predecessor_operand"
+            selected = role.get(tuple(word["token_span_codepoints"]))
+            need(selected is not None, "frozen token not at a verified command operand")
+            t = verify_token(frozen, by_id, section, 3, word["target"], raw)
+            records.append({**t, "printed_role": selected, "printed_chapter": chapter,
+                            "amending_section": section, "physical_page": page})
+    return records
+
+
+def quoted_references(pages, corpus, frozen, by_id, chapter):
+    p9, p12 = pages[9], pages[12]
+    s7 = anchor(p9, r"^7\.\s+Subsection 39\(1\) of the principal Act is amended—$")
+    c = anchor(p9, r"^\(c\) by inserting immediately after paragraph \(h\)")
+    p_i = anchor(p9, r"^“\(i\) any contract payment")
+    following = anchor(p9, r"^Amendment of section 67$")
+    need(s7 < c < p_i < following, "s7 inserted paragraph scope mismatch")
+    s14 = anchor(p12, r"^14\. Schedule 3 to the principal Act is amended by inserting$")
+    p37b = anchor(p12, r"^37B\. The provisions of this Schedule")
+    title = anchor(p12, r"^“Qualifying expenditure:")
+    need(s14 < title < p37b and p12[-1].strip().endswith("research.”."),
+         "s14 inserted paragraph scope mismatch")
+    inside(chapter, 7, 9, s7)
+    inside(chapter, 14, 12, s14)
+    rows = ((7, 11, 9, "107A", p9[c:following]), (14, 9, 12, "34A", p12[p37b:]))
+    out = []
+    for section, line, page, token, quoted in rows:
+        raw = corpus[section][line - 1]
+        need(normalize(quoted) == normalize([raw]) and f"section {token}" in raw,
+             "printed inserted-text reference differs from corpus")
+        t = verify_token(frozen, by_id, section, line, token, raw)
+        out.append({**t, "printed_role": "quoted_inserted_text_reference", "printed_chapter": "II",
+                    "amending_section": section, "physical_page": page})
+    return out
+
+
+def replay_all(pages, corpus, spans, context):
+    old = replay(pages, corpus, spans, context)
+    frozen, by_id = frozen_rows(spans, context)
+    controls = {c: control(pages, corpus, c) for c in CHAPTERS}
+    records = inserted_tokens(pages, corpus, frozen, by_id, controls)
+    records.extend(quoted_references(pages, corpus, frozen, by_id, controls["II"]))
+    need(len(records) == 11, "remaining Act 274 printed roles not conserved")
+    for ch in old["chapters"]:
+        for t in ch["tokens"]:
+            records.append({
+                **t, "printed_role": "quoted_schedule_item_reference",
+                "printed_chapter": ch["printed_chapter"], "amending_section": ch["amending_section"],
+                "corpus_path": ch["corpus_path"], "corpus_blob": ch["corpus_blob"],
+            })
+    ids = {r["occurrence_id"] for r in records}
+    need(len(ids) == len(records) == 15 and ids == set(by_id), "printed role witness did not conserve frozen IDs")
+    roles = {k: sum(r["printed_role"] == k for r in records) for k in {r["printed_role"] for r in records}}
+    need(roles == {"new_section_label_operand": 8, "positional_predecessor_operand": 1,
+                  "quoted_inserted_text_reference": 2, "quoted_schedule_item_reference": 4},
+         "Act 274 expected source-role totals mismatch")
+    return {**{k: v for k, v in old.items() if k not in {"frozen_occurrences_checked", "chapters"}},
+            "scope": "Printed scope and lexical operand provenance; no target verification, disposition, or legal effect",
+            "frozen_occurrences_checked": 15, "printed_role_totals": roles,
+            "chapter_controls": [
+                {k: v for k, v in x.items() if k != "declaration_end_offset"} for x in controls.values()
+            ],
+            "occurrences": sorted(records, key=lambda r: (r["amending_section"], r["corpus_line"], r["span_codepoints"]))}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--agc-pdf", type=Path, required=True)
     parser.add_argument("--corpus-slices", type=Path, required=True)
     parser.add_argument("--spans", type=Path, required=True)
     parser.add_argument("--context", type=Path, required=True)
+    parser.add_argument("--all-frozen-occurrences", action="store_true")
     args = parser.parse_args()
     try:
         pdf = pinned(args.agc_pdf, PDF, "AGC PDF")
         corpus = {
             n: pinned(args.corpus_slices / f"s-{n:03d}.md", digest, f"corpus s{n}", blob)
             .decode("utf-8-sig").splitlines()
-            for n, (digest, blob) in PINS.items()
+            for n, (digest, blob) in (ALL_PINS if args.all_frozen_occurrences else PINS).items()
         }
-        receipt = replay(pages_of(pdf), corpus,
+        check = replay_all if args.all_frozen_occurrences else replay
+        page_numbers = sorted(BASE_PAGES + MORE_PAGES) if args.all_frozen_occurrences else BASE_PAGES
+        receipt = check(pages_of(pdf, page_numbers), corpus,
                          json.loads(pinned(args.spans, SPANS, "frozen spans")),
                          json.loads(pinned(args.context, CONTEXT, "frozen context")))
     except (ValueError, OSError, subprocess.SubprocessError) as exc:

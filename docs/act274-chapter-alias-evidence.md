@@ -26,3 +26,18 @@ python3 scripts/replay_act274_chapter_aliases.py \
 ```
 
 Exit 0 emits four metadata-only occurrence records under two chapter contexts. Wrong bytes, conflicting chapter declarations, or unmatched quote/role boundaries fail with exit 2 and no receipt. This is an offline opt-in check, not a workflow gate. Keep PDFs, corpus files and downloaded report archives out of Git.
+
+## Replay all 15 frozen Act 274 occurrences
+
+The command above intentionally checks the original four. To reproduce the complete Act 274 cluster, add `--all-frozen-occurrences`. In the same corpus-slices directory, also export these ten exact files: `s-004.md`, `s-005.md`, `s-007.md`, `s-011.md`, `s-014.md`, `s-021.md`, `s-022.md`, `s-029.md`, `s-038.md`, `s-039.md`. The same PDF and frozen sidecars are used. The original command and receipt remain unchanged.
+
+This mode accounts for the other 11 plus the original four, preserving the 15 original IDs. The chapter opener and the chapter-local designation fix each selected printed context: Chapter II (Income Tax Act 1967), IV (Stamp Ordinance 1949), V (Stamp Ordinance (Sabah)), VI (Stamp Ordinance (Sarawak)), and VII (Sales Tax Act 1972). Chapter III is not a selected-token context. These are printed identities, not decisions about target law.
+
+| Printed role | Distinct frozen IDs | Example of the boundary checked |
+| --- | ---: | --- |
+| New section label named by an insertion command | 8 | In s11 the new label is `107A`; in s34 the command names both `3A` and `3B`, while a separate printed root for each follows. |
+| Positional predecessor of an insertion | 1 | The prefix of s11 names `107` as the predecessor, distinct from the new label `107A` in the same line and the frozen `107A` in another section. |
+| Reference within quoted inserted words | 2 | The references in s7 and s14 are inside newly quoted paragraphs, not operands naming those new paragraphs. |
+| Reference within a quoted First Schedule item | 4 | The same `20A` label appears in two distinct ordinance contexts, as verified in the original replay. |
+
+The full metadata receipt has SHA-256 `5d3f461152a3a43c90b2a42ce484e8a2105f953593a2d99eb3e57b495b37c757`. The four-token receipt has SHA-256 `4976d9d014c15dfa847eba0f2e50063ce8c4a9875c005ba28d9d1a81ee103888`. The replay does not change any frozen queue, infer operation dates or current status, or modify coverage.

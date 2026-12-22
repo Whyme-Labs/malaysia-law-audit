@@ -29,6 +29,7 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 671 s298](act671-s298-physical-label-evidence.md): Where does the dated PDF keep the reference inline while the corpus wraps it?
 - [Act 758 s134](act758-s134-physical-label-evidence.md): Which numeral begins the continued reference line in each dated edition?
 - [Act 759 s146](act759-s146-physical-label-evidence.md): Where does the companion provision wrap, and what date is printed on its cover?
+- [Act 731 ss47 and 73](act731-actor-branches.md): How do identical paragraph (b) texts sit under different actor and neighboring branch anchors?
 - [Act 731 ss31 and 37](act731-reference-wraps.md): Which line-start numerals continue references, and how are they separated from neighboring provisions?
 
 ### Title, wording, and publication dates

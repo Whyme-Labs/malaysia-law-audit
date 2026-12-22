@@ -41,6 +41,7 @@ These guides do not add cases to the inactive-reference batch.
 - [Act 671 and A1437](act671-trustee-offence-source-replay.md): Which of the two checked publications prints the extra “of” in each of two clauses? The intermediate edition is not an input.
 - [Act 611 archived identity](act611-archived-identity.md): Does the archived 2018 copy identify itself as Act 611 and name Act 90 separately?
 - [Acts 568 and 571](act568-act571-edition-date-evidence.md): What do the two archived covers call their dates, and what wording appears separately in section 1?
+- [Act 638](act638-date-provenance.md): Which date is the edition date, which appears in the qualified appointment note, and which is for A1514?
 - [Act 674](act674-commencement-source-replay.md): How do the dated AGC cover, page note, and frozen corpus metadata label the date?
 - [Act 731 publication dates](act731-commencement-source.md): Which date appears on the cover, and which appears in the bracketed note in the AGC and BNM copies?
 - [Act 710 editions](act710-edition-source.md): How do the August updated text and November Commissioner reprint differ in cover date and role while citing the same earlier notice?

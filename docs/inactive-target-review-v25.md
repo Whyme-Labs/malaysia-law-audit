@@ -321,6 +321,39 @@ On PDF page 11, s3(2) names both sections 21 and 66. The body on PDF page 60 mar
 
 This is separately dated source-location evidence. It does not replay the original Act 851 PDF, establish current text or legal effect, change the frozen review row, or add an inactive-target batch replay route.
 
+### Separate Customs Act 851 source replay
+
+The [Royal Malaysian Customs MyTTx catalogue](https://www.myttx.customs.gov.my/legislation-guidance/)
+links the [English Act 851 PDF](https://www.myttx.customs.gov.my/wp-content/uploads/2024/02/WJW23%EF%80%A21341-BI.pdf). The pinned copy
+is 905,417 bytes and 209 physical pages, SHA-256
+`46521e728fd9b8ef3954cb5a04815939f749d9494ed5e5c60409a0131640b414`.
+
+- [p2](https://www.myttx.customs.gov.my/wp-content/uploads/2024/02/WJW23%EF%80%A21341-BI.pdf#page=2) separately prints assent and Gazette publication dates.
+- [p199](https://www.myttx.customs.gov.my/wp-content/uploads/2024/02/WJW23%EF%80%A21341-BI.pdf#page=199) identifies the Tourism Tax Act as Chapter XII's
+  principal Act. Section 97(2) prints the 1 January 2024 date against a
+  list including s108.
+- [p202](https://www.myttx.customs.gov.my/wp-content/uploads/2024/02/WJW23%EF%80%A21341-BI.pdf#page=202) contains the actual s108 deletion command
+  for principal s66. Section 109 and the opening of Chapter XIII
+  delimit it; the p7 contents entry is not the body locator.
+
+The catalogue also links [an Act 791 pre-deletion publication](https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-1-Tourism-Tax-Act-2017.pdf).
+Its searchable [p9](https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-1-Tourism-Tax-Act-2017.pdf#page=9) and [p44](https://www.myttx.customs.gov.my/wp-content/uploads/2022/05/APPENDIX-1-Tourism-Tax-Act-2017.pdf#page=44)
+offer separate locators for the reference and the body of s66, respectively.
+No PDF byte pin was established for that copy in this check; neither it
+nor the separately dated post-deletion mirror is a substitute for the
+pre-deletion input required for the full row.
+
+With Python 3.10+ and Poppler, run the standalone Act 851 verification:
+
+```sh
+python3 scripts/replay_act851_customs_source.py --customs-pdf Act851-Customs.pdf
+```
+
+The receipt checks only the specified Customs-hosted English Act 851
+copy and printed page roles. It does not assert byte identity to another
+host, determine applicability or current text, replay inactive-11, or
+change the 14/19 batch coverage.
+
 ## Optional Act 593 alternative-trigger replay (inactive-01)
 
 The exact [4 July 2023 AGC updated text used by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1841142_BI/Act%20593%20-%20Muktamad%20as%20at%204.7.23%20%281.12.23%29%20%282%29.pdf#page=106)

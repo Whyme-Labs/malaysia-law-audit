@@ -354,6 +354,43 @@ copy and printed page roles. It does not assert byte identity to another
 host, determine applicability or current text, replay inactive-11, or
 change the 14/19 batch coverage.
 
+### Exact pre-deletion AGC Act 791 and separate source roles
+
+The [AGC English reprint as at 1 January 2023](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1760933_BI/Act%20791%20Final.pdf)
+is the pre-deletion edition named in the frozen register. It is 631,534
+bytes and 66 physical pages (SHA-256
+`99828b5df581a25d20f7c3ada1c78a19bffd03beec77f7049face645c6072da2`).
+Its cover says it is an updated text, not an authentic text.
+On [p11](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1760933_BI/Act%20791%20Final.pdf#page=11), all of s3(2), including the references to
+21 and 66, matches the pinned corpus after layout whitespace normalization.
+[p60](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1760933_BI/Act%20791%20Final.pdf#page=60) prints the text of s66(1) and (2) before
+s67; the mark naming A1673 on that page is for s66(3) only.
+
+This exact AGC reprint can be checked alongside the already pinned Customs
+Act 851 PDF and four frozen corpus files:
+
+| Frozen role at `e2e0370cae38ddf8a944581bbabdbce4c56377a6` | Git blob |
+| --- | --- |
+| Act 791 s3, actual source reference | `7b9dead2684d86f296bc138648fc7667be435e2a` |
+| Act 791 s66, later corpus deletion marker (not pre-deletion text) | `6cb83447a2cae54b374e2f73c0e9dbf306ef4ed6` |
+| Act 851 s97, printed date list | `a8a951be7812f4c9478a87102abdd6c2c9dfa3c4` |
+| Act 851 s108, printed deletion command | `75b09e62c46c26b0d5a4d54451f3746a67609abf` |
+
+With Python 3.10+ and Poppler:
+
+```sh
+python3 scripts/replay_act791_act851_source_chain.py \
+  --agc-pre-deletion Act791-AGC-2023.pdf \
+  --customs-amendment Act851-Customs.pdf --corpus /path/to/corpus
+```
+
+The separately hosted 2017 Customs Act 791 PDF above is not a byte-pinned
+input. The 2024 corpus marker and mirror are not evidence of byte identity
+to the AGC's post-deletion file. This source check reuses the Act 851
+verifier without changing the batch, frozen classification or 14/19
+coverage; inactive-11 still has no registered batch route. It does not
+decide the legal effect of any clause.
+
 ## Optional Act 593 alternative-trigger replay (inactive-01)
 
 The exact [4 July 2023 AGC updated text used by the corpus](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1841142_BI/Act%20593%20-%20Muktamad%20as%20at%204.7.23%20%281.12.23%29%20%282%29.pdf#page=106)

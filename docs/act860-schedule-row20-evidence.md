@@ -25,3 +25,19 @@ python3 scripts/replay_act860_schedule_row20.py \
 ```
 
 Exit 0 emits six metadata records and the physical page roles. Wrong bytes or mismatched anchors fail with exit 2 and no JSON receipt. The command is opt-in, offline and not a CI or inactive-target batch gate. Do not commit source PDFs, corpus blobs, or downloaded report bundles.
+
+## Replay the complete frozen Act 860 cluster
+
+Add `--all-frozen-occurrences` to the same command. This mode retains the original row-20 command and byte-identical receipt when the flag is omitted. It accounts for **43/43 frozen Act 860 occurrences**, including the six above, across 14 Second Schedule items on physical pages 34–35. No other Act or schedule item is adjudicated.
+
+| Geometry in the PDF | Items with frozen tokens | Frozen occurrences |
+| --- | ---: | ---: |
+| Both text columns wrap | 3 | 18 |
+| Description only wraps | 2 | 16 |
+| Written Laws only wraps | 6 | 6 |
+| Neither text column wraps | 3 | 3 |
+| Total | 14 | 43 |
+
+The checker views the two pages with their distinct horizontal offsets, confirms the headings and complete printed item ranges, joins adjacent glyph fragments for lettered designators, and cross-checks each item's Act number with the frozen corpus. It distinguishes explicit section lists from Part and paragraph references. For example, item 16's **Description** wraps across three physical lines; the replay keeps 15 frozen section spans, including letter suffixes, as separate IDs rather than treating a visual wrap as a new row. Item 20 is the title-year control. The 43 IDs remain exactly the original report's 43; the metadata output reports **42** description section designators and **one** written-law title year.
+
+This accounts for every Act 860 occurrence's printed-column role in the original screening batch. It does **not** check target presence in the Act named by a row, resolve a review disposition, edit the immutable reports, or affect inactive-reference coverage. It is restricted to the pinned PDF edition and requires Poppler's `-bbox-layout` output. Do not reuse calibrated geometry with a different edition.

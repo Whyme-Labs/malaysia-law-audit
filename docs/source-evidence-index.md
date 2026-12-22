@@ -11,60 +11,64 @@ source and distinguishes agency PDFs, archived copies, and corpus files.
 
 - [Inactive-target evidence register](inactive-target-review-v25.md): Which frozen cases can my local inputs replay? Use `verified_source_case_ids` for what the current run verified. A path check only checks that inputs are present; a partial batch and the historical 14/19 result are separate.
 
-## Wider missing-target inventory: 60 source-role checks
+## Wider missing-target inventory: 75 source-role checks
 
 The [frozen v0.30 screening report](https://github.com/Whyme-Labs/malaysia-law-audit/issues/37#issuecomment-7579753982) contains **440 missing-target occurrences** plus **19 inactive/empty-target occurrences**. Of the 440, it preserved 113 earlier review records; 327 remained, split into 95 new context candidates and 232 deferred queue entries. These are historical triage labels, not legal findings.
 
-This round checked the printed context of **60 distinct missing-target occurrence IDs** from the 440. All 60 had the automatic flag `deferred` for `principal_chapter_unconfirmed`, but the two report fields differ: Act 860's 43 entries were in the `prior_review_preserved` queue, and Act 720's 15 plus Act 851's two were in the `deferred` queue. The 60 are **not** all part of the 232. These checks do not change either queue, adjudicate target presence or legal effect, or affect the separate inactive-reference batch's historical 14/19 exact-source receipts.
+These replays check the printed context of **75 distinct missing-target occurrence IDs** from the 440. All 75 had the automatic flag `deferred` for `principal_chapter_unconfirmed`, but the two report fields differ: Act 860's 43 entries were in the `prior_review_preserved` queue; Act 720's 15, Act 851's two and Act 274's 15 were in the `deferred` queue. Thus **43** were preserved earlier records and **32** were in the 232-entry deferred queue. These checks do not change either queue, adjudicate target presence or legal effect, or affect the separate inactive-reference batch's historical 14/19 exact-source receipts.
 
 | Replay guide | Distinct IDs | What the printed source establishes |
 | --- | ---: | --- |
 | [Act 860 Second Schedule](act860-schedule-row20-evidence.md#replay-the-complete-frozen-act-860-cluster) | 43 | On two physical pages, 42 section designators are in the Description column and one token is a title year in the Written Laws column. |
 | [Act 720 compound references](act720-trailing-act-evidence.md#inputs) | 15 | A trailing Companies Act 2016 title follows the lists in three clauses, including after intervening subsection or schedule language. |
 | [Act 851 amending ranges](act851-range-role-evidence.md#inputs-and-replay) | 2 | The frozen starts 157 and 198 belong to two literal ranges under the section 30 amendment reference; the printed endpoints were checked without enumerating the ranges. |
+| [Act 274 chapter aliases and reference roles](act274-chapter-alias-evidence.md#replay-all-15-frozen-act-274-occurrences) | 15 | Separate chapter-local aliases bound inserted labels, a positional predecessor, and references inside quoted inserted text or schedule items. |
 
 ### Replay and verify the union
 
-Use the exact [audit checkpoint](https://github.com/Whyme-Labs/malaysia-law-audit/commit/1d444763b8d91189d946ca334642ee5b23addf28) and the role-specific inputs in each guide. Save successful standard output as `act860.json`, `act720.json`, and `act851.json`. For Act 860 use **`--all-frozen-occurrences`**, not the original six-token mode. The expected receipt SHA-256 values, in that order, are:
+The first 60 IDs replay from the original [audit checkpoint](https://github.com/Whyme-Labs/malaysia-law-audit/commit/1d444763b8d91189d946ca334642ee5b23addf28). For the additional 15, use the linked full Act 274 guide at its [audit checkpoint](https://github.com/Whyme-Labs/malaysia-law-audit/commit/684ebe8f5a45c84a184b98f8f727914794606267). Match the role-specific inputs in each guide and save successful standard output as `act860.json`, `act720.json`, `act851.json`, and `act274.json`. For Acts 860 and 274 use **`--all-frozen-occurrences`**, not their original narrower modes. The expected receipt SHA-256 values, in that order, are:
 
 - `308ed52f58ef1917268b3675b31aa04c08cd71cde4e7a80d0c4bf841aef24a49`
 - `b2ff9aa14ac8546b3f614fc42bd519cf0b2a05290637b75d78e4c8f99f625962`
 - `557ee40404b62787ba698a31e59a0e49837c8376323fabb8843a142fbc5add52`
+- `5d3f461152a3a43c90b2a42ce484e8a2105f953593a2d99eb3e57b495b37c757`
 
 With the same pinned `reference-context-v30.json` used by the replays, verify the exact disjoint ID sets and their frozen queue fields:
 
 ```sh
-python3 - act860.json act720.json act851.json reference-context-v30.json <<'PY'
+python3 - act860.json act720.json act851.json act274.json reference-context-v30.json <<'PY'
 import hashlib, json, sys
 from pathlib import Path
 
-expected = (43, 15, 2)
+expected = (43, 15, 2, 15)
 pins = (
     "308ed52f58ef1917268b3675b31aa04c08cd71cde4e7a80d0c4bf841aef24a49",
     "b2ff9aa14ac8546b3f614fc42bd519cf0b2a05290637b75d78e4c8f99f625962",
     "557ee40404b62787ba698a31e59a0e49837c8376323fabb8843a142fbc5add52",
+    "5d3f461152a3a43c90b2a42ce484e8a2105f953593a2d99eb3e57b495b37c757",
     "ae22b9c89ff9023ed9d16cb5566738b1e5641ea39083cb27c60954a13c4d6a6a",
 )
-if len(sys.argv) != 5:
-    raise SystemExit("expected three receipts and the frozen context")
+if len(sys.argv) != 6:
+    raise SystemExit("expected four receipts and the frozen context")
 raw = [Path(p).read_bytes() for p in sys.argv[1:]]
 if tuple(hashlib.sha256(b).hexdigest() for b in raw) != pins:
     raise SystemExit("receipt or context byte identity mismatch")
-a, b, c, context = map(json.loads, raw)
+a, b, c, d, context = map(json.loads, raw)
 groups = (
     [t["occurrence_id"] for row in a["items"] for t in row["tokens"]],
     [t["occurrence_id"] for row in b["sections"] for t in row["tokens"]],
     [row["frozen_occurrence_id"] for row in c["branches"]],
+    [row["occurrence_id"] for row in d["occurrences"]],
 )
 ids = set().union(*map(set, groups))
 fingerprint = hashlib.sha256("".join(i + "\n" for i in sorted(ids)).encode()).hexdigest()
 if tuple(map(len, groups)) != expected or len(ids) != sum(expected):
     raise SystemExit("missing or overlapping occurrence IDs")
-if fingerprint != "86e1fddea7376b52b358f7c1a1911d03ba2a8a7ac40f665d5e9147d30fb1ecdb":
+if fingerprint != "a84e3e25b0c6d56081a3ba77caf048c7099449db496970576cb6040dc3134314":
     raise SystemExit("different frozen occurrence set")
 index = {r["occurrence_id"]: r for r in context["results"]}
-queues = ("prior_review_preserved", "deferred", "deferred")
-for group, queue, act in zip(groups, queues, (860, 720, 851)):
+queues = ("prior_review_preserved", "deferred", "deferred", "deferred")
+for group, queue, act in zip(groups, queues, (860, 720, 851, 274)):
     if any(i not in index or index[i]["kind"] != "missing_from_snapshot"
            or f"/{act}-" not in index[i]["source"]
            or index[i]["queue"] != queue or index[i]["ir_eligible"]
@@ -72,7 +76,7 @@ for group, queue, act in zip(groups, queues, (860, 720, 851)):
                "status": "deferred", "reason": "principal_chapter_unconfirmed",
            } for i in group):
         raise SystemExit("unexpected frozen queue or status")
-print("60 distinct frozen IDs; 43 prior-review preserved + 17 queue deferred")
+print("75 distinct frozen IDs; 43 prior-review preserved + 32 queue deferred")
 PY
 ```
 

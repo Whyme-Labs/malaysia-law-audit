@@ -29,7 +29,43 @@ def verify_pages(pages):
         raise ValueError("p32 wrapped reference or next subsection mismatch")
 
 
-def verify(pdf, corpus):
+
+def unique_line(text, pattern, label):
+    matches = list(re.finditer(pattern, text, re.MULTILINE))
+    if len(matches) != 1:
+        raise ValueError(f"{label}: expected one line anchor")
+    return matches[0].start()
+
+
+def verify_clause_text(pages, corpus):
+    """Compare the complete (6)/(7) text without treating the two as one clause."""
+    unique_line(pages[29], r"^[ \t]*34\.[ \t]+\(1\)[ \t]+", "p30 s34 opening")
+    p32 = pages[31]
+    following = unique_line(p32, r"^[ \t]*35\.[ \t]+", "p32 s35 opening")
+    first = unique_line(p32, r"^[ \t]*\(8\)[ \t]+Any Councillor", "p32 (8) opening")
+    if first >= following:
+        raise ValueError("p32 (8) is outside s34")
+    p31 = pages[30]
+    p6, p7 = [unique_line(p31, rf"^[ \t]*\({n}\)[ \t]+", f"p31 ({n})")
+              for n in (6, 7)]
+    root = unique_line(corpus, r"^[ \t]*34\.[ \t]+\(1\)[ \t]+", "corpus s34 opening")
+    c8 = unique_line(corpus, r"^[ \t]*\(8\)[ \t]+Any Councillor", "corpus (8) opening")
+    # The later line-initial (7) is a reference inside (8), not an opener.
+    c6, c7 = [unique_line(corpus[:c8], rf"^[ \t]*\({n}\)[ \t]+", f"corpus ({n})")
+              for n in (6, 7)]
+    if not (p6 < p7 and root < c6 < c7 < c8):
+        raise ValueError("s34 clause boundaries out of order")
+
+    a, b = [" ".join(text.split()) for text in (p31[p6:p7], p31[p7:])]
+    for sub, physical, source in ((6, a, corpus[c6:c7]), (7, b, corpus[c7:c8])):
+        if physical != " ".join(source.split()):
+            raise ValueError(f"s34({sub}) whole-clause wording mismatch")
+    if not ("order of forfeiture" in a and "disqualified from continuing" not in a and
+            "order of forfeiture" not in b and "disqualified from continuing" in b):
+        raise ValueError("s34(6) and (7) printed roles do not remain separate")
+
+
+def verify(pdf, corpus, *, check_clauses=False):
     with pdf.open("rb") as stream:
         raw_pdf = stream.read(PDF_SIZE + 1)
     if (len(raw_pdf) != PDF_SIZE or not raw_pdf.startswith(b"%PDF-")
@@ -45,25 +81,33 @@ def verify(pdf, corpus):
         ["pdftotext", "-layout", "-enc", "UTF-8", "-", "-"],
         input=raw_pdf, capture_output=True, check=True, timeout=30,
     ).stdout
-    verify_pages(output.decode("utf-8").removesuffix("\f").split("\f"))
-    lines = raw_corpus.decode("utf-8").splitlines()
+    pages = output.decode("utf-8").removesuffix("\f").split("\f")
+    verify_pages(pages)
+    corpus_text = raw_corpus.decode("utf-8")
+    lines = corpus_text.splitlines()
     if not (len(lines) >= 27 and lines[20].startswith("(7) Any Councillor convicted")
             and lines[22] == "(8) Any Councillor disqualified under the provisions of subsection"
             and lines[24].startswith("(7) shall not be capable of being appointed a Councillor")
             and lines[26].startswith("(9) A prosecution")):
         raise ValueError("pinned corpus anchors do not match")
+    if check_clauses:
+        verify_clause_text(pages, corpus_text)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pdf", type=Path)
     parser.add_argument("corpus_s034", type=Path)
+    parser.add_argument("--check-clauses", action="store_true",
+                        help="also compare the whole printed s34(6) and (7) against the corpus")
     args = parser.parse_args()
     try:
-        verify(args.pdf, args.corpus_s034)
+        verify(args.pdf, args.corpus_s034, check_clauses=args.check_clauses)
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
         parser.exit(2, f"{parser.prog}: {exc}\n")
     print("Act 171: p31 opens subsection (7); p32 wraps a reference to (7) within subsection (8).")
+    if args.check_clauses:
+        print("Act 171: complete s34(6) and (7) match after layout whitespace normalization.")
 
 
 if __name__ == "__main__":

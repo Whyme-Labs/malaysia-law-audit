@@ -8,13 +8,20 @@ In the [English AGC Act 860 PDF](https://lom.agc.gov.my/ilims/upload/portal/akta
 
 - AGC PDF: 457,348 bytes, 35 pages, SHA-256 `0fd4424224b4a8cbafb80faf3a4f8ef73989466d8a6d6aa92f4250de7d5fba49`.
 - [Corpus file at the frozen revision](https://github.com/lexifina/malaysia-law/blob/e2e0370cae38ddf8a944581bbabdbce4c56377a6/acts/2024/860-malaysia-border-control-and-protection-agency/s-025.md): Git blob `dac3f521912a52712a7965c2180f93c43b1b5594`, SHA-256 `2186713f1bbbe9d5912508ac82582b1859df5eb4f49780f81acedaaebec72e97`. Export raw bytes from the pinned corpus checkout with `git show`; do not re-save as edited text.
-- The retained [v0.30 run artifact](https://github.com/Whyme-Labs/malaysia-law-audit/actions/runs/48503067972/artifacts/16382416037) (historical run, access and retention apply) contains both metadata sidecars. ZIP SHA-256: `f211621f2561e1a16c30dc1d62834ee5981b6042924c2a847c80bab460566399`. Extract the two files without editing. The checker pins the individual byte hashes: spans `1af83981c5168687cb9db14dc2d37109cdc800cdc7e783adc51f7ae5bea435fd`; context `ae22b9c89ff9023ed9d16cb5566738b1e5641ea39083cb27c60954a13c4d6a6a`. If the artifact expires, recreate these metadata sidecars in a separate detached audit checkout at [the exact v0.30 run revision](https://github.com/Whyme-Labs/malaysia-law-audit/commit/bf10017a6b98b84c2708bbd3215545d15e75d59b) with the pinned corpus:
+- The retained [v0.30 run artifact](https://github.com/Whyme-Labs/malaysia-law-audit/actions/runs/48503067972/artifacts/16382416037) (historical run, access and retention apply) contains both metadata sidecars. ZIP SHA-256: `f211621f2561e1a16c30dc1d62834ee5981b6042924c2a847c80bab460566399`. Extract the two files without editing. The checker pins the individual byte hashes: spans `1af83981c5168687cb9db14dc2d37109cdc800cdc7e783adc51f7ae5bea435fd`; context `ae22b9c89ff9023ed9d16cb5566738b1e5641ea39083cb27c60954a13c4d6a6a`. If the artifact expires, recreate these metadata sidecars in a separate detached audit checkout at [the exact v0.30 run revision](https://github.com/Whyme-Labs/malaysia-law-audit/commit/bf10017a6b98b84c2708bbd3215545d15e75d59b) with the [pinned corpus revision](https://github.com/lexifina/malaysia-law/commit/e2e0370cae38ddf8a944581bbabdbce4c56377a6). Start in the detached audit checkout. Set `CORPUS` to the clean detached corpus checkout and `OUT` to an existing empty directory outside both checkouts:
+
   ```sh
-  python3 reference_spans.py "$CORPUS" --output /path/to/reference-spans.json
-  python3 reference_context_v30.py "$CORPUS" --spans /path/to/reference-spans.json \
-    --output /path/to/reference-context-v30.json
+  test "$(git rev-parse HEAD)" = bf10017a6b98b84c2708bbd3215545d15e75d59b &&
+  test "$(git -C "$CORPUS" rev-parse HEAD)" = e2e0370cae38ddf8a944581bbabdbce4c56377a6 &&
+  test -z "$(git status --porcelain)" &&
+  test -z "$(git -C "$CORPUS" status --porcelain)" &&
+  python3 -B reference_spans.py "$CORPUS" --output "$OUT/reference-spans.json" &&
+  python3 -B reference_context_v30.py "$CORPUS" --spans "$OUT/reference-spans.json" \
+    --output "$OUT/reference-context-v30.json" &&
+  sha256sum "$OUT/reference-spans.json" "$OUT/reference-context-v30.json"
   ```
-  Match both expected hashes before reusing the files; do not substitute a newer report.
+
+  Verified from those two clean, shallow detached checkouts with Python 3.12.16: after checkout, the generators took about 26 and 3 seconds respectively. Both regenerated files matched the SHA-256 pins above and the retained files byte for byte; the archive itself was not an input. The regenerated files also reproduced the complete Act 860 receipt and passed the existing 75-ID union check. Match both expected hashes before reusing the files; do not substitute a newer report.
 
 From the checkout with this checker, using Python 3.10+ and Poppler `pdftotext`:
 

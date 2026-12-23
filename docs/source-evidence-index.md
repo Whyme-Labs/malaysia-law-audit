@@ -122,6 +122,8 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
+- [Act 303 s2(1) and s135](act303-defined-enactment-role-evidence.md): Which defined enactment and five frozen section positions occur among the typed list, and which printed note bodies are absent from the corpus?
+
 - [Act 28 s9(1)(b)(ii)](act28-repeated-reference-role-evidence.md): Which named first occurrence of section 205 is separate from the three repeated designators in the two-page branch?
 
 - [Act 720 deletion-marker depths](act720-deletion-label-depth.md#exact-inputs-and-replay): Which printed placeholders are paragraphs, a numbered subsection or whole sections, and what false gap appears if deletion lines are dropped?

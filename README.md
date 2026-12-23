@@ -41,6 +41,8 @@ remains page-only and unparsed.
 
 See the [source-evidence index](docs/source-evidence-index.md) to choose a batch replay, a standalone check, or a source locator.
 
+For the reviewer entry point, use the [frozen research release candidate and supplemental checkpoint](docs/research-release-v156-083d604.md), including the exact revisions, reproducible exercises and outstanding acceptance gates.
+
 ### Optional checks for subsection labels in source PDFs
 
 These read-only checks use Python and Poppler's `pdftotext`:

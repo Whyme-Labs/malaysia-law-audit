@@ -74,6 +74,58 @@ An exact mirror's hash does not establish equivalence with a different host.
      claim cannot: the dated mirror is a separate witness. This packet
      does not claim an independent reviewer has signed off.
 
+## Supplemental reviewer checkpoint (after the frozen candidate)
+
+The original candidate and its acceptance checklist above remain pinned to
+`083d604050611f7f2c71847d52f79e3af719f9ea`. For later standalone-source
+and reviewer-tool work, use a separate checkout at
+[`49ced3d2be35d4cb88f9508f5a62a847a917f55f`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/49ced3d2be35d4cb88f9508f5a62a847a917f55f).
+Record the audit and corpus revisions separately. Check the
+[exact-head workflow](https://github.com/Whyme-Labs/malaysia-law-audit/actions/runs/51258249084)
+for its actual terminal result; the older research validation is not a
+validation of this supplemental checkout.
+
+Two separate reviewer exercises are available at that revision:
+
+1. **Prepare the batch bindings without reading evidence.** On the
+   supplemental checkout, run the following in a scratch output location:
+
+   ```sh
+   work="$(mktemp -d)"
+   python3 -B scripts/inactive_evidence.py --emit-batch-template > "$work/manifest.json"
+   python3 -B scripts/inactive_evidence.py \
+     --batch-manifest "$work/manifest.json" --require-all-runnable --check-input-paths
+   ```
+
+   The untouched placeholder manifest has SHA-256
+   `6156c049dde45e85a5298bc0263328b8bb061330e721a75484b2320039b09a50`.
+   Its 12 routes cover 18 candidate records and have 34 unresolved role
+   paths when the placeholders do not exist. Path-check output has zero
+   verified source IDs; it does not read or pin source bytes. Replace the
+   placeholders only with separately retained, role-correct local inputs
+   using the [batch guide](https://github.com/Whyme-Labs/malaysia-law-audit/blob/49ced3d2be35d4cb88f9508f5a62a847a917f55f/docs/inactive-target-review-v25.md).
+   Do not infer a missing source or an inactive-11 route from the template.
+2. **Reproduce and verify the standalone missing-target receipt inventory.**
+   Use the [supplemental evidence index](https://github.com/Whyme-Labs/malaysia-law-audit/blob/49ced3d2be35d4cb88f9508f5a62a847a917f55f/docs/source-evidence-index.md#optional-complete-91-id-receipt-inventory)
+   to reproduce the eight exact receipts and then verify them together.
+   The full opt-in path reports 91 distinct frozen IDs (43 prior-review
+   preserved, 48 deferred). The previous 75/77 paths remain available;
+   all three additional receipt inputs and Act 638 must be supplied together
+   for the 91 path. These are historical screening observations with source-role
+   evidence, not legal coverage, adjudications or batch cases. An aggregate
+   verifier success checks receipt identity and frozen membership, not
+   independent replay of the source PDFs. Review the individual evidence
+   guides for printed boundaries, role controls and remaining limits.
+
+The preparer rechecked the exact supplemental verifier and dispatcher blobs
+in normal Python and Python `-OO`: the template digest and 91-ID output were
+identical, the unfilled template's path check returned 12 routes and no verified
+source IDs, and the checker rejected incomplete receipt combinations and
+mismatched input hashes. Retain new observed outcomes and a dated
+accept/withhold decision locally rather than publishing receipts; neither
+exercise changes the frozen historical 14/19 batch line, queue fields,
+legal classifications or independent-review requirements.
+
 ## Five outstanding batch rows
 
 | Frozen row | Exact restart condition |

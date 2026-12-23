@@ -122,6 +122,8 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
+- [Act 28 s9(1)(b)(ii)](act28-repeated-reference-role-evidence.md): Which named first occurrence of section 205 is separate from the three repeated designators in the two-page branch?
+
 - [Act 720 deletion-marker depths](act720-deletion-label-depth.md#exact-inputs-and-replay): Which printed placeholders are paragraphs, a numbered subsection or whole sections, and what false gap appears if deletion lines are dropped?
 - [Act 415 s3](act415-s3-physical-label-evidence.md): How do the DOSM p5 and AGC p6 separate opening numerals from the wrapped reference, and does the AGC text match the corpus?
 - [Act 641 s35](act641-s35-physical-label-evidence.md): Which numerals open subsections, and what spacing does the dated PDF extract?

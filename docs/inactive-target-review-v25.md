@@ -81,6 +81,31 @@ duplicate coverage. `--require-all-runnable` rejects a manifest that omits
 any registered runnable route before making any checks. It does not create
 a route for inactive-11 or guarantee that the declared files will pass.
 
+To avoid hand-writing role bindings, emit a complete placeholder manifest
+from the current route registry:
+
+    python3 scripts/inactive_evidence.py --emit-batch-template > manifest.json
+
+This read-only mode selects each canonical runnable route once (including one
+selector for inactive-05/06 and one for inactive-13–18). It sets the shared
+corpus placeholder to `./PLACEHOLDER_CORPUS` and distinct PDF placeholders to
+`./PLACEHOLDER_INPUTS/<canonical-case>/<role>.pdf`. Paths remain relative to the saved
+manifest. Edit the placeholders to match local inputs; the command does not
+create directories, download documents, read their bytes, or claim they pass
+any evidence check. It intentionally does not select inactive-11 because no
+runnable route is registered. The template's only output is the accepted
+manifest structure, not a verification receipt.
+
+To require a path report for every runnable route before replay:
+
+    python3 scripts/inactive_evidence.py --batch-manifest manifest.json \
+      --require-all-runnable --check-input-paths
+
+Even when every path exists this remains a path check, not a source replay,
+and reports zero verified cases. The historical 14/19 exact-source result
+is unchanged. Use a different manifest filename if you already have one
+you want to retain.
+
 Every frozen case appears exactly once. A case is
 `verified_this_run` only after its local verifier succeeds and the receipt
 matches the declared case identity, historical review state and corpus

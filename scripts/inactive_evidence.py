@@ -241,6 +241,23 @@ def run_batch(runs, cases, routes, revision):
     }, bool(counts["failed"])
 
 
+def batch_manifest_template(revision, routes):
+    """Return a complete binding template, not a source evidence result."""
+    canonical = {route[0][0]: route for route in routes.values()}
+    return {
+        "corpus_revision": revision,
+        "replays": [
+            {"case": case_id,
+             "inputs": {
+                 role: "./PLACEHOLDER_CORPUS" if role == "corpus"
+                 else f"./PLACEHOLDER_INPUTS/{case_id}/{role}.pdf"
+                 for role in route[2]
+             }}
+            for case_id, route in sorted(canonical.items())
+        ],
+    }
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--case", help="limit output to one review ID")
@@ -251,9 +268,18 @@ def main():
                    help="reject batch manifests that omit any runnable route")
     p.add_argument("--check-input-paths", action="store_true",
                    help="list all missing or wrong-kind batch inputs without running replays")
+    p.add_argument("--emit-batch-template", action="store_true",
+                   help="print a complete placeholder manifest for all registered runnable routes")
     args = p.parse_args()
     try:
         revision, cases, routes = load_registry()
+        if args.emit_batch_template:
+            need(args.case is None and not args.replay and not args.input
+                 and args.batch_manifest is None and not args.require_all_runnable
+                 and not args.check_input_paths,
+                 "--emit-batch-template cannot be combined with other modes or inputs")
+            print(json.dumps(batch_manifest_template(revision, routes), indent=2))
+            return 0
         need(not args.require_all_runnable or args.batch_manifest is not None,
              "--require-all-runnable requires --batch-manifest")
         need(not args.check_input_paths or args.batch_manifest is not None,

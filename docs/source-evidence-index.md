@@ -116,6 +116,34 @@ No queue, classification, IR eligibility, or separate inactive-reference
 batch (historical 14/19 exact-source receipts) has changed. No raw PDF, corpus
 text, or generated receipt is included here.
 
+### Optional complete 91-ID receipt inventory
+
+The three later standalone replays add 14 disjoint IDs: [Act 28 repeated named/said roles](act28-repeated-reference-role-evidence.md) (3), [Act 303 defined-enactment list](act303-defined-enactment-role-evidence.md) (5), and [Act 283 insertion and quote roles](act283-insertion-quote-role-evidence.md) (6). These are separate printed-source provenance checks, not legal coverage or new dispositions.
+
+After reproducing all eight exact receipts locally, run:
+
+```sh
+python3 scripts/verify_missing_target_receipt_inventory.py \
+  --act860 act860.json --act720 act720.json --act851 act851.json \
+  --act274 act274.json --act638 act638.json \
+  --act28 act28.json --act303 act303.json --act283 act283.json \
+  --context reference-context-v30.json
+```
+
+Expected output: `91 distinct frozen IDs; 43 prior-review preserved + 48 queue deferred`.
+The three additional flags require one another and Act 638; partial sets
+are refused rather than counted. The original 75/77 commands and outputs
+are unchanged. The checker first verifies the previous 77-ID set, then
+the full disjoint set, its exact membership fingerprint
+`8501a4de1967f3111ce9e174e14383e17d32ee04cb9b74d48e59d6bfabb4d884`,
+and the distinct printed roles, positions, and frozen hold states of the
+14 added IDs. Act 283 retains its arrangement/source-heading deferral
+reason, not the principal-chapter reason used by the other groups.
+The named Act 28 control and non-section Act 303 list positions are not
+extra frozen IDs. No queue, classification, IR eligibility, or historical
+inactive-target 14/19 exact-source batch has changed. No raw source,
+corpus, or receipt bytes are published by this inventory.
+
 ## Standalone checks
 
 These guides do not add cases to the inactive-reference batch.

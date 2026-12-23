@@ -150,6 +150,8 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
+- [Act 613 ss27 and 36](act613-s27-s36-body-roles.md): Which independently bounded printed sections and reference slots match the two frozen corpus roles?
+
 - [Act 613 literal header census](act613-header-census.md): Which frozen fragment occurrences match printed header boundaries, true page text, or remain unresolved?
 
 - [Act 613 ss66G and 66J](act613-duplicate-clause-roles.md): Which distinct physical headings and page boundaries anchor the identical selected clauses and neighbouring blocks?

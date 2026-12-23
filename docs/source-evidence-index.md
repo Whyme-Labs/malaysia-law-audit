@@ -150,6 +150,8 @@ These guides do not add cases to the inactive-reference batch.
 
 ### Page layout and reference boundaries
 
+- [Act 613 ss66G and 66J](act613-duplicate-clause-roles.md): Which distinct physical headings and page boundaries anchor the identical selected clauses and neighbouring blocks?
+
 - [Act 283 s31](act283-insertion-quote-role-evidence.md): Which frozen roles belong to the outer insertion roster, and which to inner quoted references across physical pages?
 
 - [Act 303 s2(1) and s135](act303-defined-enactment-role-evidence.md): Which defined enactment and five frozen section positions occur among the typed list, and which printed note bodies are absent from the corpus?

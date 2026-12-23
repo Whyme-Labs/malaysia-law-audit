@@ -80,6 +80,42 @@ print("75 distinct frozen IDs; 43 prior-review preserved + 32 queue deferred")
 PY
 ```
 
+### Optional five-receipt union: 77 source-role checks
+
+In addition to the unchanged 75-ID path above, the
+[Act 638 s6(a) explicit exception replay](act638-exception-role-evidence.md#exact-inputs-and-replay)
+checks two disjoint frozen missing-target occurrence IDs, both in the same
+historical deferred queue as Acts 720, 851 and 274. Its exact receipt
+SHA-256 is `913fd26d9ef51bd0352c2be946e34b5ddb02cd802eb97d63d9e3294c6f0e0bce`.
+The Malay publication and English pinned corpus each place the numbers
+16 and 17 inside an explicitly marked exception list. This compares the
+numbered roles only, not translation equivalence, target presence, or
+legal effect.
+
+Save the Act 638 successful standard output as `act638.json`. With the
+four receipts listed above and the same exact v0.30 context, run this
+read-only verifier from the audit checkout:
+
+```sh
+python3 scripts/verify_missing_target_receipt_inventory.py \
+  --act860 act860.json --act720 act720.json --act851 act851.json \
+  --act274 act274.json --act638 act638.json \
+  --context reference-context-v30.json
+```
+
+Expected output: `77 distinct frozen IDs; 43 prior-review preserved + 34 queue deferred`.
+Omit `--act638` to reproduce the previous 75-ID output instead. The original
+inline 75-ID command remains unchanged. The script requires the exact byte
+pins for all supplied roles, confirms the original ID set as well as
+the expanded disjoint set, and verifies the historical queue fields.
+It exits 2 on a refusal and does not emit a successful receipt count.
+
+The 77 IDs are an evidence inventory drawn from the historical missing-target
+screening report, not a legal coverage percentage or a revised adjudication.
+No queue, classification, IR eligibility, or separate inactive-reference
+batch (historical 14/19 exact-source receipts) has changed. No raw PDF, corpus
+text, or generated receipt is included here.
+
 ## Standalone checks
 
 These guides do not add cases to the inactive-reference batch.

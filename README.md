@@ -41,6 +41,10 @@ remains page-only and unparsed.
 
 See the [source-evidence index](docs/source-evidence-index.md) to choose a batch replay, a standalone check, or a source locator.
 
+The [25 December AGC source-recovery supplement](docs/inactive-target-agc-recovery-2026-12-25.md) records seven exact recovered source files, a fresh four-occurrence batch, and the separate Act 791 official post-deletion source role. It does not promote the historical 14/19 batch result, legal classifications or independent review.
+
+The [Scope Lab interactive research showcase and film-generation source](demo/scope-lab/README.md) demonstrate the exact scoped amendment model, counterexamples and proof limits. They are pinned to the recorded source revision, not an authoritative current-law determination.
+
 For the reviewer entry point, use the [frozen research release candidate and supplemental checkpoint](docs/research-release-v156-083d604.md), including the exact revisions, reproducible exercises and outstanding acceptance gates.
 
 ### Optional checks for subsection labels in source PDFs

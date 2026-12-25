@@ -45,6 +45,13 @@ The [25 December AGC source-recovery supplement](docs/inactive-target-agc-recove
 
 The [broader fresh batch supplement](docs/inactive-target-broad-batch-2026-12-25.md) documents 16 verified occurrences across 10 existing routes, no failures, and byte-identical normal and optimized replay receipts. Two routes remain blocked by three unavailable exact source roles; historical counts and independent-review status remain unchanged.
 
+**26 December research hardening checkpoint (local reproducibility, not legal sign-off).**
+
+- Act 613: separate [footnote](docs/act613-footnote-boundary-evidence.md), [successor](docs/act613-section-file-boundary-evidence.md) and [hierarchy/marker](docs/act613-structural-boundary-evidence.md) supplements establish exact source-layout evidence for all 18 previously held identities. Original census unchanged; 128 new rejection controls.
+- Act 671: [dated AGC mixed-reference roles](docs/act671-agc-2024-typed-role-evidence.md) bind four exact corpus files; 21 negative controls. No conclusion about current legal effect.
+- Scoped replay: [fixed-pattern locality certificate](docs/scoped-content-locality-certificate.md) and fail-closed corrections for [overlapping anchors](docs/scoped-replay-overlapping-anchor.md), [paragraph-end qualifiers](docs/scoped-replay-paragraph-end-qualifier.md) and [conflicting Roman/lettered roles](docs/scoped-replay-roman-role-guard.md). The 31-test engine preserves the [exact historical PDPA replay](docs/pdpa-overlap-historical-replay.md); the locality certificate is not a new Lean kernel proof.
+- v0.44: [coordinate/capture-role hardening](docs/discrepancy-v44-coordinate-role-check.md) preserves all 3,438 screening rows and [reproduces the archived full report](docs/discrepancy-v44-archived-full-replay.md) exactly in baseline and corrected runs. Independent legal review remains outstanding.
+
 The [Scope Lab interactive research showcase and film-generation source](demo/scope-lab/README.md) demonstrate the exact scoped amendment model, counterexamples and proof limits. They are pinned to the recorded source revision, not an authoritative current-law determination.
 
 For the reviewer entry point, use the [frozen research release candidate and supplemental checkpoint](docs/research-release-v156-083d604.md), including the exact revisions, reproducible exercises and outstanding acceptance gates.

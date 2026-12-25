@@ -1,0 +1,39 @@
+{
+  "name": "omit",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-mode=\"omission\"]",
+    "point": [
+      594.0234375,
+      431.25
+    ],
+    "expected": "MISMATCH",
+    "observed": "MISMATCH"
+  },
+  "rects": {
+    "#compareRows": {
+      "x": 300.1875,
+      "y": 531.03125,
+      "w": 791.625,
+      "h": 178.671875
+    },
+    "#resultBox": {
+      "x": 1126.8125,
+      "y": 350.78125,
+      "w": 270,
+      "h": 403.921875
+    },
+    "[data-mode=\"repeat\"]": {
+      "x": 629.109375,
+      "y": 414.28125,
+      "w": 95.828125,
+      "h": 33.9375
+    }
+  },
+  "byte_receipt": {
+    "bytes": 198161,
+    "sha256": "f47a6009b3e14011fd87c5bbfc932ee6ecb6cc1c10a4527a1c06cf989440c78e"
+  }
+}

@@ -1,0 +1,7 @@
+*.mp4
+*.webm
+*.wav
+__pycache__/
+qa-*.jpg
+final-*.jpg
+concat.txt

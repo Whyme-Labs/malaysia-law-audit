@@ -1,0 +1,33 @@
+{
+  "name": "insert",
+  "width": 1440,
+  "height": 1028,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-next=\"1\"]",
+    "point": [
+      395.671875,
+      582.3671875
+    ],
+    "expected": "Follow the evidence.",
+    "observed": "Follow the evidence."
+  },
+  "rects": {
+    "#sourceDetail": {
+      "x": 839.5,
+      "y": 368.59375,
+      "w": 542.3125,
+      "h": 415.484375
+    },
+    "[data-doc=\"1\"]": {
+      "x": 281.1875,
+      "y": 474.953125,
+      "w": 542.3125,
+      "h": 96.375
+    }
+  },
+  "byte_receipt": {
+    "bytes": 228391,
+    "sha256": "08f509489f7b23576d52f0e4944b3c2c3b36d4e8c4b81d3c0b446b8202bb5bf1"
+  }
+}

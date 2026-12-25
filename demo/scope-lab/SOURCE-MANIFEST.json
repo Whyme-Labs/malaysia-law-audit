@@ -1,0 +1,362 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 64,
+    "sha256": "ee2e950e2dd65e559d821f17460f4eb1a850fbc43270b0e7a779cb390e63253f",
+    "gitsha": "fdc64ac6ec21520f789a346d187f851194947cba"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2662,
+    "sha256": "7231bd501f6793ed0f79d1bc60a75d2315cae62c0fdbfd6ef559e5f3c937f45a",
+    "gitsha": "02530c7f84e3b568faedb7c2125a33ace056f961"
+  },
+  {
+    "path": "VIDEO-QA.json",
+    "bytes": 2359,
+    "sha256": "3d81db3673703a4854a55b949765036c6b28bbf820d15e5bf76bf550a7bca0dc",
+    "gitsha": "fdce26a2da0a5577f8582736cb6240982003b95f"
+  },
+  {
+    "path": "app/README.md",
+    "bytes": 3211,
+    "sha256": "259466828175c31ded87fee26f4238042e624abfd71efff8e41f584a9eb6b7aa",
+    "gitsha": "4a68329af1a41dff18410a140aab89dfb51b368b"
+  },
+  {
+    "path": "app/SHA256SUMS",
+    "bytes": 1480,
+    "sha256": "d629e284ad3b365ae7340bdb80ebf08eb1b8d070ab972e67e156f53250fdb18a",
+    "gitsha": "9f720258c983ad262156db39122b77419c064a9b"
+  },
+  {
+    "path": "app/app.js",
+    "bytes": 12530,
+    "sha256": "cfc7c2a7485f24953c741749c998f4d4051dc2c7f10d9678a0d5028e190d4f3c",
+    "gitsha": "53de9e7b50dd03695676c377e6dd723f9a41cc9d"
+  },
+  {
+    "path": "app/build_data.py",
+    "bytes": 4455,
+    "sha256": "b0b354a9245fa92632cd7bf2869ac0575dabc05dc5a5495f630626192bcd7105",
+    "gitsha": "029c8492856a71d0b9af7e05e4b3e10e1416c572"
+  },
+  {
+    "path": "app/data.js",
+    "bytes": 6189,
+    "sha256": "a9271acf45afafafd4d226bc2389375cedd4a5992c4762e0595d07c8b85f1cf5",
+    "gitsha": "fd4b233602092c939cefd541e2b20fca9adcb4da"
+  },
+  {
+    "path": "app/evidence/docs/scoped-content-v36.md",
+    "bytes": 1863,
+    "sha256": "946aafdd5d670faee6345db9bf271e0782b81ae998bfb1b24db2fb043dca5b69",
+    "gitsha": "ffd2b52ecad27e46fa62ac9760834ee9c9f23337"
+  },
+  {
+    "path": "app/evidence/formal/ScopedContent.lean",
+    "bytes": 2397,
+    "sha256": "9d3d04bdca4202b34afeffbce021bdf3b88b829e4de7ada6498844abd13a31ac",
+    "gitsha": "3efaf864b8d316689cedc930682c48bbfe6c4f9a"
+  },
+  {
+    "path": "app/evidence/formal/reprint-checkpoints-v34.json",
+    "bytes": 10406,
+    "sha256": "07aa9397c964e2ad9e4f9b11295a7633da06b42a82e7a880d9a73c6c6c50d2c4",
+    "gitsha": "5ca498eeb4d4eafb4a20549ce57cdff7ad0d7134"
+  },
+  {
+    "path": "app/evidence/formal/residual-sources-v35.json",
+    "bytes": 4234,
+    "sha256": "e42bb18da062b2084355b7a46372c541e2d1dec19e40b4f31052ff65456f536b",
+    "gitsha": "6b27398b7acc225ba4b6b7cf8637eae8f70a3c77"
+  },
+  {
+    "path": "app/evidence/formal/scoped-content-v36.json",
+    "bytes": 2309,
+    "sha256": "530f4812e78721dadf70e576349d62b187a3b49e8dfd398e3126568d73e77dea",
+    "gitsha": "aa5130698d9436e9942da4ed5adc3c3c0bdc37cc"
+  },
+  {
+    "path": "app/evidence/scoped_content_v36.py",
+    "bytes": 12257,
+    "sha256": "11010f0db189ac3a7612a9bddcbed339ecb77eb151c36ab8aea6fefc73e86ade",
+    "gitsha": "b05e928682060bf359af156d4142064de88439a7"
+  },
+  {
+    "path": "app/index.html",
+    "bytes": 10379,
+    "sha256": "f5b5c83e0c67ddf06d353112fea89784d7da3d41bed613686663b1a01e767dff",
+    "gitsha": "455cf4051f6a7c262ef0b2772bf5e271d2bf28ae"
+  },
+  {
+    "path": "app/package.json",
+    "bytes": 84,
+    "sha256": "4bdc2a9e948cb6075f7ef4f42d3f31e5da28d16f2ab82e102ff7b6588b023bc7",
+    "gitsha": "77ce45945ce425794aae1ff0806b74006e35ca6b"
+  },
+  {
+    "path": "app/receipt.json",
+    "bytes": 5586,
+    "sha256": "cb5b882db91f0ce2927e35ef8f8c9376ca048cf2ee93fa4183a6df74ad4f44fb",
+    "gitsha": "6fbf1d89533e50fd7609b84faf06a0d8484b976a"
+  },
+  {
+    "path": "app/server.py",
+    "bytes": 352,
+    "sha256": "6dfda5bced3e4cd39ec96525fcfd08afb8615b4269474c8518b8716075b78b4f",
+    "gitsha": "a6649bf1503fdecf1ca008a1d97cccbec6089188"
+  },
+  {
+    "path": "app/style.css",
+    "bytes": 17811,
+    "sha256": "8e1ed82b57dc55f27d91eb180330ec48d5ca0a09803737e1b02807be51a3199e",
+    "gitsha": "dc9d8b5514ba10eef67092003fcbc6973ca87641"
+  },
+  {
+    "path": "app/test-ui.cjs",
+    "bytes": 4216,
+    "sha256": "8e5158afb9c471773e786e48dc0af14184a3f53313c1c00096d914f1f84efeef",
+    "gitsha": "5fa0e87bb7b2e5ab0446bcb9285d3276bce0d767"
+  },
+  {
+    "path": "app/ui-test-receipt.json",
+    "bytes": 1303,
+    "sha256": "4d6c14cefe8c7a3f308f1ca406d337d0ec6138fde8942261eccd8facb9c11904",
+    "gitsha": "ffe55bb70407923c607188e92a01d7c2b142a78b"
+  },
+  {
+    "path": "capture-continuous.js",
+    "bytes": 18164,
+    "sha256": "dabe4518d134722f97ce96dddf410002dc773f016bc3b56f2d0c90893a3d02de",
+    "gitsha": "25a9aa6562ff38d8c385ca43a4caf0061faec6d5"
+  },
+  {
+    "path": "capture.js",
+    "bytes": 24700,
+    "sha256": "a634a737608a931d32ac960134f9c7bcfafc1ee31e0916560b11bcc34218fb43",
+    "gitsha": "5360904d0b05c4f1a4c4a69a4176edff7b9b00d0"
+  },
+  {
+    "path": "clip-1-receipt.json",
+    "bytes": 1869,
+    "sha256": "c2ca9ba140a7d4ae1edec087d312d3dce8a036cec96b6b46eda37fba9af06d9d",
+    "gitsha": "5a88a0d49605444160552af4b989f1049a6fb5c4"
+  },
+  {
+    "path": "clip-2-receipt.json",
+    "bytes": 2255,
+    "sha256": "fbc1a0b65c47eaaef492075603b060d29d5d4b69d306478938ca28404e64d30a",
+    "gitsha": "9996a98cb6b67937449e3be5ba4a1a6d9890851f"
+  },
+  {
+    "path": "clip-3-receipt.json",
+    "bytes": 2509,
+    "sha256": "cb123938d2ea55afd30fa5d6773e24dc0b68576ecc603b292efbf03a092a8bef",
+    "gitsha": "2dda5b9bad743f7ee2b204b187bba53a97647801"
+  },
+  {
+    "path": "index.html",
+    "bytes": 994,
+    "sha256": "b365c941cd0c791215405c870eca05bfb32f94961a50564dbd17c54f732ce38d",
+    "gitsha": "ab9209bf59ed4477cab55426654d2eff08629f17"
+  },
+  {
+    "path": "package.json",
+    "bytes": 86,
+    "sha256": "ebdf5fe391a2114273c79cb7ba645e6d28c6413d1adaa4ea66fed2af85231aae",
+    "gitsha": "ff3e589dc9114c7ef722aa96c530237775da5040"
+  },
+  {
+    "path": "parallel_render.py",
+    "bytes": 1792,
+    "sha256": "ab57f1369c98b971aa7bd8a42aae696d1f51dc122f8b9898925e13fc74702b01",
+    "gitsha": "ef6f1539ef552a8a64cd7084b478e1619788e953"
+  },
+  {
+    "path": "render_film.py",
+    "bytes": 14810,
+    "sha256": "74e32d800e2917362eed5782d6ab3ec0c5faa08706574d511cca9bcf93118c67",
+    "gitsha": "462731937127d0dd207a9d3580f2ec64ea065fbd"
+  },
+  {
+    "path": "server.py",
+    "bytes": 1622,
+    "sha256": "2f6b84b45abf66fe8ec5cba5377a2e22d031cf6806d093ad21e1349842db7ee4",
+    "gitsha": "e4e564cf401a467b1d1e98309cce031b98cadb01"
+  },
+  {
+    "path": "sound/README.md",
+    "bytes": 1044,
+    "sha256": "aeb4af481b9271781fefde35cc9a193573150d5a3a9ab54a2a7319ce9ff82894",
+    "gitsha": "510151e1dd1d37fa0e1c0c6ac910f3ef9a28600c"
+  },
+  {
+    "path": "sound/score.py",
+    "bytes": 4679,
+    "sha256": "cf7f1c4c7bd4a81e7e0ccb2fe50aa977e046466381778e90be179fac191a92c2",
+    "gitsha": "a0ee94f39841438b5d9e7226d5554ca4772ca103"
+  },
+  {
+    "path": "sound/scored-film-receipt.json",
+    "bytes": 740,
+    "sha256": "24890c4d935f1e65aedb9cc04d03cd82389b56d4038e62532cf2c22984a9e21b",
+    "gitsha": "e89ce4a9b4ef5c965b135a2a2446287bc86c964d"
+  },
+  {
+    "path": "states/anchor.json",
+    "bytes": 1244,
+    "sha256": "fde28156c61b7be8b168a615169d6612eb4616587942acc7882dbd1f80d636dd",
+    "gitsha": "30546a7b9cc03f8c1e9b2ee029ba63057e2c7158"
+  },
+  {
+    "path": "states/anchor.png",
+    "bytes": 271396,
+    "sha256": "2eeb1c68db210dc70a2b37ae69f8b5fca6c871f481e70fbcb393ea0d16417b3f",
+    "gitsha": "1304329bc223a819799fd4a847198853d93db176"
+  },
+  {
+    "path": "states/edit.json",
+    "bytes": 665,
+    "sha256": "5f94928d1815ff3957aadde1b68e7ed289078ff1e5992e7560e358c4038fe954",
+    "gitsha": "a3af85b2fc3e416897dfa2e0907e8ef3d0a91340"
+  },
+  {
+    "path": "states/edit.png",
+    "bytes": 224653,
+    "sha256": "b83d8eb0b1c7e6d213ccb6dafa8294000322cebc88f5c87a2c4d4e9b5caf1e28",
+    "gitsha": "aef29cbd115ddf5fe993d71d68efd0633d620ffa"
+  },
+  {
+    "path": "states/global.json",
+    "bytes": 885,
+    "sha256": "32a2caa656cfed1f533291485ff6e703022a60251000e5097735b5144b8f3a60",
+    "gitsha": "cb2411db60cc3d551c67008e5a2137bcc5fd37ea"
+  },
+  {
+    "path": "states/global.png",
+    "bytes": 200722,
+    "sha256": "dd90199f61f4f753c4aaab3815cd59c71343cd13f4bba904ba0d8cd83af612c9",
+    "gitsha": "1f5fa0b3fdf46a91cdd4daafaa9180083162c577"
+  },
+  {
+    "path": "states/hero.json",
+    "bytes": 627,
+    "sha256": "e77e9c1bbf7de6390cef9330bfd320216c8ab73d43c8736e68e53a74804a42cb",
+    "gitsha": "46fbd5c3b44b61ee48e5c8d3349f470036ed12ce"
+  },
+  {
+    "path": "states/hero.png",
+    "bytes": 192827,
+    "sha256": "3408913e791838ef642d6832cf03286187db773f22663e4ca31c3025def2332f",
+    "gitsha": "bca8d06ae4c51465063439116b678dcd909909bb"
+  },
+  {
+    "path": "states/hold.json",
+    "bytes": 648,
+    "sha256": "1d3b04297d395a433db78b6f2923432831587911278111913696a4c71d3acbdb",
+    "gitsha": "88d1b3c12f09b423f6972bb8dbbf53dc970dd955"
+  },
+  {
+    "path": "states/hold.png",
+    "bytes": 181320,
+    "sha256": "0ed71c2b9244782219187a0d2a37d04a4cd0324f1fa4901e97a32ede8126de6c",
+    "gitsha": "20ee3923f09a36c97ec17ddd4bf227517ec13606"
+  },
+  {
+    "path": "states/insert.json",
+    "bytes": 682,
+    "sha256": "b301ddd447254944d3aa03c9d5a9e92cfc20cf574d6f4ffbff09add918698756",
+    "gitsha": "dbdf9c7b313fea47ee3c9fe526d0add7ab8367da"
+  },
+  {
+    "path": "states/insert.png",
+    "bytes": 228391,
+    "sha256": "08f509489f7b23576d52f0e4944b3c2c3b36d4e8c4b81d3c0b446b8202bb5bf1",
+    "gitsha": "340275e15d26c9b81925754c49e1cf339ee94d91"
+  },
+  {
+    "path": "states/obs2023.json",
+    "bytes": 665,
+    "sha256": "abdabae4bf46b87ac5883502f748eede071a641cba57051917638909ac2d6609",
+    "gitsha": "59b09d8643078905dc3d9a8474fcc39804a31d0e"
+  },
+  {
+    "path": "states/obs2023.png",
+    "bytes": 223737,
+    "sha256": "757156c1e7a04f3ba2874d8b83a15000f683e92f5dda3744ac401da05b7e2356",
+    "gitsha": "cc21725a41df4dc5978792ccb7c3d83c32c5cb41"
+  },
+  {
+    "path": "states/obs2026.json",
+    "bytes": 672,
+    "sha256": "56f8ac54dc2acdbfbd5e39014f8f1a229eb70c923c23650fdf8e860682274b7d",
+    "gitsha": "fdbbf1e0c4efd16c0fc4c7aa1d42bb37657fc213"
+  },
+  {
+    "path": "states/obs2026.png",
+    "bytes": 223463,
+    "sha256": "2a2dfb1c7840a2a9b11922cffb6ab72e7f2c2199f011c465b14780957a738697",
+    "gitsha": "a685b08834fd97e5c32ef4d432de0a9b6508cb2c"
+  },
+  {
+    "path": "states/omit.json",
+    "bytes": 778,
+    "sha256": "02ab1dbe9695c46194f52655444a882196573d55786ce1a732794acd9a692913",
+    "gitsha": "5838929cbb0c5f0d2911fb691511c4f037fbc69c"
+  },
+  {
+    "path": "states/omit.png",
+    "bytes": 198161,
+    "sha256": "f47a6009b3e14011fd87c5bbfc932ee6ecb6cc1c10a4527a1c06cf989440c78e",
+    "gitsha": "90d1cb5e81b080266798a1e87d0170ba160718f8"
+  },
+  {
+    "path": "states/proof.json",
+    "bytes": 1234,
+    "sha256": "6369266fc586b52e48275c978005372d1b028e4d902268c550b64d5cae8d6e51",
+    "gitsha": "a1f6d7ae8832af6a4ffb3a4aa4812a24e52cf80b"
+  },
+  {
+    "path": "states/proof.png",
+    "bytes": 261096,
+    "sha256": "ce8b6b06114230e5bbfb4db28b4730cee8de05cf2944ab714cc1ba01eb1a110b",
+    "gitsha": "eab16ce0232999a9396f29f3cee7c0577acb9118"
+  },
+  {
+    "path": "states/repeat.json",
+    "bytes": 775,
+    "sha256": "16f62975ff160b035b4ff26a6f719912e89810fb0ffd7a1b06c092e44b7fec94",
+    "gitsha": "8f5e75adbc96555d5ba7f3ab03561d51f05eb2c8"
+  },
+  {
+    "path": "states/repeat.png",
+    "bytes": 203621,
+    "sha256": "e8bccd4bbacaabc052d4920f8a4bd5205ff6b607b1ae3472357d0c9868a7fa7c",
+    "gitsha": "ea74efb432f3a7335c609f98dd476485a80079ef"
+  },
+  {
+    "path": "states/scoped.json",
+    "bytes": 904,
+    "sha256": "f4ae5306f9f4de79c6b563fcda24ca7948b961f4a33f12da0906019e844821af",
+    "gitsha": "12ac50163068ecad10ed9adb7aef58ee2b38e1a3"
+  },
+  {
+    "path": "states/scoped.png",
+    "bytes": 202455,
+    "sha256": "f59ae13d9e9f1d85282e6edea06cd32b3acfa5a3369a2f4a9caa4e6e68340d19",
+    "gitsha": "2edab40efce63f4ffe4895f5052578848ec83757"
+  },
+  {
+    "path": "states/wrong.json",
+    "bytes": 776,
+    "sha256": "c8835ca563e9e762318418efdbd014c9e6d098044cd21f6f76e16e5f5e32cb1f",
+    "gitsha": "2831e883b09c34c35a42192137d5678b6fae765a"
+  },
+  {
+    "path": "states/wrong.png",
+    "bytes": 201296,
+    "sha256": "7cbfbb435768189adee3762ea1fa7c5934ea5526342f14928b039a915bf398bc",
+    "gitsha": "c5c4b1f1df534cee2a391271d5408d607c425b63"
+  }
+]

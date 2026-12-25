@@ -1,0 +1,14 @@
+{
+  "visual_source_archive_sha256": "3d420676521eb4472b05b3b44097dd67ccdd5c6cf166adab07e6b31bd58f516a",
+  "visual_master_sha256": "afab3132d73ac97c16d3ce4540542aece10eaafcd813f67fcf16e4cc6bd25ecc",
+  "final_video_sha256": "330e55aa6598ff402c61d7c2c3f684aec6aeacab9ce0db6a4dc3cfff9a7f644c",
+  "visual_packet_hash": "cd2dd48d81f18410c95e8a98b67e5b8548b393dc10c9f5dc7595411d18c0bbe0",
+  "duration_seconds": 90,
+  "frames": 2700,
+  "video": "1920x1080 30fps H.264",
+  "audio": "original instrumental and sound cues, AAC stereo 48 kHz; no voiceover",
+  "decoded_audio_integrated_LUFS": -15.1,
+  "decoded_audio_true_peak_dBFS": -1.6,
+  "full_decode": "passed",
+  "music_source": "original procedural composition; no external tracks or samples"
+}

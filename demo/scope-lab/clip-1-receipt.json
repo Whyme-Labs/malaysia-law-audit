@@ -1,0 +1,74 @@
+{
+  "title": "Malaysia Law Audit · Scope Lab film segment 1",
+  "part": 1,
+  "global_start": 0,
+  "global_end": 27.6,
+  "duration": 34.493,
+  "actual_frame_draws": 63,
+  "video": {
+    "bytes": 1257308,
+    "sha256": "0a20ec8deb542e6b11a41a04557461fd44dea395d95bb168a039e7452d57744f"
+  },
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "actions": [
+    {
+      "type": "chapter",
+      "chapter": 1,
+      "title": "THREE MATCHES.",
+      "t": 0.00039999999996507543
+    },
+    {
+      "type": "chapter",
+      "chapter": 2,
+      "title": "ONE RECORDED TARGET.",
+      "t": 5.106699999999954
+    },
+    {
+      "type": "chapter",
+      "chapter": 3,
+      "title": "TRACE THE SOURCE.",
+      "t": 9.305
+    },
+    {
+      "type": "click",
+      "selector": "[data-next=\"1\"]",
+      "expected": "Follow the evidence.",
+      "observed": "Follow the evidence.",
+      "t": 13.262
+    },
+    {
+      "type": "chapter",
+      "chapter": 4,
+      "title": "EXACT EDIT ADDRESS.",
+      "t": 15.707299999999988
+    },
+    {
+      "type": "click",
+      "selector": "[data-doc=\"1\"]",
+      "expected": "Act 785 · s21",
+      "observed": "Act 785 · s21",
+      "t": 18.575
+    },
+    {
+      "type": "chapter",
+      "chapter": 5,
+      "title": "TWO DATED OBSERVATIONS.",
+      "t": 20.729699999999955
+    },
+    {
+      "type": "click",
+      "selector": "[data-doc=\"2\"]",
+      "expected": "Nov 2023",
+      "observed": "Act 53 · Nov 2023",
+      "t": 25.546799999999987
+    },
+    {
+      "type": "click",
+      "selector": "[data-doc=\"3\"]",
+      "expected": "Jan 2026",
+      "observed": "Act 53 · Jan 2026",
+      "t": 32.887399999999964
+    }
+  ],
+  "scope": "Actual local UI interactions; rendered DOM snapshots composited in continuous browser camera motion. Historical CI and finite checks, not a fresh Lean run or legal determination."
+}

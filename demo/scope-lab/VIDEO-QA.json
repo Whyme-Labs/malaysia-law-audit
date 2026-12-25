@@ -1,0 +1,108 @@
+{
+  "video_file": "Malaysia-Law-Audit-Traceable-Reasoning.mp4",
+  "video_sha256": "afab3132d73ac97c16d3ce4540542aece10eaafcd813f67fcf16e4cc6bd25ecc",
+  "bytes": 23429909,
+  "frames": 2700,
+  "duration": 90.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "audio_streams": 0,
+  "full_decode": "PASS",
+  "part_checks": [
+    {
+      "name": "part-0000-0450.mp4",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "name": "part-0450-0900.mp4",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "name": "part-0900-1350.mp4",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "name": "part-1350-1800.mp4",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "name": "part-1800-2250.mp4",
+      "frames": 450,
+      "duration": 15.0
+    },
+    {
+      "name": "part-2250-2700.mp4",
+      "frames": 450,
+      "duration": 15.0
+    }
+  ],
+  "decoded_sample_checks": [
+    {
+      "time": 2.5,
+      "mean_absolute_rgb_error_vs_render": 1.5007
+    },
+    {
+      "time": 7.5,
+      "mean_absolute_rgb_error_vs_render": 1.454
+    },
+    {
+      "time": 17,
+      "mean_absolute_rgb_error_vs_render": 1.7028
+    },
+    {
+      "time": 24.8,
+      "mean_absolute_rgb_error_vs_render": 1.6325
+    },
+    {
+      "time": 31,
+      "mean_absolute_rgb_error_vs_render": 1.6793
+    },
+    {
+      "time": 39,
+      "mean_absolute_rgb_error_vs_render": 1.6136
+    },
+    {
+      "time": 44.5,
+      "mean_absolute_rgb_error_vs_render": 1.64
+    },
+    {
+      "time": 49.5,
+      "mean_absolute_rgb_error_vs_render": 1.6381
+    },
+    {
+      "time": 54.5,
+      "mean_absolute_rgb_error_vs_render": 1.6529
+    },
+    {
+      "time": 60.5,
+      "mean_absolute_rgb_error_vs_render": 1.6982
+    },
+    {
+      "time": 68,
+      "mean_absolute_rgb_error_vs_render": 1.74
+    },
+    {
+      "time": 75,
+      "mean_absolute_rgb_error_vs_render": 1.6971
+    },
+    {
+      "time": 81,
+      "mean_absolute_rgb_error_vs_render": 1.6963
+    },
+    {
+      "time": 87.5,
+      "mean_absolute_rgb_error_vs_render": 1.7338
+    }
+  ],
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "native_ui_states": 13,
+  "raw_recorded_interactions": 15,
+  "scope": "Editorial motion from actual verified clicks and browser-rendered UI rasters, not a fresh Lean kernel run or legal authority; silent pre-score version"
+}

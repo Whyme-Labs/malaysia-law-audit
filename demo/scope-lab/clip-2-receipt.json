@@ -1,0 +1,92 @@
+{
+  "title": "Malaysia Law Audit · Scope Lab film segment 2",
+  "part": 2,
+  "global_start": 27.6,
+  "global_end": 56.2,
+  "duration": 28.73029999999999,
+  "actual_frame_draws": 92,
+  "video": {
+    "bytes": 1582157,
+    "sha256": "a78e67bcab7403ebae9dea332d4bb796ea1f6e98adfc089fc1d76c7d567e7694"
+  },
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "actions": [
+    {
+      "type": "resume_setup",
+      "observed": "Act 53 · Jan 2026"
+    },
+    {
+      "type": "chapter",
+      "chapter": 6,
+      "title": "REPLAY THE SCOPE.",
+      "t": 27.643599999999978
+    },
+    {
+      "type": "click",
+      "selector": "[data-next=\"2\"]",
+      "expected": "Change the rule.",
+      "observed": "Change the rule.",
+      "t": 29.391400000000022
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"scoped\"]",
+      "expected": "MATCH",
+      "observed": "MATCH",
+      "t": 30.72120000000001
+    },
+    {
+      "type": "chapter",
+      "chapter": 7,
+      "title": "TRY TO BREAK IT.",
+      "t": 37.0985
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"global\"]",
+      "expected": "MISMATCH",
+      "observed": "MISMATCH",
+      "t": 39.804
+    },
+    {
+      "type": "chapter",
+      "chapter": 8,
+      "title": "WRONG SCOPE.",
+      "t": 42.68690000000002
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"wrong\"]",
+      "expected": "MISMATCH",
+      "observed": "MISMATCH",
+      "t": 45.17659999999998
+    },
+    {
+      "type": "chapter",
+      "chapter": 9,
+      "title": "OMISSION IS VISIBLE.",
+      "t": 47.31909999999998
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"omission\"]",
+      "expected": "MISMATCH",
+      "observed": "MISMATCH",
+      "t": 49.14640000000002
+    },
+    {
+      "type": "chapter",
+      "chapter": 10,
+      "title": "EDIT TWICE?",
+      "t": 52.6875
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"repeat\"]",
+      "expected": "REFUSED",
+      "observed": "REFUSED",
+      "t": 54.748400000000025
+    }
+  ],
+  "scope": "Actual local UI interactions; rendered DOM snapshots composited in continuous browser camera motion. Historical CI and finite checks, not a fresh Lean run or legal determination."
+}

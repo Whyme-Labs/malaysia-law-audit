@@ -1,0 +1,33 @@
+{
+  "name": "obs2023",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-doc=\"2\"]",
+    "point": [
+      552.34375,
+      629.515625
+    ],
+    "expected": "Nov 2023",
+    "observed": "Act 53 · Nov 2023"
+  },
+  "rects": {
+    "#sourceDetail": {
+      "x": 847,
+      "y": 368.59375,
+      "w": 549.8125,
+      "h": 365.140625
+    },
+    "[data-doc=\"3\"]": {
+      "x": 281.1875,
+      "y": 649.9375,
+      "w": 549.8125,
+      "h": 83.796875
+    }
+  },
+  "byte_receipt": {
+    "bytes": 223737,
+    "sha256": "757156c1e7a04f3ba2874d8b83a15000f683e92f5dda3744ac401da05b7e2356"
+  }
+}

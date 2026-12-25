@@ -1,0 +1,33 @@
+{
+  "name": "edit",
+  "width": 1440,
+  "height": 1028,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-doc=\"1\"]",
+    "point": [
+      552.34375,
+      523.140625
+    ],
+    "expected": "Act 785 · s21",
+    "observed": "Act 785 · s21"
+  },
+  "rects": {
+    "#sourceDetail": {
+      "x": 839.5,
+      "y": 368.59375,
+      "w": 542.3125,
+      "h": 415.484375
+    },
+    "[data-doc=\"2\"]": {
+      "x": 281.1875,
+      "y": 581.328125,
+      "w": 542.3125,
+      "h": 96.375
+    }
+  },
+  "byte_receipt": {
+    "bytes": 224653,
+    "sha256": "b83d8eb0b1c7e6d213ccb6dafa8294000322cebc88f5c87a2c4d4e9b5caf1e28"
+  }
+}

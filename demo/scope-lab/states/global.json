@@ -1,0 +1,45 @@
+{
+  "name": "global",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-mode=\"global\"]",
+    "point": [
+      414.6953125,
+      431.25
+    ],
+    "expected": "MISMATCH",
+    "observed": "MISMATCH"
+  },
+  "rects": {
+    "#compareRows": {
+      "x": 300.1875,
+      "y": 531.03125,
+      "w": 791.625,
+      "h": 178.671875
+    },
+    "#resultBox": {
+      "x": 1126.8125,
+      "y": 350.78125,
+      "w": 270,
+      "h": 431.703125
+    },
+    "[data-mode=\"wrong\"]": {
+      "x": 454.359375,
+      "y": 414.28125,
+      "w": 104.578125,
+      "h": 33.9375
+    },
+    "#seeProof": {
+      "x": 1146.8125,
+      "y": 722.484375,
+      "w": 109.34375,
+      "h": 40
+    }
+  },
+  "byte_receipt": {
+    "bytes": 200722,
+    "sha256": "dd90199f61f4f753c4aaab3815cd59c71343cd13f4bba904ba0d8cd83af612c9"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "scoped",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-next=\"2\"]",
+    "point": [
+      1288.953125,
+      875.4765625
+    ],
+    "expected": "Change the rule.",
+    "observed": "Change the rule."
+  },
+  "rects": {
+    ".lab-main": {
+      "x": 281.1875,
+      "y": 350.78125,
+      "w": 829.625,
+      "h": 431.703125
+    },
+    "#compareRows": {
+      "x": 300.1875,
+      "y": 531.03125,
+      "w": 791.625,
+      "h": 178.671875
+    },
+    "#resultBox": {
+      "x": 1126.8125,
+      "y": 350.78125,
+      "w": 270,
+      "h": 431.703125
+    },
+    "[data-mode=\"global\"]": {
+      "x": 380.03125,
+      "y": 414.28125,
+      "w": 69.328125,
+      "h": 33.9375
+    }
+  },
+  "byte_receipt": {
+    "bytes": 202455,
+    "sha256": "f59ae13d9e9f1d85282e6edea06cd32b3acfa5a3369a2f4a9caa4e6e68340d19"
+  }
+}

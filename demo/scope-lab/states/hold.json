@@ -1,0 +1,33 @@
+{
+  "name": "hold",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-next=\"4\"]",
+    "point": [
+      1291.4375,
+      1062.1640625
+    ],
+    "expected": "WITHHELD",
+    "observed": "WITHHELD"
+  },
+  "rects": {
+    ".timeline": {
+      "x": 281.1875,
+      "y": 369.59375,
+      "w": 1115.625,
+      "h": 174.515625
+    },
+    ".final": {
+      "x": 281.1875,
+      "y": 702.828125,
+      "w": 1115.625,
+      "h": 158.59375
+    }
+  },
+  "byte_receipt": {
+    "bytes": 181320,
+    "sha256": "0ed71c2b9244782219187a0d2a37d04a4cd0324f1fa4901e97a32ede8126de6c"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "obs2026",
+  "width": 1440,
+  "height": 1000,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "[data-doc=\"3\"]",
+    "point": [
+      556.09375,
+      691.8359375
+    ],
+    "expected": "Jan 2026",
+    "observed": "Act 53 · Jan 2026"
+  },
+  "rects": {
+    "#sourceDetail": {
+      "x": 847,
+      "y": 368.59375,
+      "w": 549.8125,
+      "h": 365.140625
+    },
+    "[data-next=\"2\"]": {
+      "x": 1181.09375,
+      "y": 853.328125,
+      "w": 215.71875,
+      "h": 44.296875
+    }
+  },
+  "byte_receipt": {
+    "bytes": 223463,
+    "sha256": "2a2dfb1c7840a2a9b11922cffb6ab72e7f2c2199f011c465b14780957a738697"
+  }
+}

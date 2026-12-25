@@ -1,0 +1,86 @@
+{
+  "title": "Malaysia Law Audit · Scope Lab film segment 3",
+  "part": 3,
+  "global_start": 56.2,
+  "global_end": 90,
+  "duration": 34.06319999999995,
+  "actual_frame_draws": 88,
+  "video": {
+    "bytes": 1660729,
+    "sha256": "6f1249f9a5502b3f1e8c2e79089dabe4bde145c4de32d0edbcf66663bd929519"
+  },
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "actions": [
+    {
+      "type": "resume_setup",
+      "observed": "REFUSED"
+    },
+    {
+      "type": "chapter",
+      "chapter": 11,
+      "title": "PROVE THE PROPERTY.",
+      "t": 56.30669999999996
+    },
+    {
+      "type": "click",
+      "selector": "[data-mode=\"global\"]",
+      "expected": "MISMATCH",
+      "observed": "MISMATCH",
+      "t": 58.40269999999995
+    },
+    {
+      "type": "click",
+      "selector": "#seeProof",
+      "expected": "global_mutant_detected",
+      "observed": "-- Concrete source-derived count vectors / invariant\ntheorem global_mutant_detected :\n    observedBefore.map (fun p => (0,p.1+p.2)) ≠ observed2023 := by decide",
+      "t": 60.225099999999976
+    },
+    {
+      "type": "chapter",
+      "chapter": 12,
+      "title": "ONE ANCHOR. OR NONE.",
+      "t": 65.44809999999998
+    },
+    {
+      "type": "click",
+      "selector": "[data-proof=\"anchor\"]",
+      "expected": "repeated_anchor",
+      "observed": "-- Token controls from the pinned source\ntheorem repeated_anchor : uniqueEdit [0,1,0,1] = none := by decide\n\ntheorem missing_anchor : uniqueEdit [0,4,1] = none := by decide\n\ntheorem scope_boundary : s",
+      "t": 67.579
+    },
+    {
+      "type": "select",
+      "selector": "#tokenCase",
+      "value": "ambiguous",
+      "expected": "Refused",
+      "observed": "Refused · two exact matches; no state change",
+      "t": 71.1595
+    },
+    {
+      "type": "chapter",
+      "chapter": 13,
+      "title": "REPRODUCIBLE EVIDENCE.",
+      "t": 72.48539999999997
+    },
+    {
+      "type": "chapter",
+      "chapter": 14,
+      "title": "PROOF IS NOT PERMISSION.",
+      "t": 77.88959999999997
+    },
+    {
+      "type": "click",
+      "selector": "[data-next=\"4\"]",
+      "expected": "WITHHELD",
+      "observed": "WITHHELD",
+      "t": 83.03009999999998
+    },
+    {
+      "type": "chapter",
+      "chapter": 15,
+      "title": "TRACEABLE REASONING.",
+      "t": 85.2105
+    }
+  ],
+  "scope": "Actual local UI interactions; rendered DOM snapshots composited in continuous browser camera motion. Historical CI and finite checks, not a fresh Lean run or legal determination."
+}

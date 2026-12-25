@@ -1,0 +1,48 @@
+{
+  "name": "anchor",
+  "width": 1440,
+  "height": 1146,
+  "source_pin": "e3801a5ce8e3774a48989d9cfa9ecfaeb27427da",
+  "click": {
+    "selector": "#tokenCase",
+    "point": [
+      1082.890625,
+      845.625
+    ],
+    "expected": "Refused",
+    "observed": "Refused · two exact matches; no state change",
+    "preceding": {
+      "selector": "[data-proof=\"anchor\"]",
+      "point": [
+        838.125,
+        428.78125
+      ],
+      "expected": "repeated_anchor",
+      "observed": "-- Token controls from the pinned source\ntheorem repeated_anchor : uniqueEdit [0,1,0,1] = none := by decide\n\ntheorem missing_anchor : uniqueEdit [0,4,1] = none := by decide\n\ntheorem scope_boundary : scopedEdit 0 [[0],[1]] = none := by decide"
+    }
+  },
+  "rects": {
+    ".token-panel": {
+      "x": 281.1875,
+      "y": 787.234375,
+      "w": 1100.625,
+      "h": 227.78125
+    },
+    ".check-panel": {
+      "x": 987.390625,
+      "y": 350.78125,
+      "w": 394.40625,
+      "h": 420.453125
+    },
+    "[data-next=\"4\"]": {
+      "x": 1201.0625,
+      "y": 1040.015625,
+      "w": 180.75,
+      "h": 44.296875
+    }
+  },
+  "byte_receipt": {
+    "bytes": 271396,
+    "sha256": "2eeb1c68db210dc70a2b37ae69f8b5fca6c871f481e70fbcb393ea0d16417b3f"
+  }
+}

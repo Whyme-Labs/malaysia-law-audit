@@ -1,0 +1,18 @@
+{
+  "status": "desktop browser verified",
+  "method": "Live Chrome local preview, actual clicks and DOM observations, 25 Dec 2026",
+  "screens_visited": 5,
+  "source_cards": ["Act 764 · s16", "Act 785 · s21", "Act 53 · Nov 2023", "Act 53 · Jan 2026"],
+  "replay_outcomes": {
+    "scoped": {"status": "MATCH", "mismatch_rows": 0},
+    "global": {"status": "MISMATCH", "mismatch_rows": 2},
+    "wrong": {"status": "MISMATCH", "mismatch_rows": 2},
+    "omission": {"status": "MISMATCH", "mismatch_rows": 1},
+    "repeat": {"status": "REFUSED", "mismatch_rows": 0, "second_edit_applied": false}
+  },
+  "theorem_tabs_checked": ["observed_2023", "global_mutant_detected", "wrong_scope_detected", "omission_detected", "replay_rejected", "repeated_anchor"],
+  "token_guard_checked": {"one_match": "applied", "two_matches": "refused", "missing_match": "refused", "split_boundary": "refused", "absent_scope": "refused"},
+  "release_status": "WITHHELD",
+  "visual_check": "Desktop screenshot inspection of problem, mismatch lab, formal proof, release gate complete",
+  "scope_limit": "Mobile automated run not performed because local Chromium executable is unavailable; portable test harness provided. Browser extension emitted unrelated metadata logging errors; no observed application interaction failed."
+}

@@ -139,6 +139,35 @@ def extract(amendment):
     if pending:rejected.append('missing insertion payload')
     return target,operations,rejected
 
+ROMAN_PARAGRAPH_LABELS = {'i','ii','iii','iv','v','vi','vii','viii','ix','x'}
+
+def paragraph_successor(label):
+    return chr(ord(label)+1) if len(label)==1 and label!='z' else None
+
+def guard_paragraph_role(matches, idx, descriptor):
+    # Reuse the existing paragraph-end distinction; do not change any slice
+    # boundaries or infer a new nesting tree. A raw Roman hit already skipped
+    # by that distinction cannot also be a typed paragraph target.
+    parent=None; nested=set(); uncertain=set()
+    for i,match in enumerate(matches):
+        tag=match[1].lower()
+        if tag in ROMAN_PARAGRAPH_LABELS:
+            if parent is None:
+                uncertain.add(i); continue
+            predecessor=matches[parent][1].lower()
+            if tag!=paragraph_successor(predecessor):
+                nested.add(i); continue
+            # A Roman label that also looks like the alphabetic successor is
+            # only accepted in a contiguous predecessor/label/successor run.
+            # Without both neighbors, or with intervening Roman marks, hold
+            # both sides of the uncertain boundary rather than guessing.
+            following=matches[i+1][1].lower() if i+1<len(matches) else None
+            if i!=parent+1 or following!=paragraph_successor(tag):
+                uncertain.update((parent,i))
+        parent=i
+    if idx in nested:raise Blocked('nested_roman_paragraph_label:'+descriptor)
+    if idx in uncertain:raise Blocked('ambiguous_roman_paragraph_boundary:'+descriptor)
+
 def scope_bounds(text, scope):
     lo,hi=0,len(text)
     for level,descriptor in enumerate(scope):
@@ -153,10 +182,11 @@ def scope_bounds(text, scope):
         # subsequent roman labels when resolving a paragraph, unless this is an
         # actual alphabetic successor (e.g. h -> i).
         if kind=='paragraph':
-            successor=chr(ord(label)+1) if len(label)==1 and label!='z' else None
+            guard_paragraph_role(matches,idx,descriptor)
+            successor=paragraph_successor(label)
             for nxt in matches[idx+1:]:
                 tag=nxt[1].lower()
-                if tag in {'i','ii','iii','iv','v','vi','vii','viii','ix','x'} and tag!=successor:continue
+                if tag in ROMAN_PARAGRAPH_LABELS and tag!=successor:continue
                 end=lo+nxt.start();break
             else:end=hi
         lo,hi=start,end
@@ -470,6 +500,83 @@ class Tests(unittest.TestCase):
         out,r=replay(s,ops,e)
         self.assertEqual((out,r['status']),(s,'blocked'))
         self.assertEqual([x['status'] for x in r['trace']],['applied','anchor_not_at_paragraph_end'])
+
+    def test_nested_roman_label_is_not_typed_paragraph(self):
+        s='9. (1) text.\n(a) parent.\n(i) child old.\n(ii) child two.\n(b) sibling.'
+        for directive,label,kind in [
+            ('in paragraph (i), by substituting for the word “old” the word “new”.','i','replace'),
+            ('in paragraph (ii), by substituting for the word “two” the word “new”.','ii','replace'),
+            ('by deleting paragraph (i).','i','delete_unit'),
+            ('by inserting after paragraph (i) the following paragraph:\n\n“(j) synthetic payload.”','i','insert_unit'),
+        ]:
+            with self.subTest(directive=directive):
+                a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), '+directive
+                target,ops,e=extract(a)
+                self.assertEqual((target,e,len(ops),ops[0].kind,ops[0].scope),
+                                 ('9',[],1,kind,('subsection:1','paragraph:'+label)))
+                out,r=replay(s,ops,e)
+                self.assertEqual((out,r['status'],r['trace'][-1]['status']),
+                                 (s,'blocked','nested_roman_paragraph_label:paragraph:'+label))
+
+    def test_plain_and_contiguous_alphabetic_paragraphs_preserved(self):
+        fixtures=[
+            ('a','9. (1) text.\n(a) old.\n(b) old.','9. (1) text.\n(a) new.\n(b) old.'),
+            ('i','9. (1) text.\n(h) old.\n(i) old.\n(j) old.','9. (1) text.\n(h) old.\n(i) new.\n(j) old.'),
+            ('h','9. (1) text.\n(h) old.\n(i) old.\n(j) old.','9. (1) text.\n(h) new.\n(i) old.\n(j) old.'),
+        ]
+        for label,s,expected in fixtures:
+            with self.subTest(label=label):
+                a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), in paragraph ('+label+'), by substituting for the word “old” the word “new”.'
+                _,ops,e=extract(a)
+                self.assertEqual(e,[])
+                out,r=replay(s,ops,e)
+                self.assertEqual((out,r['status']),(expected,'applied'))
+
+    def test_roman_children_remain_in_existing_parent_span(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), in paragraph (a), by substituting for the word “old” the word “new”.'
+        _,ops,e=extract(a)
+        s='9. (1) text.\n(a) parent.\n(i) child old.\n(ii) child two.\n(b) old.'
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status']),(s.replace('child old','child new'),'applied'))
+        repeated=s.replace('(a) parent.','(a) parent old.')
+        out,r=replay(repeated,ops,e)
+        self.assertEqual((out,r['status'],r['trace'][-1]['status']),
+                         (repeated,'blocked','ambiguous_anchor:2'))
+
+    def test_ambiguous_roman_alphabetic_boundary_fails_closed(self):
+        for tail in ('\n(ii) child two.\n(j) old.',''):
+            s='9. (1) text.\n(h) parent old.\n(i) child old.'+tail
+            for label in ('h','i'):
+                with self.subTest(tail=tail,label=label):
+                    a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), in paragraph ('+label+'), by substituting for the word “old” the word “new”.'
+                    _,ops,e=extract(a)
+                    self.assertEqual(e,[])
+                    out,r=replay(s,ops,e)
+                    self.assertEqual((out,r['status'],r['trace'][-1]['status']),
+                                     (s,'blocked','ambiguous_roman_paragraph_boundary:paragraph:'+label))
+        # Unaffected sibling after the uncertain interval remains editable.
+        s='9. (1) text.\n(h) parent old.\n(i) child old.\n(ii) child two.\n(j) old.'
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), in paragraph (j), by substituting for the word “old” the word “new”.'
+        _,ops,e=extract(a)
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status']),(s.replace('(j) old','(j) new'),'applied'))
+
+    def test_roman_scope_does_not_relax_raw_label_uniqueness(self):
+        s='9. (1) text.\n(a) parent.\n(i) child old.\n(ii) child two.\n(b) sibling.\n(h) another.\n(i) old.\n(j) old.'
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), in paragraph (i), by substituting for the word “old” the word “new”.'
+        _,ops,e=extract(a)
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status'],r['trace'][-1]['status']),
+                         (s,'blocked','nonunique_scope:paragraph:i:2'))
+
+    def test_nested_roman_scope_rolls_back_prior_operation(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), by substituting for the word “green” the word “blue”; and\n\n(b) in subsection (2), in paragraph (i), by substituting for the word “old” the word “new”.'
+        _,ops,e=extract(a)
+        self.assertEqual((len(ops),e),(2,[]))
+        s='9. (1) green.\n(2) text.\n(a) parent.\n(i) child old.\n(ii) second child.\n(b) old.'
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status']),(s,'blocked'))
+        self.assertEqual([x['status'] for x in r['trace']],['applied','nested_roman_paragraph_label:paragraph:i'])
 
     def test_mutations(self):
         r=mutation_experiment('9. (1) blue words.',[Operation('replace',('subsection:1',),'blue','red')]);self.assertEqual(len(r),2);self.assertTrue(all(x['detected'] for x in r))

@@ -23,6 +23,7 @@ class Operation:
     new: str = ''
     marker: str = ''
     language: str = 'any'
+    at_paragraph_end: bool = False
 
 class Blocked(ValueError): pass
 
@@ -112,13 +113,19 @@ def extract(amendment):
         if not part: continue
         # The exact instruction must be completely consumed, except list punctuation.
         part=re.sub(r'[.;]\s*(?:and)?\s*$','',part).strip()
-        patterns=[('replace',rf'by substituting for the {WORD} {Q} the {WORD} {Q}'),('delete',rf'by deleting the {WORD} {Q}'),('insert_after',rf'by inserting after the {WORD} {Q} the {WORD} {Q}'),('append',rf'by inserting the {WORD} {Q} at the end of the paragraph'),('replace',rf'by substituting for the {WORD} {Q} at the end of the paragraph a full stop')]
+        patterns=[('replace',rf'by substituting for the {WORD} {Q} the {WORD} {Q}'),('delete',rf'by deleting the {WORD} {Q}'),('insert_after',rf'by inserting after the {WORD} {Q} the {WORD} {Q}'),('append',rf'by inserting the {WORD} {Q} at the end of the paragraph'),('replace_at_paragraph_end',rf'by substituting for the {WORD} {Q} at the end of the paragraph a full stop')]
         matched=False
         for kind,pat in patterns:
             m=re.fullmatch(pat,part,re.I)
             if not m:continue
             g=m.groups(); matched=True
-            if kind=='append':operations.append(Operation(kind,scope,new=g[0],language=language))
+            if kind in {'append','replace_at_paragraph_end'}:
+                if not scope or not scope[-1].startswith('paragraph:'):
+                    rejected.append('end-of-paragraph directive lacks explicit paragraph scope')
+                elif kind=='append':
+                    operations.append(Operation(kind,scope,new=g[0],language=language))
+                else:
+                    operations.append(Operation('replace',scope,old=g[0],new='.',language=language,at_paragraph_end=True))
             else:operations.append(Operation(kind,scope,old=g[0],new=g[1] if len(g)==2 else '.' if kind=='replace' else '',language=language))
             break
         if matched:continue
@@ -157,6 +164,8 @@ def scope_bounds(text, scope):
 
 def apply_operation(text,op,act='A1727'):
     if op.language not in ('en','any'):return text,'skipped_other_language'
+    if (op.kind=='append' or op.at_paragraph_end) and (not op.scope or not op.scope[-1].startswith('paragraph:')):
+        raise Blocked('missing_paragraph_scope')
     lo,hi=scope_bounds(text,op.scope); scoped=text[lo:hi]
     if op.kind=='insert_unit':
         kind=op.scope[-1].split(':')[0]; parent=op.scope[:-1]; marker=op.marker.lower() if kind=='paragraph' else op.marker.upper()
@@ -182,7 +191,13 @@ def apply_operation(text,op,act='A1727'):
             hits.append(match); start=match.start()+1
         n=len(hits)
         if n!=1:raise Blocked(('missing_anchor' if n==0 else 'ambiguous_anchor')+':'+str(n))
-        m=hits[0]; replacement=op.new if op.kind=='replace' else '' if op.kind=='delete' else op.old+('' if op.new.startswith((',', '.', ';', ':')) else ' ')+op.new
+        m=hits[0]
+        # The accepted positional directive is narrower than an ordinary word
+        # replacement. Preserve all original trailing whitespace and reject an
+        # interior-only anchor, even if it is otherwise unique in this scope.
+        if op.at_paragraph_end and m.end()!=len(scoped.rstrip()):
+            raise Blocked('anchor_not_at_paragraph_end')
+        replacement=op.new if op.kind=='replace' else '' if op.kind=='delete' else op.old+('' if op.new.startswith((',', '.', ';', ':')) else ' ')+op.new
         new=scoped[:m.start()]+replacement+scoped[m.end():]
     return text[:lo]+new+text[hi:],'applied'
 
@@ -377,6 +392,84 @@ class Tests(unittest.TestCase):
         self.assertGreater(statuses['unique'],0)
         self.assertGreater(statuses['missing'],0)
         self.assertGreater(statuses['ambiguous'],0)
+
+    def test_position_qualifier_is_not_plain_replacement(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (2)—\n\n(i) in paragraph (a), by substituting for the word “old” at the end of the paragraph a full stop.'
+        target,ops,errors=extract(a)
+        self.assertEqual((target,errors,len(ops)),('9',[],1))
+        self.assertEqual(ops[0],Operation('replace',('subsection:2','paragraph:a'),'old','.',at_paragraph_end=True))
+        s='9. (1) red.\n(2) other.\n(a) red old words.\n(b) old'
+        out,r=replay(s,ops,errors)
+        self.assertEqual((out,r['status'],r['trace'][-1]['status']),(s,'blocked','anchor_not_at_paragraph_end'))
+        # Same words with no positional qualifier still use ordinary matching.
+        _,plain,e=extract(a.replace('at the end of the paragraph a full stop','the word “.”'))
+        self.assertEqual(e,[])
+        self.assertFalse(plain[0].at_paragraph_end)
+        out,r=replay(s,plain,e)
+        self.assertEqual((out,r['status']),(s.replace('(a) red old','(a) red .'),'applied'))
+
+    def test_terminal_qualifier_punctuation_whitespace_and_siblings(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1)—\n\n(i) in paragraph (a), by substituting for the words “; and” at the end of the paragraph a full stop.'
+        _,ops,e=extract(a)
+        self.assertEqual(e,[])
+        self.assertTrue(ops[0].at_paragraph_end)
+        for suffix in ('',' ','  \n','\n\n','\t\r\n'):
+            with self.subTest(suffix=suffix):
+                tail='\n(b) sibling; and\n(2) same; and'
+                s='9. (1) text.\n(a) clause; and'+suffix+tail
+                out,r=replay(s,ops,e)
+                self.assertEqual(out,'9. (1) text.\n(a) clause.'+suffix+tail)
+                self.assertEqual(r['status'],'applied')
+                self.assertEqual(r['trace'][-1]['kind'],'replace')
+        # Punctuation not part of the exact anchor cannot be ignored.
+        s='9. (1) text.\n(a) clause; and.\n(b) sibling; and'
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status'],r['trace'][-1]['status']),(s,'blocked','anchor_not_at_paragraph_end'))
+
+    def test_terminal_qualifier_keeps_whole_scope_uniqueness(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in paragraph (a), by substituting for the word “old” at the end of the paragraph a full stop.'
+        _,ops,e=extract(a)
+        self.assertEqual(e,[])
+        for fragment,expected in [('old old','ambiguous_anchor:2'),('other','missing_anchor:0'),('older','missing_anchor:0')]:
+            with self.subTest(fragment=fragment):
+                s='9. intro.\n(a) '+fragment+'\n(b) old'
+                out,r=replay(s,ops,e)
+                self.assertEqual((out,r['status'],r['trace'][-1]['status']),(s,'blocked',expected))
+
+    def test_end_directives_require_explicit_paragraph_scope(self):
+        s='9. (1) red.\n(2) old'
+        for directive in [
+            'by substituting for the word “old” at the end of the paragraph a full stop.',
+            'by inserting the word “new” at the end of the paragraph.',
+        ]:
+            with self.subTest(directive=directive):
+                a='# H\n\n1. Subsection 9(2) of the principal Act is amended '+directive
+                target,ops,e=extract(a)
+                self.assertEqual((target,ops),('9',[]))
+                self.assertEqual(e,['end-of-paragraph directive lacks explicit paragraph scope'])
+                out,r=replay(s,ops,e)
+                self.assertEqual((out,r['status']),(s,'unsupported'))
+        for op in [Operation('append',('subsection:2',),new='new'),
+                   Operation('replace',('subsection:2',),'old','.',at_paragraph_end=True)]:
+            out,r=replay(s,[op])
+            self.assertEqual((out,r['status'],r['trace'][-1]['status']),(s,'blocked','missing_paragraph_scope'))
+
+    def test_end_append_preserves_explicit_paragraph_scope(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (2)—\n\n(i) in paragraph (a), by inserting the word “new” at the end of the paragraph.'
+        _,ops,e=extract(a)
+        self.assertEqual((ops,e),([Operation('append',('subsection:2','paragraph:a'),new='new')],[]))
+        s='9. (1) red.\n(2) other.\n(a) old\n(b) sibling'
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status']),('9. (1) red.\n(2) other.\n(a) old new\n(b) sibling','applied'))
+
+    def test_terminal_qualifier_rollback_across_extracted_operations(self):
+        a='# H\n\n1. Section 9 of the principal Act is amended—\n\n(a) in subsection (1), by substituting for the word “green” the word “blue”; and\n\n(b) in subsection (2)—\n\n(i) in paragraph (a), by substituting for the word “old” at the end of the paragraph a full stop.'
+        _,ops,e=extract(a)
+        self.assertEqual((len(ops),e),(2,[]))
+        s='9. (1) green.\n(2) other.\n(a) old words.\n(b) old'
+        out,r=replay(s,ops,e)
+        self.assertEqual((out,r['status']),(s,'blocked'))
+        self.assertEqual([x['status'] for x in r['trace']],['applied','anchor_not_at_paragraph_end'])
 
     def test_mutations(self):
         r=mutation_experiment('9. (1) blue words.',[Operation('replace',('subsection:1',),'blue','red')]);self.assertEqual(len(r),2);self.assertTrue(all(x['detected'] for x in r))

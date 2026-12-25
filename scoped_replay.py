@@ -174,7 +174,13 @@ def apply_operation(text,op,act='A1727'):
     else:
         # Words must match exactly and cannot match inside another word.
         pat=(r'(?<!\w)' if op.old[0].isalnum() else '')+re.escape(op.old)+(r'(?!\w)' if op.old[-1].isalnum() else '')
-        hits=list(re.finditer(pat,scoped)); n=len(hits)
+        # A unique anchor means one *start position*, including overlapping
+        # literal matches. finditer skips matches starting inside a prior hit.
+        matcher=re.compile(pat)
+        hits=[]; start=0
+        while (match:=matcher.search(scoped,start)) is not None:
+            hits.append(match); start=match.start()+1
+        n=len(hits)
         if n!=1:raise Blocked(('missing_anchor' if n==0 else 'ambiguous_anchor')+':'+str(n))
         m=hits[0]; replacement=op.new if op.kind=='replace' else '' if op.kind=='delete' else op.old+('' if op.new.startswith((',', '.', ';', ':')) else ' ')+op.new
         new=scoped[:m.start()]+replacement+scoped[m.end():]
@@ -265,6 +271,113 @@ class Tests(unittest.TestCase):
     def test_language(self):self.assertEqual(apply_operation('old',Operation('replace',old='old',new='new',language='ms')),('old','skipped_other_language'))
     def test_scope_nonunique(self):self.assertEqual(replay('(a) red\n(a) red',[Operation('delete',('paragraph:a',),old='red')])[1]['status'],'blocked')
     def test_editorial(self):self.assertEqual(editorial_comparison('(e) (Deleted by Act A1727);'),editorial_comparison('(e) (Deleted by Act A1727).'))
+    def test_overlapping_anchors_all_word_operations(self):
+        # A second valid start inside the first match is still ambiguity.
+        # Use the normal extraction and transaction entry points.
+        for directive,kind in [
+            ('by substituting for the words “red red” the word “blue”','replace'),
+            ('by deleting the words “red red”','delete'),
+            ('by inserting after the words “red red” the word “blue”','insert_after'),
+        ]:
+            with self.subTest(kind=kind):
+                a='# H\n\n1. Subsection 9(1) of the principal Act is amended '+directive+'.'
+                target,ops,errors=extract(a)
+                self.assertEqual((target,errors,len(ops),ops[0].kind),('9',[],1,kind))
+                s='9. (1) red red red.\n(2) red red.'
+                out,receipt=replay(s,ops,errors)
+                self.assertEqual(out,s)
+                self.assertEqual(receipt['status'],'blocked')
+                self.assertEqual(receipt['trace'][-1]['status'],'ambiguous_anchor:2')
+
+    def test_overlap_unicode_and_literal_metacharacters(self):
+        for pattern,text in [
+            ('茶 茶','茶 茶 茶'),
+            ('é é','é é é'),
+            ('[x] [x]','[x] [x] [x]'),
+            ('a+a','a+a+a'),
+            ('.*.*','.*.*.*'),
+        ]:
+            with self.subTest(pattern=pattern):
+                out,receipt=replay(text,[Operation('replace',old=pattern,new='ok')])
+                self.assertEqual(out,text)
+                self.assertEqual(receipt['status'],'blocked')
+                self.assertEqual(receipt['trace'][-1]['status'],'ambiguous_anchor:2')
+
+    def test_unique_literal_operations_preserve_siblings(self):
+        for kind,replacement in [('replace','blue'),('delete',''),('insert_after','red red blue')]:
+            with self.subTest(kind=kind):
+                s='9. (1) red red.\n(2) red red.\n(3) red red red.'
+                out,receipt=replay(s,[Operation(kind,('subsection:1',),'red red','blue')])
+                self.assertEqual(out,'9. (1) '+replacement+'.\n(2) red red.\n(3) red red red.')
+                self.assertEqual(receipt['status'],'applied')
+                self.assertEqual(receipt['trace'][-1]['status'],'applied')
+        for token in ('[x] [x]','茶 茶','a+a','.*.*'):
+            self.assertEqual(apply_operation(token,Operation('replace',old=token,new='blue')),
+                             ('blue','applied'))
+
+    def test_overlap_respects_word_boundary(self):
+        # A textual second start within a neighboring word is not a valid hit.
+        for text,old,expected in [
+            ('red red redx','red red','blue redx'),
+            ('xred red red','red red','xred blue'),
+            ('é é é_','é é','blue é_'),
+            ('茶 茶 茶尾','茶 茶','blue 茶尾'),
+            ('red red red','red red red','blue'),
+            ('x [x] [x] y','[x] [x]','x blue y'),
+            ('red red_red','red red',None),
+            ('ééé','éé',None),
+        ]:
+            with self.subTest(old=old,text=text):
+                out,receipt=replay(text,[Operation('replace',old=old,new='blue')])
+                if expected is None:
+                    self.assertEqual(out,text)
+                    self.assertEqual(receipt['trace'][-1]['status'],'missing_anchor:0')
+                else:
+                    self.assertEqual(out,expected)
+                    self.assertEqual(receipt['status'],'applied')
+
+    def test_overlap_rollback_after_prior_operation(self):
+        s='9. (1) green.\n(2) red red red.\n(3) red red.'
+        ops=[Operation('replace',('subsection:1',),'green','blue'),
+             Operation('insert_after',('subsection:2',),'red red','yellow')]
+        out,receipt=replay(s,ops)
+        self.assertEqual(out,s)
+        self.assertEqual(receipt['status'],'blocked')
+        self.assertEqual([x['status'] for x in receipt['trace']],['applied','ambiguous_anchor:2'])
+
+    def test_literal_match_all_distinct_starts_against_oracle(self):
+        # Independent finite synthetic oracle: literal startswith plus exactly
+        # the pre-existing Unicode word-boundary convention (alnum or "_").
+        from itertools import product
+        alphabet=('a','é','_','*',' ')
+        texts=[''.join(xs) for n in range(5) for xs in product(alphabet,repeat=n)]
+        patterns=[''.join(xs) for n in (1,2) for xs in product(alphabet,repeat=n)]
+        def word(c):return c.isalnum() or c=='_'
+        total=0; statuses=Counter()
+        for text in texts:
+            for pattern in patterns:
+                starts=[i for i in range(len(text))
+                        if text.startswith(pattern,i)
+                        and not (pattern[0].isalnum() and i>0 and word(text[i-1]))
+                        and not (pattern[-1].isalnum() and i+len(pattern)<len(text)
+                                 and word(text[i+len(pattern)]))]
+                out,receipt=replay(text,[Operation('replace',old=pattern,new='!')])
+                total+=1
+                if len(starts)==1:
+                    i=starts[0]
+                    self.assertEqual((out,receipt['status']),
+                                     (text[:i]+'!'+text[i+len(pattern):],'applied'))
+                    statuses['unique']+=1
+                else:
+                    expected='missing_anchor:0' if not starts else 'ambiguous_anchor:'+str(len(starts))
+                    self.assertEqual((out,receipt['status'],receipt['trace'][-1]['status']),
+                                     (text,'blocked',expected))
+                    statuses['missing' if not starts else 'ambiguous']+=1
+        self.assertEqual(total,23430)
+        self.assertGreater(statuses['unique'],0)
+        self.assertGreater(statuses['missing'],0)
+        self.assertGreater(statuses['ambiguous'],0)
+
     def test_mutations(self):
         r=mutation_experiment('9. (1) blue words.',[Operation('replace',('subsection:1',),'blue','red')]);self.assertEqual(len(r),2);self.assertTrue(all(x['detected'] for x in r))
 

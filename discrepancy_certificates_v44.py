@@ -82,10 +82,48 @@ def screen(path,lines):
             "body_target":body["identifier"],"body_line":n,"body_span":body,"body_form":form}
 
 def verify_span(lines,line,span):
+    require(type(line) is int and 1<=line<=len(lines),"invalid span line")
     s=lines[line-1];a,b=span["span_codepoints"];x,y=span["span_utf8_bytes"]
-    require(0<=a<b<=len(s) and 0<=x<y<=len(s.encode()),"invalid span bounds")
+    require(all(type(i) is int for i in (a,b,x,y)) and
+            0<=a<b<=len(s) and 0<=x<y<=len(s.encode()),"invalid span bounds")
+    # Equal strings at distinct coordinates do not prove occurrence identity.
+    require((x,y)==(len(s[:a].encode()),len(s[:b].encode())),"span coordinate mismatch")
     require(s[a:b].encode()==s.encode()[x:y],"span byte mismatch")
     require(canonical_id(s[a:b])==span["identifier"],"span identity mismatch")
+
+def verify_capture_role(lines,line,span,match,group,offset=0):
+    verify_span(lines,line,span)
+    a,b=match.span(group)
+    require(span["span_codepoints"]==[a+offset,b+offset],"span capture role mismatch")
+
+def verify_screen_spans(lines,row):
+    # Bind metadata to the original capture positions, independently of
+    # token_span, not another occurrence of an equal identifier.
+    require(bool(lines) and type(row["heading_line"]) is int and row["heading_line"]==1,"heading line role mismatch")
+    h=HEAD.fullmatch(lines[0])
+    require(h is not None and row["heading_kind"]==h["kind"].lower() and
+            row["heading_target"]==row["heading_span"]["identifier"],"heading role mismatch")
+    verify_capture_role(lines,1,row["heading_span"],h,"target")
+    resolved=row["status"] in {"address_match","address_mismatch_review"}
+    require(("body_span" in row)==resolved,"body span role inventory")
+    if not resolved:return
+    n=next((i for i,l in enumerate(lines[1:],2) if l.strip()),None)
+    require(n is not None and type(row["body_line"]) is int and row["body_line"]==n,"body line role mismatch")
+    line=lines[n-1];b=BODY_HEAD.match(line)
+    require(b is not None and canonical_id(b["amending"])==canonical_id(h["amending"]),
+            "body section role mismatch")
+    form=row["body_form"]
+    allowed={"amendment":{"direct","passive","named_declaration","substitution"},
+             "deletion":{"deletion"},"substitution":{"substitution","direct"}}
+    require(form in allowed[row["heading_kind"]],"body capture form mismatch")
+    patterns={"direct":DIRECT,"passive":PASSIVE,"named_declaration":NAMED,
+              "deletion":DELETE,"substitution":SUBSTITUTE}
+    m=patterns[form].match(line[b.end():])
+    require(m is not None,"body capture missing")
+    if form=="direct":
+        require((m["form"].casefold()=="subsection")==bool(m["sub"]),"body section/subsection role mismatch")
+    require(row["body_target"]==row["body_span"]["identifier"],"body target role mismatch")
+    verify_capture_role(lines,n,row["body_span"],m,"target",b.end())
 
 def scan(sources):
     rows=[];scanned=0;folders=set()
@@ -95,8 +133,7 @@ def scan(sources):
         lines,blob,digest=sources.get(path);scanned+=1;folders.add("/".join(bits[:3]))
         r=screen(path,lines)
         if not r:continue
-        verify_span(lines,r["heading_line"],r["heading_span"])
-        if "body_span" in r:verify_span(lines,r["body_line"],r["body_span"])
+        verify_screen_spans(lines,r)
         rid=sha256(canonical([PIN,path,blob,r]))
         rows.append({"id":rid,"source_path":path,"source_blob":blob,"source_sha256":digest,
                      **r,"legal_replay_eligible":False,"review_required":True})
@@ -215,6 +252,75 @@ class Tests(unittest.TestCase):
         verify_span(lines,1,x["heading_span"]);verify_span(lines,3,x["body_span"])
         mutant={**x["body_span"],"identifier":"91DE"}
         with self.assertRaises(ValueError):verify_span(lines,3,mutant)
+    def test_repeated_identifier_coordinates_and_heading_role(self):
+        lines=["# Section 18. Amendment of section 18","","18. Section 18 of the principal Act is amended."]
+        row=screen("s-018.md",lines)
+        verify_screen_spans(lines,row)
+        genuine=row["heading_span"]
+        other=token_span(lines[0],HEAD.fullmatch(lines[0]),"amending")
+        self.assertNotEqual(genuine["span_codepoints"],other["span_codepoints"])
+        for key in ("span_codepoints","span_utf8_bytes"):
+            with self.subTest(key=key):
+                mutant={**genuine,key:other[key]}
+                with self.assertRaisesRegex(ValueError,"span coordinate mismatch"):
+                    verify_span(lines,1,mutant)
+        verify_span(lines,1,other)
+        with self.assertRaisesRegex(ValueError,"span capture role mismatch"):
+            verify_screen_spans(lines,{**row,"heading_span":other})
+
+    def test_unicode_body_exact_coordinates_and_capture_role(self):
+        lines=["# Section 2. Amendment of section 2","",
+               "2. The café Act [Act 7], which is referred to as the “principal Act” in this Act, is amended in section 2."]
+        row=screen("s-002.md",lines)
+        self.assertEqual(row["body_form"],"named_declaration")
+        true=row["body_span"]
+        self.assertNotEqual(true["span_codepoints"],true["span_utf8_bytes"])
+        verify_screen_spans(lines,row)
+        other=token_span(lines[2],BODY_HEAD.match(lines[2]),"amending")
+        for key in ("span_codepoints","span_utf8_bytes"):
+            with self.subTest(key=key):
+                with self.assertRaisesRegex(ValueError,"span coordinate mismatch"):
+                    verify_span(lines,3,{**true,key:other[key]})
+        with self.assertRaisesRegex(ValueError,"span capture role mismatch"):
+            verify_screen_spans(lines,{**row,"body_span":other})
+
+    def test_role_line_and_integer_bounds(self):
+        heading="# Section 2. Amendment of section 2"
+        body="2. Section 2 of the principal Act is amended."
+        lines=[heading,"",body,body,heading]
+        row=screen("s-002.md",lines)
+        verify_screen_spans(lines,row)
+        for line in (0,-1,len(lines)+1,True,1.0):
+            with self.subTest(line=line):
+                with self.assertRaisesRegex(ValueError,"invalid span line"):
+                    verify_span(lines,line,row["heading_span"])
+        verify_span(lines,5,row["heading_span"])
+        verify_span(lines,4,row["body_span"])
+        for forged in (5,True,1.0):
+            with self.subTest(heading_line=forged):
+                with self.assertRaisesRegex(ValueError,"heading line role mismatch"):
+                    verify_screen_spans(lines,{**row,"heading_line":forged})
+        for forged in (4,3.0):
+            with self.subTest(body_line=forged):
+                with self.assertRaisesRegex(ValueError,"body line role mismatch"):
+                    verify_screen_spans(lines,{**row,"body_line":forged})
+        with self.assertRaisesRegex(ValueError,"invalid span bounds"):
+            verify_span(lines,1,{**row["heading_span"],"span_codepoints":[34.0,35]})
+
+    def test_unresolved_heading_role_and_missing_resolved_body(self):
+        lines=["# Section 10. Amendment of section 10","",
+               "10. The principal Act is amended by inserting after section 9 the following section:"]
+        row=screen("s-010.md",lines)
+        self.assertEqual(row["status"],"direct_body_target_unresolved")
+        verify_screen_spans(lines,row)
+        with self.assertRaisesRegex(ValueError,"span capture role mismatch"):
+            verify_screen_spans(lines,{**row,"heading_span":token_span(lines[0],HEAD.fullmatch(lines[0]),"amending")})
+        lines[2]="10. Section 10 of the principal Act is amended."
+        row=screen("s-010.md",lines)
+        row.pop("body_span")
+        with self.assertRaisesRegex(ValueError,"body span role inventory"):
+            verify_screen_spans(lines,row)
+
     def test_certificate_integrity(self):
         x=cert("test","case",{"status":"literal"})
         h=x.pop("certificate_sha256")

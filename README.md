@@ -49,8 +49,24 @@ The [broader fresh batch supplement](docs/inactive-target-broad-batch-2026-12-25
 
 - Act 613: separate [footnote](docs/act613-footnote-boundary-evidence.md), [successor](docs/act613-section-file-boundary-evidence.md) and [hierarchy/marker](docs/act613-structural-boundary-evidence.md) supplements establish exact source-layout evidence for all 18 previously held identities. Original census unchanged; 128 new rejection controls.
 - Act 671: [dated AGC mixed-reference roles](docs/act671-agc-2024-typed-role-evidence.md) bind four exact corpus files; 21 negative controls. No conclusion about current legal effect.
-- Scoped replay: [fixed-pattern locality certificate](docs/scoped-content-locality-certificate.md) and fail-closed corrections for [overlapping anchors](docs/scoped-replay-overlapping-anchor.md), [paragraph-end qualifiers](docs/scoped-replay-paragraph-end-qualifier.md) and [conflicting Roman/lettered roles](docs/scoped-replay-roman-role-guard.md). The 31-test engine preserves the [exact historical PDPA replay](docs/pdpa-overlap-historical-replay.md); the locality certificate is not a new Lean kernel proof.
+- Scoped replay: [fixed-pattern locality certificate](docs/scoped-content-locality-certificate.md) and fail-closed corrections for [overlapping anchors](docs/scoped-replay-overlapping-anchor.md), [paragraph-end qualifiers](docs/scoped-replay-paragraph-end-qualifier.md) and [conflicting Roman/lettered roles](docs/scoped-replay-roman-role-guard.md). The 31-test engine preserves the [exact historical PDPA replay](docs/pdpa-overlap-historical-replay.md); the mathematical locality certificate is separate from the subsequent Lean proof below.
 - v0.44: [coordinate/capture-role hardening](docs/discrepancy-v44-coordinate-role-check.md) preserves all 3,438 screening rows and [reproduces the archived full report](docs/discrepancy-v44-archived-full-replay.md) exactly in baseline and corrected runs. Independent legal review remains outstanding.
+
+**26 December formal-model and evidence-integrity checkpoint (morning).**
+
+The exact Lean 4.24.0 compiler was restored and five independently checked changes added 66 model theorems and one lexical metadata-verifier correction:
+
+| Verified commit | Research guide | Bounded or formal result |
+| --- | --- | --- |
+| [`f0ad91a`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/f0ad91a843a80fe137f10ce8d72796abde644154) | [Fixed-pattern count projection](docs/scoped-content-lean-locality-2026-12-26.md) | 11 theorems; arbitrary finite token rows and target indices. |
+| [`fba9fe6`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/fba9fe658ea70fdf3eeece0d17852e14dc86a683) | [Exact scoped output and refusal](docs/scoped-content-lean-exact-rows-2026-12-26.md) | 9 theorems; exact output, sibling preservation; 50,083 synthetic Python target cases. |
+| [`7aab3bf`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/7aab3bfcff23a19f2e64503ee74fd47ddbb78bad) | [Structural amendment ordering](docs/amendment-replay-lean-chain-2026-12-26.md) | 17 theorems; guarded commutation/identity; 70,896 synthetic strict-replay calls. |
+| [`d269707`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/d269707881ee0c9079ff505e949155133383b02d) | [Typed literal-start chains](docs/commencement-lean-literal-chains-2026-12-26.md) | 16 theorems; scope/axis-preserving ordering; 5,184 pairs and 373,248 triples. |
+| [`fea32c5`](https://github.com/Whyme-Labs/malaysia-law-audit/commit/fea32c549a4fda4b438171b599160129f9fabda2) | [Discrepancy status and capture integrity](docs/discrepancy-v44-status-role-check-2026-12-26.md) | 13 theorems; forged status/body suppression now refused, eight actual pinned-row controls; archived full reports unchanged. |
+
+All new Lean modules passed their existing kernel entry points. An additional offline sweep compiled eight exact tracked modules and 66 generated modules from the retained historical run, **not** a fresh regeneration of those historical files or a full current-main stack run. Python checks remain separately bounded; these model proofs do not prove Python or statutory equivalence, source authenticity, operative dates, or legal effect. The archived v44 report and all established coverage/review states remain unchanged.
+
+**Remaining research release gates:** recover the three exact missing source roles in [inactive-08 and inactive-10](docs/inactive-target-broad-batch-2026-12-25.md) (MIDA reprint, SC original and SC appointment notice), then run the full registered 12-route source replay without relaxing its existing pins. Inactive-11 remains a separate unregistered route. Complete the [independent reviewer exercises and dated acceptance record](docs/research-release-v156-083d604.md); validate the exact intended release head. The historical 14/19 and separate fresh 16-occurrence results are unchanged and not cumulative. No corpus-completeness or current-law verdict is implied.
 
 The [Scope Lab interactive research showcase and film-generation source](demo/scope-lab/README.md) demonstrate the exact scoped amendment model, counterexamples and proof limits. They are pinned to the recorded source revision, not an authoritative current-law determination.
 
@@ -67,7 +83,7 @@ Each guide gives the pinned PDF, its hash and the replay command. These checks a
 
 ## What a pass means
 
-Python and JavaScript verify selected evidence and extract and replay findings against the pinned snapshot. Lean checks encoded, finite model claims. Some checks prove fixed arithmetic or fixture results, not exhaustive agreement with the input rows or statute. Unreadable or unparsed sources, unresolved references, and unresolved commencement are not clean findings. This is not a proof of corpus completeness, legal interpretation, or operative law.
+Python and JavaScript verify selected evidence and extract and replay findings against the pinned snapshot. Lean checks encoded model claims, including finite fixtures and specified unbounded theorems over formal abstractions. These checks are not a proof of exhaustive agreement with the input rows or statute. Unreadable or unparsed sources, unresolved references, and unresolved commencement are not clean findings. This is not a proof of corpus completeness, legal interpretation, or operative law.
 
 Do not commit the corpus checkout, credentials, or generated report bundles. Upstream redistribution permission is not stated; curated evidence may include short quotations. Review output before redistributing it.
 

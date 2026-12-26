@@ -223,3 +223,178 @@ theorem scoped_count_projection (target : Nat) (rows : List (List Nat)) :
       all_goals rw [← step] <;> rfl
 
 end ScopedContent
+
+/- Exact output and refusal characterization for the existing scoped model.
+   This is a token-list result, not a proof about unparsed legal text. -/
+namespace ScopedContent
+
+theorem rewrite_at_unique_split (left right : List Nat)
+    (one : countStarts oldStarts (left ++ [0,1] ++ right) = 1) :
+    rewrite (left ++ [0,1] ++ right) = left ++ [2,3,1] ++ right := by
+  induction left with
+  | nil => rfl
+  | cons x xs ih =>
+    have delta := old_count_replacement xs right
+    have noStart : oldStarts (x :: (xs ++ [0,1] ++ right)) = false := by
+      by_cases head : oldStarts (x :: (xs ++ [0,1] ++ right)) = true
+      · simp only [List.cons_append, countStarts, head, if_true] at one
+        omega
+      · cases h : oldStarts (x :: (xs ++ [0,1] ++ right)) <;> simp_all
+    have oneTail : countStarts oldStarts (xs ++ [0,1] ++ right) = 1 := by
+      simpa only [List.cons_append, countStarts, noStart, Bool.false_eq_true,
+        if_false, Nat.zero_add] using one
+    simp only [List.cons_append]
+    rw [rewrite_nonmatch x (xs ++ [0,1] ++ right) noStart, ih oneTail]
+
+theorem unique_edit_exact (row revised : List Nat) :
+    uniqueEdit row = some revised ↔
+      ∃ left right : List Nat,
+        row = left ++ [0,1] ++ right ∧
+        countStarts oldStarts row = 1 ∧
+        revised = left ++ [2,3,1] ++ right := by
+  constructor
+  · intro edited
+    by_cases h : hits row = 1
+    · have hit : hits row > 0 := by rw [h]; decide
+      obtain ⟨left, right, hl, hr⟩ := rewrite_split row hit
+      have out : rewrite row = revised := by simpa [uniqueEdit, h] using edited
+      exact ⟨left, right, hl, by rw [← hits_eq_count, h], out.symm.trans hr⟩
+    · simp [uniqueEdit, h] at edited
+  · rintro ⟨left, right, hl, one, hr⟩
+    have count : hits row = 1 := by rw [hits_eq_count, one]
+    have edit := rewrite_at_unique_split left right (by rw [← hl]; exact one)
+    have result : rewrite row = revised := by rw [hl, edit, hr]
+    simp [uniqueEdit, count, result]
+
+
+theorem scoped_edit_shape (target : Nat) (rows output : List (List Nat)) :
+    scopedEdit target rows = some output ↔
+      ∃ before after : List (List Nat), ∃ row revised : List Nat,
+        before.length = target ∧ rows = before ++ row :: after ∧
+        uniqueEdit row = some revised ∧ output = before ++ revised :: after := by
+  induction rows generalizing target output with
+  | nil =>
+    constructor
+    · intro h; cases target <;> simp [scopedEdit] at h
+    · rintro ⟨before, after, row, revised, _, hRows, _, _⟩
+      cases before <;> simp at hRows
+  | cons x xs ih =>
+    cases target with
+    | zero =>
+      constructor
+      · intro h
+        cases edit : uniqueEdit x with
+        | none => simp [scopedEdit, edit] at h
+        | some revised =>
+          have out : revised :: xs = output := by simpa [scopedEdit, edit] using h
+          exact ⟨[], xs, x, revised, rfl, rfl, edit, out.symm⟩
+      · rintro ⟨before, after, row, revised, hlen, hRows, edit, hout⟩
+        cases before with
+        | nil =>
+          simp only [List.nil_append, List.cons.injEq] at hRows
+          obtain ⟨rfl, rfl⟩ := hRows
+          simp [scopedEdit, edit, hout]
+        | cons h t => simp at hlen
+    | succ n =>
+      constructor
+      · intro h
+        cases edit : scopedEdit n xs with
+        | none => simp [scopedEdit, edit] at h
+        | some ys =>
+          have out : x :: ys = output := by simpa [scopedEdit, edit] using h
+          obtain ⟨before, after, row, revised, hlen, hRows, hEdit, hOut⟩ :=
+            (ih n ys).mp edit
+          exact ⟨x :: before, after, row, revised, by simp [hlen], by simp [hRows],
+            hEdit, by rw [← out]; simp [hOut]⟩
+      · rintro ⟨before, after, row, revised, hlen, hRows, hEdit, hOut⟩
+        cases before with
+        | nil => simp at hlen
+        | cons head rest =>
+          simp at hlen
+          simp only [List.cons_append, List.cons.injEq] at hRows
+          obtain ⟨rfl, hRows⟩ := hRows
+          have edit := (ih n (rest ++ revised :: after)).mpr
+            ⟨rest, after, row, revised, hlen, hRows, hEdit, rfl⟩
+          simp [scopedEdit, edit, hOut]
+
+theorem scoped_edit_exact (target : Nat) (rows output : List (List Nat)) :
+    scopedEdit target rows = some output ↔
+      ∃ before after : List (List Nat), ∃ left right : List Nat,
+        before.length = target ∧
+        rows = before ++ (left ++ [0,1] ++ right) :: after ∧
+        countStarts oldStarts (left ++ [0,1] ++ right) = 1 ∧
+        output = before ++ (left ++ [2,3,1] ++ right) :: after := by
+  rw [scoped_edit_shape]
+  constructor
+  · rintro ⟨before, after, row, revised, hlen, hRows, hEdit, hOut⟩
+    obtain ⟨left, right, hl, one, hr⟩ := (unique_edit_exact row revised).mp hEdit
+    exact ⟨before, after, left, right, hlen, by rw [hRows, hl],
+      by rw [← hl]; exact one, by rw [hOut, hr]⟩
+  · rintro ⟨before, after, left, right, hlen, hRows, one, hOut⟩
+    exact ⟨before, after, left ++ [0,1] ++ right, left ++ [2,3,1] ++ right,
+      hlen, hRows, (unique_edit_exact _ _).mpr ⟨left, right, rfl, one, rfl⟩, hOut⟩
+
+theorem scoped_edit_reject_iff (target : Nat) (rows : List (List Nat)) :
+    scopedEdit target rows = none ↔
+      match rows[target]? with
+      | none => True
+      | some row => countStarts oldStarts row ≠ 1 := by
+  induction rows generalizing target with
+  | nil => cases target <;> simp [scopedEdit]
+  | cons x xs ih =>
+    cases target with
+    | zero =>
+      simp [scopedEdit, uniqueEdit, hits_eq_count]
+    | succ n =>
+      simp [scopedEdit, ih]
+
+
+theorem scoped_edit_length (target : Nat) (rows output : List (List Nat))
+    (edit : scopedEdit target rows = some output) :
+    output.length = rows.length := by
+  obtain ⟨before, after, row, revised, _, hRows, _, hOut⟩ :=
+    (scoped_edit_shape target rows output).mp edit
+  simp [hRows, hOut]
+
+theorem scoped_edit_other_row (target i : Nat) (rows output : List (List Nat))
+    (edit : scopedEdit target rows = some output) (outside : i ≠ target) :
+    output[i]? = rows[i]? := by
+  induction rows generalizing target i output with
+  | nil => cases target <;> simp [scopedEdit] at edit
+  | cons x xs ih =>
+    cases target with
+    | zero =>
+      cases h : uniqueEdit x with
+      | none => simp [scopedEdit, h] at edit
+      | some revised =>
+        have out : revised :: xs = output := by simpa [scopedEdit, h] using edit
+        rw [← out]
+        cases i with
+        | zero => exact False.elim (outside rfl)
+        | succ i => simp
+    | succ n =>
+      cases h : scopedEdit n xs with
+      | none => simp [scopedEdit, h] at edit
+      | some ys =>
+        have out : x :: ys = output := by simpa [scopedEdit, h] using edit
+        rw [← out]
+        cases i with
+        | zero => simp
+        | succ i =>
+          simp only [List.getElem?_cons_succ]
+          exact ih n i ys h (by simpa using outside)
+
+
+/- These two wrong complete outputs satisfy the earlier count-only
+   projection at every index. The actual scoped edit does not return them. -/
+theorem count_blind_wrong_sibling :
+    (scopedEdit 0 [[0,1],[99]]).map (List.map countRow) =
+      some ([[2,3,1],[100]].map countRow) ∧
+    scopedEdit 0 [[0,1],[99]] ≠ some [[2,3,1],[100]] := by decide
+
+theorem count_blind_sibling_swap :
+    (scopedEdit 1 [[99],[0,1],[100]]).map (List.map countRow) =
+      some ([[100],[2,3,1],[99]].map countRow) ∧
+    scopedEdit 1 [[99],[0,1],[100]] ≠ some [[100],[2,3,1],[99]] := by decide
+
+end ScopedContent

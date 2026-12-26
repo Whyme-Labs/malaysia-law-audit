@@ -96,34 +96,61 @@ def verify_capture_role(lines,line,span,match,group,offset=0):
     a,b=match.span(group)
     require(span["span_codepoints"]==[a+offset,b+offset],"span capture role mismatch")
 
-def verify_screen_spans(lines,row):
+def verify_screen_spans(lines,row,*,path=None):
     # Bind metadata to the original capture positions, independently of
-    # token_span, not another occurrence of an equal identifier.
+    # token_span, not another occurrence of an equal identifier. Derive
+    # status, first applicable body capture and field inventory independently
+    # of the supplied row, including refusal states.
     require(bool(lines) and type(row["heading_line"]) is int and row["heading_line"]==1,"heading line role mismatch")
     h=HEAD.fullmatch(lines[0])
     require(h is not None and row["heading_kind"]==h["kind"].lower() and
             row["heading_target"]==row["heading_span"]["identifier"],"heading role mismatch")
     verify_capture_role(lines,1,row["heading_span"],h,"target")
+    amending=canonical_id(h["amending"])
+    expected=amending if path is None else parse_file(path.rsplit("/",1)[-1])
+    # The optional path preserves direct span-only fixture callers; scan
+    # always supplies the real source path for filename/screen status binding.
+    n=None; found=None
+    if expected!=amending:
+        status="heading_filename_mismatch"
+    else:
+        n=next((i for i,l in enumerate(lines[1:],2) if l.strip()),None)
+        if n is None:
+            status="body_missing"
+        else:
+            line=lines[n-1];b=BODY_HEAD.match(line)
+            if not b or canonical_id(b["amending"])!=expected:
+                status="body_section_number_unconfirmed"
+            else:
+                status="direct_body_target_unresolved"
+                # Preserve the declared role precedence, independent of row["body_form"].
+                patterns={
+                    "amendment":(("direct",DIRECT),("passive",PASSIVE),("named_declaration",NAMED),
+                                 ("substitution",SUBSTITUTE)),
+                    "deletion":(("deletion",DELETE),),
+                    "substitution":(("substitution",SUBSTITUTE),("direct",DIRECT)),
+                }
+                for form,pattern in patterns[h["kind"].lower()]:
+                    m=pattern.match(line[b.end():])
+                    if not m:continue
+                    if form=="direct" and (m["form"].casefold()=="subsection")!=bool(m["sub"]):continue
+                    found=(form,m)
+                    target=canonical_id(m["target"])
+                    status="address_match" if target==canonical_id(h["target"]) else "address_mismatch_review"
+                    break
     resolved=row["status"] in {"address_match","address_mismatch_review"}
     require(("body_span" in row)==resolved,"body span role inventory")
+    require(row["status"]==status,"screen status mismatch")
+    require(("body_line" in row)==(n is not None),"body line role inventory")
+    if n is not None:
+        require(type(row["body_line"]) is int and row["body_line"]==n,"body line role mismatch")
+    require(all((field in row)==resolved for field in ("body_target","body_form")),"body metadata role inventory")
     if not resolved:return
-    n=next((i for i,l in enumerate(lines[1:],2) if l.strip()),None)
-    require(n is not None and type(row["body_line"]) is int and row["body_line"]==n,"body line role mismatch")
-    line=lines[n-1];b=BODY_HEAD.match(line)
-    require(b is not None and canonical_id(b["amending"])==canonical_id(h["amending"]),
-            "body section role mismatch")
-    form=row["body_form"]
-    allowed={"amendment":{"direct","passive","named_declaration","substitution"},
-             "deletion":{"deletion"},"substitution":{"substitution","direct"}}
-    require(form in allowed[row["heading_kind"]],"body capture form mismatch")
-    patterns={"direct":DIRECT,"passive":PASSIVE,"named_declaration":NAMED,
-              "deletion":DELETE,"substitution":SUBSTITUTE}
-    m=patterns[form].match(line[b.end():])
-    require(m is not None,"body capture missing")
-    if form=="direct":
-        require((m["form"].casefold()=="subsection")==bool(m["sub"]),"body section/subsection role mismatch")
+    form,m=found
+    require(row["body_form"]==form,"body capture form mismatch")
     require(row["body_target"]==row["body_span"]["identifier"],"body target role mismatch")
     verify_capture_role(lines,n,row["body_span"],m,"target",b.end())
+
 
 def scan(sources):
     rows=[];scanned=0;folders=set()
@@ -133,7 +160,7 @@ def scan(sources):
         lines,blob,digest=sources.get(path);scanned+=1;folders.add("/".join(bits[:3]))
         r=screen(path,lines)
         if not r:continue
-        verify_screen_spans(lines,r)
+        verify_screen_spans(lines,r,path=path)
         rid=sha256(canonical([PIN,path,blob,r]))
         rows.append({"id":rid,"source_path":path,"source_blob":blob,"source_sha256":digest,
                      **r,"legal_replay_eligible":False,"review_required":True})
@@ -320,6 +347,79 @@ class Tests(unittest.TestCase):
         row.pop("body_span")
         with self.assertRaisesRegex(ValueError,"body span role inventory"):
             verify_screen_spans(lines,row)
+
+    def test_screen_status_rederived(self):
+        h="# Section 2. Amendment of section 10"
+        fixtures=[
+            ("s-002.md",[h,"","2. Section 10 of the principal Act is amended."],"address_match"),
+            ("s-002.md",[h,"","2. Section 11 of the principal Act is amended."],"address_mismatch_review"),
+            ("s-002.md",[h,""],"body_missing"),
+            ("s-002.md",[h,"","3. Section 10 of the principal Act is amended."],"body_section_number_unconfirmed"),
+            ("s-002.md",[h,"","2. The principal Act is amended by inserting after section 9 the following section:"],
+             "direct_body_target_unresolved"),
+            ("s-003.md",[h,"","2. Section 10 of the principal Act is amended."],"heading_filename_mismatch"),
+        ]
+        statuses=[case[2] for case in fixtures]
+        for path,lines,status in fixtures:
+            row=screen(path,lines)
+            self.assertEqual(row["status"],status)
+            verify_screen_spans(lines,row,path=path)
+            for bad in statuses:
+                if bad==status:continue
+                with self.subTest(status=status,forged=bad):
+                    with self.assertRaises(ValueError):
+                        verify_screen_spans(lines,{**row,"status":bad},path=path)
+            if status in {"address_match","address_mismatch_review"}:
+                for bad in statuses[2:]:
+                    forged={k:v for k,v in row.items() if k not in {"body_span","body_target","body_form"}}
+                    forged["status"]=bad
+                    if bad in {"body_missing","heading_filename_mismatch"}:forged.pop("body_line")
+                    with self.subTest(status=status,suppressed=bad):
+                        with self.assertRaisesRegex(ValueError,"screen status mismatch"):
+                            verify_screen_spans(lines,forged,path=path)
+
+    def test_unresolved_field_inventory(self):
+        heading="# Section 2. Amendment of section 10"
+        lines=[heading,"","2. The principal Act is amended by inserting after section 9 the following section:"]
+        row=screen("s-002.md",lines)
+        verify_screen_spans(lines,row,path="s-002.md")
+        for field,value in (("body_target","10"),("body_form","direct"),("body_span",{})):
+            with self.subTest(field=field):
+                with self.assertRaises(ValueError):
+                    verify_screen_spans(lines,{**row,field:value},path="s-002.md")
+        for value in (1,True,3.0,4):
+            with self.subTest(body_line=value):
+                with self.assertRaisesRegex(ValueError,"body line role mismatch"):
+                    verify_screen_spans(lines,{**row,"body_line":value},path="s-002.md")
+        with self.assertRaisesRegex(ValueError,"body line role inventory"):
+            verify_screen_spans(lines,{k:v for k,v in row.items() if k!="body_line"},path="s-002.md")
+        absent=screen("s-002.md",[heading])
+        with self.assertRaisesRegex(ValueError,"body line role inventory"):
+            verify_screen_spans([heading],{**absent,"body_line":1},path="s-002.md")
+
+    def test_filename_status_bound_to_path(self):
+        lines=["# Section 2. Amendment of section 10","","2. Section 10 of the principal Act is amended."]
+        correct=screen("s-002.md",lines)
+        mismatch=screen("s-003.md",lines)
+        verify_screen_spans(lines,correct,path="s-002.md")
+        verify_screen_spans(lines,mismatch,path="s-003.md")
+        for row,path in ((correct,"s-003.md"),(mismatch,"s-002.md")):
+            with self.assertRaisesRegex(ValueError,"screen status mismatch"):
+                verify_screen_spans(lines,row,path=path)
+        with self.assertRaisesRegex(ValueError,"screen status mismatch"):
+            verify_screen_spans(lines,mismatch)
+
+    def test_resolved_body_metadata_inventory(self):
+        lines=["# Section 2. Amendment of section 10","","2. Section 10 of the principal Act is amended."]
+        row=screen("s-002.md",lines)
+        for field in ("body_target","body_form"):
+            with self.subTest(field=field):
+                with self.assertRaisesRegex(ValueError,"body metadata role inventory"):
+                    verify_screen_spans(lines,{k:v for k,v in row.items() if k!=field},path="s-002.md")
+        with self.assertRaisesRegex(ValueError,"body capture form mismatch"):
+            verify_screen_spans(lines,{**row,"body_form":"passive"},path="s-002.md")
+        with self.assertRaisesRegex(ValueError,"body target role mismatch"):
+            verify_screen_spans(lines,{**row,"body_target":"11"},path="s-002.md")
 
     def test_certificate_integrity(self):
         x=cert("test","case",{"status":"literal"})
